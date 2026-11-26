@@ -248598,5 +248598,296 @@
       "/images/dishes/la-you/2.jpg",
       "/images/dishes/la-you/3.jpg"
     ]
+  },
+  {
+    "id": "eomuk",
+    "name": "オムク",
+    "kana": "おむく",
+    "aliases": [
+      "オデン（韓国）",
+      "韓国おでん",
+      "釜山オムク",
+      "Odeng",
+      "어묵"
+    ],
+    "englishName": "Eomuk (Korean fish cake)",
+    "originalName": "어묵",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "韓国",
+        "locality": "釜山"
+      }
+    ],
+    "summary": "スケトウダラなどの魚のすり身に小麦粉やでんぷんを加えて揚げた韓国の練り物。串に刺してスープで煮込んだ屋台のオムクが冬の定番。",
+    "history": "朝鮮半島の練り物は日本のかまぼこに由来し、1907年には釜山中区に日本人経営のかまぼこ製造所が設立され、1920年代までに工場が集まった。日本統治期には「オデン」とも呼ばれた。1953年に日本で技術を学んだ朴在德が釜山で三進食品を創業し、朝鮮戦争で釜山に集まった避難民を通じて全国に広まった。1992年に国立国語院が「어묵（オムク）」という呼び名を提案し、一般化した。\n\n（出典: https://ko.wikipedia.org/wiki/어묵 / https://en.wikipedia.org/wiki/Eomuk）",
+    "menuDescription": "魚のすり身を薄い板状や棒状にして揚げた韓国のさつま揚げ。屋台では串に波形に刺したオムクを昆布と大根のスープで煮込み、スープを紙コップに注いで一緒に出す。家庭では甘辛く炒めたオムクポックムがおかずの定番。",
+    "whatComesOut": [
+      "串に波形に刺した板状のオムク（1本単位）",
+      "紙コップに入った熱いスープ（おかわり自由の店が多い）",
+      "好みで付ける醤油ベースのタレ",
+      "店によっては棒状の釜山オムクや揚げたホットバー"
+    ],
+    "tasteAndTexture": [
+      "薄くやわらかく、しっとりした食感",
+      "魚と小麦粉のやさしい甘み",
+      "昆布と大根のあっさりしたスープ",
+      "辛さはほぼなく、タレで調整"
+    ],
+    "orderAdvice": "辛くなく、日本のおでんやさつま揚げが好きならまず外れない。屋台では1本から食べられ、冬はスープだけでも温まる。トッポッキと一緒に頼むのが韓国の定番。",
+    "caution": "魚・小麦を含む。エビやイカ入りの製品もある。",
+    "similarItems": [
+      {
+        "id": "satsuma-age",
+        "name": "さつま揚げ",
+        "difference": "さつま揚げは厚みがあり弾力が強い。オムクは薄い板状が多く、小麦粉が多めでやわらかい"
+      },
+      {
+        "id": "oden",
+        "name": "おでん",
+        "difference": "日本のおでんは大根や卵など多くの具を煮込む。韓国の屋台オデンはオムク串が主役"
+      },
+      {
+        "id": "chikuwa",
+        "name": "ちくわ",
+        "difference": "ちくわは棒に巻いて焼いた筒状。オムクは揚げてから煮る"
+      },
+      {
+        "id": "yu-wan",
+        "name": "魚丸",
+        "difference": "魚丸は丸めて茹でる中華の魚団子で弾力が強い。オムクは揚げた板状"
+      }
+    ],
+    "relatedIds": [
+      "satsuma-age",
+      "oden",
+      "chikuwa",
+      "yu-wan",
+      "tteokbokki",
+      "gimbap"
+    ],
+    "source": [
+      "https://ko.wikipedia.org/wiki/어묵",
+      "https://en.wikipedia.org/wiki/Eomuk"
+    ],
+    "tags": [
+      "韓国料理",
+      "軽食",
+      "魚介",
+      "揚げ物",
+      "あっさり",
+      "屋台料理"
+    ],
+    "reverseKeywords": [
+      "肉料理",
+      "ピリ辛",
+      "こってり"
+    ],
+    "avoidedBy": [
+      "魚苦手",
+      "小麦アレルギー"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/eomuk/1.jpg",
+      "/images/dishes/eomuk/2.jpg",
+      "/images/dishes/eomuk/3.jpg"
+    ]
+  },
+  {
+    "id": "pempek",
+    "name": "ペンペック",
+    "kana": "ぺんぺっく",
+    "aliases": [
+      "ペンペク",
+      "エンペッエンペッ",
+      "Empek-empek",
+      "Pempek"
+    ],
+    "englishName": "Pempek",
+    "originalName": "Pempek",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "インドネシア",
+        "locality": "パレンバン"
+      }
+    ],
+    "summary": "魚のすり身とタピオカ粉を練って茹で、揚げたインドネシア・パレンバンの練り物。甘酸っぱく辛い黒いタレ「チュコ」をかけて食べる。",
+    "history": "南スマトラ州パレンバンの名物。16世紀ごろ、川で獲れすぎた魚をタピオカと練って売り歩いた華人の老人「アペック」に名が由来するという伝承があるが、史実は定かではない。中国系の魚料理から派生したとする説もある。伝統的には川魚のブリダ（ナギナタナマズの仲間）が最上とされたが、希少になり2021年に保護種となったため、現在はガブス（ライギョ）やサワラ類などが使われる。\n\n（出典: https://en.wikipedia.org/wiki/Pempek / https://id.wikipedia.org/wiki/Pempek）",
+    "menuDescription": "魚のすり身とタピオカ粉の生地を茹でて火を通し、食べる直前に揚げたパレンバン名物。椰子砂糖・唐辛子・にんにく・酢で作る甘酸っぱく辛いタレ「チュコ」にたっぷり浸し、きゅうりや干しエビの粉、黄色い麺を添えて食べる。卵を包んだ大きな「カパル・セラム（潜水艦）」が代表格。",
+    "whatComesOut": [
+      "一口大に切った揚げたペンペック（数種の盛り合わせが多い）",
+      "黒褐色の甘酸っぱいタレ「チュコ」（小鉢かかけた状態）",
+      "刻んだきゅうりと干しエビの粉",
+      "黄色い麺やビーフンが添えられることも"
+    ],
+    "tasteAndTexture": [
+      "もちもち・むっちりとした弾力",
+      "揚げた表面の香ばしさ",
+      "椰子砂糖の甘さと酢の酸味、唐辛子の辛さが合わさったチュコ",
+      "魚の風味はひかえめ"
+    ],
+    "orderAdvice": "もちもち食感と甘酸っぱい辛ダレが好きなら当たり。初めてなら卵入りのカパル・セラムと細長いレンジェルの盛り合わせで違いを比べるとよい。チュコの辛さは店によって差があるので、少しずつかけて調整する。",
+    "caution": "魚・エビ（干しエビ）・卵を含む。チュコは唐辛子入り。",
+    "similarItems": [
+      {
+        "id": "otak-otak",
+        "name": "オタオタ",
+        "difference": "オタオタはココナッツとスパイスを混ぜ葉で包んで蒸し焼き。ペンペックはタピオカで強いもちもち感、揚げて酢ダレで食べる"
+      },
+      {
+        "id": "satsuma-age",
+        "name": "さつま揚げ",
+        "difference": "さつま揚げは魚が主体で弾力がある。ペンペックはタピオカが多く、もっちり重め"
+      },
+      {
+        "id": "thot-man-pla",
+        "name": "トード・マン・プラー",
+        "difference": "トードマンプラーはカレーペーストとハーブ入りでピリ辛。ペンペックは生地自体は淡泊でタレで味わう"
+      }
+    ],
+    "relatedIds": [
+      "otak-otak",
+      "satsuma-age",
+      "thot-man-pla",
+      "yu-wan",
+      "snakehead-fish",
+      "mie-goreng"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Pempek",
+      "https://id.wikipedia.org/wiki/Pempek"
+    ],
+    "tags": [
+      "インドネシア料理",
+      "軽食",
+      "魚介",
+      "揚げ物",
+      "もちもち",
+      "酸味",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "あっさり",
+      "ふわふわ",
+      "肉料理"
+    ],
+    "avoidedBy": [
+      "魚苦手",
+      "辛いものが苦手",
+      "卵アレルギー",
+      "甲殻類アレルギー"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/pempek/1.jpg",
+      "/images/dishes/pempek/2.jpg",
+      "/images/dishes/pempek/3.jpg"
+    ]
+  },
+  {
+    "id": "gefilte-fish",
+    "name": "ゲフィルテフィッシュ",
+    "kana": "げふぃるてふぃっしゅ",
+    "aliases": [
+      "ゲフィルテ・フィッシュ",
+      "Gefilte fish",
+      "Gefilte Fisch"
+    ],
+    "englishName": "Gefilte fish",
+    "originalName": "געפֿילטע פֿיש",
+    "category": "料理",
+    "regions": [
+      {
+        "area": "東欧"
+      },
+      {
+        "country": "ポーランド"
+      },
+      {
+        "country": "イスラエル"
+      }
+    ],
+    "summary": "コイやカワカマスのすり身にマッツァー粉や卵、玉ねぎを混ぜて丸め、魚のだしで煮たアシュケナージ系ユダヤ人の冷製料理。安息日や過越祭の前菜。",
+    "history": "名はイディッシュ語で「詰め物をした魚」の意。中世ドイツの、魚の皮にすり身を詰め戻して煮る料理が起源とされ、16世紀ごろから団子やパティ状が主流になった。安息日には食卓で骨をより分ける作業が禁じられるため、骨を除いたすり身の料理として東欧のユダヤ人社会に定着し、前日に作って冷やして食べる。ガリツィア（ポーランド南部）系は砂糖を加えた甘口、リトアニア系は黒胡椒をきかせた辛口で、その境界は「ゲフィルテ・フィッシュ・ライン」と呼ばれる。1930年代後半から瓶詰め・缶詰が売られ、移民とともにアメリカやイスラエルにも広まった。\n\n（出典: https://en.wikipedia.org/wiki/Gefilte_fish / https://ja.wikipedia.org/wiki/ゲフィルテ・フィッシュ）",
+    "menuDescription": "コイ・カワカマス・ホワイトフィッシュなどのすり身に、マッツァー粉、卵、玉ねぎ、人参を混ぜて丸め、魚の骨や頭でとったスープで煮込んだユダヤの伝統料理。冷やして薄切りの人参をのせ、ビーツ入りのホースラディッシュ「フレイン」を添える。",
+    "whatComesOut": [
+      "楕円形の白っぽい魚の団子（1〜2個）",
+      "上にのった薄切りの煮人参",
+      "赤いビーツ入りホースラディッシュ（フレイン）",
+      "店によっては煮汁が固まった魚のゼリー"
+    ],
+    "tasteAndTexture": [
+      "やわらかく、ほろりとした軽い食感",
+      "冷たく、魚の風味はおだやか",
+      "甘口（砂糖入り）か胡椒のきいた辛口かは地域差が大きい",
+      "ホースラディッシュのツンとした辛み"
+    ],
+    "orderAdvice": "冷たい魚料理にほのかな甘みがあり、好みが分かれる。ユダヤ系のデリや祝祭の食事で文化として一度味わう価値はある。ホースラディッシュをつけると味が締まるので、少しずつ合わせて試すとよい。",
+    "caution": "魚・卵・小麦（マッツァー粉）を含む。",
+    "similarItems": [
+      {
+        "id": "quenelle",
+        "name": "クネル",
+        "difference": "クネルはクリームと小麦粉のつなぎでなめらか、温かいソースで食べる。ゲフィルテフィッシュは玉ねぎとマッツァー粉入りで冷製"
+      },
+      {
+        "id": "fiskbullar",
+        "name": "フィスクブラール",
+        "difference": "北欧の魚団子は白いソースで温かく食べる。ゲフィルテフィッシュは冷やしてホースラディッシュを添える"
+      },
+      {
+        "id": "hanpen",
+        "name": "はんぺん",
+        "difference": "はんぺんは泡立てたすり身を茹で固めたふわふわ食感。ゲフィルテフィッシュは粗めでほろりと崩れる"
+      }
+    ],
+    "relatedIds": [
+      "quenelle",
+      "fiskbullar",
+      "horseradish",
+      "carp",
+      "challah",
+      "borscht"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Gefilte_fish",
+      "https://ja.wikipedia.org/wiki/ゲフィルテ・フィッシュ"
+    ],
+    "tags": [
+      "東欧料理",
+      "前菜",
+      "魚介",
+      "煮込み",
+      "甘み",
+      "伝統料理",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "ピリ辛",
+      "香ばしい",
+      "揚げ物"
+    ],
+    "avoidedBy": [
+      "魚苦手",
+      "卵アレルギー",
+      "小麦アレルギー"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 2,
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/gefilte-fish/1.jpg",
+      "/images/dishes/gefilte-fish/2.jpg",
+      "/images/dishes/gefilte-fish/3.jpg"
+    ]
   }
 ]
