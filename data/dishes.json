@@ -249062,7 +249062,10 @@
     "uniquenessScore": 3,
     "heavinessScore": 3,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/schwarzwalder-schinken/1.jpg",
+      "/images/dishes/schwarzwalder-schinken/2.jpg"
+    ]
   },
   {
     "id": "rauchbier",
@@ -249409,7 +249412,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 1,
     "spicinessScore": 1,
-    "images": []
+    "images": [
+      "/images/dishes/pimenton-de-la-vera/1.jpg"
+    ]
   },
   {
     "id": "katsuobushi",
