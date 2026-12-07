@@ -249774,7 +249774,10 @@
     "uniquenessScore": 3,
     "heavinessScore": 4,
     "spicinessScore": 1,
-    "images": []
+    "images": [
+      "/images/dishes/pastrami/1.jpg",
+      "/images/dishes/pastrami/2.jpg"
+    ]
   },
   {
     "id": "chipotle",
