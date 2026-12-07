@@ -248976,7 +248976,11 @@
     "uniquenessScore": 4,
     "heavinessScore": 3,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/kipper/1.jpg",
+      "/images/dishes/kipper/2.jpg",
+      "/images/dishes/kipper/3.jpg"
+    ]
   },
   {
     "id": "schwarzwalder-schinken",
@@ -249153,7 +249157,10 @@
     "uniquenessScore": 5,
     "heavinessScore": 3,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/rauchbier/1.jpg",
+      "/images/dishes/rauchbier/2.jpg"
+    ]
   },
   {
     "id": "oscypek",
@@ -249240,7 +249247,9 @@
     "uniquenessScore": 4,
     "heavinessScore": 3,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/oscypek/1.jpg"
+    ]
   },
   {
     "id": "speck-alto-adige",
@@ -249510,7 +249519,10 @@
     "uniquenessScore": 4,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/katsuobushi/1.jpg",
+      "/images/dishes/katsuobushi/2.jpg"
+    ]
   },
   {
     "id": "zhangcha-ya",
@@ -249675,7 +249687,9 @@
     "uniquenessScore": 5,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/lapsang-souchong/1.jpg"
+    ]
   },
   {
     "id": "pastrami",
