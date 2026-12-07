@@ -248889,5 +248889,955 @@
       "/images/dishes/gefilte-fish/2.jpg",
       "/images/dishes/gefilte-fish/3.jpg"
     ]
+  },
+  {
+    "id": "kipper",
+    "name": "キッパー",
+    "kana": "きっぱー",
+    "aliases": [
+      "燻製ニシン",
+      "Kippered herring"
+    ],
+    "englishName": "Kipper",
+    "originalName": "Kipper",
+    "category": "魚介",
+    "regions": [
+      {
+        "country": "イギリス"
+      },
+      {
+        "country": "イギリス",
+        "locality": "スコットランド"
+      }
+    ],
+    "summary": "ニシンを背から開いて内臓を除き、塩水に漬けてからオークのチップで冷燻したイギリスの燻製魚。焼いて朝食に食べるのが定番。",
+    "history": "燻製ニシンはイギリスで古くから作られ、1599年にはトマス・ナッシュがグレート・ヤーマス近くの漁師が偶然ニシンの燻製を発見したという話を書き残している。開いて燻す現在のキッパーについては、1843年にノーサンバーランドの港町シーハウジズで、ジョン・ウッジャーが加工用の魚を煙の出るストーブのある部屋にひと晩置いてしまったのが始まりという逸話がある。ヴィクトリア朝からエドワード朝にかけて朝食の定番として広く食べられた。\n\n（出典: https://en.wikipedia.org/wiki/Kipper）",
+    "menuDescription": "背開きにしたニシンを塩水に漬け、オークの煙でじっくり冷燻した英国伝統の燻製魚。グリルやバターでソテーし、目玉焼きやトーストとともに朝食として供される。",
+    "whatComesOut": [
+      "開いた形のまま焼いたニシン1尾（頭付きのことも）",
+      "溶かしバターやレモン",
+      "トーストや目玉焼き",
+      "朝食プレートの一品として出ることが多い"
+    ],
+    "tasteAndTexture": [
+      "燻製の香りと強めの塩気",
+      "脂ののったニシンのこってりしたうまみ",
+      "しっとりした身と細かい骨"
+    ],
+    "orderAdvice": "燻製の香りと青魚の脂が好きなら当たり。細かい骨が多いので、身を骨から外すように食べるとよい。イギリスのホテルの朝食やパブで見かけたら、伝統的な英国の朝の味として試す価値がある。",
+    "caution": "魚を含む。細かい骨が多い。塩分が高め。",
+    "similarItems": [
+      {
+        "id": "smoked_salmon",
+        "name": "スモークサーモン",
+        "difference": "スモークサーモンは生に近い状態で薄切りにして食べる。キッパーは焼いて温かく食べ、骨付きで青魚らしい風味が強い"
+      },
+      {
+        "id": "inlagd-sill",
+        "name": "インラグド・シル",
+        "difference": "インラグド・シルはニシンの酢漬けで燻製しない。キッパーは燻香と塩気が主役"
+      },
+      {
+        "id": "gerookte-paling",
+        "name": "燻製うなぎ",
+        "difference": "燻製うなぎは熱燻で火を通してそのまま食べる。キッパーは冷燻で、食べる前に焼く"
+      }
+    ],
+    "relatedIds": [
+      "smoked_salmon",
+      "inlagd-sill",
+      "haring",
+      "stekt-stromming",
+      "gerookte-paling",
+      "smoke",
+      "milk-tea"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Kipper"
+    ],
+    "tags": [
+      "イギリス料理",
+      "魚介",
+      "燻製",
+      "焼き物",
+      "香ばしい",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "あっさり",
+      "白身魚",
+      "肉料理"
+    ],
+    "avoidedBy": [
+      "魚苦手",
+      "骨のある魚が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": []
+  },
+  {
+    "id": "schwarzwalder-schinken",
+    "name": "シュヴァルツヴェルダー・シンケン",
+    "kana": "しゅゔぁるつゔぇるだー・しんけん",
+    "aliases": [
+      "黒い森のハム",
+      "ブラックフォレストハム",
+      "Black Forest ham"
+    ],
+    "englishName": "Black Forest ham",
+    "originalName": "Schwarzwälder Schinken",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "ドイツ",
+        "locality": "シュヴァルツヴァルト"
+      }
+    ],
+    "summary": "ドイツ南西部の黒い森（シュヴァルツヴァルト）で作られる、骨を抜いた豚もも肉の燻製生ハム。地元の針葉樹で冷燻し、外側が黒に近い色になる。",
+    "history": "黒い森地方の農家で伝統的に作られてきたハムで、1959年にボンドルフのペーター・アドラーが「オリジナル・シュヴァルツヴェルダー・シンケン」として小売・通信販売を始め広まった。1997年からEUの地理的表示保護（PGI）を受け、EU内でこの名で売るには黒い森地方で製造工程の少なくとも一部を行う必要がある。ただし北米ではこの保護が及ばず、さまざまなハムが「ブラックフォレストハム」として売られている。\n\n（出典: https://en.wikipedia.org/wiki/Black_Forest_ham）",
+    "menuDescription": "にんにく、コリアンダー、こしょう、ねずの実で味付けした豚もも肉を2〜3週間塩漬けし、黒い森の針葉樹の煙で約25℃の冷燻を数日間。さらに数週間熟成させた、香り高いドイツの燻製生ハム。",
+    "whatComesOut": [
+      "薄切りにした黒褐色の縁取りのハム",
+      "薪窯パンやライ麦パン",
+      "果物やピクルスが添えられることも",
+      "サラダやパン料理の具として出ることも"
+    ],
+    "tasteAndTexture": [
+      "針葉樹の煙による力強い燻香",
+      "塩気とねずの実のスパイシーな香り",
+      "しっかりした歯ごたえと程よい脂"
+    ],
+    "orderAdvice": "プロシュートより香りの強い生ハムを試したいなら当たり。燻香と塩気がはっきりしているので、ライ麦パンやビールと合わせると良い。室温で食べるのが一般的。",
+    "caution": "豚肉を含む。加熱していない生ハム。塩分が高め。",
+    "similarItems": [
+      {
+        "id": "prosciutto",
+        "name": "プロシュート",
+        "difference": "プロシュートは燻製せず空気で乾燥・熟成させる。シュヴァルツヴェルダー・シンケンは針葉樹で燻すため色が濃く燻香が強い"
+      },
+      {
+        "id": "speck-alto-adige",
+        "name": "スペック・アルト・アディジェ",
+        "difference": "スペックはブナなどで軽く燻して長く熟成させ、燻香は穏やか。黒い森のハムは燻香がより強く外側が黒い"
+      },
+      {
+        "id": "jamon-serrano",
+        "name": "ハモン・セラーノ",
+        "difference": "ハモン・セラーノは燻さず長期熟成。黒い森のハムは燻製の香りが主役"
+      }
+    ],
+    "relatedIds": [
+      "prosciutto",
+      "jamon-serrano",
+      "charcuterie",
+      "smoke",
+      "bratwurst",
+      "marzen",
+      "sauerkraut"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Black_Forest_ham"
+    ],
+    "tags": [
+      "ドイツ料理",
+      "前菜",
+      "豚肉",
+      "燻製",
+      "香ばしい",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "あっさり",
+      "野菜",
+      "魚介"
+    ],
+    "avoidedBy": [
+      "豚肉不可",
+      "生肉が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": []
+  },
+  {
+    "id": "rauchbier",
+    "name": "ラオホビア",
+    "kana": "らおほびあ",
+    "aliases": [
+      "燻製ビール",
+      "スモークビール",
+      "Smoked beer",
+      "Bamberg Rauchbier"
+    ],
+    "englishName": "Smoked beer",
+    "originalName": "Rauchbier",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "ドイツ",
+        "locality": "バンベルク"
+      }
+    ],
+    "summary": "ブナの薪の直火で乾燥させた燻製麦芽を使う、ドイツ・バンベルクのビール。ハムやベーコンを思わせる強い燻香が特徴。",
+    "history": "麦芽を直火で乾燥させていた時代、ビールには多かれ少なかれ煙の香りがついていた。18世紀以降、煙が麦芽に触れない熱風乾燥が普及し、19世紀半ばにはほぼ全てがその方式になったため、燻製の香りはビールから消えていった。その中でバンベルクの「シュレンケルラ」と「シュペツィアル」の2軒は、ブナの薪で麦芽を燻す伝統を守り続け、2017年にはスローフードの「味の箱舟」に登録された。\n\n（出典: https://en.wikipedia.org/wiki/Rauchbier）",
+    "menuDescription": "ブナの薪の炎で燻した麦芽を使い、昔ながらの製法で醸造したバンベルク名物の燻製ビール。メルツェン、ヘレス、ボックなどのスタイルがあり、ベーコンのような香ばしいスモーク香が楽しめる。",
+    "whatComesOut": [
+      "琥珀色〜濃い褐色のビール",
+      "ジョッキまたは専用グラス",
+      "樽から注ぐ場合も",
+      "ソーセージなど肉料理と合わせて出されることが多い"
+    ],
+    "tasteAndTexture": [
+      "ハムやベーコンを思わせる強い燻香",
+      "麦芽の甘みとほろ苦さ",
+      "飲み進めると燻香に慣れて飲みやすくなる"
+    ],
+    "orderAdvice": "燻製やウイスキーのスモーキーな香りが好きなら当たり。最初の一口は驚くほどスモーキーだが、ソーセージやチーズと合わせると印象が変わる。燻香が苦手なら少量で試すとよい。",
+    "caution": "アルコール飲料。麦（グルテン）を含む。",
+    "similarItems": [
+      {
+        "id": "marzen",
+        "name": "メルツェン",
+        "difference": "ラオホビアの代表的なものはメルツェンを燻製麦芽で造ったもの。通常のメルツェンには燻香がない"
+      },
+      {
+        "id": "schwarzbier",
+        "name": "シュバルツ",
+        "difference": "シュバルツはロースト麦芽の焦げた香り。ラオホビアは麦芽そのものを煙で燻した香り"
+      },
+      {
+        "id": "stout",
+        "name": "スタウト",
+        "difference": "スタウトは焙煎した大麦のコーヒーのような香り。ラオホビアは木の煙の香り"
+      }
+    ],
+    "relatedIds": [
+      "marzen",
+      "helles",
+      "pilsner",
+      "schwarzbier",
+      "stout",
+      "bratwurst",
+      "smoke"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Rauchbier"
+    ],
+    "tags": [
+      "ドイツ料理",
+      "小麦",
+      "燻製",
+      "発酵",
+      "香ばしい",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "あっさり",
+      "甘み",
+      "果物"
+    ],
+    "avoidedBy": [
+      "アルコール不可",
+      "グルテン不可",
+      "燻製の香りが苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": []
+  },
+  {
+    "id": "oscypek",
+    "name": "オスツィペク",
+    "kana": "おすつぃぺく",
+    "aliases": [
+      "オシュツィペク",
+      "オスチペク",
+      "Oscypek"
+    ],
+    "englishName": "Oscypek",
+    "originalName": "Oscypek",
+    "category": "チーズ",
+    "regions": [
+      {
+        "country": "ポーランド",
+        "locality": "タトラ山地"
+      }
+    ],
+    "summary": "ポーランド南部タトラ山地で、羊飼いが塩を加えた羊乳から作る燻製チーズ。装飾的な木型で紡錘形に整え、山小屋の煙でいぶす。",
+    "history": "タトラ山地でのチーズ作りは1416年のオホトニツァ村の文書に初めて登場し、オスツィペクのレシピの最初の記録は1748年のジヴィエツ地方とされる。2008年2月14日にEUの原産地呼称保護（PDO）に登録され、羊乳を60%以上使うこと、重さ600〜800g・長さ17〜23cm、4月下旬〜10月上旬の生産などが定められている。スロバキア側には似たチーズ「オシュチエポク」がある。\n\n（出典: https://en.wikipedia.org/wiki/Oscypek）",
+    "menuDescription": "塩を加えた無殺菌の羊乳を固め、熱湯で何度もすすいで練り、模様を彫った木型で紡錘形に。塩水に漬けたあと山小屋の屋根近くに吊るし、最長14日間煙でいぶしたタトラ山地の伝統チーズ。焼いてクランベリージャムを添えて供される。",
+    "whatComesOut": [
+      "表面に模様の入った黄金色〜茶色のチーズ",
+      "温めたり焼いたりして輪切りにしたもの",
+      "クランベリージャム",
+      "山の屋台では串焼きで売られることも"
+    ],
+    "tasteAndTexture": [
+      "燻製の香りと強めの塩気",
+      "羊乳のコク",
+      "キュッキュッとした弾力のある食感",
+      "焼くと外は香ばしく中はやわらか"
+    ],
+    "orderAdvice": "燻製チーズや塩気のあるチーズが好きなら当たり。焼いたものに甘酸っぱいクランベリージャムを合わせるのが現地の定番で、塩気と甘みの対比が楽しい。ザコパネなど山岳地帯の名物。",
+    "caution": "乳製品（羊乳）を含む。伝統品は無殺菌乳を使う。塩分が高め。",
+    "similarItems": [
+      {
+        "id": "halloumi",
+        "name": "ハルミ",
+        "difference": "ハルミも焼いて食べる弾力のあるチーズだが燻製しない。オスツィペクは燻香が強い"
+      },
+      {
+        "id": "scamorza-affumicata",
+        "name": "スカモルツァ・アフミカータ",
+        "difference": "スカモルツァは牛乳のパスタフィラータを燻したもので穏やか。オスツィペクは羊乳で塩気と燻香が強い"
+      },
+      {
+        "id": "smoked-cheese",
+        "name": "スモークチーズ",
+        "difference": "日本の市販スモークチーズはプロセスチーズを燻したもの。オスツィペクは羊乳の伝統製法"
+      }
+    ],
+    "relatedIds": [
+      "smoked-cheese",
+      "scamorza-affumicata",
+      "provola-affumicata",
+      "halloumi",
+      "pierogi",
+      "smoke"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Oscypek"
+    ],
+    "tags": [
+      "ポーランド料理",
+      "前菜",
+      "チーズ",
+      "燻製",
+      "焼き物",
+      "香ばしい",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "あっさり",
+      "野菜",
+      "果物"
+    ],
+    "avoidedBy": [
+      "乳製品不可",
+      "燻製の香りが苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": []
+  },
+  {
+    "id": "speck-alto-adige",
+    "name": "スペック・アルト・アディジェ",
+    "kana": "すぺっく・あると・あでぃじぇ",
+    "aliases": [
+      "スペック",
+      "南チロルのスペック",
+      "Südtiroler Speck",
+      "Tyrolean speck"
+    ],
+    "englishName": "Speck Alto Adige",
+    "originalName": "Speck Alto Adige / Südtiroler Speck",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "イタリア",
+        "locality": "南チロル（アルト・アディジェ）"
+      }
+    ],
+    "summary": "北イタリアの南チロル地方で作られる、軽く冷燻してから長く熟成させる生ハム。塩漬けと燻製というイタリアとドイツ語圏の技法が合わさった食材。",
+    "history": "チロル地方のスペックは13世紀初めにはすでに記録に現れ、当時から現在に通じる製法が使われていた。チロルは歴史的にオーストリアの地域で、1918年以降その一部がイタリア領となった。塩漬けの生ハムと燻製という二つの食文化の交差点で生まれた食材で、南チロル産は「スペック・アルト・アディジェ」としてEUの地理的表示保護（PGI）を受けている。\n\n（出典: https://en.wikipedia.org/wiki/Speck_Alto_Adige / https://en.wikipedia.org/wiki/Tyrolean_speck）",
+    "menuDescription": "骨を抜いた豚もも肉を塩とにんにく、ローリエ、ねずの実などで漬け、20℃を超えない温度でブナなどの煙で約1週間、1日数時間ずつ冷燻。その後約5か月熟成させた南チロル伝統の燻製生ハム。",
+    "whatComesOut": [
+      "薄切りにした赤身と白い脂のハム",
+      "ライ麦パンやグリッシーニ",
+      "ホースラディッシュやピクルスが添えられることも",
+      "ピッツァやパスタ、リゾットの具として出ることも"
+    ],
+    "tasteAndTexture": [
+      "穏やかな燻香とねずの実の香り",
+      "熟成による凝縮したうまみと塩気",
+      "しっとりしつつ噛みごたえのある食感"
+    ],
+    "orderAdvice": "生ハムが好きで、少しスモーキーな変化が欲しいなら当たり。プロシュートより香りがはっきりしていて、ラディッキオと合わせたピッツァやリゾットに使っても個性が出る。",
+    "caution": "豚肉を含む。加熱していない生ハム。塩分が高め。",
+    "similarItems": [
+      {
+        "id": "prosciutto",
+        "name": "プロシュート",
+        "difference": "プロシュートは燻さない。スペックは軽く燻してねずの実で香りをつける"
+      },
+      {
+        "id": "pancetta",
+        "name": "パンチェッタ",
+        "difference": "パンチェッタは豚ばら肉の塩漬けで燻さないのが基本。スペックはもも肉を燻して熟成"
+      },
+      {
+        "id": "schwarzwalder-schinken",
+        "name": "シュヴァルツヴェルダー・シンケン",
+        "difference": "黒い森のハムは針葉樹で燻し色が黒く燻香が強い。スペックは燻香が穏やかで熟成期間が長い"
+      }
+    ],
+    "relatedIds": [
+      "prosciutto",
+      "pancetta",
+      "jamon-serrano",
+      "charcuterie",
+      "smoke",
+      "horseradish"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Speck_Alto_Adige",
+      "https://en.wikipedia.org/wiki/Tyrolean_speck"
+    ],
+    "tags": [
+      "イタリア料理",
+      "前菜",
+      "豚肉",
+      "燻製",
+      "香ばしい",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "あっさり",
+      "野菜",
+      "魚介"
+    ],
+    "avoidedBy": [
+      "豚肉不可",
+      "生肉が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/speck-alto-adige/1.jpg",
+      "/images/dishes/speck-alto-adige/2.jpg",
+      "/images/dishes/speck-alto-adige/3.jpg"
+    ]
+  },
+  {
+    "id": "pimenton-de-la-vera",
+    "name": "ピメントン・デ・ラ・ベラ",
+    "kana": "ぴめんとん・で・ら・べら",
+    "aliases": [
+      "スモークパプリカ",
+      "燻製パプリカ",
+      "ピメントン",
+      "Smoked paprika"
+    ],
+    "englishName": "Smoked paprika (Pimentón de la Vera)",
+    "originalName": "Pimentón de la Vera",
+    "category": "香辛料",
+    "regions": [
+      {
+        "country": "スペイン",
+        "locality": "エストレマドゥーラ州カセレス県ラ・ベラ"
+      }
+    ],
+    "summary": "スペイン西部ラ・ベラ地方で、赤唐辛子をオークの煙で乾燥させてから粉にした燻製パプリカ。甘口・中辛・辛口の3種がある。",
+    "history": "スペイン産のパプリカ粉「ピメントン」のうち、最もよく知られるのがラ・ベラ産で、唐辛子を燻して乾かすため独特の燻香を持つ。ゆっくり穏やかに水分を抜く燻煙乾燥のおかげで、味・香り・色が長く安定するとされる。2007年にEUの原産地呼称保護（DOP）に登録され、カセレス県北部の限られた地域で栽培・加工されたものだけがこの名を名乗れる。同じスペインでもムルシア産のピメントンは燻さずに天日や乾燥機で乾かす。\n\n（出典: https://es.wikipedia.org/wiki/Pimentón_de_la_Vera / https://en.wikipedia.org/wiki/Paprika）",
+    "menuDescription": "オカレス、ハランダ、ハリサ、ヘロニミン、ボラといった品種の赤唐辛子を、主にオークの薪の煙で乾燥させて挽いたスペイン産の燻製パプリカ。甘口（ドゥルセ）、中辛（アグリドゥルセ）、辛口（ピカンテ）があり、チョリソーやタコのガリシア風に欠かせない。",
+    "whatComesOut": [
+      "鮮やかな赤い粉末（缶入りで売られることが多い）",
+      "タコやじゃがいもにふりかけた状態",
+      "チョリソーや煮込みの味付けとして",
+      "オリーブオイルと合わせたソースに"
+    ],
+    "tasteAndTexture": [
+      "しっかりした燻製の香り",
+      "唐辛子の甘い香りと、種類によってはほどよい辛み",
+      "料理を赤く色づける力が強い"
+    ],
+    "orderAdvice": "料理名に「ピメントン」や「スモークパプリカ」とあれば、スモーキーで赤い仕上がりになる目印。甘口なら辛さはほとんどないので辛いものが苦手でも安心。辛口（ピカンテ）は表記を確認するとよい。",
+    "caution": "唐辛子を含む。辛口（ピカンテ）は辛みがある。",
+    "similarItems": [
+      {
+        "id": "paprika",
+        "name": "パプリカ",
+        "difference": "一般的なパプリカ粉は燻さずに乾燥させたもの。ピメントン・デ・ラ・ベラは燻煙乾燥で香りが強い"
+      },
+      {
+        "id": "chipotle",
+        "name": "チポトレ",
+        "difference": "チポトレは完熟ハラペーニョを燻したメキシコの唐辛子で辛い。ピメントンは甘口もあり粉で使う"
+      }
+    ],
+    "relatedIds": [
+      "paprika",
+      "chorizo",
+      "pulpo-a-feira",
+      "patatas-bravas",
+      "paprikas-csirke",
+      "smoke"
+    ],
+    "source": [
+      "https://es.wikipedia.org/wiki/Pimentón_de_la_Vera",
+      "https://en.wikipedia.org/wiki/Paprika"
+    ],
+    "tags": [
+      "スペイン料理",
+      "調味料",
+      "スパイス",
+      "燻製",
+      "香ばしい",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "あっさり",
+      "ハーブ",
+      "乳製品"
+    ],
+    "avoidedBy": [
+      "燻製の香りが苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 3,
+    "heavinessScore": 1,
+    "spicinessScore": 1,
+    "images": []
+  },
+  {
+    "id": "katsuobushi",
+    "name": "かつお節",
+    "kana": "かつおぶし",
+    "aliases": [
+      "鰹節",
+      "かつぶし",
+      "おかか",
+      "花かつお",
+      "本枯節"
+    ],
+    "englishName": "Katsuobushi",
+    "originalName": "鰹節",
+    "category": "食材",
+    "regions": [
+      {
+        "country": "日本",
+        "prefecture": "鹿児島県"
+      },
+      {
+        "country": "日本",
+        "prefecture": "静岡県"
+      },
+      {
+        "country": "日本",
+        "prefecture": "高知県"
+      }
+    ],
+    "summary": "カツオの身を煮てから薪の煙で燻して乾かす「焙乾」を繰り返し、さらにカビ付けして熟成させる日本の保存食品。削ってだしや料理のトッピングに使う。",
+    "history": "干したカツオは古くから作られ、701年の大宝律令では「堅魚」「煮堅魚」などが献納品に定められた。「かつおぶし」の文字は1513年の記録に初めて現れる。江戸時代、紀州印南浦（和歌山県）の角屋甚太郎が燻して水分を抜く焙乾法を考案し、1674年（延宝2年）には土佐の宇佐浦に伝えた。消費地から遠い土佐ではカビに悩まされたが、逆にカビを利用して乾燥させる方法が生まれ、長期の輸送と保存に耐える土佐節が評判となった。製法は枕崎、熊野、安房、伊豆へと広まった。\n\n（出典: https://ja.wikipedia.org/wiki/鰹節）",
+    "menuDescription": "三枚におろしたカツオを煮熟し、薪の煙で燻しては休ませる焙乾を繰り返した「荒節」、さらにカビ付けと天日干しを重ねた「本枯節」がある。薄く削った削り節はだしを取るほか、冷奴、おひたし、お好み焼きなどにかけて使う。",
+    "whatComesOut": [
+      "薄く削った花かつお（料理の上で踊るように揺れる）",
+      "だしとして汁物・煮物・麺つゆに",
+      "おにぎりの具「おかか」",
+      "料亭では削りたてを供することも"
+    ],
+    "tasteAndTexture": [
+      "イノシン酸による強いうまみ",
+      "燻製由来の香ばしい香り",
+      "削り節はふわっと軽く、口で溶ける"
+    ],
+    "orderAdvice": "日本料理のだしの柱なので、うどん・そば・味噌汁などを食べればほぼ口にしている。削り節がのった料理は香りとうまみが加わる目印。魚を避けたい・菜食の人はだしに注意が必要。",
+    "caution": "魚（カツオ）を含む。菜食の場合、だしに使われていることが多い点に注意。",
+    "similarItems": [
+      {
+        "id": "nama-bushi-to-negi-no-nimono-nara",
+        "name": "生節（なまり節）",
+        "difference": "生節はかつお節の製造途中の半生のもので、ほぐして煮物などに使う。かつお節は乾燥しきって硬く、削って使う"
+      },
+      {
+        "id": "smoked_salmon",
+        "name": "スモークサーモン",
+        "difference": "スモークサーモンは燻製した魚をそのまま食べる。かつお節は燻して乾かしきり、主にだしや削り節として使う"
+      }
+    ],
+    "relatedIds": [
+      "nama-bushi-to-negi-no-nimono-nara",
+      "namaribushi-tamanegi-salad",
+      "takenoko-fuki-namabushi-kyoto",
+      "katsuo-no-tataki-kochi",
+      "udon",
+      "zaru-soba",
+      "okonomiyaki",
+      "takoyaki",
+      "ohitashi",
+      "smoke"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/鰹節"
+    ],
+    "tags": [
+      "日本料理",
+      "調味料",
+      "魚介",
+      "燻製",
+      "発酵",
+      "香ばしい",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "肉料理",
+      "乳製品",
+      "スパイス"
+    ],
+    "avoidedBy": [
+      "魚苦手",
+      "ヴィーガン",
+      "ベジタリアン"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 4,
+    "heavinessScore": 1,
+    "spicinessScore": 0,
+    "images": []
+  },
+  {
+    "id": "zhangcha-ya",
+    "name": "樟茶鴨",
+    "kana": "ちゃんちゃーやー",
+    "aliases": [
+      "チャンチャーヤー",
+      "四川ダック",
+      "アヒルの茶葉燻製",
+      "Tea-smoked duck"
+    ],
+    "englishName": "Zhangcha duck (Tea-smoked duck)",
+    "originalName": "樟茶鸭",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "中国",
+        "area": "四川",
+        "locality": "成都"
+      }
+    ],
+    "summary": "下味をつけたアヒルを茶葉と樟（クスノキ）の葉の煙で燻し、蒸してから揚げる四川料理。皮はパリッと、身には燻香がしみる。",
+    "history": "四川料理を代表するアヒル料理で、成都の名物。「樟茶」はクスノキと茶葉を燻材に使うことを表す。手間のかかる料理のため、日常の家庭料理というより宴席や祝いの席で食べられてきた。西太后が好んだ料理の一つとも伝えられる。\n\n（出典: https://en.wikipedia.org/wiki/Zhangcha_duck / https://ja.wikipedia.org/wiki/樟茶鴨）",
+    "menuDescription": "花椒、紹興酒、生姜、にんにく、塩をすり込んで数時間漬けたアヒルを、湯通しして皮を締めてから茶葉の煙で10〜15分燻製に。さらに蒸して火を通し、最後に油で皮をパリッと揚げた四川の宴席料理。",
+    "whatComesOut": [
+      "ぶつ切りにした茶褐色のアヒル（骨付き）",
+      "皮がパリッと揚がった状態",
+      "二枚貝のような形の蒸しパン（割包）",
+      "甘めのたれや薬味が添えられることも"
+    ],
+    "tasteAndTexture": [
+      "茶葉とクスノキの上品な燻香",
+      "パリッとした皮と、しっとりした身",
+      "花椒の香りと塩味",
+      "アヒルの脂のコク"
+    ],
+    "orderAdvice": "北京ダックとは違うアヒルの楽しみ方をしたいなら当たり。四川料理だが辛さはほとんどなく、香りを楽しむ料理。骨付きで出ることが多く、蒸しパンに挟んで食べるとよい。",
+    "caution": "アヒル肉を含む。骨付きで出ることが多い。",
+    "similarItems": [
+      {
+        "id": "peking-duck",
+        "name": "北京ダック",
+        "difference": "北京ダックは釜で焼いた皮を主に食べる。樟茶鴨は燻して蒸してから揚げ、身ごと食べる"
+      },
+      {
+        "id": "la-wei-he-zheng",
+        "name": "臘味合蒸",
+        "difference": "臘味合蒸は塩漬けして長く燻した保存肉を蒸す。樟茶鴨は短時間の茶燻で香りをつける料理"
+      }
+    ],
+    "relatedIds": [
+      "peking-duck",
+      "duck",
+      "kao-ya-bing",
+      "la-wei-he-zheng",
+      "la-rou-chao-sun",
+      "smoke"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Zhangcha_duck",
+      "https://ja.wikipedia.org/wiki/樟茶鴨"
+    ],
+    "tags": [
+      "中国料理",
+      "四川料理",
+      "主菜",
+      "鶏肉",
+      "燻製",
+      "揚げ物",
+      "香ばしい",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "あっさり",
+      "野菜",
+      "豆類"
+    ],
+    "avoidedBy": [
+      "燻製の香りが苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/zhangcha-ya/1.jpg"
+    ]
+  },
+  {
+    "id": "lapsang-souchong",
+    "name": "正山小種",
+    "kana": "せいざんしょうしゅ",
+    "aliases": [
+      "ラプサン・スーチョン",
+      "ラプサンスーチョン",
+      "Lapsang souchong",
+      "Zhengshan xiaozhong"
+    ],
+    "englishName": "Lapsang souchong",
+    "originalName": "正山小种",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "中国",
+        "area": "福建",
+        "locality": "武夷山"
+      }
+    ],
+    "summary": "中国福建省・武夷山の紅茶で、茶葉を松の薪の煙で燻して乾燥させる。燻製のような強い香りを持つ。",
+    "history": "清代に武夷山で生まれた。伝説では1646年、清の軍隊が通過する際、住民が摘んだばかりの茶葉が傷まないよう火で急いで乾かして袋に詰めて隠し、その燻臭い茶をオランダ商人に売ったところ好評を得たという。太平天国の乱のころ、兵士が茶葉の袋を寝床にしたため、松の火で乾燥を急いだという別の説もある。名は福州方言の「松（ラ）木（サン）」に由来する。21世紀には燻さないタイプも作られ、中国国内で人気を集めている。\n\n（出典: https://en.wikipedia.org/wiki/Lapsang_souchong）",
+    "menuDescription": "武夷山の茶葉を松の薪の煙で燻して乾燥させた、世界で最も古い紅茶の一つといわれる燻製茶。松脂や燻製を思わせる香りと龍眼のような甘みがあり、苦みは少ない。ストレートのほかミルクティーにも。",
+    "whatComesOut": [
+      "赤褐色の紅茶",
+      "ティーポットやカップ、または蓋碗",
+      "ミルクを添える場合も"
+    ],
+    "tasteAndTexture": [
+      "松の煙を思わせる強い燻香",
+      "苦みが少なく、ほのかな甘み",
+      "後味にドライフルーツのような香り"
+    ],
+    "orderAdvice": "ウイスキーや燻製の香りが好きなら当たり。初めてだとかなり個性的に感じるので、紅茶専門店では燻香の弱いタイプやブレンドから試すとよい。燻製料理や肉料理との相性もよい。",
+    "caution": "カフェインを含む。",
+    "similarItems": [
+      {
+        "id": "longjing-tea",
+        "name": "龍井茶",
+        "difference": "龍井茶は釜炒りの緑茶で青々とした香り。正山小種は燻した紅茶でスモーキー"
+      },
+      {
+        "id": "milk-tea",
+        "name": "ミルクティー",
+        "difference": "一般的なミルクティーの紅茶は燻さない。正山小種はミルクを入れても燻香が残る"
+      }
+    ],
+    "relatedIds": [
+      "longjing-tea",
+      "milk-tea",
+      "chai",
+      "smoke"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Lapsang_souchong"
+    ],
+    "tags": [
+      "中国料理",
+      "燻製",
+      "発酵",
+      "香ばしい",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "あっさり",
+      "甘み",
+      "果物"
+    ],
+    "avoidedBy": [
+      "カフェイン不可",
+      "燻製の香りが苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 1,
+    "spicinessScore": 0,
+    "images": []
+  },
+  {
+    "id": "pastrami",
+    "name": "パストラミ",
+    "kana": "ぱすとらみ",
+    "aliases": [
+      "パストラミビーフ",
+      "パストラミサンド",
+      "Pastrami on rye"
+    ],
+    "englishName": "Pastrami",
+    "originalName": "Pastrami",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "アメリカ",
+        "locality": "ニューヨーク"
+      },
+      {
+        "country": "ルーマニア"
+      }
+    ],
+    "summary": "牛肉を塩水に漬け、こしょうやコリアンダーをまぶして燻製し、蒸して仕上げるユダヤ系アメリカ料理の肉。ライ麦パンのサンドイッチが定番。",
+    "history": "名はイディッシュ語の「パストラメ」から来ており、ルーマニア語の「パストラマ」、さらにトルコの「パストゥルマ」に由来すると考えられている。19世紀後半、ベッサラビアやルーマニアからのユダヤ系移民がアメリカに伝えた。故郷ではガチョウの胸肉で作ることが多かったが、アメリカでは安い牛肉に置き換わった。ニューヨークのコーシャ肉屋ズスマン・ヴォルクが1887年に最初のパストラミサンドを出したという話が伝わる。\n\n（出典: https://en.wikipedia.org/wiki/Pastrami）",
+    "menuDescription": "牛ばら肉（ネーブル）や肩ばら肉を塩水に漬けて半ば乾かし、にんにく、コリアンダー、黒こしょう、パプリカなどのスパイスをまぶして燻製に。最後に蒸して結合組織をやわらかくした、ニューヨークのデリの名物。",
+    "whatComesOut": [
+      "縁に黒こしょうのついた薄切り肉",
+      "ライ麦パンに山盛りに挟んだサンドイッチ",
+      "マスタード",
+      "ディルピクルスが添えられることが多い"
+    ],
+    "tasteAndTexture": [
+      "燻香と黒こしょう・コリアンダーのスパイシーさ",
+      "塩気の効いた肉のうまみ",
+      "蒸してあるのでしっとりやわらか",
+      "脂身の甘み"
+    ],
+    "orderAdvice": "肉をがっつり食べたいなら当たり。ニューヨークのデリのサンドイッチは非常にボリュームがあるので、シェアするか半分持ち帰るつもりで。マスタードとピクルスで味を締めるのが定番。",
+    "caution": "牛肉を含む。塩分が高め。サンドイッチは小麦（ライ麦）を含む。",
+    "similarItems": [
+      {
+        "id": "roast-beef-sandwich",
+        "name": "ローストビーフサンド",
+        "difference": "ローストビーフは焼いて仕上げ、燻製や塩漬けはしない。パストラミは塩漬け・燻製・蒸しの工程を経て塩気とスパイスが強い"
+      },
+      {
+        "id": "brisket",
+        "name": "スモークブリスケット",
+        "difference": "テキサスのブリスケットは塩こしょうだけで長時間燻して焼き上げる。パストラミは塩水漬けしてから燻し、蒸して仕上げる"
+      }
+    ],
+    "relatedIds": [
+      "brisket",
+      "roast-beef-sandwich",
+      "barbecue",
+      "hamburger",
+      "smoke"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Pastrami"
+    ],
+    "tags": [
+      "アメリカ料理",
+      "軽食",
+      "牛肉",
+      "燻製",
+      "蒸し料理",
+      "スパイス",
+      "ジューシー",
+      "大衆料理"
+    ],
+    "reverseKeywords": [
+      "あっさり",
+      "野菜",
+      "魚介"
+    ],
+    "avoidedBy": [
+      "牛肉不可",
+      "塩分制限中"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 4,
+    "spicinessScore": 1,
+    "images": []
+  },
+  {
+    "id": "chipotle",
+    "name": "チポトレ",
+    "kana": "ちぽとれ",
+    "aliases": [
+      "チポトレ・ペッパー",
+      "チポトレ・アドボ",
+      "Chipotle",
+      "Chilpotle"
+    ],
+    "englishName": "Chipotle",
+    "originalName": "Chipotle",
+    "category": "香辛料",
+    "regions": [
+      {
+        "country": "メキシコ"
+      }
+    ],
+    "summary": "完熟して赤くなったハラペーニョを、煙で数日かけていぶして乾燥させたメキシコの唐辛子。辛さと燻香を料理に加える。",
+    "history": "名前はナワトル語の「チルポクトリ（燻した唐辛子）」に由来する。ハラペーニョを燻して乾かす技術はメソアメリカの古い保存法にさかのぼり、アステカの人々も唐辛子や肉を燻して保存していたと考えられている。近年は大型のガス乾燥機や人工の燻製香を使う生産者もあるが、伝統的な燻製に比べて風味が劣るとされる。\n\n（出典: https://en.wikipedia.org/wiki/Chipotle）",
+    "menuDescription": "収穫期の終わりまで木に残して完熟させた赤いハラペーニョを、主にペカンの薪の煙で65〜75℃に保ちながら約6日間燻して乾かした唐辛子。乾燥のまま使うほか、トマトや酢の甘酸っぱいアドボソースで煮込んだ「チポトレ・エン・アドボ」の缶詰が広く使われる。",
+    "whatComesOut": [
+      "しわしわの茶色い乾燥唐辛子",
+      "アドボソースに漬かった缶詰の唐辛子",
+      "サルサやマヨネーズに混ぜたソース",
+      "タコスや煮込みの味付けとして"
+    ],
+    "tasteAndTexture": [
+      "しっかりした辛さ",
+      "煙の香ばしい香り",
+      "干しぶどうのような凝縮した甘み"
+    ],
+    "orderAdvice": "料理名に「チポトレ」とあれば、スモーキーでピリ辛の味付けの目印。辛さはハラペーニョ程度だが、ソースに入ると量によってはかなり辛くなる。辛いものが苦手なら控えめにしてもらうとよい。",
+    "caution": "唐辛子を含み辛い。",
+    "similarItems": [
+      {
+        "id": "jalapeno",
+        "name": "ハラペーニョ",
+        "difference": "ハラペーニョは主に未熟な緑のものを生や酢漬けで使う。チポトレは完熟した赤いものを燻して乾かしたもの"
+      },
+      {
+        "id": "pimenton-de-la-vera",
+        "name": "ピメントン・デ・ラ・ベラ",
+        "difference": "ピメントンはスペインの燻製パプリカ粉で甘口もある。チポトレは辛いハラペーニョを丸ごと燻したもの"
+      }
+    ],
+    "relatedIds": [
+      "jalapeno",
+      "salsa-sauce",
+      "mole",
+      "tacos",
+      "burrito",
+      "chili-con-carne",
+      "smoke"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Chipotle"
+    ],
+    "tags": [
+      "メキシコ料理",
+      "調味料",
+      "スパイス",
+      "野菜",
+      "燻製",
+      "ピリ辛",
+      "香ばしい"
+    ],
+    "reverseKeywords": [
+      "あっさり",
+      "甘み",
+      "乳製品"
+    ],
+    "avoidedBy": [
+      "辛いものが苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 3,
+    "heavinessScore": 1,
+    "spicinessScore": 3,
+    "images": [
+      "/images/dishes/chipotle/1.jpg"
+    ]
   }
 ]
