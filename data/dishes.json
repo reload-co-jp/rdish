@@ -249955,7 +249955,12 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mooncake/1.jpg",
+      "/images/dishes/mooncake/2.jpg",
+      "/images/dishes/mooncake/3.jpg"
+    ]
   },
   {
     "id": "yokan",
@@ -250042,7 +250047,12 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/yokan/1.jpg",
+      "/images/dishes/yokan/2.jpg",
+      "/images/dishes/yokan/3.jpg"
+    ]
   },
   {
     "id": "gulab-jamun",
@@ -250137,7 +250147,12 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gulab-jamun/1.jpg",
+      "/images/dishes/gulab-jamun/2.jpg",
+      "/images/dishes/gulab-jamun/3.jpg"
+    ]
   },
   {
     "id": "keiran-somen",
@@ -250224,7 +250239,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/keiran-somen/1.jpg",
+      "/images/dishes/keiran-somen/2.jpg"
+    ]
   },
   {
     "id": "foi-thong",
@@ -250311,7 +250330,12 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/foi-thong/1.jpg",
+      "/images/dishes/foi-thong/2.jpg",
+      "/images/dishes/foi-thong/3.jpg"
+    ]
   },
   {
     "id": "pastel-de-nata",
@@ -250397,7 +250421,12 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pastel-de-nata/1.jpg",
+      "/images/dishes/pastel-de-nata/2.jpg",
+      "/images/dishes/pastel-de-nata/3.jpg"
+    ]
   },
   {
     "id": "konpeito",
@@ -250480,6 +250509,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/konpeito/1.jpg",
+      "/images/dishes/konpeito/2.jpg",
+      "/images/dishes/konpeito/3.jpg"
+    ]
   }
 ]
