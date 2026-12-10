@@ -26233,11 +26233,7 @@
     "uniquenessScore": 2,
     "heavinessScore": 3,
     "spicinessScore": 0,
-    "images": [
-      "/images/dishes/turkey/1.png",
-      "/images/dishes/turkey/2.jpg",
-      "/images/dishes/turkey/3.jpg"
-    ],
+    "images": [],
     "source": [
       "https://en.wikipedia.org/wiki/Turkey_as_food",
       "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%81%E3%83%A1%E3%83%B3%E3%83%81%E3%83%A7%E3%82%A6",
@@ -199806,7 +199802,6 @@
     "heavinessScore": 3,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/buche-de-noel/1.png",
       "/images/dishes/buche-de-noel/2.jpg",
       "/images/dishes/buche-de-noel/3.jpg"
     ]
