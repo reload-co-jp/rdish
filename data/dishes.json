@@ -251073,7 +251073,12 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/christmas-pudding/1.jpg",
+      "/images/dishes/christmas-pudding/2.jpg",
+      "/images/dishes/christmas-pudding/3.jpg"
+    ]
   },
   {
     "id": "mince-pie",
@@ -251153,7 +251158,12 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mince-pie/1.jpg",
+      "/images/dishes/mince-pie/2.jpg",
+      "/images/dishes/mince-pie/3.jpg"
+    ]
   },
   {
     "id": "lebkuchen",
@@ -251236,7 +251246,12 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/lebkuchen/1.jpg",
+      "/images/dishes/lebkuchen/2.jpg",
+      "/images/dishes/lebkuchen/3.jpg"
+    ]
   },
   {
     "id": "gluhwein",
@@ -251318,7 +251333,12 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gluhwein/1.jpg",
+      "/images/dishes/gluhwein/2.jpg",
+      "/images/dishes/gluhwein/3.jpg"
+    ]
   },
   {
     "id": "kutia",
@@ -251407,7 +251427,12 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kutia/1.jpg",
+      "/images/dishes/kutia/2.jpg",
+      "/images/dishes/kutia/3.jpg"
+    ]
   },
   {
     "id": "turron",
@@ -251490,7 +251515,12 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/turron/1.jpg",
+      "/images/dishes/turron/2.jpg",
+      "/images/dishes/turron/3.jpg"
+    ]
   },
   {
     "id": "bibingka",
@@ -251558,7 +251588,12 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bibingka/1.jpg",
+      "/images/dishes/bibingka/2.jpg",
+      "/images/dishes/bibingka/3.jpg"
+    ]
   },
   {
     "id": "hallaca",
@@ -251632,7 +251667,12 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hallaca/1.jpg",
+      "/images/dishes/hallaca/2.jpg",
+      "/images/dishes/hallaca/3.jpg"
+    ]
   },
   {
     "id": "smazeny-kapr",
@@ -251728,7 +251768,12 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/smazeny-kapr/1.jpg",
+      "/images/dishes/smazeny-kapr/2.jpg",
+      "/images/dishes/smazeny-kapr/3.jpg"
+    ]
   },
   {
     "id": "strawberry-shortcake",
@@ -251811,6 +251856,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/strawberry-shortcake/1.jpg",
+      "/images/dishes/strawberry-shortcake/2.jpg",
+      "/images/dishes/strawberry-shortcake/3.png"
+    ]
   }
 ]
