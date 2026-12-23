@@ -11385,7 +11385,8 @@
       }
     ],
     "relatedIds": [
-      "raclette"
+      "raclette",
+      "emmental"
     ],
     "tags": [
       "スイス料理",
@@ -25760,7 +25761,8 @@
     "relatedIds": [
       "prosciutto",
       "affettato-misto",
-      "scamorza-bianca"
+      "scamorza-bianca",
+      "mortadella"
     ],
     "tags": [
       "豚肉",
@@ -31475,7 +31477,8 @@
       "baozi",
       "pelmeni",
       "steam",
-      "lamb"
+      "lamb",
+      "turkish-manti"
     ],
     "tags": [
       "ウズベキスタン料理",
@@ -35688,7 +35691,8 @@
       "fondue",
       "raclette",
       "mozzarella",
-      "mornay-sauce"
+      "mornay-sauce",
+      "emmental"
     ],
     "tags": [
       "スイス料理",
@@ -37669,7 +37673,8 @@
       "tukhum-barak",
       "manti",
       "lasagna",
-      "tomato-sauce"
+      "tomato-sauce",
+      "maultaschen"
     ],
     "tags": [
       "イタリア料理",
@@ -67933,7 +67938,10 @@
       "cidre",
       "lemon-sour",
       "ume-sour",
-      "shochu"
+      "shochu",
+      "weissbier",
+      "lambic",
+      "porter"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%93%E3%83%BC%E3%83%AB",
@@ -71071,7 +71079,9 @@
     "relatedIds": [
       "salami",
       "cheese-pizza",
-      "pizza-margherita"
+      "pizza-margherita",
+      "new-york-pizza",
+      "chicago-pizza"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Pepperoni",
@@ -75137,7 +75147,8 @@
     "relatedIds": [
       "beer",
       "schwarzbier",
-      "dunkel"
+      "dunkel",
+      "porter"
     ],
     "source": [
       "https://torimero.com/topics/9683/",
@@ -75234,7 +75245,8 @@
       "comte",
       "parmigiano",
       "mozzarella",
-      "mornay-sauce"
+      "mornay-sauce",
+      "gouda"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Cheddar_cheese",
@@ -88586,7 +88598,8 @@
     ],
     "relatedIds": [
       "sai-ua",
-      "sai-krok-isan"
+      "sai-krok-isan",
+      "frankfurter"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Bratwurst"
@@ -103057,7 +103070,8 @@
     ],
     "relatedIds": [
       "hot-dog",
-      "bratwurst"
+      "bratwurst",
+      "frankfurter"
     ],
     "id": "wiener-sausage",
     "name": "ウインナー",
@@ -183486,7 +183500,8 @@
     ],
     "relatedIds": [
       "tacos",
-      "salsa_verde"
+      "salsa_verde",
+      "habanero"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/ハラペーニョ",
@@ -251862,5 +251877,1128 @@
       "/images/dishes/strawberry-shortcake/2.jpg",
       "/images/dishes/strawberry-shortcake/3.png"
     ]
+  },
+  {
+    "id": "weissbier",
+    "name": "ヴァイツェン",
+    "kana": "ゔぁいつぇん",
+    "aliases": [
+      "ヴァイスビア",
+      "ヘーフェヴァイツェン",
+      "小麦ビール",
+      "白ビール"
+    ],
+    "englishName": "Weissbier",
+    "originalName": "Weißbier",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "ドイツ"
+      }
+    ],
+    "summary": "小麦麦芽を半分以上使うバイエルン発祥の上面発酵ビール。酵母で白く濁り、バナナやクローブを思わせる香りと穏やかな苦味が特徴。",
+    "history": "小麦ビールは15世紀に隣のボヘミアからバイエルンへ伝わった。純粋令のもとで醸造は大麦に限られていたが、1548年にバイエルン公ヴィルヘルム4世がデーゲンベルク男爵家へ小麦ビールを造る特権を与えた。現在のドイツでは、ヴァイスビアは上面発酵酵母で造ることが法律で定められている。南部では「ヴァイスビア（白ビール）」、それ以外の地域では「ヴァイツェン（小麦）」と呼ぶことが多い。\n\n（出典: https://en.wikipedia.org/wiki/Wheat_beer）",
+    "menuDescription": "小麦麦芽をたっぷり使い、酵母をろ過せずに残したドイツの白濁ビール。豊かな泡とフルーティな香りが広がり、苦味はごく穏やかです。",
+    "whatComesOut": [
+      "背の高いグラスに注がれた白く濁った金色のビール",
+      "こんもりと盛り上がるきめ細かい泡",
+      "ろ過した透明タイプ（クリスタル）や濃色タイプもある"
+    ],
+    "tasteAndTexture": [
+      "バナナやクローブのような酵母の香り",
+      "苦味が弱く、小麦のやわらかな甘み",
+      "強めの炭酸でなめらかな口当たり"
+    ],
+    "orderAdvice": "ビールの苦味が苦手な人の入口に向く。キレや強いホップ感を求めるならピルスナーやIPAを。",
+    "caution": "アルコール飲料。小麦と大麦を含む。",
+    "similarItems": [
+      {
+        "id": "pilsner",
+        "name": "ピルスナー",
+        "difference": "ピルスナーは下面発酵で透明、ホップの苦味が主役。ヴァイツェンは上面発酵で濁り、酵母の香りが主役"
+      },
+      {
+        "id": "golden-ale",
+        "name": "ゴールデンエール",
+        "difference": "ゴールデンエールは大麦麦芽中心で軽快。ヴァイツェンは小麦麦芽主体で香りが個性的"
+      },
+      {
+        "id": "lambic",
+        "name": "ランビック",
+        "difference": "ランビックも小麦を使うが、野生酵母の自然発酵で酸味が強い"
+      }
+    ],
+    "relatedIds": [
+      "beer",
+      "ale",
+      "pilsner",
+      "helles",
+      "bratwurst"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Wheat_beer"
+    ],
+    "tags": [
+      "ドイツ料理",
+      "小麦",
+      "発酵",
+      "甘み",
+      "あっさり"
+    ],
+    "reverseKeywords": [
+      "苦いIPA",
+      "辛口のラガー",
+      "黒ビール"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "ノンアルコール"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "lambic",
+    "name": "ランビック",
+    "kana": "らんびっく",
+    "aliases": [
+      "ランビックビール",
+      "グーズ",
+      "クリーク"
+    ],
+    "englishName": "Lambic",
+    "originalName": "Lambiek",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "ベルギー"
+      }
+    ],
+    "summary": "ブリュッセル南西のパヨッテンラント周辺で造られる自然発酵のビール。野生酵母と細菌に発酵を任せ、ワインやシードルに似た辛口の酸味をもつ。",
+    "history": "大麦麦芽に3〜4割ほどの小麦を加えた麦汁を、浅く平たい槽で一晩外気にさらして微生物を取り込み、木樽で発酵・熟成させる。気温が下がる10月から5月ごろにしか仕込めない。ホップは防腐のために使い、苦味や香りの抜けた古いものを選ぶ。文献に名が現れるのは1794年で、蒸留器を指す「アランビック」に由来するという説がある。若いものと古いものを混ぜて瓶内発酵させたグーズ、サクランボを漬けたクリーク、木イチゴのフランボワーズなどの種類がある。\n\n（出典: https://en.wikipedia.org/wiki/Lambic）",
+    "menuDescription": "酵母を加えず、土地の空気と木樽にすむ微生物で発酵させたベルギーの伝統ビール。苦味は控えめで、きりっとした酸味と複雑な香りを楽しめます。",
+    "whatComesOut": [
+      "小ぶりのグラスに注がれた金色〜琥珀色のビール",
+      "泡の少ない無炭酸に近いもの、または発泡性のグーズ",
+      "クリークやフランボワーズは赤く色づく"
+    ],
+    "tasteAndTexture": [
+      "ワインやシードルのような辛口の酸味",
+      "木樽と熟成由来の複雑な香り",
+      "苦味は弱く、後味に酸が残る"
+    ],
+    "orderAdvice": "自然派ワインやシードルが好きなら試す価値あり。初めてなら果実の入ったクリークが飲みやすい。普通のビールの味を期待すると驚く。",
+    "caution": "アルコール飲料。小麦と大麦を含む。",
+    "similarItems": [
+      {
+        "id": "cidre",
+        "name": "シードル",
+        "difference": "シードルはリンゴの醸造酒。ランビックは麦の酒だが、辛口の酸味がよく似る"
+      },
+      {
+        "id": "weissbier",
+        "name": "ヴァイツェン",
+        "difference": "ヴァイツェンは培養酵母の甘い香り。ランビックは野生酵母の酸味"
+      },
+      {
+        "id": "ale",
+        "name": "エール",
+        "difference": "エールは上面発酵酵母を加える。ランビックは酵母を加えず自然に発酵させる"
+      }
+    ],
+    "relatedIds": [
+      "beer",
+      "ale",
+      "cidre"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Lambic"
+    ],
+    "tags": [
+      "ベルギー料理",
+      "小麦",
+      "発酵",
+      "酸味",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "苦いビール",
+      "甘いカクテル",
+      "黒ビール"
+    ],
+    "avoidedBy": [
+      "酸っぱいものが苦手",
+      "小麦アレルギー",
+      "ノンアルコール"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "porter",
+    "name": "ポーター",
+    "kana": "ぽーたー",
+    "aliases": [
+      "ポータービール",
+      "ロンドンポーター"
+    ],
+    "englishName": "Porter",
+    "originalName": "Porter",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "イギリス"
+      }
+    ],
+    "summary": "18世紀初頭のロンドンで生まれた濃色の上面発酵ビール。焦がした麦芽の香ばしさとチョコレートのような風味があり、スタウトの元になった。",
+    "history": "文献に現れるのは1721年で、ロンドンで造られていた褐色ビールから発展した。荷運び人（porter）に好まれたことが名の由来とされる。醸造所で熟成させてから出荷した早い例で、大量生産に向いたことから大手醸造所が育ち、18世紀末までに北米やバルト海沿岸、ロシアでも造られるようになった。強いポーターを「スタウト・ポーター」と呼んだのがスタウトの始まりで、現在では両者の境界はあいまいになっている。\n\n（出典: https://en.wikipedia.org/wiki/Porter_(beer)）",
+    "menuDescription": "焙煎した麦芽の香ばしさを生かした英国伝統の濃色エール。チョコレートやカラメルを思わせるコクがあり、ゆっくり味わうのに向いた一杯です。",
+    "whatComesOut": [
+      "グラスに注がれた濃い茶色〜黒のビール",
+      "ベージュがかった泡",
+      "冷やしすぎない温度で出す店もある"
+    ],
+    "tasteAndTexture": [
+      "チョコレートやカラメルのような麦芽の風味",
+      "ほどよい苦味と香ばしい後味",
+      "スタウトよりやや軽くなめらかなものが多い"
+    ],
+    "orderAdvice": "黒ビールは好きだがスタウトは重いと感じる人に合う。すっきり冷たい一杯がよければラガーを。",
+    "caution": "アルコール飲料。大麦を含む。",
+    "similarItems": [
+      {
+        "id": "stout",
+        "name": "スタウト（黒ビール）",
+        "difference": "スタウトは強いポーターから派生し、焙煎の苦味が強めのものが多い。現代では境界があいまい"
+      },
+      {
+        "id": "schwarzbier",
+        "name": "シュバルツ",
+        "difference": "シュバルツは下面発酵の黒ラガーですっきり。ポーターは上面発酵でコクがある"
+      },
+      {
+        "id": "dunkel",
+        "name": "デュンケル",
+        "difference": "デュンケルはドイツの濃色ラガーでパンのような甘み。ポーターはチョコレート感が強い"
+      }
+    ],
+    "relatedIds": [
+      "beer",
+      "ale",
+      "stout",
+      "pale-ale"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Porter_(beer)"
+    ],
+    "tags": [
+      "イギリス料理",
+      "発酵",
+      "香ばしい",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "淡色ラガー",
+      "フルーティな白ビール",
+      "酸味の強いビール"
+    ],
+    "avoidedBy": [
+      "苦いお酒が苦手",
+      "ノンアルコール"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "turkish-manti",
+    "name": "トルコ風マントゥ",
+    "kana": "とるこふうまんとぅ",
+    "aliases": [
+      "マントゥ（トルコ）",
+      "カイセリ・マントゥ",
+      "トルコ風水餃子",
+      "Kayseri mantısı"
+    ],
+    "englishName": "Turkish manti",
+    "originalName": "Mantı",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "トルコ"
+      }
+    ],
+    "summary": "ひき肉を包んだ豆粒ほどの小さな茹で餃子に、にんにく入りヨーグルトと赤唐辛子の溶かしバターをかけるトルコ料理。中部の都市カイセリの名物。",
+    "history": "中央アジアのテュルク系・モンゴル系の人々が、移動とともにアナトリアへ伝えたとされる。中央アジアのマントゥが大きな蒸し餃子なのに対し、トルコでは小さく包んで茹でる形が広まった。なかでもカイセリのものが名高く、スプーン1杯に40個のるほど小さいのが理想とされる。\n\n（出典: https://en.wikipedia.org/wiki/Manti_(food)）",
+    "menuDescription": "小さな生地で羊や牛のひき肉を一つずつ包んで茹で、にんにくヨーグルトと香ばしい赤唐辛子バターをかけた一皿。仕上げに乾燥ミントを散らします。",
+    "whatComesOut": [
+      "深皿に盛った小粒の茹で餃子",
+      "たっぷりかかった白いヨーグルトソース",
+      "赤唐辛子を溶かした熱いバター",
+      "乾燥ミントやスマック"
+    ],
+    "tasteAndTexture": [
+      "小さな生地のもちっとした歯ごたえ",
+      "ヨーグルトの酸味とにんにくの香り",
+      "バターのコクとほのかな辛味"
+    ],
+    "orderAdvice": "トルコ料理店で見かけたら頼みたい手間のかかる一品。温かい餃子とヨーグルトの組み合わせに抵抗がなければ、軽めの主菜として食べやすい。",
+    "caution": "小麦・乳製品を含む。羊肉を使う場合がある。にんにくの香りが残る。",
+    "similarItems": [
+      {
+        "id": "manti",
+        "name": "マントゥ",
+        "difference": "中央アジアのマントゥは大きく蒸して作る。トルコ風は極小で茹で、ヨーグルトをかける"
+      },
+      {
+        "id": "pelmeni",
+        "name": "ペリメニ",
+        "difference": "ペリメニは一口大でサワークリームや酢を添える。トルコ風はさらに小さく、にんにくヨーグルトと赤いバターで食べる"
+      },
+      {
+        "id": "ravioli",
+        "name": "ラビオリ",
+        "difference": "ラビオリはパスタソースで食べるイタリアの詰め物。トルコ風マントゥはヨーグルトソースが決め手"
+      }
+    ],
+    "relatedIds": [
+      "manti",
+      "pelmeni",
+      "ravioli",
+      "chuchvara"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Manti_(food)"
+    ],
+    "tags": [
+      "トルコ料理",
+      "主菜",
+      "羊肉",
+      "乳製品",
+      "小麦",
+      "酸味",
+      "もちもち",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "スープ餃子",
+      "焼き餃子",
+      "さっぱりしたサラダ"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "乳製品不可",
+      "羊肉苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 1
+  },
+  {
+    "id": "maultaschen",
+    "name": "マウルタッシェン",
+    "kana": "まうるたっしぇん",
+    "aliases": [
+      "マウルタッシェ",
+      "シュヴァーベン風ラビオリ"
+    ],
+    "englishName": "Maultaschen",
+    "originalName": "Maultaschen",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ドイツ"
+      }
+    ],
+    "summary": "挽き肉や燻製肉、ほうれん草、パン粉、玉ねぎをパスタ生地で包んだ、ドイツ南西部シュヴァーベン地方の大きな詰め物料理。",
+    "history": "聖木曜日や聖金曜日に食べる習慣があり、肉を控える時期に生地の下へ肉を隠して神の目をごまかしたという笑い話から「神様をだます小さなもの」というあだ名をもつ。マウルブロン修道院のシトー会修道士が考えたという伝説も知られる。「シュヴァービッシェ・マウルタッシェン」はEUの地理的表示保護（PGI）を受け、シュヴァーベンで作られたものだけが名乗れる。\n\n（出典: https://en.wikipedia.org/wiki/Maultasche）",
+    "menuDescription": "肉とほうれん草の具を平たいパスタ生地で包んだシュヴァーベンの郷土料理。澄んだスープに浮かべるか、切ってバターで香ばしく焼いてお出しします。",
+    "whatComesOut": [
+      "手のひらほどの四角い詰め物パスタが数個",
+      "澄んだ肉のスープ、または焼いた玉ねぎ",
+      "焼いたものには卵を絡めることもある",
+      "ポテトサラダが添えられることがある"
+    ],
+    "tasteAndTexture": [
+      "柔らかくもちっとした生地",
+      "ナツメグやパセリが香る肉の具",
+      "パン粉入りでふんわりまとまった食感"
+    ],
+    "orderAdvice": "ドイツ料理店で、ソーセージ以外の郷土料理を試したいときに。軽く食べるならスープ仕立て、食べごたえを求めるなら焼きを選ぶ。",
+    "caution": "小麦・卵・豚肉を含むことが多い。",
+    "similarItems": [
+      {
+        "id": "ravioli",
+        "name": "ラビオリ",
+        "difference": "ラビオリは小さくソースで食べる。マウルタッシェンは大きく、スープか焼きで食べる"
+      },
+      {
+        "id": "pierogi",
+        "name": "ピエロギ",
+        "difference": "ピエロギは半月形でじゃがいもやチーズの具が定番。マウルタッシェンは四角く肉とほうれん草が主体"
+      },
+      {
+        "id": "tortellini",
+        "name": "トルテッリーニ",
+        "difference": "トルテッリーニは小さな環状。マウルタッシェンは大きな四角形で具が多い"
+      }
+    ],
+    "relatedIds": [
+      "ravioli",
+      "tortellini",
+      "pierogi",
+      "kreplach"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Maultasche"
+    ],
+    "tags": [
+      "ドイツ料理",
+      "主菜",
+      "豚肉",
+      "野菜",
+      "小麦",
+      "もちもち",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "軽い前菜",
+      "辛い餃子",
+      "魚介料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "豚肉不可"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "new-york-pizza",
+    "name": "ニューヨークスタイルピザ",
+    "kana": "にゅーよーくすたいるぴざ",
+    "aliases": [
+      "NYピザ",
+      "ニューヨークピザ",
+      "ニューヨークスライス"
+    ],
+    "englishName": "New York-style pizza",
+    "originalName": "New York-style pizza",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "アメリカ"
+      }
+    ],
+    "summary": "手で薄く大きく伸ばした生地に、トマトソースとモッツァレラをのせて焼くピザ。大きな一切れを二つに折って食べる切り売りの文化で知られる。",
+    "history": "20世紀初頭、ニューヨークのナポリ系移民が作ったピザから発展した。1905年にジェンナーロ・ロンバルディが開いた店がアメリカ最初のピッツェリアとされるが、異論もある。丸ごと買えない客に、払える金額に応じた大きさで切り分けて売ったという。直径45〜60cmほどに焼いて8枚に切るのが一般的で、現在は全米で親しまれている。\n\n（出典: https://en.wikipedia.org/wiki/New_York%E2%80%93style_pizza）",
+    "menuDescription": "薄くて大きな生地にトマトソースとモッツァレラだけをのせた、ニューヨークの定番ピザ。折っても割れない柔らかさと、縁の香ばしい歯ごたえが持ち味です。",
+    "whatComesOut": [
+      "直径45〜60cmほどの大きなピザ、または三角形の一切れ",
+      "薄く広げたトマトソースと溶けたモッツァレラ",
+      "縁だけ厚く焼けた生地",
+      "好みで唐辛子フレークや粉チーズ"
+    ],
+    "tasteAndTexture": [
+      "中央は薄く柔らかく、縁はカリッと香ばしい",
+      "低水分モッツァレラの伸びと塩気",
+      "あっさりしたトマトの酸味"
+    ],
+    "orderAdvice": "一切れから頼めるので小腹がすいたときにも向く。具だくさんがよければトッピングを追加。生地の水分やハーブの香りを楽しみたいならナポリ式を。",
+    "caution": "小麦・乳製品を含む。",
+    "similarItems": [
+      {
+        "id": "pizza-margherita",
+        "name": "マルゲリータ",
+        "difference": "ナポリ式のマルゲリータは小さく柔らかく、一人一枚で食べる。ニューヨーク式は大きく、切り売りで食べる"
+      },
+      {
+        "id": "chicago-pizza",
+        "name": "シカゴピザ",
+        "difference": "シカゴピザは深い型で焼く厚い一枚。ニューヨーク式は薄く折って食べる"
+      },
+      {
+        "id": "pepperoni-pizza",
+        "name": "ペパロニ",
+        "difference": "ペパロニピザは具の名前。ニューヨークスタイルの生地にのせる定番の具でもある"
+      }
+    ],
+    "relatedIds": [
+      "pizza-margherita",
+      "pepperoni-pizza",
+      "mozzarella"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/New_York%E2%80%93style_pizza"
+    ],
+    "tags": [
+      "アメリカ料理",
+      "主菜",
+      "チーズ",
+      "小麦",
+      "焼き物",
+      "香ばしい",
+      "大衆料理"
+    ],
+    "reverseKeywords": [
+      "厚い生地のパン",
+      "魚介のパスタ",
+      "和食"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "chicago-pizza",
+    "name": "シカゴピザ",
+    "kana": "しかごぴざ",
+    "aliases": [
+      "ディープディッシュピザ",
+      "シカゴスタイルピザ",
+      "ディープディッシュ"
+    ],
+    "englishName": "Chicago-style deep-dish pizza",
+    "originalName": "Deep-dish pizza",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "アメリカ"
+      }
+    ],
+    "summary": "深い型に生地を敷き、チーズと具を詰めて上からトマトソースをのせて焼く、シカゴ生まれの厚いピザ。切ると中身があふれるパイのような見た目が特徴。",
+    "history": "1943年にアイク・シューウェルとリチャード・リッカルドが開いたシカゴの「ピッツェリア・ウノ」で生まれた。考案者については、同店で働いたルディ・マルナティとする説もある。1970年代半ばには、具の上にもう一枚薄い生地をかぶせる「スタッフドピザ」が別の店から登場し、こちらもシカゴ名物になった。\n\n（出典: https://en.wikipedia.org/wiki/Chicago-style_pizza）",
+    "menuDescription": "高い縁の生地にモッツァレラと具材をぎっしり詰め、粗く潰したトマトをのせてじっくり焼き上げたシカゴ名物。ナイフとフォークで召し上がるピザです。",
+    "whatComesOut": [
+      "丸く深い型で焼いた厚いピザ、または大きな一切れ",
+      "縁の高いビスケットのような生地",
+      "たっぷりの溶けたチーズとソーセージなどの具",
+      "一番上に粗いトマトソース"
+    ],
+    "tasteAndTexture": [
+      "縁はサクッと、底は食べごたえがある",
+      "長く伸びる濃厚なチーズ",
+      "上にのるトマトの酸味で重さが和らぐ"
+    ],
+    "orderAdvice": "一切れでも満腹になるので枚数は控えめに。焼き上がりに時間がかかる店が多い。軽く食べたいなら薄焼きのピザを。",
+    "caution": "小麦・乳製品を含む。豚肉の具が定番。",
+    "similarItems": [
+      {
+        "id": "new-york-pizza",
+        "name": "ニューヨークスタイルピザ",
+        "difference": "ニューヨーク式は薄く折って食べる。シカゴピザは深く、フォークで食べる"
+      },
+      {
+        "id": "lasagna",
+        "name": "ラザニア",
+        "difference": "ラザニアはパスタを重ねる。シカゴピザはパン生地の器に詰める"
+      },
+      {
+        "id": "calzone",
+        "name": "カルツォーネ",
+        "difference": "カルツォーネは生地を折って具を閉じ込める。シカゴピザは型に詰めて上を開けたまま焼く"
+      }
+    ],
+    "relatedIds": [
+      "pepperoni-pizza",
+      "pizza-margherita",
+      "mozzarella",
+      "lasagna"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Chicago-style_pizza"
+    ],
+    "tags": [
+      "アメリカ料理",
+      "主菜",
+      "チーズ",
+      "豚肉",
+      "小麦",
+      "焼き物",
+      "こってり"
+    ],
+    "reverseKeywords": [
+      "薄焼きピザ",
+      "軽いサラダ",
+      "あっさりした麺"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 5,
+    "spicinessScore": 0
+  },
+  {
+    "id": "emmental",
+    "name": "エメンタール",
+    "kana": "えめんたーる",
+    "aliases": [
+      "エメンターラー",
+      "エメンタールチーズ",
+      "スイスチーズ"
+    ],
+    "englishName": "Emmental",
+    "originalName": "Emmentaler",
+    "category": "チーズ",
+    "regions": [
+      {
+        "country": "スイス"
+      }
+    ],
+    "summary": "スイスのエメ渓谷で生まれた、大きな丸い穴のあるセミハードチーズ。穏やかなナッツの風味とほのかな甘みがあり、熱でよく溶ける。",
+    "history": "牛乳に3種の細菌を加えて作り、そのうちプロピオン酸菌などが出すガスで穴ができる。21世紀に入って、搾乳のときに混じる干し草の微細な粒が穴の核になることもわかった。かつて穴は欠点とみなされたが、今では熟成と品質の目印とされる。スイスのAOPエメンターラーは生乳を使い、4か月以上熟成させる。名前は国外で広く一般名として使われ、フランスやドイツなどでも作られている。\n\n（出典: https://en.wikipedia.org/wiki/Emmental_cheese）",
+    "menuDescription": "大きな穴で知られるスイスの伝統チーズ。クセが少なくやさしい甘みがあり、そのままでも、フォンデュやグラタンに溶かしても楽しめます。",
+    "whatComesOut": [
+      "穴の開いた淡い黄色のスライスや角切り",
+      "フォンデュ・グラタン・ホットサンドに溶けた状態",
+      "チーズ盛り合わせの一種"
+    ],
+    "tasteAndTexture": [
+      "弾力のあるしなやかな食感",
+      "ナッツのような風味と穏やかな甘み",
+      "加熱するとよく伸びる"
+    ],
+    "orderAdvice": "チーズの匂いが苦手な人でも食べやすい。強い旨みや刺激を求めるなら熟成したグリュイエールやコンテを。",
+    "caution": "乳製品。生乳製のものは妊娠中や免疫が弱い方は注意。",
+    "similarItems": [
+      {
+        "id": "gruyere-cheese",
+        "name": "グリュイエールチーズ",
+        "difference": "グリュイエールは穴がほぼなく味が濃い。エメンタールは穴が大きく穏やか"
+      },
+      {
+        "id": "gouda",
+        "name": "ゴーダ",
+        "difference": "ゴーダはカードを湯で洗うオランダのチーズで穴は小さい。エメンタールは大きな穴とナッツの風味"
+      },
+      {
+        "id": "comte",
+        "name": "コンテ",
+        "difference": "コンテは果実やナッツの複雑な風味。エメンタールはより軽く甘い"
+      }
+    ],
+    "relatedIds": [
+      "gruyere-cheese",
+      "fondue",
+      "raclette",
+      "comte"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Emmental_cheese"
+    ],
+    "tags": [
+      "スイス料理",
+      "チーズ",
+      "乳製品",
+      "発酵",
+      "甘み",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "青カビチーズ",
+      "匂いの強いチーズ",
+      "塩辛いチーズ"
+    ],
+    "avoidedBy": [
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "gouda",
+    "name": "ゴーダ",
+    "kana": "ごーだ",
+    "aliases": [
+      "ゴーダチーズ",
+      "ハウダ",
+      "ブーレンカース"
+    ],
+    "englishName": "Gouda",
+    "originalName": "Goudse kaas",
+    "category": "チーズ",
+    "regions": [
+      {
+        "country": "オランダ"
+      }
+    ],
+    "summary": "オランダを代表する牛乳のチーズ。若いものはまろやかで弾力があり、長く熟成させるとカラメルのような甘みと結晶の歯ざわりが出る。",
+    "history": "名は、チーズの取引が行われた南ホラント州の町ゴーダにちなむ。現在に近い形は17世紀のオランダ黄金時代までに整った。凝固後にホエイの一部を抜いて水を加えるウォッシュドカード製法で乳糖を減らし、酸味を抑えて甘みのある味に仕上げる。「ゴーダ」は一般名として世界中で作られているが、無殺菌乳で伝統的に作る「ブーレンカース」や「ゴーダ・ホラント」などの名称は保護されている。\n\n（出典: https://en.wikipedia.org/wiki/Gouda_cheese）",
+    "menuDescription": "世界中で親しまれるオランダ生まれのチーズ。若いうちはミルキーでなめらか、熟成が進むほどコクと香ばしい甘みが深まります。",
+    "whatComesOut": [
+      "黄色い角切りやスライス",
+      "角切りにはマスタードが添えられることがある",
+      "熟成タイプは濃い黄色で白い結晶が見える"
+    ],
+    "tasteAndTexture": [
+      "若いものはしなやかでまろやか",
+      "熟成品はほろっと崩れ、カラメルのような甘み",
+      "塩気は穏やかで食べやすい"
+    ],
+    "orderAdvice": "クセが少なく、チーズ初心者にもビールのつまみにも向く。物足りなければ1年以上熟成させたものを選ぶ。",
+    "caution": "乳製品。無殺菌乳のものは妊娠中や免疫が弱い方は注意。",
+    "similarItems": [
+      {
+        "id": "emmental",
+        "name": "エメンタール",
+        "difference": "エメンタールは大きな穴とナッツの風味。ゴーダは穴が小さく甘みがある"
+      },
+      {
+        "id": "cheddar-cheese",
+        "name": "チェダーチーズ",
+        "difference": "チェダーは酸味とコクが強い。ゴーダはカードを洗うため酸味が穏やか"
+      },
+      {
+        "id": "mimolette",
+        "name": "ミモレット",
+        "difference": "ミモレットはゴーダ系の製法でオレンジ色に着色したフランスのチーズ"
+      }
+    ],
+    "relatedIds": [
+      "cheddar-cheese",
+      "mimolette",
+      "beer"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Gouda_cheese"
+    ],
+    "tags": [
+      "オランダ料理",
+      "チーズ",
+      "乳製品",
+      "発酵",
+      "甘み",
+      "クリーミー"
+    ],
+    "reverseKeywords": [
+      "青カビチーズ",
+      "酸味の強いチーズ",
+      "匂いの強いチーズ"
+    ],
+    "avoidedBy": [
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 1,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "vindaloo",
+    "name": "ヴィンダルー",
+    "kana": "ゔぃんだるー",
+    "aliases": [
+      "ビンダルー",
+      "ポークビンダルー",
+      "ヴィンダリョ"
+    ],
+    "englishName": "Vindaloo",
+    "originalName": "Vindalho",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "インド"
+      }
+    ],
+    "summary": "酢とにんにく、唐辛子とスパイスに漬けた肉を煮込むインド・ゴアのカレー。本来は豚肉を使い、辛さの中に酢の酸味がはっきり立つ。",
+    "history": "ポルトガル料理の「カルネ・デ・ヴィーニャ・ダリョス（肉のワイン・にんにく漬け）」が、ポルトガル領だったゴアで変化した料理。現地の料理人がワインの代わりにヤシの酢を使い、スパイスと、ポルトガル人が持ち込んだ唐辛子を加えた。19世紀にはイギリス人にも広まり、戦後のイギリスのカレー店では激辛カレーの代名詞になった。じゃがいも入りは、ヒンディー語でじゃがいもを指す「アールー」との混同から生まれたとされる。\n\n（出典: https://en.wikipedia.org/wiki/Vindaloo）",
+    "menuDescription": "豚肉を酢とにんにく、赤唐辛子のスパイスペーストに漬け込み、柔らかく煮込んだゴア地方のカレー。鮮やかな辛さと酸味が後を引きます。",
+    "whatComesOut": [
+      "赤褐色のとろみのあるカレー",
+      "柔らかく煮えた角切りの豚肉（店により鶏肉や羊肉）",
+      "ライスまたはパン",
+      "イギリス式の店ではじゃがいもが入ることもある"
+    ],
+    "tasteAndTexture": [
+      "唐辛子の強い辛さ",
+      "酢のきりっとした酸味",
+      "にんにくとスパイスの染みた肉のコク"
+    ],
+    "orderAdvice": "辛くて酸味のあるカレーが好きなら最有力。辛さに自信がなければ、辛さを確認するかココナッツ系のまろやかなカレーを選ぶ。",
+    "caution": "辛味が強い。豚肉を使うことが多いので、避けたい人は肉の種類を確認。",
+    "similarItems": [
+      {
+        "id": "gaeng-kari",
+        "name": "ゲーン・カリー",
+        "difference": "ゲーン・カリーはココナッツミルクでまろやかなタイのカレー。ヴィンダルーは酢の酸味と辛さが主役"
+      },
+      {
+        "id": "goulash",
+        "name": "グーラッシュ",
+        "difference": "グーラッシュはパプリカの甘い香りの煮込み。ヴィンダルーは辛味と酢が強い"
+      },
+      {
+        "id": "tandoori",
+        "name": "タンドリーチキン",
+        "difference": "タンドリーチキンはヨーグルト漬けの窯焼き。ヴィンダルーは酢に漬けて煮込む"
+      }
+    ],
+    "relatedIds": [
+      "tandoori",
+      "dal",
+      "biryani",
+      "cayenne-pepper"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Vindaloo"
+    ],
+    "tags": [
+      "インド料理",
+      "主菜",
+      "豚肉",
+      "スパイス",
+      "煮込み",
+      "ピリ辛",
+      "酸味"
+    ],
+    "reverseKeywords": [
+      "マイルドなカレー",
+      "クリームシチュー",
+      "ココナッツ風味の料理"
+    ],
+    "avoidedBy": [
+      "辛いものが苦手",
+      "豚肉不可",
+      "酸っぱいものが苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 5
+  },
+  {
+    "id": "habanero",
+    "name": "ハバネロ",
+    "kana": "はばねろ",
+    "aliases": [
+      "アバネロ",
+      "ハバネロペッパー"
+    ],
+    "englishName": "Habanero",
+    "originalName": "Habanero",
+    "category": "香辛料",
+    "regions": [
+      {
+        "country": "メキシコ"
+      }
+    ],
+    "summary": "メキシコ・ユカタン半島を代表する激辛唐辛子。10万〜35万スコヴィルの辛さと、花や果実を思わせる華やかな香りをあわせもつ。",
+    "history": "アマゾン地域を起源とし、そこからメキシコへ広まった。名はかつて取引が盛んだったキューバの首都ハバナに由来するが、キューバ料理ではあまり使われない。スペイン人の手で各地へ広がり、18世紀の分類学者が中国原産と誤解したため、学名は Capsicum chinense となった。1999年にはギネス世界記録で世界一辛い唐辛子とされたが、その後さらに辛い品種に抜かれている。\n\n（出典: https://en.wikipedia.org/wiki/Habanero）",
+    "menuDescription": "果実のような香りと鋭い辛さをもつ唐辛子。ユカタン地方では、刻んだりサルサにしたりして多くの料理に添えられます。",
+    "whatComesOut": [
+      "提灯のような形の小さな実（橙色や赤が多い）",
+      "刻んだ薬味やサルサ",
+      "瓶詰めのホットソース"
+    ],
+    "tasteAndTexture": [
+      "少し遅れて来て長く残る強烈な辛さ",
+      "柑橘や花のような華やかな香り",
+      "薄くパリッとした果肉"
+    ],
+    "orderAdvice": "ソースなら数滴から試す。香りは魅力的だが、辛さに慣れていない人は生の実を避ける。穏やかな辛さがよければハラペーニョを。",
+    "caution": "非常に辛い。触れた手で目や粘膜をこすらない。",
+    "similarItems": [
+      {
+        "id": "jalapeno",
+        "name": "ハラペーニョ",
+        "difference": "ハラペーニョは肉厚で辛さがずっと穏やか。ハバネロは桁違いに辛く、果実の香りがある"
+      },
+      {
+        "id": "cayenne-pepper",
+        "name": "カイエンヌ・ペパ",
+        "difference": "カイエンヌは乾燥粉末が主流で辛さが直線的。ハバネロは生やソースで香りも生かす"
+      },
+      {
+        "id": "prik",
+        "name": "プリック",
+        "difference": "プリックはタイ語で唐辛子全般。ハバネロは中南米系の特定の品種"
+      }
+    ],
+    "relatedIds": [
+      "jalapeno",
+      "salsa-sauce",
+      "tacos",
+      "guacamole"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Habanero"
+    ],
+    "tags": [
+      "メキシコ料理",
+      "調味料",
+      "野菜",
+      "スパイス",
+      "生食",
+      "ピリ辛"
+    ],
+    "reverseKeywords": [
+      "甘いパプリカ",
+      "マイルドなソース",
+      "乳製品のソース"
+    ],
+    "avoidedBy": [
+      "辛いものが苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 4,
+    "heavinessScore": 1,
+    "spicinessScore": 5
+  },
+  {
+    "id": "frankfurter",
+    "name": "フランクフルター",
+    "kana": "ふらんくふるたー",
+    "aliases": [
+      "フランクフルトソーセージ",
+      "フランクフルト",
+      "フランクフルター・ヴュルストヒェン"
+    ],
+    "englishName": "Frankfurter Würstchen",
+    "originalName": "Frankfurter Würstchen",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "ドイツ"
+      }
+    ],
+    "summary": "豚肉を羊腸に詰めて低温で燻したフランクフルト名物の細長いソーセージ。湯で温め、パンやマスタードを添えて食べる。",
+    "history": "肉のソーセージは中世からフランクフルトの名物として記録があり、皇帝の戴冠式でもふるまわれた。燻製の「フランクフルター・ヴュルストヒェン」の名はドイツで1860年ごろから保護され、1929年以降はフランクフルト周辺で作ったものしか名乗れない。この町で修業した肉職人ラーナーが1805年からウィーンで豚と牛の合い挽きで作ったものがウィンナーの始まりとされ、オーストリアではこれを「フランクフルター」と呼ぶ。\n\n（出典: https://en.wikipedia.org/wiki/Frankfurter_W%C3%BCrstchen）",
+    "menuDescription": "細く長い豚肉のソーセージをやさしく燻し、お湯でゆっくり温めた一品。パリッとした皮と穏やかな燻香を、マスタードやホースラディッシュとともにどうぞ。",
+    "whatComesOut": [
+      "温めた細長いソーセージ（2本1組が多い）",
+      "パンまたはポテトサラダ",
+      "マスタードやホースラディッシュ"
+    ],
+    "tasteAndTexture": [
+      "歯を入れるとパリッとはじける皮",
+      "きめ細かくジューシーな豚肉",
+      "穏やかな燻製の香り"
+    ],
+    "orderAdvice": "ドイツ料理店で軽く一品頼むならこれ。焼き目と肉汁を楽しみたいならブラートヴルストを。",
+    "caution": "豚肉を含む。日本の「フランクフルト」は太いソーセージを指すことが多く、本場のものは細い。",
+    "similarItems": [
+      {
+        "id": "wiener-sausage",
+        "name": "ウインナー",
+        "difference": "ウインナーは豚と牛の合い挽きが基本。フランクフルターは豚肉で、名称は産地で保護される"
+      },
+      {
+        "id": "bratwurst",
+        "name": "ブラートヴルスト",
+        "difference": "ブラートヴルストは焼いて食べる。フランクフルターは燻製で湯で温める"
+      },
+      {
+        "id": "hot-dog",
+        "name": "ホットドッグ",
+        "difference": "ホットドッグはソーセージをパンに挟んだ料理。フランクフルターはその原型の一つとされるソーセージ"
+      }
+    ],
+    "relatedIds": [
+      "wiener-sausage",
+      "bratwurst",
+      "hot-dog",
+      "currywurst"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Frankfurter_W%C3%BCrstchen"
+    ],
+    "tags": [
+      "ドイツ料理",
+      "軽食",
+      "豚肉",
+      "燻製",
+      "ジューシー",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "魚料理",
+      "野菜の前菜",
+      "辛いソーセージ"
+    ],
+    "avoidedBy": [
+      "豚肉不可"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "mortadella",
+    "name": "モルタデッラ",
+    "kana": "もるたでっら",
+    "aliases": [
+      "モルタデッラ・ボローニャ",
+      "ボローニャソーセージ",
+      "モルタデラ"
+    ],
+    "englishName": "Mortadella",
+    "originalName": "Mortadella",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "イタリア"
+      }
+    ],
+    "summary": "細かく挽いた豚肉に角切りの脂を混ぜて加熱した、ボローニャ名物の大きなソーセージ。薄切りにすると、淡い桃色の断面に白い脂が散る。",
+    "history": "名の由来には、肉をすり潰すのに使った乳鉢（ラテン語のモルタリウム）とする説と、古代ローマのギンバイカ（ミルト）風味のソーセージとする説がある。硬い首の脂を中心に、少なくとも15%の角切りの脂を加え、胡椒で香りをつける。ピスタチオ入りも多い。「モルタデッラ・ボローニャ」はEUの地理的表示保護（IGP）を受けている。\n\n（出典: https://en.wikipedia.org/wiki/Mortadella）",
+    "menuDescription": "なめらかに挽いた豚肉をゆっくり加熱したボローニャの伝統的なハム風ソーセージ。ごく薄く切り、ふんわりと盛ってお出しします。",
+    "whatComesOut": [
+      "薄く大きなスライス、または角切り",
+      "断面に見える白い脂と黒胡椒、ときにピスタチオ",
+      "パニーニやフォカッチャにはさんだもの"
+    ],
+    "tasteAndTexture": [
+      "絹のようになめらかで柔らかい",
+      "脂の甘みと穏やかな塩気",
+      "胡椒やピスタチオの香り"
+    ],
+    "orderAdvice": "生ハムの塩気や熟成香が苦手な人にも食べやすい。前菜の盛り合わせやパニーニで試すとよい。",
+    "caution": "豚肉を含む。ピスタチオ入りはナッツアレルギーに注意。",
+    "similarItems": [
+      {
+        "id": "salami",
+        "name": "サラミ",
+        "difference": "サラミは発酵・乾燥で固く凝縮した味。モルタデッラは加熱して柔らかく仕上げる"
+      },
+      {
+        "id": "prosciutto",
+        "name": "プロシュート",
+        "difference": "プロシュートは肉の塊を塩漬けして熟成させる生ハム。モルタデッラは挽き肉を加熱する"
+      },
+      {
+        "id": "wiener-sausage",
+        "name": "ウインナー",
+        "difference": "ウインナーは細く温めて食べる。モルタデッラは太く、冷たい薄切りで食べる"
+      }
+    ],
+    "relatedIds": [
+      "salami",
+      "prosciutto",
+      "pancetta",
+      "tortellini",
+      "focaccia"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Mortadella"
+    ],
+    "tags": [
+      "イタリア料理",
+      "前菜",
+      "豚肉",
+      "甘み",
+      "クリーミー",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "赤身の干し肉",
+      "辛いサラミ",
+      "魚介の前菜"
+    ],
+    "avoidedBy": [
+      "豚肉不可",
+      "ナッツアレルギー"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "biltong",
+    "name": "ビルトン",
+    "kana": "びるとん",
+    "aliases": [
+      "ビルトング",
+      "南アフリカ風干し肉"
+    ],
+    "englishName": "Biltong",
+    "originalName": "Biltong",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "南アフリカ"
+      }
+    ],
+    "summary": "牛肉や狩猟肉を酢・塩・コリアンダーなどに漬けて風で乾かす、南アフリカの干し肉。加熱せずに乾かし、薄く切って食べる。",
+    "history": "名はアフリカーンス語で「尻肉」と「細長い片・舌」を意味する語を組み合わせたもの。冷蔵手段のない南部アフリカで、大きな獲物の肉を酢と香辛料で処理し、冬の寒い時期に2週間ほど吊るして乾かした。入植者が先住の人々の保存法を取り入れたとする見方もある。第二次ボーア戦争では兵士の携行食にもなった。昔は狩猟肉も多く使われたが、現在は牛肉が主流。\n\n（出典: https://en.wikipedia.org/wiki/Biltong）",
+    "menuDescription": "牛肉を酢とコリアンダーで下味をつけ、風でじっくり乾かした南アフリカの伝統的な干し肉。噛むほどに肉の旨みとスパイスの香りが広がります。",
+    "whatComesOut": [
+      "薄く削った、または棒状の濃い赤褐色の干し肉",
+      "表面についた砕いたコリアンダーと黒胡椒",
+      "乾き具合を選べる店もある"
+    ],
+    "tasteAndTexture": [
+      "噛みごたえがあり、中はやや柔らかいものもある",
+      "凝縮した肉の旨みと塩気",
+      "酢のほのかな酸味とコリアンダーの香り"
+    ],
+    "orderAdvice": "ビールやワインのつまみに。甘い味付けのジャーキーが苦手な人にも合う。初めてなら柔らかめの薄切りがおすすめ。",
+    "caution": "塩分が高い。加熱していない干し肉のため、妊娠中や免疫が弱い方は注意。日本への肉製品の持ち込みは規制がある。",
+    "similarItems": [
+      {
+        "id": "saketoba-hokkaido",
+        "name": "鮭とば",
+        "difference": "鮭とばは鮭を干した北海道の珍味。ビルトンは肉を酢とスパイスで漬けて干す"
+      },
+      {
+        "id": "salami",
+        "name": "サラミ",
+        "difference": "サラミは挽き肉を詰めて発酵させる。ビルトンは肉の切り身をそのまま乾かす"
+      },
+      {
+        "id": "jamon-iberico",
+        "name": "ハモン・イベリコ",
+        "difference": "ハモンは骨付きの豚もも肉を長期熟成させる。ビルトンは切り分けた肉を短期間で風乾する"
+      }
+    ],
+    "relatedIds": [
+      "bobotie",
+      "salami",
+      "saketoba-hokkaido",
+      "beer"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Biltong"
+    ],
+    "tags": [
+      "アフリカ料理",
+      "軽食",
+      "牛肉",
+      "ジビエ",
+      "スパイス",
+      "酸味",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "柔らかい煮込み肉",
+      "甘いジャーキー",
+      "脂の多い肉"
+    ],
+    "avoidedBy": [
+      "塩分控えめ"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 2,
+    "spicinessScore": 0
   }
 ]
