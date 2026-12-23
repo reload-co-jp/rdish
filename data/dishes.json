@@ -251957,7 +251957,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/weissbier/1.webp",
+      "/images/dishes/weissbier/2.webp"
+    ]
   },
   {
     "id": "lambic",
@@ -252036,7 +252040,11 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/lambic/1.webp",
+      "/images/dishes/lambic/2.webp"
+    ]
   },
   {
     "id": "porter",
@@ -252198,7 +252206,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/turkish-manti/1.webp"
+    ]
   },
   {
     "id": "maultaschen",
@@ -252279,7 +252290,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/maultaschen/1.webp",
+      "/images/dishes/maultaschen/2.webp"
+    ]
   },
   {
     "id": "new-york-pizza",
@@ -252360,7 +252375,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/new-york-pizza/1.webp"
+    ]
   },
   {
     "id": "chicago-pizza",
@@ -252442,7 +252460,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chicago-pizza/1.webp",
+      "/images/dishes/chicago-pizza/2.webp"
+    ]
   },
   {
     "id": "emmental",
@@ -252521,7 +252543,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/emmental/1.webp",
+      "/images/dishes/emmental/2.webp"
+    ]
   },
   {
     "id": "gouda",
@@ -252599,7 +252625,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gouda/1.webp"
+    ]
   },
   {
     "id": "vindaloo",
@@ -252682,7 +252711,11 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 5
+    "spicinessScore": 5,
+    "images": [
+      "/images/dishes/vindaloo/1.webp",
+      "/images/dishes/vindaloo/2.webp"
+    ]
   },
   {
     "id": "habanero",
@@ -252760,7 +252793,11 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 5
+    "spicinessScore": 5,
+    "images": [
+      "/images/dishes/habanero/1.webp",
+      "/images/dishes/habanero/2.webp"
+    ]
   },
   {
     "id": "frankfurter",
@@ -252839,7 +252876,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/frankfurter/1.webp"
+    ]
   },
   {
     "id": "mortadella",
@@ -252920,7 +252960,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mortadella/1.webp",
+      "/images/dishes/mortadella/2.webp"
+    ]
   },
   {
     "id": "biltong",
@@ -252999,6 +253043,9 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/biltong/1.webp"
+    ]
   }
 ]
