@@ -31204,6 +31204,7 @@
         "dishes": [
           {
             "heading": "年越しそば",
+            "dishId": "toshikoshi-soba",
             "properties": [
               {
                 "label": "国・地域",
@@ -31863,6 +31864,7 @@
           },
           {
             "heading": "グトゥク",
+            "dishId": "guthuk",
             "properties": [
               {
                 "label": "国・地域",
@@ -31892,6 +31894,7 @@
         "dishes": [
           {
             "heading": "トックク",
+            "dishId": "tteokguk",
             "properties": [
               {
                 "label": "国・地域",
@@ -31963,6 +31966,7 @@
           },
           {
             "heading": "バインチュン",
+            "dishId": "banh-chung",
             "properties": [
               {
                 "label": "国・地域",
@@ -31986,6 +31990,7 @@
           },
           {
             "heading": "バインテト",
+            "dishId": "banh-tet",
             "properties": [
               {
                 "label": "国・地域",
@@ -32009,6 +32014,7 @@
           },
           {
             "heading": "魚生（ローヘイ）",
+            "dishId": "yusheng",
             "properties": [
               {
                 "label": "国・地域",
@@ -32086,6 +32092,7 @@
           },
           {
             "heading": "12粒のブドウ",
+            "dishId": "twelve-grapes",
             "properties": [
               {
                 "label": "国・地域",
@@ -32157,6 +32164,7 @@
           },
           {
             "heading": "ヴァシロピタ",
+            "dishId": "vasilopita",
             "properties": [
               {
                 "label": "国・地域",
@@ -32384,6 +32392,7 @@
         "dishes": [
           {
             "heading": "ホッピン・ジョン",
+            "dishId": "hoppin-john",
             "properties": [
               {
                 "label": "国・地域",
@@ -32431,6 +32440,7 @@
           },
           {
             "heading": "スープ・ジュムー",
+            "dishId": "soup-joumou",
             "properties": [
               {
                 "label": "国・地域",
@@ -32532,6 +32542,7 @@
         "dishes": [
           {
             "heading": "サブジ・ポロ・バ・マーヒー",
+            "dishId": "sabzi-polo",
             "properties": [
               {
                 "label": "国・地域",
@@ -32627,6 +32638,7 @@
           },
           {
             "heading": "キリバット",
+            "dishId": "kiribath",
             "properties": [
               {
                 "label": "国・地域",
@@ -32650,6 +32662,7 @@
           },
           {
             "heading": "ポンガル",
+            "dishId": "pongal",
             "properties": [
               {
                 "label": "国・地域",
@@ -32677,6 +32690,7 @@
     "comparison": [
       {
         "name": "年越しそば",
+        "dishId": "toshikoshi-soba",
         "region": "日本の年越し",
         "details": [
           {
@@ -33081,6 +33095,7 @@
       },
       {
         "name": "グトゥク",
+        "dishId": "guthuk",
         "region": "東アジア（旧暦）",
         "details": [
           {
@@ -33095,6 +33110,7 @@
       },
       {
         "name": "トックク",
+        "dishId": "tteokguk",
         "region": "韓国・東南アジア",
         "details": [
           {
@@ -33139,6 +33155,7 @@
       },
       {
         "name": "バインチュン",
+        "dishId": "banh-chung",
         "region": "韓国・東南アジア",
         "details": [
           {
@@ -33153,6 +33170,7 @@
       },
       {
         "name": "バインテト",
+        "dishId": "banh-tet",
         "region": "韓国・東南アジア",
         "details": [
           {
@@ -33167,6 +33185,7 @@
       },
       {
         "name": "魚生（ローヘイ）",
+        "dishId": "yusheng",
         "region": "韓国・東南アジア",
         "details": [
           {
@@ -33211,6 +33230,7 @@
       },
       {
         "name": "12粒のブドウ",
+        "dishId": "twelve-grapes",
         "region": "西・南ヨーロッパ",
         "details": [
           {
@@ -33255,6 +33275,7 @@
       },
       {
         "name": "ヴァシロピタ",
+        "dishId": "vasilopita",
         "region": "西・南ヨーロッパ",
         "details": [
           {
@@ -33389,6 +33410,7 @@
       },
       {
         "name": "ホッピン・ジョン",
+        "dishId": "hoppin-john",
         "region": "アメリカ大陸",
         "details": [
           {
@@ -33418,6 +33440,7 @@
       },
       {
         "name": "スープ・ジュムー",
+        "dishId": "soup-joumou",
         "region": "アメリカ大陸",
         "details": [
           {
@@ -33477,6 +33500,7 @@
       },
       {
         "name": "サブジ・ポロ・バ・マーヒー",
+        "dishId": "sabzi-polo",
         "region": "中東・北アフリカ・南アジア",
         "details": [
           {
@@ -33536,6 +33560,7 @@
       },
       {
         "name": "キリバット",
+        "dishId": "kiribath",
         "region": "中東・北アフリカ・南アジア",
         "details": [
           {
@@ -33550,6 +33575,7 @@
       },
       {
         "name": "ポンガル",
+        "dishId": "pongal",
         "region": "中東・北アフリカ・南アジア",
         "details": [
           {
@@ -33693,6 +33719,7 @@
     ],
     "relatedDishIds": [
       "osechi",
+      "toshikoshi-soba",
       "oroshi-soba-fukui",
       "toshitorizen-miyazaki",
       "ootoshinogottsu-gifu",
@@ -33718,12 +33745,19 @@
       "la-wei-he-zheng",
       "buuz",
       "uuts",
+      "guthuk",
+      "tteokguk",
       "mandu",
       "japchae",
+      "banh-chung",
+      "banh-tet",
+      "yusheng",
       "lechon",
       "lentilles",
+      "twelve-grapes",
       "foie-gras",
       "galette-des-rois",
+      "vasilopita",
       "haggis",
       "oliebollen",
       "berliner",
@@ -33732,13 +33766,18 @@
       "olivier-salad",
       "vinegret",
       "banitsa",
+      "hoppin-john",
       "cornbread",
+      "soup-joumou",
       "pozole",
       "tamales",
       "pomegranate",
+      "sabzi-polo",
       "couscous",
       "challah",
       "gefilte-fish",
+      "kiribath",
+      "pongal",
       "mochi",
       "kuwainofukumeni-saitama",
       "hizunamasu-iwate",
