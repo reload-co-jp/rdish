@@ -122994,7 +122994,11 @@
     "uniquenessScore": 2,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/kuromame-ni-kyoto/1.webp",
+      "/images/dishes/kuromame-ni-kyoto/2.webp",
+      "/images/dishes/kuromame-ni-kyoto/3.webp"
+    ]
   },
   {
     "id": "wakasagi-no-kanroni-kanagawa",
@@ -124112,7 +124116,9 @@
     "uniquenessScore": 4,
     "heavinessScore": 3,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/sendai-zoni/1.webp"
+    ]
   },
   {
     "id": "gojiru-miyagi",
@@ -139787,7 +139793,9 @@
     "uniquenessScore": 4,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/natto-jiru-yamagata/1.webp"
+    ]
   },
   {
     "id": "sangon-kagoshima",
@@ -140152,7 +140160,10 @@
     "uniquenessScore": 3,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/shiromiso-no-zoni-kyoto/1.webp",
+      "/images/dishes/shiromiso-no-zoni-kyoto/2.webp"
+    ]
   },
   {
     "id": "yukina-no-fusube-zuke-yamagata",
@@ -142626,7 +142637,9 @@
     "uniquenessScore": 4,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/ke-no-jiru-aomori/1.webp"
+    ]
   },
   {
     "id": "kirazu-mochi-kochi",
@@ -146319,7 +146332,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/hakata-zouni-fukuoka/1.webp"
+    ]
   },
   {
     "id": "sumochi-fukuoka",
@@ -146839,7 +146854,9 @@
     "uniquenessScore": 4,
     "heavinessScore": 3,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/hizunamasu-iwate/1.webp"
+    ]
   },
   {
     "id": "kamamochi-iwate",
@@ -148880,7 +148897,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/burizouni-okayama/1.webp"
+    ]
   },
   {
     "id": "shishinabe-okayama",
@@ -149332,7 +149351,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 3,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/tororogohan-hyogo/1.webp"
+    ]
   },
   {
     "id": "waninosashimi-hiroshima",
@@ -163407,7 +163428,12 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/oroshi-soba-fukui/1.webp",
+      "/images/dishes/oroshi-soba-fukui/2.webp",
+      "/images/dishes/oroshi-soba-fukui/3.webp"
+    ]
   },
   {
     "id": "bokkake-fukui",
