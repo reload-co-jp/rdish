@@ -252121,7 +252121,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/porter/1.webp"
+    ]
   },
   {
     "id": "turkish-manti",
