@@ -122994,7 +122994,11 @@
     "uniquenessScore": 2,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/kuromame-ni-kyoto/1.webp",
+      "/images/dishes/kuromame-ni-kyoto/2.webp",
+      "/images/dishes/kuromame-ni-kyoto/3.webp"
+    ]
   },
   {
     "id": "wakasagi-no-kanroni-kanagawa",
@@ -124112,7 +124116,9 @@
     "uniquenessScore": 4,
     "heavinessScore": 3,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/sendai-zoni/1.webp"
+    ]
   },
   {
     "id": "gojiru-miyagi",
@@ -139787,7 +139793,9 @@
     "uniquenessScore": 4,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/natto-jiru-yamagata/1.webp"
+    ]
   },
   {
     "id": "sangon-kagoshima",
@@ -140152,7 +140160,10 @@
     "uniquenessScore": 3,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/shiromiso-no-zoni-kyoto/1.webp",
+      "/images/dishes/shiromiso-no-zoni-kyoto/2.webp"
+    ]
   },
   {
     "id": "yukina-no-fusube-zuke-yamagata",
@@ -142626,7 +142637,9 @@
     "uniquenessScore": 4,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/ke-no-jiru-aomori/1.webp"
+    ]
   },
   {
     "id": "kirazu-mochi-kochi",
@@ -146319,7 +146332,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/hakata-zouni-fukuoka/1.webp"
+    ]
   },
   {
     "id": "sumochi-fukuoka",
@@ -146839,7 +146854,9 @@
     "uniquenessScore": 4,
     "heavinessScore": 3,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/hizunamasu-iwate/1.webp"
+    ]
   },
   {
     "id": "kamamochi-iwate",
@@ -148880,7 +148897,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/burizouni-okayama/1.webp"
+    ]
   },
   {
     "id": "shishinabe-okayama",
@@ -149332,7 +149351,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 3,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/tororogohan-hyogo/1.webp"
+    ]
   },
   {
     "id": "waninosashimi-hiroshima",
@@ -151116,9 +151137,9 @@
     "heavinessScore": 2,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/ozouni-tokyo/1.jpg",
-      "/images/dishes/ozouni-tokyo/2.jpg",
-      "/images/dishes/ozouni-tokyo/3.jpg"
+      "/images/dishes/ozouni-tokyo/3.jpg",
+      "/images/dishes/ozouni-tokyo/1.webp",
+      "/images/dishes/ozouni-tokyo/2.webp"
     ]
   },
   {
@@ -163407,7 +163428,12 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/oroshi-soba-fukui/1.webp",
+      "/images/dishes/oroshi-soba-fukui/2.webp",
+      "/images/dishes/oroshi-soba-fukui/3.webp"
+    ]
   },
   {
     "id": "bokkake-fukui",
@@ -253049,6 +253075,1135 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/biltong/1.webp"
+    ]
+  },
+  {
+    "id": "toshikoshi-soba",
+    "name": "年越しそば",
+    "kana": "としこしそば",
+    "aliases": [
+      "晦日そば",
+      "大晦日そば",
+      "年取りそば",
+      "縁切りそば",
+      "運そば"
+    ],
+    "englishName": "Toshikoshi Soba",
+    "originalName": "年越し蕎麦",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "大晦日に縁起を担いで食べるそば。細く長い形に長寿を、切れやすさに一年の災厄を断ち切る願いを込める。温かいかけそばも冷たいざるそばもあり、具は家庭や地域で異なる。",
+    "history": "江戸時代中期の商家には、月の末日にそばを食べる「三十日（みそか）そば」の習慣があり、それが大晦日だけに残ったものと考えられている。1756年の『眉斧日録』には「闇をこねるか大年の蕎麦」と記される。由来には諸説あり、博多では、飢饉のときに南宋商人の謝国明がそばがきをふるまったところ翌年に福が訪れたという伝承から「運そば」「福そば」とも呼ぶ。香川県では年越しにうどんを食べる家庭もある。\n\n（出典: https://ja.wikipedia.org/wiki/年越しそば / https://news.allabout.co.jp/articles/o/73622/）",
+    "menuDescription": "一年の締めくくりに、長寿と厄落としを願っていただくそば。だしのきいた温かいつゆに、ねぎや天ぷらなどを添えて。",
+    "whatComesOut": [
+      "つゆを張った丼、またはざるに盛ったそば",
+      "刻みねぎなどの薬味",
+      "海老天・かき揚げ・油揚げ・にしんなどの具（店や地域による）"
+    ],
+    "tasteAndTexture": [
+      "そばの香りとするりとしたのどごし",
+      "だしと醤油のきいたつゆ",
+      "具がなければあっさり、天ぷらを添えると食べごたえが出る"
+    ],
+    "orderAdvice": "大晦日にそば店で食べるなら混雑するので早めに。夜食なら具の少ないかけそば、しっかり食べたいなら天ぷらそばが合う。",
+    "caution": "そばアレルギーに注意。そばの多くはつなぎに、つゆは醤油に小麦を使う。",
+    "similarItems": [
+      {
+        "id": "oroshi-soba-fukui",
+        "name": "おろしそば",
+        "difference": "おろしそばは大根おろしをかける福井のそばで、福井ではこれを年越しそばにもする"
+      },
+      {
+        "id": "izumo-soba-shimane",
+        "name": "出雲そば",
+        "difference": "出雲そばは殻ごと挽いた黒いそばという種類の名。年越しそばは大晦日に食べる習わしの名"
+      },
+      {
+        "id": "hegi-soba",
+        "name": "片木蕎麦",
+        "difference": "片木蕎麦は布海苔をつなぎに使う新潟の冷たいそば"
+      }
+    ],
+    "relatedIds": [
+      "oroshi-soba-fukui",
+      "izumo-soba-shimane",
+      "osechi",
+      "koshi-meshi-kochi"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/年越しそば",
+      "https://news.allabout.co.jp/articles/o/73622/"
+    ],
+    "tags": [
+      "日本料理",
+      "麺料理",
+      "小麦",
+      "あっさり",
+      "伝統料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "ラーメン",
+      "こってり",
+      "パスタ",
+      "もちもち麺"
+    ],
+    "avoidedBy": [
+      "そばアレルギー",
+      "小麦アレルギー"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/toshikoshi-soba/1.webp",
+      "/images/dishes/toshikoshi-soba/2.webp"
+    ]
+  },
+  {
+    "id": "guthuk",
+    "name": "グトゥク",
+    "kana": "ぐとぅく",
+    "aliases": [
+      "グトゥック",
+      "グトゥ",
+      "チベットの大晦日スープ"
+    ],
+    "englishName": "Guthuk",
+    "originalName": "དགུ་ཐུག",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "中国",
+        "area": "チベット"
+      }
+    ],
+    "summary": "チベット暦の12月29日、新年ロサルを前に食べるチベットのスープ麺。9種の具を入れ、唐辛子や羊毛、炭などを隠した大きな団子で、当たった人の性格を言い当てて楽しむ。",
+    "history": "「グ」はチベット語で数字の9、「トゥク」は麺入りのスープを指す。小さな貝殻形の麺を煮たトゥクパの一種「トゥクパ・バトゥク」を発展させた料理で、一年の悪いものを払う12月29日の儀礼と結びついている。この日は家を掃除し、夜にグトゥクを囲んだあと、たいまつを手に厄を追い払う。団子の中身は、唐辛子ならおしゃべり、羊毛なら心やさしい、炭なら腹黒いといった軽い冗談の占いになる。\n\n（出典: https://en.wikipedia.org/wiki/Guthuk / https://www.yowangdu.com/tibetan-culture/losar-eating）",
+    "menuDescription": "大根や干しチーズ、豆、肉など9種の具と小さな手作り麺を煮込んだ、チベットの年越しスープ。大きな団子には運だめしのしるしが隠れている。",
+    "whatComesOut": [
+      "とろみのある熱いスープ",
+      "指でつまんで成形した小さな麺",
+      "大根・豆・肉・干しチーズなどの具",
+      "しるしや紙片を隠した大きめの団子"
+    ],
+    "tasteAndTexture": [
+      "小麦の麺が溶け出した、素朴でとろりとした口当たり",
+      "もちもちした小さな麺",
+      "肉と干しチーズの穏やかな旨み"
+    ],
+    "orderAdvice": "ふだんの店にはほとんどない年越しの行事食。チベット料理店でロサル前の催しに出会えたら試したい。似た味ならトゥクパを。",
+    "caution": "小麦・乳製品を含む。団子の中には炭や羊毛など食べられない物が入ることがあるので、割って中を確かめる。",
+    "similarItems": [
+      {
+        "id": "thukpa",
+        "name": "トゥクパ",
+        "difference": "トゥクパは日常に食べる麺料理の総称。グトゥクは年越し前夜だけの、9種の具と占いの団子が入る特別版"
+      },
+      {
+        "id": "momo",
+        "name": "モモ",
+        "difference": "モモは肉や野菜を包んで蒸す餃子。グトゥクの団子は中に占いのしるしを隠す"
+      },
+      {
+        "id": "mandu",
+        "name": "マンドゥ",
+        "difference": "マンドゥは具を味わう韓国の餃子で、占いの要素はない"
+      }
+    ],
+    "relatedIds": [
+      "thukpa",
+      "momo",
+      "buuz",
+      "uuts"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Guthuk",
+      "https://www.yowangdu.com/tibetan-culture/losar-eating"
+    ],
+    "tags": [
+      "アジア料理",
+      "スープ",
+      "麺料理",
+      "小麦",
+      "乳製品",
+      "煮込み",
+      "もちもち",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "あっさりスープ",
+      "冷たい麺",
+      "辛い麺"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/guthuk/1.webp",
+      "/images/dishes/guthuk/2.webp"
+    ]
+  },
+  {
+    "id": "tteokguk",
+    "name": "トックク",
+    "kana": "とっくく",
+    "aliases": [
+      "トック",
+      "トックッ",
+      "韓国雑煮",
+      "떡국"
+    ],
+    "englishName": "Tteokguk",
+    "originalName": "떡국",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "韓国"
+      }
+    ],
+    "summary": "棒状の白い餅を薄切りにし、牛肉などの澄んだスープで煮た韓国の雑煮。旧正月ソルラルの朝に食べ、一つ年を取るとされる。錦糸卵や海苔、ねぎをのせる。",
+    "history": "正月に食べるようになった起源ははっきりしない。19世紀の歳時記『東国歳時記』には、牛肉やキジでだしを取り、正月の朝に食べて年を重ねること、年齢を尋ねるのに「トッククを何杯食べたか」と言う習慣が記されている。かつてのだしはキジや鶏だったが、現在は牛肉が主流。白い餅は清らかさの象徴とされ、ソルラルには先祖の祭祀にも供える。いまでは一年を通じて食べられる。\n\n（出典: https://en.wikipedia.org/wiki/Tteokguk）",
+    "menuDescription": "もっちりした薄切り餅を、牛肉のだしがきいた澄んだスープで煮た韓国の正月料理。錦糸卵と海苔、ごま油の香りを添えて。",
+    "whatComesOut": [
+      "斜め薄切りの白い餅が入った温かいスープ",
+      "黄身と白身を分けて焼いた錦糸卵",
+      "牛肉・ねぎ・刻み海苔",
+      "キムチなどの小皿（店による）"
+    ],
+    "tasteAndTexture": [
+      "つるりとして歯ごたえのあるもちもちの餅",
+      "牛肉だしのやさしい旨み",
+      "海苔とごま油の香ばしさ"
+    ],
+    "orderAdvice": "辛くない韓国料理を選びたいときに最適。食べごたえがほしければ、餃子入りの「トクマンドゥグク」を。",
+    "caution": "卵・牛肉・ごまを含むことが多い。餅は喉につまらせないよう注意。",
+    "similarItems": [
+      {
+        "id": "ozouni-tokyo",
+        "name": "お雑煮（東京都）",
+        "difference": "日本の雑煮の餅はもち米で伸びる。トッククの餅はうるち米で、煮ても形が崩れにくい"
+      },
+      {
+        "id": "tteokbokki",
+        "name": "トッポッキ",
+        "difference": "トッポッキは餅を甘辛いたれで煮る軽食。トッククは辛くない澄んだスープ"
+      },
+      {
+        "id": "mandu",
+        "name": "マンドゥ",
+        "difference": "マンドゥは餃子で、トッククに加えるとトクマンドゥグクになる"
+      }
+    ],
+    "relatedIds": [
+      "tteokbokki",
+      "mandu",
+      "japchae",
+      "mochi",
+      "nian-gao"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Tteokguk"
+    ],
+    "tags": [
+      "韓国料理",
+      "スープ",
+      "米",
+      "牛肉",
+      "卵",
+      "あっさり",
+      "もちもち",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "激辛",
+      "サクサク",
+      "揚げ物",
+      "冷たい料理"
+    ],
+    "avoidedBy": [
+      "卵アレルギー"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tteokguk/1.webp",
+      "/images/dishes/tteokguk/2.webp"
+    ]
+  },
+  {
+    "id": "banh-chung",
+    "name": "バインチュン",
+    "kana": "ばいんちゅん",
+    "aliases": [
+      "バインチュン（ベトナムちまき）",
+      "チュンケーキ"
+    ],
+    "englishName": "Bánh chưng",
+    "originalName": "Bánh chưng",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ベトナム"
+      }
+    ],
+    "summary": "もち米で緑豆と豚肉を包み、葉でくるんで長時間ゆでるベトナム北部の四角いちまき。旧正月テトに欠かせず、祖先の祭壇にも供える。",
+    "history": "14世紀の説話集『嶺南摭怪』に由来が語られる。雄王が後継ぎを選ぶため、王子たちに祖先へ供えるごちそうを競わせた。貧しい18番目の王子ラン・リエウは、身近な米と豚肉で、大地を表す四角いバインチュンと天を表す丸いバインザイを作り、王位を継いだという。この話は後世の創作とみる研究者もいる。いまはテトのほか一年を通じて食べられる。\n\n（出典: https://en.wikipedia.org/wiki/B%C3%A1nh_ch%C6%B0ng）",
+    "menuDescription": "もち米、緑豆、豚肉を葉で四角く包み、じっくりゆで上げたベトナムの正月ちまき。葉の香りが移ったもち米に、豚の旨みがしみている。",
+    "whatComesOut": [
+      "葉の色が移った薄緑色の四角いちまき",
+      "切り分けた断面に見える黄色い緑豆あんと豚肉",
+      "らっきょうや玉ねぎなどの漬物"
+    ],
+    "tasteAndTexture": [
+      "ねっとり、もっちりした密なもち米",
+      "ほくほくした緑豆",
+      "豚の脂のコクと黒胡椒の香り"
+    ],
+    "orderAdvice": "一切れでもかなり満腹になるので分け合いたい。残ったら薄く切って焼くと、表面がカリッと香ばしい。",
+    "caution": "豚肉を含む。もち米が詰まって重いので食べすぎに注意。",
+    "similarItems": [
+      {
+        "id": "banh-tet",
+        "name": "バインテト",
+        "difference": "バインテトは中部・南部の円筒形で、バナナの葉で包む。バインチュンは北部の四角形"
+      },
+      {
+        "id": "chimaki",
+        "name": "ちまき",
+        "difference": "日本のちまきには甘い餅菓子もある。バインチュンは緑豆と豚肉の塩味"
+      },
+      {
+        "id": "banh-cuon",
+        "name": "バインクオン",
+        "difference": "バインクオンは米粉の薄い蒸し皮で具を巻く軽い料理"
+      }
+    ],
+    "relatedIds": [
+      "banh-tet",
+      "chimaki",
+      "nian-gao",
+      "banh-cuon"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/B%C3%A1nh_ch%C6%B0ng"
+    ],
+    "tags": [
+      "ベトナム料理",
+      "ご飯もの",
+      "米",
+      "豚肉",
+      "豆類",
+      "もちもち",
+      "祝祭料理",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "軽い前菜",
+      "サクサク",
+      "パラパラご飯"
+    ],
+    "avoidedBy": [
+      "豚肉不可"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/banh-chung/1.webp",
+      "/images/dishes/banh-chung/2.webp",
+      "/images/dishes/banh-chung/3.webp"
+    ]
+  },
+  {
+    "id": "banh-tet",
+    "name": "バインテト",
+    "kana": "ばいんてと",
+    "aliases": [
+      "バインテット",
+      "ベトナム南部のちまき"
+    ],
+    "englishName": "Bánh tét",
+    "originalName": "Bánh tét",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ベトナム"
+      }
+    ],
+    "summary": "もち米で緑豆と豚バラ肉を巻き、バナナの葉で筒形に包んでゆでるベトナム中部・南部のちまき。旧正月テトに作り、輪切りにして食べる。",
+    "history": "名の「テト（tét）」は「切る・裂く」の意味で、輪切りにして出すことにちなむとされる。旧正月の「テト（Tết）」とは別の語。北部の四角いバインチュンにあたる中部・南部の正月料理で、円筒形になった理由を示す確かな記録はない。少なくとも6時間ゆでる手間のかかる料理で、家族が集まって仕込む時間も正月の行事になっている。バナナ入りの甘いものもある。\n\n（出典: https://en.wikipedia.org/wiki/B%C3%A1nh_t%C3%A9t / https://www.vietnamtourism.com/en/banh-tet-what-it-is-how-to-eat-it-and-where-to-try-it）",
+    "menuDescription": "緑豆あんと豚バラ肉をもち米で巻き、バナナの葉に包んでゆでたベトナム南部の正月ちまき。輪切りにして漬物を添えて。",
+    "whatComesOut": [
+      "厚めの輪切りにした円いちまき",
+      "中心に緑豆と豚肉が見える断面",
+      "らっきょうや野菜の漬物",
+      "豚肉と卵の煮もの（正月の食卓）"
+    ],
+    "tasteAndTexture": [
+      "もっちりと密なもち米",
+      "緑豆のほっくりした甘み",
+      "豚バラ肉のコクとバナナの葉の香り"
+    ],
+    "orderAdvice": "甘酸っぱい漬物と一緒に食べると重さがやわらぐ。揚げ焼きがあれば香ばしくておすすめ。バナナ入りはおやつ向き。",
+    "caution": "豚肉入りが基本だが、豆やバナナだけのものもあるので確認を。",
+    "similarItems": [
+      {
+        "id": "banh-chung",
+        "name": "バインチュン",
+        "difference": "バインチュンは北部の四角形。バインテトは円筒形で輪切りにする"
+      },
+      {
+        "id": "chimaki",
+        "name": "ちまき",
+        "difference": "日本のちまきは三角や細長い小ぶりのものが多い。バインテトは太い筒を切り分ける"
+      },
+      {
+        "id": "khao-tom",
+        "name": "カオトム",
+        "difference": "タイのカオトムは米を煮たスープ状の粥で、固めたちまきではない"
+      }
+    ],
+    "relatedIds": [
+      "banh-chung",
+      "chimaki",
+      "goi-cuon",
+      "nian-gao"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/B%C3%A1nh_t%C3%A9t",
+      "https://www.vietnamtourism.com/en/banh-tet-what-it-is-how-to-eat-it-and-where-to-try-it"
+    ],
+    "tags": [
+      "ベトナム料理",
+      "ご飯もの",
+      "米",
+      "豚肉",
+      "豆類",
+      "もちもち",
+      "祝祭料理",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "軽い前菜",
+      "サクサク",
+      "パラパラご飯"
+    ],
+    "avoidedBy": [
+      "豚肉不可"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/banh-tet/1.webp",
+      "/images/dishes/banh-tet/2.webp",
+      "/images/dishes/banh-tet/3.webp"
+    ]
+  },
+  {
+    "id": "yusheng",
+    "name": "魚生（ローヘイ）",
+    "kana": "ゆーしぇん",
+    "aliases": [
+      "ユーシェン",
+      "イーサン",
+      "ローヘイ",
+      "撈起",
+      "七彩魚生"
+    ],
+    "englishName": "Yusheng",
+    "originalName": "魚生",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "シンガポール"
+      },
+      {
+        "country": "マレーシア"
+      }
+    ],
+    "summary": "生魚の薄切りとせん切り野菜、砕いたピーナッツなどに甘酸っぱいたれをかけ、皆で高く混ぜ上げる春節の祝い料理。シンガポールとマレーシアの華人社会に広まる。",
+    "history": "もとは中国南部の広東や潮州で食べられた生魚料理で、19世紀に移民が東南アジアへ伝えた。彩り豊かな現在の形は、1964年の春節にシンガポールの4人の料理人が広めたとする説と、1940年代にマレーシアのスレンバンでロク・チンファットが考案したとする説がある。「ローヘイ」は広東語で「すくい上げる」の意味で、富をつかむことに通じる。具を加えるたびに縁起のよい言葉を唱え、箸で高く持ち上げるほど運が上がるとされる。\n\n（出典: https://en.wikipedia.org/wiki/Yusheng / https://www.roots.gov.sg/ich-landing/ich/yusheng-and-lo-hei）",
+    "menuDescription": "刺身と色とりどりのせん切り野菜を大皿に盛り、梅の甘酸っぱいたれをかけて全員で混ぜ上げる、春節の祝いのサラダ。",
+    "whatComesOut": [
+      "サーモンなどの生魚の薄切り",
+      "大根・にんじんなどの色鮮やかなせん切り野菜",
+      "砕いたピーナッツ、ごま、カリカリの揚げ衣",
+      "梅ソース・油・五香粉など"
+    ],
+    "tasteAndTexture": [
+      "シャキシャキの野菜とサクサクの揚げ衣",
+      "梅だれの甘酸っぱさ",
+      "ピーナッツとごまの香ばしさ"
+    ],
+    "orderAdvice": "春節の期間に大人数で頼みたい一皿。混ぜる前に写真を撮り、店の人の合図で声を合わせて箸を上げる。",
+    "caution": "生魚・ピーナッツ・ごま・小麦を含む。妊娠中や体調の悪い人は生魚を避け、具を替えられるか確認を。",
+    "similarItems": [
+      {
+        "id": "cao-yu-sheng",
+        "name": "草魚生",
+        "difference": "草魚生は淡水魚の薄造りを薬味で食べる客家の料理。魚生は野菜と混ぜる祝いのサラダ"
+      },
+      {
+        "id": "sashimi",
+        "name": "刺身",
+        "difference": "刺身は魚そのものを醤油で味わう。魚生は魚よりも野菜と甘酸っぱいたれが主体"
+      },
+      {
+        "id": "ceviche",
+        "name": "セビーチェ",
+        "difference": "セビーチェは柑橘で魚を締める。魚生は食べる直前にたれと混ぜる"
+      }
+    ],
+    "relatedIds": [
+      "cao-yu-sheng",
+      "sashimi",
+      "nian-gao",
+      "jiaozi"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Yusheng",
+      "https://www.roots.gov.sg/ich-landing/ich/yusheng-and-lo-hei"
+    ],
+    "tags": [
+      "シンガポール料理",
+      "マレーシア料理",
+      "サラダ",
+      "魚介",
+      "ナッツ",
+      "生食",
+      "酸味",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "温かい料理",
+      "煮込み",
+      "こってり"
+    ],
+    "avoidedBy": [
+      "生魚が苦手",
+      "ナッツアレルギー"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 5,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/yusheng/1.webp",
+      "/images/dishes/yusheng/2.webp"
+    ]
+  },
+  {
+    "id": "twelve-grapes",
+    "name": "12粒のブドウ",
+    "kana": "じゅうにつぶのぶどう",
+    "aliases": [
+      "幸運の12粒のブドウ",
+      "ウバス・デ・ラ・スエルテ",
+      "年越しブドウ"
+    ],
+    "englishName": "Twelve Grapes",
+    "originalName": "Las doce uvas de la suerte",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "スペイン"
+      }
+    ],
+    "summary": "12月31日の真夜中、新年を告げる12回の鐘に合わせてブドウを一粒ずつ食べるスペインの年越しの習わし。12粒は新しい年の12か月を表す。",
+    "history": "少なくとも1895年には記録があり、1896年元日のマドリードの新聞は、閣僚たちが真夜中にブドウを食べて新年を迎えたと伝えている。1909年に、豊作で余ったブドウを売りたいアリカンテの生産者が広めたという話が有名だが、裏づけを疑う指摘もある。マドリードの広場プエルタ・デル・ソルの時計台が中心地で、1962年からテレビ中継が続く。中南米やフィリピンにも伝わった。\n\n（出典: https://en.wikipedia.org/wiki/Twelve_Grapes）",
+    "menuDescription": "新年の鐘とともに一粒ずつ味わう、スペインの幸運のブドウ。小粒の白ブドウ12粒を、スパークリングワインに添えて。",
+    "whatComesOut": [
+      "一人分12粒の白ブドウ（小さなグラスや袋入り）",
+      "乾杯用のスパークリングワイン（店や会場による）"
+    ],
+    "tasteAndTexture": [
+      "みずみずしく甘い白ブドウ",
+      "皮をむき種を抜いたものは食べやすい",
+      "鐘の速さに追われるにぎやかさも味わいのうち"
+    ],
+    "orderAdvice": "大晦日のスペイン料理店や年越しイベントで出会える。鐘は約3秒おきに鳴るので、種なしの小粒を選ぶと間に合いやすい。",
+    "caution": "急いで食べるため喉につまらせやすい。小さな子どもや高齢者は無理をせず、切ってゆっくり食べる。",
+    "similarItems": [
+      {
+        "id": "lentilles",
+        "name": "レンズ豆",
+        "difference": "イタリアの年越しは硬貨に見立てたレンズ豆。スペインは12か月分のブドウを食べる"
+      },
+      {
+        "id": "galette-des-rois",
+        "name": "ガレット・デ・ロワ",
+        "difference": "ガレットは1月6日ごろに切り分け、隠した人形で運を占う菓子"
+      },
+      {
+        "id": "turron",
+        "name": "トゥロン",
+        "difference": "トゥロンはクリスマスから年末に食べるアーモンド菓子"
+      }
+    ],
+    "relatedIds": [
+      "turron",
+      "churros",
+      "lentilles",
+      "sangria"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Twelve_Grapes"
+    ],
+    "tags": [
+      "スペイン料理",
+      "デザート",
+      "果物",
+      "生食",
+      "甘み",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "焼き菓子",
+      "チョコレート",
+      "温かいデザート"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 4,
+    "heavinessScore": 1,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/twelve-grapes/1.webp"
+    ]
+  },
+  {
+    "id": "vasilopita",
+    "name": "ヴァシロピタ",
+    "kana": "ゔぁしろぴた",
+    "aliases": [
+      "バシロピタ",
+      "ヴァシロピッタ",
+      "聖バシリオスのケーキ"
+    ],
+    "englishName": "Vasilopita",
+    "originalName": "Βασιλόπιτα",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ギリシャ"
+      },
+      {
+        "country": "キプロス"
+      }
+    ],
+    "summary": "中に硬貨を一枚隠して焼く、ギリシャの新年のケーキ。1月1日の聖バシリオスの日にちなみ、家族で切り分けて、硬貨に当たった人が一年の幸運を授かる。",
+    "history": "4世紀のカイサリアの主教、聖バシリオスの伝説にちなむ。町を救う身代金（重税のためとする話もある）として集めた人々の財宝が不要になり、持ち主が分からないままパンに入れて配ったところ、それぞれの手に戻ったという。古代ローマの祭りサトゥルナリアの、くじで王を選ぶ風習に連なるという見方もあり、「バシリオスの」ではなく「王の」菓子が語源とする説もある。ナイフで十字を切り、聖人や家、年長者から順に切り分ける。地域によりパン状、カスタード状、肉入りのパイもある。\n\n（出典: https://en.wikipedia.org/wiki/Vasilopita）",
+    "menuDescription": "柑橘が香るバターケーキに硬貨を一枚しのばせた、ギリシャの新年の菓子。切り分けて今年の幸運を占う。",
+    "whatComesOut": [
+      "新年の数字を飾った丸いケーキ、またはパン",
+      "粉砂糖やアーモンドの飾り",
+      "切り分けた一切れのどこかに隠れた硬貨"
+    ],
+    "tasteAndTexture": [
+      "卵とバターのやさしい甘さ",
+      "オレンジやレモンの皮の爽やかな香り",
+      "ケーキ型はしっとり、パン型はふんわり"
+    ],
+    "orderAdvice": "年始のギリシャ料理店や菓子店で見かけたら、切り分ける場ごと楽しみたい。丸ごと買って家族で分けるのが本来の食べ方。",
+    "caution": "小麦・卵・乳製品を含む。硬貨が入っているので、かじる前に中を確かめる。",
+    "similarItems": [
+      {
+        "id": "galette-des-rois",
+        "name": "ガレット・デ・ロワ",
+        "difference": "ガレットは公現祭のパイ菓子で陶製の人形を隠す。ヴァシロピタは元日のケーキで硬貨を隠す"
+      },
+      {
+        "id": "rosca-de-reyes",
+        "name": "ロスカ・デ・レジェス",
+        "difference": "ロスカは人形を隠した輪形のパンで、当たった人が後日ごちそうをふるまう"
+      },
+      {
+        "id": "banitsa",
+        "name": "バニツァ",
+        "difference": "ブルガリアのバニツァは塩味のチーズパイで、大晦日に占いの紙片や硬貨を入れる"
+      }
+    ],
+    "relatedIds": [
+      "galette-des-rois",
+      "rosca-de-reyes",
+      "banitsa",
+      "kourabiedes"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Vasilopita"
+    ],
+    "tags": [
+      "ギリシャ料理",
+      "デザート",
+      "小麦",
+      "卵",
+      "乳製品",
+      "焼き物",
+      "甘み",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "塩味の料理",
+      "冷たいデザート",
+      "ビターチョコ"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "卵アレルギー",
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/vasilopita/1.webp"
+    ]
+  },
+  {
+    "id": "hoppin-john",
+    "name": "ホッピン・ジョン",
+    "kana": "ほっぴんじょん",
+    "aliases": [
+      "ホッピンジョン",
+      "カロライナ・ピーズ・アンド・ライス"
+    ],
+    "englishName": "Hoppin' John",
+    "originalName": "Hoppin' John",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "アメリカ"
+      }
+    ],
+    "summary": "ささげ豆（黒目豆）と米をベーコンやハムとともに炊くアメリカ南部の豆ご飯。元日に青菜の煮込みと食べると、豊かな一年になるとされる。",
+    "history": "西アフリカの豆と米の料理に根をもち、カロライナの米農園で奴隷とされた人々が作り続けたとされる。1847年のサラ・ラトリッジ『カロライナの主婦』のレシピが早い例として知られる。名の由来には諸説あり定まっていない。豆は硬貨、青菜は紙幣、添えるコーンブレッドは黄金に見立てられ、鍋に硬貨を入れる家もある。残りを翌日に食べると「スキッピン・ジェニー」と呼び名が変わる。\n\n（出典: https://en.wikipedia.org/wiki/Hoppin%27_John / https://www.history.com/articles/hoppin-john-a-new-years-tradition）",
+    "menuDescription": "黒目豆とベーコン、玉ねぎの旨みを米に吸わせた、アメリカ南部の元日のご飯。青菜の煮込みとコーンブレッドを添えて。",
+    "whatComesOut": [
+      "豆とベーコンが混ざった炊き込みご飯",
+      "コラードなどの青菜の煮込み",
+      "コーンブレッド",
+      "好みで加えるホットソース"
+    ],
+    "tasteAndTexture": [
+      "ほくほくした豆の素朴な甘み",
+      "ベーコンの燻製香と塩気",
+      "ぱらりと炊いた長粒米"
+    ],
+    "orderAdvice": "アメリカ南部料理の店で、主食もおかずも一皿で済ませたいときに。物足りなければホットソースを数滴。",
+    "caution": "豚肉を使うのが基本。豚肉を避ける人は燻製七面鳥や豆だけの版があるか確認を。",
+    "similarItems": [
+      {
+        "id": "jambalaya",
+        "name": "ジャンバラヤ",
+        "difference": "ジャンバラヤはソーセージや海老、香辛料で炊く濃い味。ホッピン・ジョンは豆が主役で味つけは素朴"
+      },
+      {
+        "id": "feijoada",
+        "name": "フェイジョアーダ",
+        "difference": "フェイジョアーダは黒豆と肉の煮込みをご飯に添える。ホッピン・ジョンは米と一緒に仕上げる"
+      },
+      {
+        "id": "jollof-rice",
+        "name": "ジョロフライス",
+        "difference": "ジョロフライスは西アフリカのトマト味の炊き込みご飯"
+      }
+    ],
+    "relatedIds": [
+      "cornbread",
+      "jambalaya",
+      "jollof-rice",
+      "feijoada"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Hoppin%27_John",
+      "https://www.history.com/articles/hoppin-john-a-new-years-tradition"
+    ],
+    "tags": [
+      "アメリカ料理",
+      "ご飯もの",
+      "豆類",
+      "豚肉",
+      "米",
+      "香ばしい",
+      "祝祭料理",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "生もの",
+      "甘い料理",
+      "あっさり和食"
+    ],
+    "avoidedBy": [
+      "豚肉不可"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 4,
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/hoppin-john/1.webp",
+      "/images/dishes/hoppin-john/2.webp"
+    ]
+  },
+  {
+    "id": "soup-joumou",
+    "name": "スープ・ジュムー",
+    "kana": "すーぷじゅむー",
+    "aliases": [
+      "スープ・ジュム",
+      "ハイチのかぼちゃスープ",
+      "自由のスープ"
+    ],
+    "englishName": "Soup joumou",
+    "originalName": "Soup joumou",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ハイチ"
+      }
+    ],
+    "summary": "かぼちゃをなめらかにつぶしたスープで、牛肉、野菜、パスタを煮込むハイチの国民的料理。独立記念日でもある1月1日に、自由の象徴として食べる。",
+    "history": "フランス植民地時代、奴隷とされた人々はかぼちゃを育て、スープを作らされながら、自分たちが口にすることは許されなかった。1804年1月1日に独立を果たすと、人々はこのスープを飲んで自由を祝った。以来、元日の朝から食べ、祖先の日である1月2日まで続ける。国外のハイチ人社会でも受け継がれ、2021年12月にはハイチで初めてユネスコの無形文化遺産に登録された。\n\n（出典: https://en.wikipedia.org/wiki/Soup_joumou）",
+    "menuDescription": "かぼちゃの甘みに、香草で下味をつけた牛肉と根菜の旨みを重ねた具だくさんのスープ。ハイチの独立と新年を祝う一皿。",
+    "whatComesOut": [
+      "鮮やかな黄橙色のとろりとしたスープ",
+      "牛肉・じゃがいも・にんじん・キャベツなどの具",
+      "マカロニや細いパスタ",
+      "浸して食べるフランスパン"
+    ],
+    "tasteAndTexture": [
+      "かぼちゃのやさしい甘みととろみ",
+      "牛肉と香草の深い旨み",
+      "ライムのほのかな酸味と、唐辛子の軽い刺激"
+    ],
+    "orderAdvice": "これ一杯で食事になるので、軽い前菜のつもりで頼むと多い。辛さは控えめなことが多いが、苦手なら確認を。",
+    "caution": "小麦（パスタ）・牛肉・セロリを含む。香りづけに激辛のハバネロ系唐辛子を使うことがある。",
+    "similarItems": [
+      {
+        "id": "minestrone",
+        "name": "ミネストローネ",
+        "difference": "ミネストローネはトマトと野菜が中心。スープ・ジュムーはかぼちゃの土台に牛肉を加える"
+      },
+      {
+        "id": "borscht",
+        "name": "ボルシチ",
+        "difference": "ボルシチはビーツの赤いスープ。どちらも肉と野菜の煮込みだが、甘みのもとが違う"
+      },
+      {
+        "id": "pozole",
+        "name": "ポソレ",
+        "difference": "ポソレは大粒トウモロコシと豚肉のメキシコのスープ"
+      }
+    ],
+    "relatedIds": [
+      "minestrone",
+      "borscht",
+      "pozole"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Soup_joumou"
+    ],
+    "tags": [
+      "南米料理",
+      "スープ",
+      "牛肉",
+      "野菜",
+      "小麦",
+      "煮込み",
+      "こってり",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "冷たいスープ",
+      "透明なスープ",
+      "さっぱり"
+    ],
+    "avoidedBy": [
+      "牛肉不可",
+      "小麦アレルギー"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/soup-joumou/1.webp",
+      "/images/dishes/soup-joumou/2.webp"
+    ]
+  },
+  {
+    "id": "sabzi-polo",
+    "name": "サブジ・ポロ",
+    "kana": "さぶじぽろ",
+    "aliases": [
+      "サブジポロ",
+      "サブズィ・ポロウ",
+      "サブジ・ポロ・バ・マーヒー"
+    ],
+    "englishName": "Sabzi polo",
+    "originalName": "سبزی پلو",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "イラン"
+      }
+    ],
+    "summary": "刻んだ香草をたっぷり混ぜて炊くイランの緑のご飯。春分の新年ノウルーズに、魚を添えて家族で食べる。",
+    "history": "ペルシア語で「サブジ」は香草や青菜、「ポロ」は米を炊いて蒸らすピラフを指す。ノウルーズには、カスピ海でとれる白身魚「マーヒー・セフィード」を合わせるのが伝統で、この組み合わせを「サブジ・ポロ・バ・マーヒー」と呼ぶ。緑の香草は春の芽吹きを思わせる。香草はコリアンダー、ディル、ニラの仲間、フェヌグリーク、パセリなどで、生でも乾燥でも作る。\n\n（出典: https://en.wikipedia.org/wiki/Sabzi_polo）",
+    "menuDescription": "ディルやコリアンダー、パセリなどの香草を長粒米に混ぜて蒸らした、ペルシアの緑のご飯。白身魚のフライや燻製魚とともに。",
+    "whatComesOut": [
+      "香草で緑に染まった長粒米のご飯",
+      "揚げた、または焼いた白身魚",
+      "にんにくの酢漬けなどの漬物",
+      "鍋底のカリカリのおこげ（店による）"
+    ],
+    "tasteAndTexture": [
+      "ふわりと軽い長粒米",
+      "ディルとフェヌグリークの爽やかでほろ苦い香り",
+      "魚の塩気と、漬物の酸味"
+    ],
+    "orderAdvice": "パクチーやディルが好きならぜひ。魚が付くか単品のご飯かは店によるので、注文時に確認を。",
+    "caution": "香草の香りがはっきりしている。魚を添えるのが一般的。",
+    "similarItems": [
+      {
+        "id": "pilaf",
+        "name": "ピラフ",
+        "difference": "ピラフは米を炒めてスープで炊く。サブジ・ポロは米を下ゆでし、香草と重ねて蒸らす"
+      },
+      {
+        "id": "biryani",
+        "name": "ビリヤニ",
+        "difference": "ビリヤニは香辛料と肉を重ねる。サブジ・ポロは香草が主役で辛くない"
+      },
+      {
+        "id": "couscous",
+        "name": "クスクス",
+        "difference": "クスクスは小麦の粒。サブジ・ポロは米"
+      }
+    ],
+    "relatedIds": [
+      "pilaf",
+      "biryani"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Sabzi_polo"
+    ],
+    "tags": [
+      "中東料理",
+      "ご飯もの",
+      "米",
+      "ハーブ",
+      "魚介",
+      "蒸し料理",
+      "あっさり",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "こってり",
+      "もちもちご飯",
+      "激辛"
+    ],
+    "avoidedBy": [
+      "パクチーが苦手",
+      "魚介アレルギー"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sabzi-polo/1.webp"
+    ]
+  },
+  {
+    "id": "kiribath",
+    "name": "キリバット",
+    "kana": "きりばっと",
+    "aliases": [
+      "キリバトゥ",
+      "ミルクライス（スリランカ）"
+    ],
+    "englishName": "Kiribath",
+    "originalName": "කිරිබත්",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "スリランカ"
+      }
+    ],
+    "summary": "米をココナッツミルクで炊き、平らに固めて切り分けるスリランカの祝いのご飯。4月半ばのシンハラ正月に、新年最初の食事として食べる。",
+    "history": "名はシンハラ語の「キリ（乳）」と「バット（飯）」から。起源ははっきりしないが、悟りを開く直前の釈迦にスジャータがささげた乳粥になぞらえて語られる。正月には吉時にかまどへ火を入れて炊き、仏や神々に供えてから家族で分け合う。人生の節目や、毎月1日の朝食にも食べる。緑豆を混ぜる「ムン・キリバット」や、甘いココナッツを包む「インブル・キリバット」もある。\n\n（出典: https://en.wikipedia.org/wiki/Kiribath）",
+    "menuDescription": "ココナッツミルクで濃厚に炊いた米を、ひし形に切り分けたスリランカの祝い飯。唐辛子と玉ねぎの薬味を添えて。",
+    "whatComesOut": [
+      "ひし形や四角に切った白いご飯",
+      "唐辛子と玉ねぎの薬味「ルヌミリス」",
+      "バナナや黒砂糖、揚げ菓子（祝いの日）"
+    ],
+    "tasteAndTexture": [
+      "ねっとりまとまった、クリーミーな口当たり",
+      "ココナッツのやさしい甘みと軽い塩気",
+      "薬味を合わせるとぴりっと引き締まる"
+    ],
+    "orderAdvice": "スリランカ料理店の朝食や、4月の新年メニューで見かけたら。辛い薬味でも黒砂糖でも合うので、半分ずつ試すのがおすすめ。",
+    "caution": "ココナッツを使う。添える薬味は辛く、モルディブフィッシュ（干し魚）が入ることがある。",
+    "similarItems": [
+      {
+        "id": "nasi-lemak",
+        "name": "ナシレマ",
+        "difference": "ナシレマはココナッツミルクで粒を立てて炊く。キリバットは柔らかく炊いて固める"
+      },
+      {
+        "id": "kheer",
+        "name": "キール",
+        "difference": "キールは牛乳で甘く煮るデザート。キリバットは甘くない主食"
+      },
+      {
+        "id": "khao-niao-mamuang",
+        "name": "カオニャオ・マムアン",
+        "difference": "カオニャオ・マムアンはもち米とマンゴーの甘い菓子"
+      }
+    ],
+    "relatedIds": [
+      "nasi-lemak",
+      "kheer",
+      "rice-pudding",
+      "pongal"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Kiribath"
+    ],
+    "tags": [
+      "アジア料理",
+      "ご飯もの",
+      "米",
+      "クリーミー",
+      "もちもち",
+      "祝祭料理",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "パラパラご飯",
+      "激辛",
+      "さっぱり"
+    ],
+    "avoidedBy": [
+      "ココナッツが苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kiribath/1.webp",
+      "/images/dishes/kiribath/2.webp"
+    ]
+  },
+  {
+    "id": "pongal",
+    "name": "ポンガル",
+    "kana": "ぽんがる",
+    "aliases": [
+      "ポンガリ",
+      "ヴェン・ポンガル",
+      "サッカライ・ポンガル"
+    ],
+    "englishName": "Pongal",
+    "originalName": "பொங்கல்",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "インド",
+        "area": "タミル・ナードゥ"
+      },
+      {
+        "country": "スリランカ"
+      }
+    ],
+    "summary": "米を牛乳などで柔らかく炊く南インド・タミル地方の料理。1月半ばの収穫祭ポンガルに欠かせない。黒砂糖で甘くしたものと、豆と胡椒を入れた塩味のものがある。",
+    "history": "名はタミル語で「吹きこぼれる」の意味。収穫祭では、新米を煮立てた牛乳で炊き、鍋から吹きこぼれる瞬間に「ポンガロー・ポンガル！」と声を上げて豊かな実りを祝い、神々に供える。甘い「サッカライ・ポンガル」は黒砂糖とカルダモン、カシューナッツ、レーズン、ギーで仕上げ、寺院の供物にもなる。塩味の「ヴェン・ポンガル」は緑豆と胡椒、しょうが入りで、南インドの朝食の定番。\n\n（出典: https://en.wikipedia.org/wiki/Pongal_(dish)）",
+    "menuDescription": "米と緑豆をとろりと炊き、ギーと黒胡椒、カシューナッツを香らせた南インドの粥。黒砂糖で甘く仕上げた祝いの一皿も。",
+    "whatComesOut": [
+      "柔らかく炊いた米と緑豆の粥状のご飯",
+      "ギーで炒ったカシューナッツ",
+      "塩味にはココナッツのチャツネと豆のスープ「サンバル」",
+      "甘いものは黒砂糖の茶色い仕上がり"
+    ],
+    "tasteAndTexture": [
+      "とろりとなめらかな口当たり",
+      "ギーの濃厚な香り",
+      "塩味は胡椒としょうが、甘口は黒砂糖とカルダモンが香る"
+    ],
+    "orderAdvice": "南インド料理店の朝食やティファンの欄にあるのは、たいてい塩味のヴェン・ポンガル。胃にやさしく、辛い料理が苦手な人にも向く。",
+    "caution": "乳製品（ギー・牛乳）とカシューナッツを含むことが多い。甘口か塩味かを確認して注文を。",
+    "similarItems": [
+      {
+        "id": "kheer",
+        "name": "キール",
+        "difference": "キールは米を牛乳で煮た液状に近いデザート。甘いポンガルは水分が少なく、黒砂糖とギーが濃い"
+      },
+      {
+        "id": "idli",
+        "name": "イドリ",
+        "difference": "イドリは米と豆の生地を発酵させて蒸したもの。ポンガルは発酵させず粥状に炊く"
+      },
+      {
+        "id": "kiribath",
+        "name": "キリバット",
+        "difference": "キリバットはココナッツミルクで炊いて切り分けるスリランカの祝い飯"
+      }
+    ],
+    "relatedIds": [
+      "kheer",
+      "idli",
+      "dosa",
+      "dal",
+      "kiribath"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Pongal_(dish)"
+    ],
+    "tags": [
+      "インド料理",
+      "ご飯もの",
+      "米",
+      "豆類",
+      "乳製品",
+      "ナッツ",
+      "クリーミー",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "パラパラご飯",
+      "サクサク",
+      "激辛"
+    ],
+    "avoidedBy": [
+      "乳製品不可",
+      "ナッツアレルギー"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pongal/1.webp",
+      "/images/dishes/pongal/2.webp"
     ]
   }
 ]

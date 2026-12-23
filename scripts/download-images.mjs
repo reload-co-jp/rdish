@@ -6,7 +6,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url))
 const ROOT = join(__dirname, "..")
 const DISHES_PATH = join(ROOT, "data", "dishes.json")
 const IMAGES_DIR = join(ROOT, "public", "images", "dishes")
-const UA = "RDish/1.0 (https://rdish.reload.co.jp; yamamoto@reload.co.jp)"
+const UA = "dish-image-downloader/1.0"
 
 const dishes = JSON.parse(readFileSync(DISHES_PATH, "utf-8"))
 const targetIds = new Set(process.argv.slice(2))
