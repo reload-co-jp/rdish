@@ -255577,7 +255577,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chao/1.webp"
+    ]
   },
   {
     "id": "siu-mei",
@@ -255650,7 +255653,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/siu-mei/1.webp"
+    ]
   },
   {
     "id": "yu-xiang",
@@ -255722,7 +255728,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/yu-xiang/1.webp"
+    ]
   },
   {
     "id": "velveting",
@@ -255929,7 +255938,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/wok-hei/1.webp"
+    ]
   },
   {
     "id": "zhangcha-smoking",
@@ -256074,7 +256086,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tataki/1.webp"
+    ]
   },
   {
     "id": "robatayaki",
@@ -256143,7 +256158,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/robatayaki/1.webp"
+    ]
   },
   {
     "id": "kushiyaki",
@@ -256212,7 +256230,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kushiyaki/1.webp"
+    ]
   },
   {
     "id": "teppanyaki",
@@ -256566,7 +256587,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/nukazuke/1.webp"
+    ]
   },
   {
     "id": "jorim",
@@ -256702,7 +256726,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/jjim/1.webp"
+    ]
   },
   {
     "id": "bokkeum",
@@ -256773,7 +256800,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 3
+    "spicinessScore": 3,
+    "images": [
+      "/images/dishes/bokkeum/1.webp"
+    ]
   },
   {
     "id": "jeongol",
@@ -256840,7 +256870,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/jeongol/1.webp"
+    ]
   },
   {
     "id": "jeon",
@@ -256913,7 +256946,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/jeon/1.webp"
+    ]
   },
   {
     "id": "hoe",
@@ -256986,7 +257022,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/hoe/1.webp"
+    ]
   },
   {
     "id": "ssam",
@@ -257057,7 +257096,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/ssam/1.webp"
+    ]
   },
   {
     "id": "kho",
@@ -257200,7 +257242,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/kinilaw/1.webp"
+    ]
   },
   {
     "id": "ginataan",
@@ -257271,7 +257316,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/ginataan/1.webp"
+    ]
   },
   {
     "id": "inihaw",
@@ -257340,7 +257388,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/inihaw/1.webp"
+    ]
   },
   {
     "id": "paksiw",
@@ -257477,7 +257528,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tapa-filipino/1.webp"
+    ]
   },
   {
     "id": "daing",
@@ -257547,7 +257601,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/daing/1.webp"
+    ]
   },
   {
     "id": "bakar",
@@ -257624,7 +257681,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/bakar/1.webp"
+    ]
   },
   {
     "id": "balado",
@@ -257694,7 +257754,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 4
+    "spicinessScore": 4,
+    "images": [
+      "/images/dishes/balado/1.webp"
+    ]
   },
   {
     "id": "betutu",
@@ -257838,7 +257901,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/pepes/1.webp"
+    ]
   },
   {
     "id": "bamboo-cooking",
@@ -258064,7 +258130,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/tandoor-cooking/1.webp"
+    ]
   },
   {
     "id": "dum-pukht",
@@ -258139,7 +258208,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/dum-pukht/1.webp"
+    ]
   },
   {
     "id": "bhuna",
@@ -258216,7 +258288,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 3
+    "spicinessScore": 3,
+    "images": [
+      "/images/dishes/bhuna/1.webp"
+    ]
   },
   {
     "id": "korma",
@@ -258293,7 +258368,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/korma/1.webp"
+    ]
   },
   {
     "id": "poriyal",
@@ -258365,7 +258443,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/poriyal/1.webp"
+    ]
   },
   {
     "id": "thoran",
@@ -258583,7 +258664,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tahdig/1.webp"
+    ]
   },
   {
     "id": "khoresh",
@@ -258652,7 +258736,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/khoresh/1.webp"
+    ]
   },
   {
     "id": "mangal",
@@ -258727,7 +258814,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/mangal/1.webp"
+    ]
   },
   {
     "id": "mechoui",
@@ -258802,7 +258892,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mechoui/1.webp"
+    ]
   },
   {
     "id": "tangia",
@@ -258874,7 +258967,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/tangia/1.webp"
+    ]
   },
   {
     "id": "ladera",
@@ -258952,7 +259048,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ladera/1.webp"
+    ]
   },
   {
     "id": "pilaki",
@@ -259027,7 +259126,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pilaki/1.webp"
+    ]
   },
   {
     "id": "saganaki",
@@ -259321,7 +259423,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cataplana/1.webp"
+    ]
   },
   {
     "id": "vinha-dalhos",
@@ -259751,7 +259856,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bain-marie/1.webp"
+    ]
   },
   {
     "id": "souffle-technique",
@@ -260033,7 +260141,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/brunoise/1.webp"
+    ]
   },
   {
     "id": "julienne-cut",
@@ -260536,7 +260647,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/blanquette/1.webp"
+    ]
   },
   {
     "id": "au-bleu",
@@ -260832,7 +260946,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/coddling/1.webp"
+    ]
   },
   {
     "id": "loimulohi",
@@ -261115,7 +261232,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 3
+    "spicinessScore": 3,
+    "images": [
+      "/images/dishes/blackening/1.webp"
+    ]
   },
   {
     "id": "smothering",
@@ -261263,7 +261383,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/clambake/1.webp"
+    ]
   },
   {
     "id": "seafood-boil",
@@ -261555,7 +261678,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/casserole/1.webp"
+    ]
   },
   {
     "id": "jerk",
@@ -261769,7 +261895,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/barbacoa/1.webp"
+    ]
   },
   {
     "id": "pibil",
@@ -261841,7 +261970,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pibil/1.webp"
+    ]
   },
   {
     "id": "al-pastor",
@@ -261913,7 +262045,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/al-pastor/1.webp"
+    ]
   },
   {
     "id": "mixiote",
