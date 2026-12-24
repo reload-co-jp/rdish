@@ -96,6 +96,11 @@
   - 郷土料理を追加するときは `regions` に必ず `prefecture`（例: `山形県`）を入れる
   - `signatureDishIds` に存在しない料理id・その県の `regions` を持たない料理idがあるとビルド時にエラー
   - `/countries/` 側の都道府県・市町村ページは canonical を郷土料理ページに向け、sitemap には載せない
+- `data/local-food-pages.json` — 地域×ジャンルの郷土料理ページの説明文と区分（ロジックは `lib/localFoodPages.ts`）
+  - `areas`: 地方（`/local-food/area/<area>/`）、`genres`: 全国ジャンル（`/local-food/genre/<genre>/`）、`pages`: 組み合わせページの説明文（キーは `<都道府県slugまたは地方slug>/<genre>`）
+  - `pages` に説明文を書いた組み合わせだけがページになる。5品未満だとビルド時にエラー
+  - 説明文は1ページずつ手で書き、そのページに載っている料理だけを挙げる
+  - ジャンル分けは料理名・タグから自動判定。誤る料理は `lib/prefectures.ts` の `GROUP_OVERRIDES` に追加
 - `data/country-ids.json` — `/countries/<id>/` のURLに使う地域ラベル→idの固定表。既存の番号は変更しない（未登録の地域は末尾の番号から自動採番）
 - `data/restaurants.json` — 料理が食べられる飲食店（型: `types/restaurant.ts`）。`dishes[].id` で dishes.json と紐づけ（店→料理の片方向のみ保持。料理ページ側の「食べられるお店」は `lib/restaurants.ts` が逆引き生成）
   - 存在しない料理id・重複店舗idはビルド時にエラー

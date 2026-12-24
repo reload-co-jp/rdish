@@ -2,6 +2,13 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import AdSense from "../../components/elements/AdSense"
 import { Breadcrumb } from "../../components/elements/Breadcrumb"
+import { LocalFoodLinks } from "../../components/features/LocalFoodListPage"
+import {
+  areaPath,
+  genrePath,
+  localFoodAreas,
+  localFoodGenres,
+} from "../../lib/localFoodPages"
 import {
   LOCAL_FOOD_PATH,
   allPrefectures,
@@ -97,6 +104,20 @@ export default function LocalFoodPage() {
           </a>
         ))}
       </nav>
+      <LocalFoodLinks
+        title="ジャンルから探す"
+        links={localFoodGenres.map((g) => ({
+          href: genrePath(g.slug),
+          label: g.label,
+        }))}
+      />
+      <LocalFoodLinks
+        title="地方から探す"
+        links={localFoodAreas.map((a) => ({
+          href: areaPath(a.slug),
+          label: `${a.name}の郷土料理`,
+        }))}
+      />
       {prefectureRegions.map(({ region, prefectures }) => (
         <section key={region} id={region} style={{ marginTop: "2.5rem" }}>
           <h2

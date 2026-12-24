@@ -17,6 +17,11 @@ import {
   signatureDishes,
 } from "../../../lib/prefectures"
 import {
+  areaForPrefecture,
+  areaPath,
+  findGenrePage,
+} from "../../../lib/localFoodPages"
+import {
   openRestaurants,
   restaurantLocation,
   restaurantPath,
@@ -58,7 +63,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       url: path,
       images: [
         {
-          url: `${path}opengraph-image.png`,
+          url: `${path}og.png`,
           width: 1200,
           height: 630,
           alt: `${name}の郷土料理一覧 | RDish`,
@@ -99,6 +104,7 @@ export default async function PrefecturePage({ params }: Props) {
   const dishes = dishesForPrefecture(prefecture)
   const signatures = signatureDishes(prefecture)
   const groups = groupLocalDishes(dishes)
+  const area = areaForPrefecture(prefecture)
 
   const dishById = new Map(dishes.map((d) => [d.id, d]))
   const prefectureRestaurants = openRestaurants.filter(
@@ -201,6 +207,13 @@ export default async function PrefecturePage({ params }: Props) {
                 </li>
               ))}
             </ul>
+            {findGenrePage(slug, g.id) && (
+              <p style={{ marginTop: "1rem" }}>
+                <Link href={`${path}${g.id}/`} className="more-link">
+                  {name}の{g.label}を写真と解説つきで見る
+                </Link>
+              </p>
+            )}
           </section>
         </Fragment>
       ))}
@@ -244,6 +257,9 @@ export default async function PrefecturePage({ params }: Props) {
               {p.name}
             </Link>
           ))}
+          {area && (
+            <Link href={areaPath(area.slug)}>{area.name}の郷土料理一覧</Link>
+          )}
           <Link href={LOCAL_FOOD_PATH}>47都道府県の一覧</Link>
         </div>
       </section>

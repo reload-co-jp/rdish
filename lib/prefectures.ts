@@ -143,9 +143,136 @@ const INGREDIENT_BASED_GROUPS: DishGroup[] = [
 const INGREDIENT_GROUP = { id: "ingredient", label: "特産の食材・飲み物" }
 const OTHER_GROUP = { id: "other", label: "その他の名物" }
 
+// 料理名やタグでは正しく分けられない料理の個別指定
+const GROUP_OVERRIDES: Record<string, string[]> = {
+  soup: [
+    "hittsumi-aomori",
+    "iriyaki-nagasaki",
+    "junjun-shiga",
+    "sakana-no-jifu-mie",
+    "46-2-nagasaki",
+  ],
+  noodle: [
+    "35-16-kanagawa",
+    "usuyaki-yama-nashi",
+    "taipiien-kumamoto",
+    "32-1-gunma",
+    "tarashi-yaki-saitama",
+    "yanagibatto-iwate",
+    "kakke-aomori",
+    "46-6-nagasaki",
+    "neji-azuki-boto-saitama",
+    "28-20-iwate",
+    "nira-senbei-nagano",
+  ],
+  rice: [
+    "41-6-okayama",
+    "44-27-tokushima",
+    "gonjuu-chiba",
+    "mago-chazuke-shizuoka",
+    "bokkake-fukui",
+    "44-15-tokushima",
+    "44-16-tokushima",
+    "yangome-chiba",
+    "kakimaze-mie",
+    "42-22-hiroshima",
+    "42-6-hiroshima",
+  ],
+  sweets: [
+    "asazuke-akita",
+    "33-5-saitama",
+    "anbin-yama-nashi",
+    "44-7-tokushima",
+    "keiran-somen",
+    "anbo-niigata",
+    "sankaku-chimaki-niigata",
+  ],
+  pickles: [
+    "hoshigakinamasu-saga",
+    "namagusa-kouko-niigata",
+    "iburigakko-akita",
+    "sushiko-aomori",
+  ],
+  seafood: [
+    "41-16-okayama",
+    "iwashi-dango",
+    "paitayaki-ibaraki",
+    "ika-menchi-aomori",
+    "kaiyaki-miso-aomori",
+    "taranokoiri-akita",
+    "namerou-chiba",
+    "fukano-yu-zarashi-ehime",
+    "ebiten-ehime",
+    "tsumireni-shimane",
+    "unagi-dofu-shimane",
+    "irukanomisoni-shizuoka",
+    "36-13-shizuoka",
+    "hasu-gyoden-shiga",
+    "ebimame-shiga",
+    "isaza-mame",
+    "44-28-tokushima",
+    "mushidai-kochi",
+    "obiten-miyazaki",
+    "obi-ten",
+    "toufu-chikuwa",
+    "hansuke-dofu",
+    "39-6-osaka",
+    "kirasumameshi-oita",
+    "izumiya-ehime",
+    "nousaba-fukuoka",
+    "waninosashimi-hiroshima",
+    "onomino-sashimi-wakayama",
+    "igamino-nitsuke-wakayama",
+    "iidakononitsuke-okayama",
+    "nameta-gareino-nitsuke-miyagi",
+    "sawaranokobujime-ishikawa",
+    "kushiasari-aichi",
+  ],
+  meat: [
+    "35-6-kanagawa",
+    "jibuni",
+    "kujirano-tare-chiba",
+    "kappo-dori-miyazaki",
+    "jidori-no-miso-koro-bakashi-miyazaki",
+    "butaae-kumamoto",
+    "nikudofu-kyoto",
+  ],
+  vegetable: [
+    "32-10-gunma",
+    "nigui-fukuoka",
+    "noppe-niigata",
+    "shiozuke-takenoko-no-tenpura-chiba",
+    "tsukemonomisoni-gifu",
+    "fukumen-ehime",
+    "shimotsukare-ibaraki",
+    "shimotukare-ibaraki",
+    "shimotsukare-tochigi",
+    "sumitsukare-gunma",
+    "sumitsukare-saitama",
+    "sumi-tsukare-chiba",
+    "nishime-miyazaki",
+    "30-11-fukushima",
+    "sansho-no-ha-no-tsukudani",
+    "naberaa-nbushii-okinawa",
+    "iragimun-okinawa",
+    "46-14-nagasaki",
+    "46-4-nagasaki",
+    "42-3-hiroshima",
+  ],
+  other: ["miki-kagoshima", "chikko-tofu-chiba", "hoobamiso-gifu"],
+}
+
+const overriddenGroupId = new Map(
+  Object.entries(GROUP_OVERRIDES).flatMap(([groupId, ids]) =>
+    ids.map((id) => [id, groupId] as const)
+  )
+)
+
 function groupIdOf(dish: DishItem): string {
   if (dish.category !== "料理" && dish.category !== "デザート")
     return INGREDIENT_GROUP.id
+  const overridden = overriddenGroupId.get(dish.id)
+  if (overridden) return overridden
   const name = shortDishName(dish.name)
   const find = (groups: DishGroup[]) =>
     groups.find((g) => g.name?.test(name)) ??

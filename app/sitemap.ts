@@ -38,6 +38,13 @@ import {
   prefectureForRegionLabel,
   prefecturePath,
 } from "../lib/prefectures"
+import {
+  areaPath,
+  genrePath,
+  localFoodAreas,
+  localFoodGenrePages,
+  localFoodGenres,
+} from "../lib/localFoodPages"
 
 const dishDates = dishDatesData as Record<string, string>
 
@@ -107,6 +114,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "monthly" as const,
     priority: 0.7,
   }))
+
+  const localFoodUrls = [
+    ...localFoodAreas.map(({ slug }) => page(areaPath(slug), "monthly", 0.7)),
+    ...localFoodGenres.map(({ slug }) => page(genrePath(slug), "monthly", 0.7)),
+    ...localFoodGenrePages.map(({ path }) => page(path, "monthly", 0.6)),
+  ]
 
   const total = totalPages(allDishes.length)
   const paginatedUrls = Array.from({ length: total - 1 }, (_, i) => ({
@@ -214,6 +227,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...categoryUrls,
     ...countryUrls,
     ...prefectureUrls,
+    ...localFoodUrls,
     ...countryPaginatedUrls,
     ...comboUrls,
     ...tagPairUrls,

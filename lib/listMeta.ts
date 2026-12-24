@@ -126,6 +126,29 @@ export function localFoodDescription(
   )
 }
 
+/** 地域×ジャンル。heading は「山形県の鍋・汁物」「東北の寿司」など */
+export function localFoodGenreTitle(
+  heading: string,
+  count: number,
+  names: string[]
+): string {
+  const base = `${heading}【郷土料理${count}品】`
+  const [first, second] = names
+  return fitTitle([
+    ...(second ? [`${base}${first}・${second}など`] : []),
+    ...(first ? [`${base}${first}など`] : [`${base}都道府県別一覧`]),
+    base,
+  ])
+}
+
+export function localFoodGenreDescription(
+  heading: string,
+  count: number,
+  intro: string
+): string {
+  return fitDescription(`${heading}${count}品を紹介。${intro}`, "")
+}
+
 // ---- 比較ページ -----------------------------------------------------------
 
 export function comparisonPageTitle(a: DishItem, b: DishItem): string {

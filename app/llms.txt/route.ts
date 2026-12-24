@@ -32,6 +32,7 @@ Content count: ${allDishes.length} glossary entries, ${categoryItems.length} cat
 - Categories: ${SITE_URL}/categories/
 - Countries and regions: ${SITE_URL}/countries/
 - Japanese local food by prefecture: ${SITE_URL}/local-food/
+- Japanese local food by area and genre: ${SITE_URL}/local-food/area/{area}/, ${SITE_URL}/local-food/genre/{genre}/, ${SITE_URL}/local-food/{prefecture}/{genre}/
 - Tags: ${SITE_URL}/tags/
 - Reverse lookup by features: ${SITE_URL}/reverse/
 - Articles: ${SITE_URL}/articles/

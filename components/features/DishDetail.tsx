@@ -13,6 +13,7 @@ import {
   comboTagName,
 } from "../../lib/countryTagCombos"
 import { articleCover, CATEGORY_EN, formatDate } from "../../lib/editorial"
+import { genrePagesForDish } from "../../lib/localFoodPages"
 import { prefectureForRegionLabel } from "../../lib/prefectures"
 import { regionLabel } from "../../lib/region"
 import {
@@ -838,6 +839,12 @@ export const DishDetail: FC<Props> = ({ dish, allDishes, updatedAt }) => {
                       : `${regionLabel(dish.regions[0])}の他の料理`,
                   },
                 ]
+              : []),
+            ...(prefecture
+              ? genrePagesForDish(dish.id, prefecture).map((p) => ({
+                  href: p.path,
+                  label: `${p.placeName}の${p.genre.label}一覧`,
+                }))
               : []),
             {
               href: categoryPath(dish.category),

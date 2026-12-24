@@ -5,6 +5,8 @@ import {
   prefectureBySlug,
 } from "../../../../lib/prefectures"
 
+// 動的ルート配下を opengraph-image.png という名前にすると、静的書き出しで
+// パスが /local-food/-/ に置き換わって1枚しか出力されないため別名にしている
 export const dynamic = "force-static"
 export const contentType = "image/png"
 
