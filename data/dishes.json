@@ -254205,5 +254205,369 @@
       "/images/dishes/pongal/1.webp",
       "/images/dishes/pongal/2.webp"
     ]
+  },
+  {
+    "id": "yukhoe",
+    "name": "ユッケ",
+    "kana": "ゆっけ",
+    "aliases": [
+      "ユッフェ",
+      "ユクェ",
+      "肉膾",
+      "韓国風タルタル",
+      "육회"
+    ],
+    "englishName": "Yukhoe",
+    "originalName": "육회",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "韓国"
+      }
+    ],
+    "summary": "生の牛赤身肉を細切りにし、ごま油・にんにく・砂糖・塩などで和えた韓国料理。梨の千切りや卵黄、松の実を添える。名は「肉の膾（なます）」の意味。",
+    "history": "19世紀末の料理書『是議全書』に作り方が記されている。朝鮮時代は牛の屠畜が厳しく制限され、牛肉は貴重だったため、主に宮廷の宴で出された。日本では戦後、在日コリアンが広めた焼肉店の定番になった。2011年にユッケによる腸管出血性大腸菌の集団食中毒で5人が亡くなり、同年10月に生食用牛肉の規格基準が施行された。以後は基準を満たした店だけが提供でき、マグロやサーモンを使った「海鮮ユッケ」も広まった。\n\n（出典: https://en.wikipedia.org/wiki/Yukhoe / https://ja.wikipedia.org/wiki/ユッケ / https://www.pref.wakayama.lg.jp/prefg/031600/17_namasyoku/kikakukijyun.html）",
+    "menuDescription": "細切りにした牛の赤身を、ごま油とにんにくの効いた甘めのたれで和えた一皿。シャキシャキの梨と卵黄をからめてどうぞ。",
+    "whatComesOut": [
+      "たれで和えた細切りの生の牛赤身肉",
+      "中央にのせた卵黄",
+      "梨の千切り",
+      "松の実やごま"
+    ],
+    "tasteAndTexture": [
+      "ねっとりとやわらかい赤身の食感",
+      "ごま油の香りとにんにくの風味",
+      "ほのかな甘みと卵黄のこく",
+      "梨のみずみずしい歯ざわり"
+    ],
+    "orderAdvice": "生肉が好きで、赤身のうまみを楽しみたい人に。日本では生食用牛肉の基準を満たした店で注文する。生肉に不安があれば、マグロなどの海鮮ユッケを選ぶとよい。",
+    "caution": "生の牛肉には食中毒の危険がある。子ども・高齢者・妊娠中の人・抵抗力の落ちている人は避ける。家庭で加熱用の牛肉を使って作らない。卵・ごまを含む。",
+    "similarItems": [
+      {
+        "id": "tartare",
+        "name": "タルタル",
+        "difference": "フランス料理。細かく刻み、ケッパーや玉ねぎ、マスタードの酸味と辛みで味つけする"
+      },
+      {
+        "id": "yukgaejang",
+        "name": "ユッケジャン",
+        "difference": "名は似るが別の料理。牛肉と野菜を煮込んだ辛いスープ"
+      },
+      {
+        "id": "kitfo",
+        "name": "キトフォ",
+        "difference": "エチオピア料理。ひき肉を唐辛子の香辛料と澄ましバターで和える"
+      }
+    ],
+    "relatedIds": [
+      "tartare",
+      "carpaccio",
+      "kitfo",
+      "yukgaejang",
+      "bibimbap",
+      "hongeo-hoe",
+      "senmai"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Yukhoe",
+      "https://ja.wikipedia.org/wiki/ユッケ",
+      "https://www.pref.wakayama.lg.jp/prefg/031600/17_namasyoku/kikakukijyun.html"
+    ],
+    "tags": [
+      "韓国料理",
+      "前菜",
+      "牛肉",
+      "卵",
+      "生食",
+      "甘み",
+      "宮廷料理"
+    ],
+    "reverseKeywords": [
+      "ウェルダンのステーキ",
+      "温かい料理",
+      "煮込み"
+    ],
+    "avoidedBy": [
+      "生肉が苦手",
+      "卵アレルギー"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 3,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/yukhoe/1.webp"
+    ]
+  },
+  {
+    "id": "nama-gaki",
+    "name": "生牡蠣",
+    "kana": "なまがき",
+    "aliases": [
+      "生ガキ",
+      "生がき",
+      "生カキ",
+      "ロウオイスター",
+      "オイスター"
+    ],
+    "englishName": "Raw oysters",
+    "originalName": "Huîtres",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "フランス"
+      },
+      {
+        "country": "日本"
+      },
+      {
+        "country": "アメリカ"
+      }
+    ],
+    "summary": "殻を開けた牡蠣を、火を通さずにそのまま食べる料理。レモンやミニョネットソース、酢などを添える。磯の香りとクリーミーな身が持ち味。",
+    "history": "牡蠣は先史時代から食べられ、古代ローマではセルギウス・オラタが養殖を手がけた。19世紀初めのイギリスなどでは労働者階級の安い食べ物だったが、乱獲や汚染で産地が衰え、20世紀には高級品になった。日本では縄文時代から食べられ、室町時代に養殖が始まったが、産地以外では酢締めや加熱で食べるのが主で、生で食べる習慣が広まったのは西洋の食文化が入った明治以降とされる。\n\n（出典: https://en.wikipedia.org/wiki/Oyster / https://ja.wikipedia.org/wiki/カキ_(貝) / https://en.wikipedia.org/wiki/Sergius_Orata）",
+    "menuDescription": "殻を開けたばかりの牡蠣を、氷の上に並べてご用意。レモンをひと絞り、またはエシャロットの効いたミニョネットソースで、海の香りごとお召し上がりください。",
+    "whatComesOut": [
+      "氷の上に並んだ殻付きの生牡蠣",
+      "くし形のレモン",
+      "ミニョネットソースやカクテルソース、ポン酢など",
+      "1個単位、または半ダース・1ダースの盛り合わせ"
+    ],
+    "tasteAndTexture": [
+      "とろりとやわらかくクリーミーな身",
+      "磯の香りと海水の塩気",
+      "ミネラルを思わせる後味",
+      "産地や品種によって濃厚にも淡白にもなる"
+    ],
+    "orderAdvice": "はじめてなら1〜2個から。産地違いで頼むと味の差がわかりやすい。旬は、マガキが秋から冬、岩牡蠣が夏。辛口の白ワインと好相性。体調が悪い日は避け、焼き牡蠣やカキフライを選ぶ。",
+    "caution": "貝類アレルギー不可。ノロウイルスや腸炎ビブリオなどによる食中毒の危険があり、子ども・高齢者・妊娠中の人・抵抗力の落ちている人は避ける。家庭では「生食用」の表示があるものだけを使う。",
+    "similarItems": [
+      {
+        "id": "bluff-oyster",
+        "name": "ブラフ・オイスター",
+        "difference": "ニュージーランド南部で獲れる天然牡蠣。濃厚で金属的な風味が強い"
+      },
+      {
+        "id": "mignonette",
+        "name": "ミニョネット",
+        "difference": "生牡蠣に添えるソースの名前。エシャロットと胡椒、酢で作る"
+      },
+      {
+        "id": "o-a-chian",
+        "name": "蚵仔煎",
+        "difference": "小粒の牡蠣を卵とでんぷん生地で焼く、台湾の屋台料理"
+      }
+    ],
+    "relatedIds": [
+      "mignonette",
+      "bluff-oyster",
+      "o-a-chian",
+      "oyster-leaf",
+      "sashimi",
+      "ceviche"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Oyster",
+      "https://ja.wikipedia.org/wiki/カキ_(貝)",
+      "https://en.wikipedia.org/wiki/Sergius_Orata"
+    ],
+    "tags": [
+      "フランス料理",
+      "日本料理",
+      "前菜",
+      "貝類",
+      "魚介",
+      "生食",
+      "クリーミー"
+    ],
+    "reverseKeywords": [
+      "温かい料理",
+      "肉料理",
+      "揚げ物"
+    ],
+    "avoidedBy": [
+      "生魚介が苦手",
+      "貝類アレルギー"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 3,
+    "heavinessScore": 1,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/nama-gaki/1.webp",
+      "/images/dishes/nama-gaki/2.webp",
+      "/images/dishes/nama-gaki/3.webp"
+    ]
+  },
+  {
+    "id": "irizake",
+    "name": "煎り酒",
+    "kana": "いりざけ",
+    "aliases": [
+      "煎酒",
+      "熬酒"
+    ],
+    "englishName": "Irizake",
+    "originalName": "煎り酒",
+    "category": "ソース",
+    "regions": [
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "日本酒に梅干しを入れて煮詰めた日本の伝統調味料。かつお節などのうまみを加えることも多い。醤油が広まる前の刺身のつけだれとして知られる。",
+    "history": "室町時代に考案されたとされ、『鈴鹿家記』には鯉の刺身にわさびと煎り酒を添えた記述がある。江戸時代の中ごろまで広く使われたが、醤油が普及するにつれて姿を消していった。江戸時代の料理書『料理物語』にも作り方が載る。近年は、素材の味を生かす調味料として市販品も出ている。\n\n（出典: https://ja.wikipedia.org/wiki/煎り酒 / https://serai.jp/gourmet/212080）",
+    "menuDescription": "日本酒と梅干し、かつお節を静かに煮詰めた、醤油より古い和の調味料。やわらかな塩気と梅の酸味が、白身魚の繊細な味を引き立てます。",
+    "whatComesOut": [
+      "小皿に入った淡い琥珀色のつけだれ",
+      "白身魚や貝の刺身に添えて出ることが多い",
+      "おろしわさびを合わせることも"
+    ],
+    "tasteAndTexture": [
+      "梅干しのおだやかな酸味と塩気",
+      "かつお節と日本酒のうまみ",
+      "醤油よりさっぱりした後味"
+    ],
+    "orderAdvice": "白身魚や貝の刺身で見かけたら、醤油と食べ比べたい。冷ややっこやサラダ、和え物にも合う。濃い味の赤身魚には醤油のほうが向く場合もある。",
+    "caution": "日本酒を使うため、煮詰め方によってはアルコールが残ることがある。市販品は醤油（小麦・大豆）を含むものもある。",
+    "similarItems": [
+      {
+        "name": "ポン酢",
+        "difference": "柑橘の果汁の酸味が主体。煎り酒の酸味は梅干しから出る"
+      },
+      {
+        "id": "mignonette",
+        "name": "ミニョネット",
+        "difference": "フランスの酢とエシャロットのソース。主に生牡蠣に添える"
+      },
+      {
+        "id": "soy-sauce",
+        "name": "醤油",
+        "difference": "大豆と小麦を発酵させた調味料。塩気と色が濃い"
+      }
+    ],
+    "relatedIds": [
+      "sashimi",
+      "koi-no-itozukuri-shimane",
+      "tessa",
+      "soy-sauce",
+      "namasu"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/煎り酒",
+      "https://serai.jp/gourmet/212080"
+    ],
+    "tags": [
+      "日本料理",
+      "ソース",
+      "調味料",
+      "あっさり",
+      "酸味",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "濃厚なソース",
+      "こってり",
+      "激辛"
+    ],
+    "avoidedBy": [
+      "アルコール不可"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 1,
+    "spicinessScore": 0
+  },
+  {
+    "id": "muktuk",
+    "name": "マクタック",
+    "kana": "まくたっく",
+    "aliases": [
+      "マクターク",
+      "マッタク",
+      "Maktaaq",
+      "Maktak",
+      "Mattak"
+    ],
+    "englishName": "Muktuk",
+    "originalName": "Maktaaq",
+    "category": "食材",
+    "regions": [
+      {
+        "area": "北極圏"
+      },
+      {
+        "country": "カナダ"
+      },
+      {
+        "country": "グリーンランド"
+      },
+      {
+        "country": "アメリカ",
+        "locality": "アラスカ州"
+      }
+    ],
+    "summary": "クジラの皮と脂身を食べる、イヌイットやチュクチの伝統食。ホッキョククジラやシロイルカ、イッカクを使い、生や冷凍のまま小さく切って食べるのが基本。",
+    "history": "北極圏の人々が捕鯨とともに受け継いできた食べ物で、猟のあとに皆で分け合う。野菜や果物の乏しい土地で貴重なビタミンC源となり、表皮には100gあたり最大38mgが含まれるとされる。イギリスの北極探検隊も壊血病を防ぐために利用した。呼び名は地域によって異なり、グリーンランドでは「マッタク」という。\n\n（出典: https://en.wikipedia.org/wiki/Muktuk）",
+    "menuDescription": "クジラの皮と脂身を小さく切り分けた、北極圏に伝わる伝統の味。こりこりとした皮と、とろける脂身を一緒にどうぞ。",
+    "whatComesOut": [
+      "黒や灰色の皮と白い脂身が層になった小片",
+      "生または冷凍のものが基本で、茹でたものや酢漬けもある",
+      "醤油やブラウンソースを添えることもある"
+    ],
+    "tasteAndTexture": [
+      "弾力があり、よく噛んで食べる皮",
+      "口の中で溶ける脂身のこく",
+      "ヘーゼルナッツにたとえられる風味"
+    ],
+    "orderAdvice": "北極圏の地域の暮らしに根ざした食べ物で、一般のレストランで出会う機会は少ない。現地で勧められたら、まず薄く小さな一切れから。脂が多いので少量で十分。",
+    "caution": "水銀やPCBなどの汚染物質が蓄積していることがあり、ボツリヌス食中毒の例も報告されている。クジラ製品は国によって持ち込みや取引が規制されている。",
+    "similarItems": [
+      {
+        "id": "onomino-sashimi-wakayama",
+        "name": "尾の身の刺身",
+        "difference": "日本のクジラ料理。皮ではなく、尾のつけ根の霜降り肉を刺身にする"
+      },
+      {
+        "id": "ruibe-hokkaido",
+        "name": "ルイベ",
+        "difference": "凍らせた鮭を薄く切って食べる北海道の料理"
+      },
+      {
+        "name": "ラルド",
+        "difference": "豚の背脂を塩と香草で熟成させるイタリアの加工品"
+      }
+    ],
+    "relatedIds": [
+      "onomino-sashimi-wakayama",
+      "ruibe-hokkaido",
+      "kitfo",
+      "sashimi"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Muktuk"
+    ],
+    "tags": [
+      "生食",
+      "こってり",
+      "伝統料理",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "あっさりした料理",
+      "野菜料理",
+      "温かい料理"
+    ],
+    "avoidedBy": [
+      "生肉が苦手",
+      "脂っこいものが苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/muktuk/1.webp"
+    ]
   }
 ]
