@@ -85,8 +85,8 @@ type DishGroup = {
   tags?: string[]
 }
 
-// 料理名で判定し、決まらなければタグで判定する。いずれも先に書いたものを優先
-const DISH_GROUPS: DishGroup[] = [
+// 料理の形で決まる分類。料理名、タグの順に判定し、先に書いたものを優先
+const FORM_GROUPS: DishGroup[] = [
   {
     id: "soup",
     label: "鍋・汁物",
@@ -116,6 +116,10 @@ const DISH_GROUPS: DishGroup[] = [
     label: "漬物・なます",
     name: /漬|づけ|なます|膾|いかにんじん/,
   },
+]
+
+// 形で決まらない料理は主な食材で分ける
+const INGREDIENT_BASED_GROUPS: DishGroup[] = [
   {
     id: "seafood",
     label: "魚介料理",
@@ -143,15 +147,21 @@ function groupIdOf(dish: DishItem): string {
   if (dish.category !== "料理" && dish.category !== "デザート")
     return INGREDIENT_GROUP.id
   const name = shortDishName(dish.name)
-  const group =
-    DISH_GROUPS.find((g) => g.name?.test(name)) ??
-    DISH_GROUPS.find((g) => g.tags?.some((t) => dish.tags.includes(t)))
+  const find = (groups: DishGroup[]) =>
+    groups.find((g) => g.name?.test(name)) ??
+    groups.find((g) => g.tags?.some((t) => dish.tags.includes(t)))
+  const group = find(FORM_GROUPS) ?? find(INGREDIENT_BASED_GROUPS)
   return group?.id ?? OTHER_GROUP.id
 }
 
 /** 料理の種類ごとにまとめる（空のグループは除く） */
 export function groupLocalDishes(dishes: DishItem[]) {
-  return [...DISH_GROUPS, OTHER_GROUP, INGREDIENT_GROUP]
+  return [
+    ...FORM_GROUPS,
+    ...INGREDIENT_BASED_GROUPS,
+    OTHER_GROUP,
+    INGREDIENT_GROUP,
+  ]
     .map(({ id, label }) => ({
       id,
       label,
