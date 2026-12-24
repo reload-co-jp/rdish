@@ -3,7 +3,8 @@ import { allDishes } from "./dishes"
 
 // similarItems[].difference を使った「AとBの違い」比較ページ。
 // 片側にしか説明がない組み合わせは内容が薄くなるため、双方向に説明が
-// 揃っていて、かつ共通タグを持つ（比較の文脈が成立する）ペアだけを採用する。
+// 揃っていて、かつ比較の文脈が成立する（共通タグを持つ、または料理以外の
+// 同じ分類に属する）ペアだけを採用する。
 export type Comparison = {
   slug: string
   a: DishItem
@@ -40,7 +41,8 @@ function buildComparisons(): Comparison[] {
       if (!aDifference || !bDifference) continue
 
       const sharedTags = a.tags.filter((tag) => b.tags.includes(tag))
-      if (sharedTags.length === 0) continue
+      const sameKind = a.category === b.category && a.category !== "料理"
+      if (sharedTags.length === 0 && !sameKind) continue
 
       seen.add(slug)
       comparisons.push({ slug, a, b, aDifference, bDifference, sharedTags })
@@ -87,6 +89,56 @@ export function counterpart(comparison: Comparison, dishId: string): DishItem {
 
 export function comparisonTitle(comparison: Comparison): string {
   return `${comparison.a.name}と${comparison.b.name}の違い`
+}
+
+type ScoreKey =
+  | "beginnerFriendlyScore"
+  | "uniquenessScore"
+  | "heavinessScore"
+  | "spicinessScore"
+
+// スコアに差があるとき、高い側・低い側それぞれがどんな人に向くか
+const SCORE_CHOICES: { key: ScoreKey; high: string; low: string }[] = [
+  {
+    key: "heavinessScore",
+    high: "食べごたえのある濃厚な味がいい",
+    low: "軽めに済ませたい",
+  },
+  {
+    key: "spicinessScore",
+    high: "辛さを楽しみたい",
+    low: "辛さは控えめがいい",
+  },
+  {
+    key: "uniquenessScore",
+    high: "個性的な味を試したい",
+    low: "なじみやすい定番がいい",
+  },
+]
+
+// 「注文・選択」の対象になりにくい分類には選び方を出さない
+const NOT_CHOOSABLE = new Set(["調理法", "食材", "香辛料", "ソース", "野菜"])
+
+export type ComparisonChoice = { dish: DishItem; reasons: string[] }
+
+/** スコア差から「こんな人にはこちら」を作る。差がなければ空配列 */
+export function comparisonChoices({ a, b }: Comparison): ComparisonChoice[] {
+  if (NOT_CHOOSABLE.has(a.category) || NOT_CHOOSABLE.has(b.category)) return []
+  const reasonsFor = (self: DishItem, other: DishItem) =>
+    SCORE_CHOICES.flatMap(({ key, high, low }) => {
+      if (self[key] === other[key]) return []
+      return [self[key] > other[key] ? high : low]
+    })
+  const choices = [
+    { dish: a, reasons: reasonsFor(a, b) },
+    { dish: b, reasons: reasonsFor(b, a) },
+  ]
+  return choices.every((c) => c.reasons.length > 0) ? choices : []
+}
+
+/** 相手側にはないタグ */
+export function uniqueTags(self: DishItem, other: DishItem): string[] {
+  return self.tags.filter((tag) => !other.tags.includes(tag))
 }
 
 export const COMPARE_PAGE_SIZE = 60

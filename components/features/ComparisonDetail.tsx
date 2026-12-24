@@ -3,12 +3,15 @@ import Link from "next/link"
 import { FC } from "react"
 import {
   Comparison,
+  comparisonChoices,
   comparisonPath,
   comparisonTitle,
   comparisonsForDish,
   counterpart,
+  uniqueTags,
 } from "../../lib/comparisons"
 import { regionLabel } from "../../lib/region"
+import { restaurantPath, restaurantsForDish } from "../../lib/restaurants"
 import type { DishItem } from "../../types/dish"
 import { TagList } from "./TagList"
 import AdSense from "../elements/AdSense"
@@ -48,7 +51,12 @@ const scoreDots = (score: number, max = 5) => (
 const regionsText = (dish: DishItem) =>
   dish.regions.map(regionLabel).filter(Boolean).join("・") || "—"
 
-type Row = { label: string; render: (dish: DishItem) => React.ReactNode }
+type Row = {
+  label: string
+  render: (dish: DishItem) => React.ReactNode
+  // 両方とも値がなければ行ごと省く
+  optional?: boolean
+}
 
 const rows: Row[] = [
   { label: "分類", render: (d) => d.category },
@@ -61,7 +69,10 @@ const rows: Row[] = [
   { label: "重さ", render: (d) => scoreDots(d.heavinessScore) },
   { label: "辛さ", render: (d) => scoreDots(d.spicinessScore) },
   { label: "注文のコツ", render: (d) => d.orderAdvice },
+  { label: "注意点", render: (d) => d.caution, optional: true },
 ]
+
+const MAX_RESTAURANTS = 3
 
 const DishColumnHead: FC<{ dish: DishItem }> = ({ dish }) => {
   const thumb = dish.images?.[0]
@@ -160,6 +171,67 @@ const DifferenceBlock: FC<{ from: DishItem; to: DishItem; text: string }> = ({
   </div>
 )
 
+const cardStyle: React.CSSProperties = {
+  background: "var(--c-bg)",
+  border: "1px solid var(--c-border)",
+  borderRadius: "var(--radius)",
+  padding: "0.75rem 0.875rem",
+}
+
+const cardHeadingStyle: React.CSSProperties = {
+  color: "var(--c-text)",
+  fontSize: "0.875rem",
+  fontWeight: 700,
+  margin: "0 0 0.25rem",
+}
+
+// 狭い画面では縦積みになる2カラム
+const PairGrid: FC<{ children: React.ReactNode }> = ({ children }) => (
+  <div
+    style={{
+      display: "grid",
+      gap: "0.5rem",
+      gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 16rem), 1fr))",
+    }}
+  >
+    {children}
+  </div>
+)
+
+const RestaurantList: FC<{ dish: DishItem }> = ({ dish }) => {
+  const restaurants = restaurantsForDish(dish.id).slice(0, MAX_RESTAURANTS)
+  if (restaurants.length === 0) return null
+  return (
+    <div style={cardStyle}>
+      <h3 style={cardHeadingStyle}>{dish.name}</h3>
+      <ul
+        style={{
+          fontSize: "0.875rem",
+          lineHeight: 1.8,
+          listStyle: "none",
+          margin: 0,
+          padding: 0,
+        }}
+      >
+        {restaurants.map(({ restaurant }) => (
+          <li key={restaurant.id}>
+            <Link
+              href={restaurantPath(restaurant.id)}
+              style={{ color: "var(--c-accent)" }}
+            >
+              {restaurant.name}
+            </Link>
+            <span style={{ color: "var(--c-text-sub)", fontSize: "0.75rem" }}>
+              {" "}
+              {restaurant.prefecture}
+            </span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
+
 const RelatedComparisons: FC<{ dish: DishItem; excludeSlug: string }> = ({
   dish,
   excludeSlug,
@@ -204,6 +276,16 @@ const RelatedComparisons: FC<{ dish: DishItem; excludeSlug: string }> = ({
 
 export const ComparisonDetail: FC<Props> = ({ comparison }) => {
   const { a, b, aDifference, bDifference, sharedTags } = comparison
+  const choices = comparisonChoices(comparison)
+  const distinctTags = [
+    { dish: a, tags: uniqueTags(a, b) },
+    { dish: b, tags: uniqueTags(b, a) },
+  ].filter(({ tags }) => tags.length > 0)
+  const hasRestaurants = [a, b].some((d) => restaurantsForDish(d.id).length > 0)
+  const visibleRows = rows.filter(
+    (row) => !row.optional || row.render(a) || row.render(b)
+  )
+  const hasRelated = [a, b].some((d) => comparisonsForDish(d.id).length > 1)
 
   return (
     <article>
@@ -238,6 +320,51 @@ export const ComparisonDetail: FC<Props> = ({ comparison }) => {
         <DifferenceBlock from={b} to={a} text={bDifference} />
       </Section>
 
+      {choices.length > 0 && (
+        <Section title="どちらを選ぶ？">
+          <PairGrid>
+            {choices.map(({ dish, reasons }) => (
+              <div key={dish.id} style={cardStyle}>
+                <h3 style={cardHeadingStyle}>{dish.name}が向く人</h3>
+                <ul
+                  style={{
+                    color: "var(--c-text-2)",
+                    fontSize: "0.875rem",
+                    lineHeight: 1.8,
+                    margin: 0,
+                    paddingLeft: "1.25rem",
+                  }}
+                >
+                  {reasons.map((reason) => (
+                    <li key={reason}>{reason}</li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </PairGrid>
+        </Section>
+      )}
+
+      <Section title="それぞれの概要">
+        <PairGrid>
+          {[a, b].map((dish) => (
+            <div key={dish.id} style={cardStyle}>
+              <h3 style={cardHeadingStyle}>{dish.name}とは</h3>
+              <p
+                style={{
+                  color: "var(--c-text-2)",
+                  fontSize: "0.875rem",
+                  lineHeight: 1.8,
+                  margin: 0,
+                }}
+              >
+                {dish.summary}
+              </p>
+            </div>
+          ))}
+        </PairGrid>
+      </Section>
+
       <Section title="比較表">
         <div style={{ overflowX: "auto" }}>
           <table
@@ -268,7 +395,7 @@ export const ComparisonDetail: FC<Props> = ({ comparison }) => {
               </tr>
             </thead>
             <tbody>
-              {rows.map((row) => (
+              {visibleRows.map((row) => (
                 <tr key={row.label}>
                   <th
                     scope="row"
@@ -294,7 +421,7 @@ export const ComparisonDetail: FC<Props> = ({ comparison }) => {
                       lineHeight: 1.7,
                     }}
                   >
-                    {row.render(a)}
+                    {row.render(a) || "—"}
                   </td>
                   <td
                     style={{
@@ -305,7 +432,7 @@ export const ComparisonDetail: FC<Props> = ({ comparison }) => {
                       lineHeight: 1.7,
                     }}
                   >
-                    {row.render(b)}
+                    {row.render(b) || "—"}
                   </td>
                 </tr>
               ))}
@@ -317,6 +444,34 @@ export const ComparisonDetail: FC<Props> = ({ comparison }) => {
       {sharedTags.length > 0 && (
         <Section title="共通するタグ">
           <TagList tags={sharedTags} />
+        </Section>
+      )}
+
+      {distinctTags.length > 0 && (
+        <Section title="片方だけの特徴">
+          {distinctTags.map(({ dish, tags }) => (
+            <div key={dish.id} style={{ marginBottom: "0.5rem" }}>
+              <p
+                style={{
+                  color: "var(--c-text-sub)",
+                  fontSize: "0.8125rem",
+                  margin: "0 0 0.375rem",
+                }}
+              >
+                {dish.name}
+              </p>
+              <TagList tags={tags} />
+            </div>
+          ))}
+        </Section>
+      )}
+
+      {hasRestaurants && (
+        <Section title="食べられるお店">
+          <PairGrid>
+            <RestaurantList dish={a} />
+            <RestaurantList dish={b} />
+          </PairGrid>
         </Section>
       )}
 
@@ -344,10 +499,12 @@ export const ComparisonDetail: FC<Props> = ({ comparison }) => {
 
       <AdSense />
 
-      <Section title="関連する比較">
-        <RelatedComparisons dish={a} excludeSlug={comparison.slug} />
-        <RelatedComparisons dish={b} excludeSlug={comparison.slug} />
-      </Section>
+      {hasRelated && (
+        <Section title="関連する比較">
+          <RelatedComparisons dish={a} excludeSlug={comparison.slug} />
+          <RelatedComparisons dish={b} excludeSlug={comparison.slug} />
+        </Section>
+      )}
     </article>
   )
 }

@@ -3,13 +3,14 @@ import {
   ComparisonsPageContent,
   paginateComparisons,
 } from "../../components/features/ComparisonsPageContent"
+import { FeaturedComparisons } from "../../components/features/FeaturedComparisons"
 import { allComparisons, comparisonPath } from "../../lib/comparisons"
 
 const SITE_URL = "https://rdish.reload.co.jp"
 
 const title = `料理の違い比較一覧（全${allComparisons.length}組）`
 const description =
-  "「パエリアとピラフの違い」「コンフィとブレゼの違い」など、似ている料理・食材・調理法の違いを1ページで比較。味・重さ・辛さ・注文のコツを並べて確認できます。"
+  "「パエリアとピラフの違い」「うどんとそばの違い」など、似ている料理・食材・調理法の違いを1ページで比較。味・重さ・辛さ・注文のコツを並べて確認できます。"
 
 export const metadata = {
   title,
@@ -67,6 +68,12 @@ export default function CompareIndexPage() {
       >
         名前も見た目も似ていて紛らわしい料理・食材・調理法を、2つ並べて比較します。どこが違うのか、どちらを頼むと好みに合うのかを、味・重さ・辛さ・注文のコツから確認できます。
       </p>
+      <FeaturedComparisons />
+      <h2
+        style={{ fontSize: "1.125rem", fontWeight: 700, margin: "0 0 0.75rem" }}
+      >
+        すべての比較
+      </h2>
       <ComparisonsPageContent
         comparisons={comparisons}
         page={1}
