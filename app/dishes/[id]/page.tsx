@@ -28,23 +28,17 @@ export async function generateMetadata({
   const title = buildDishTitle(dish)
   const description = buildDishDescription(dish)
   const firstImage = dish.images?.[0]
-  const imageAlt = `${dish.name}の料理写真`
-  const metadataImages = [
-    ...(firstImage
-      ? [
-          {
-            url: firstImage,
-            alt: imageAlt,
-          },
-        ]
-      : []),
-    {
-      url: `/dishes/${dish.id}/opengraph-image.png`,
-      width: 1200,
-      height: 630,
-      alt: `${dish.name} | RDish`,
-    },
-  ]
+  // 写真があれば写真を、なければ料理名入りの画像を使う
+  const metadataImages = firstImage
+    ? [{ url: firstImage, alt: `${dish.name}の料理写真` }]
+    : [
+        {
+          url: `/dishes/${dish.id}/og.png`,
+          width: 1200,
+          height: 630,
+          alt: `${dish.name} | RDish`,
+        },
+      ]
   return {
     title,
     description,
@@ -60,14 +54,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: firstImage
-        ? [{ url: firstImage, alt: imageAlt }]
-        : [
-            {
-              url: `/dishes/${dish.id}/opengraph-image.png`,
-              alt: `${dish.name} | RDish`,
-            },
-          ],
+      images: metadataImages,
     },
   }
 }

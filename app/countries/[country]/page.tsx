@@ -59,7 +59,7 @@ export async function generateMetadata({
       url: path,
       images: [
         {
-          url: `/countries/${item.id}/opengraph-image.png`,
+          url: `/countries/${item.id}/og.png`,
           width: 1200,
           height: 630,
           alt: `${item.label} | RDish`,
