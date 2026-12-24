@@ -45,7 +45,7 @@ export async function generateMetadata({
       type: "article",
       images: [
         {
-          url: `${path}opengraph-image.png`,
+          url: `${path}og.png`,
           width: 1200,
           height: 630,
           alt: `${comparisonTitle(comparison)} | RDish`,

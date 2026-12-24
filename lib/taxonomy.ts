@@ -1,8 +1,10 @@
 import categories from "../data/categories.json"
 import countriesData from "../data/countries.json"
+import countryIdsData from "../data/country-ids.json"
 import tags from "../data/tags.json"
 import type { DishCategory, DishItem } from "../types/dish"
 import { allDishes } from "./dishes"
+import { prefecturePath, prefectureForRegionLabel } from "./prefectures"
 import { regionLabel } from "./region"
 
 const SITE_URL = "https://rdish.reload.co.jp"
@@ -21,11 +23,17 @@ const countryDataMap = new Map(
   (countriesData as CountryData[]).map((c) => [c.label, c])
 )
 
+// 国・地域ページの URL に使う id。dishes.json の並びや regions の編集で
+// 既存 URL がずれないよう固定し、未登録の地域は末尾の番号から割り当てる
+const countryIds = countryIdsData as Record<string, string>
+const maxCountryId = Math.max(...Object.values(countryIds).map(Number))
+
 function toItems(labels: string[]): TaxonomyItem[] {
-  return [...new Set(labels)].filter(Boolean).map((label, i) => {
+  let nextId = maxCountryId + 1
+  return [...new Set(labels)].filter(Boolean).map((label) => {
     const data = countryDataMap.get(label)
     return {
-      id: String(i + 1),
+      id: countryIds[label] ?? String(nextId++),
       label,
       description: data?.description,
       intro: data?.intro,
@@ -63,9 +71,18 @@ export function tagPath(label: string): string {
   return id ? `/tags/${id}/` : "/tags/"
 }
 
+// 日本の都道府県・市町村は郷土料理ページ（/local-food/）を正とする
 export function countryPath(label: string): string {
+  const prefecture = prefectureForRegionLabel(label)
+  if (prefecture) return prefecturePath(prefecture.slug)
   const id = taxonomyIdForLabel(countryItems, label)
   return id ? `/countries/${id}/` : "/countries/"
+}
+
+/** 国・地域ページの正規 URL。都道府県・市町村は郷土料理ページに集約する */
+export function canonicalCountryPath({ id, label }: TaxonomyItem): string {
+  const prefecture = prefectureForRegionLabel(label)
+  return prefecture ? prefecturePath(prefecture.slug) : `/countries/${id}/`
 }
 
 export function buildItemListJsonLd(

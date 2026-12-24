@@ -12,6 +12,7 @@ import {
   type CombosKind,
 } from "../../../lib/countryTagCombos"
 import { allDishes } from "../../../lib/dishes"
+import { prefectureForRegionLabel } from "../../../lib/prefectures"
 import { dishMatchesRegion } from "../../../lib/region"
 import {
   restaurantLocation,
@@ -20,6 +21,7 @@ import {
 } from "../../../lib/restaurants"
 import {
   buildItemListJsonLd,
+  canonicalCountryPath,
   categoryPath,
   countryItems,
   countryPath,
@@ -46,17 +48,18 @@ export async function generateMetadata({
   const count = countryResults.length
   const title = countryListTitle(item.label, count)
   const description = countryListDescription(item.label, countryResults)
+  const path = canonicalCountryPath(item)
   return {
     title,
     description,
-    alternates: { canonical: `/countries/${item.id}/` },
+    alternates: { canonical: path },
     openGraph: {
       title,
       description,
-      url: `/countries/${item.id}/`,
+      url: path,
       images: [
         {
-          url: `/countries/${item.id}/opengraph-image.png`,
+          url: `/countries/${item.id}/og.png`,
           width: 1200,
           height: 630,
           alt: `${item.label} | RDish`,
@@ -78,9 +81,12 @@ export default async function CountryPage({
   if (results.length === 0) notFound()
   const description =
     item.description ?? `${item.label}の料理・食材・調理法をまとめています。`
-  const localities = countryItems.filter((c) =>
-    c.label.startsWith(`${item.label}（`)
-  )
+  // 都道府県のページに集約される市町村は並べない
+  const localities = countryItems.filter((c) => {
+    if (!c.label.startsWith(`${item.label}（`)) return false
+    const prefecture = prefectureForRegionLabel(c.label)
+    return !prefecture || c.label === `${item.label}（${prefecture.name}）`
+  })
   const prefectureGroups: {
     prefecture: string
     prefLabel: string

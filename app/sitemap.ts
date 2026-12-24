@@ -32,6 +32,19 @@ import {
 import { dishMatchesRegion } from "../lib/region"
 import { allRestaurants, restaurantPath } from "../lib/restaurants"
 import { categoryItems, countryItems, tagItems } from "../lib/taxonomy"
+import {
+  LOCAL_FOOD_PATH,
+  allPrefectures,
+  prefectureForRegionLabel,
+  prefecturePath,
+} from "../lib/prefectures"
+import {
+  areaPath,
+  genrePath,
+  localFoodAreas,
+  localFoodGenrePages,
+  localFoodGenres,
+} from "../lib/localFoodPages"
 
 const dishDates = dishDatesData as Record<string, string>
 
@@ -74,21 +87,39 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }))
 
-  const countryUrls = countryItems.map(({ id }) => ({
+  // 都道府県・市町村の国別ページは canonical が郷土料理ページなので載せない
+  const canonicalCountryItems = countryItems.filter(
+    ({ label }) => !prefectureForRegionLabel(label)
+  )
+  const countryUrls = canonicalCountryItems.map(({ id }) => ({
     url: `${SITE_URL}/countries/${id}/`,
     changeFrequency: "monthly" as const,
     priority: 0.6,
   }))
 
-  const countryPaginatedUrls = countryItems.flatMap(({ id, label }) => {
-    const count = allDishes.filter((d) => dishMatchesRegion(d, label)).length
-    const countryTotal = countryTotalPages(count)
-    return Array.from({ length: Math.max(countryTotal - 1, 0) }, (_, i) => ({
-      url: `${SITE_URL}/countries/${id}/p/${i + 2}/`,
-      changeFrequency: "monthly" as const,
-      priority: 0.5,
-    }))
-  })
+  const countryPaginatedUrls = canonicalCountryItems.flatMap(
+    ({ id, label }) => {
+      const count = allDishes.filter((d) => dishMatchesRegion(d, label)).length
+      const countryTotal = countryTotalPages(count)
+      return Array.from({ length: Math.max(countryTotal - 1, 0) }, (_, i) => ({
+        url: `${SITE_URL}/countries/${id}/p/${i + 2}/`,
+        changeFrequency: "monthly" as const,
+        priority: 0.5,
+      }))
+    }
+  )
+
+  const prefectureUrls = allPrefectures.map(({ slug }) => ({
+    url: `${SITE_URL}${prefecturePath(slug)}`,
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  }))
+
+  const localFoodUrls = [
+    ...localFoodAreas.map(({ slug }) => page(areaPath(slug), "monthly", 0.7)),
+    ...localFoodGenres.map(({ slug }) => page(genrePath(slug), "monthly", 0.7)),
+    ...localFoodGenrePages.map(({ path }) => page(path, "monthly", 0.6)),
+  ]
 
   const total = totalPages(allDishes.length)
   const paginatedUrls = Array.from({ length: total - 1 }, (_, i) => ({
@@ -182,6 +213,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/reverse/kw/", "monthly", 0.6),
     page("/categories/", "monthly", 0.7),
     page("/countries/", "monthly", 0.7),
+    page(LOCAL_FOOD_PATH, "monthly", 0.8),
     page("/tags/", "monthly", 0.7),
     page("/collections/", "monthly", 0.7),
     page("/compare/", "weekly", 0.7),
@@ -194,6 +226,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/about/", "yearly", 0.4),
     ...categoryUrls,
     ...countryUrls,
+    ...prefectureUrls,
+    ...localFoodUrls,
     ...countryPaginatedUrls,
     ...comboUrls,
     ...tagPairUrls,
