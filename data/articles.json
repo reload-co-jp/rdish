@@ -34122,6 +34122,30 @@
             ]
           },
           {
+            "heading": "ユッケ",
+            "dishId": "yukhoe",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "韓国"
+              },
+              {
+                "label": "主な材料",
+                "value": "生の牛赤身肉、ごま油、にんにく、梨、卵黄"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "名は「肉の膾」の意味。19世紀末の『是議全書』に作り方が載る。朝鮮時代は牛肉が貴重で、主に宮廷の宴の料理だった。日本では戦後、焼肉店の定番として広まった"
+              },
+              {
+                "label": "生で食べる工夫",
+                "value": "脂を除いた赤身を細切りにし、ごま油とにんにくで和える。梨の歯ざわりと卵黄のこくを合わせる"
+              }
+            ]
+          },
+          {
             "heading": "ホンオフェ",
             "dishId": "hongeo-hoe",
             "properties": [
@@ -34231,7 +34255,7 @@
         "dishes": [
           {
             "heading": "生牡蠣とミニョネット",
-            "dishId": "mignonette",
+            "dishId": "nama-gaki",
             "properties": [
               {
                 "label": "国・地域",
@@ -34435,6 +34459,7 @@
           },
           {
             "heading": "マクタック（クジラの皮と脂身）",
+            "dishId": "muktuk",
             "properties": [
               {
                 "label": "国・地域",
@@ -34521,6 +34546,21 @@
         ]
       },
       {
+        "name": "ユッケ",
+        "dishId": "yukhoe",
+        "region": "東アジア",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "韓国"
+          },
+          {
+            "label": "主な材料",
+            "value": "生の牛赤身肉、ごま油、にんにく、梨、卵黄"
+          }
+        ]
+      },
+      {
         "name": "ホンオフェ",
         "dishId": "hongeo-hoe",
         "region": "東アジア",
@@ -34582,7 +34622,7 @@
       },
       {
         "name": "生牡蠣とミニョネット",
-        "dishId": "mignonette",
+        "dishId": "nama-gaki",
         "region": "ヨーロッパ",
         "details": [
           {
@@ -34702,6 +34742,7 @@
       },
       {
         "name": "マクタック（クジラの皮と脂身）",
+        "dishId": "muktuk",
         "region": "アフリカ・極北",
         "details": [
           {
@@ -34800,11 +34841,13 @@
       "namasu",
       "tessa",
       "ruibe-hokkaido",
+      "yukhoe",
       "hongeo-hoe",
       "ganjang-gejang",
       "san-nakji",
       "cao-yu-sheng",
       "yusheng",
+      "nama-gaki",
       "mignonette",
       "bluff-oyster",
       "haring",
@@ -34814,10 +34857,12 @@
       "ceviche",
       "aguachile",
       "kitfo",
+      "muktuk",
       "salmon-sashimi",
       "shime-saba",
       "basashi-kumamoto",
-      "torisashi-kagoshima"
+      "torisashi-kagoshima",
+      "irizake"
     ],
     "sources": [
       {
@@ -34891,6 +34936,18 @@
       {
         "title": "The Inuit Paradox（Discover Magazine）",
         "url": "https://www.discovermagazine.com/the-inuit-paradox-2576"
+      },
+      {
+        "title": "Yukhoe（Wikipedia）",
+        "url": "https://en.wikipedia.org/wiki/Yukhoe"
+      },
+      {
+        "title": "Muktuk（Wikipedia）",
+        "url": "https://en.wikipedia.org/wiki/Muktuk"
+      },
+      {
+        "title": "煎り酒（Wikipedia）",
+        "url": "https://ja.wikipedia.org/wiki/煎り酒"
       },
       {
         "title": "食中毒予防：アニサキスによる食中毒を予防しましょう（厚生労働省）",
