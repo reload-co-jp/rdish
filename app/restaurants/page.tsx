@@ -76,7 +76,7 @@ export default function RestaurantsPage() {
       ) : (
         <div style={{ display: "flex", flexDirection: "column", gap: "2rem" }}>
           {groups.map((group) => (
-            <section key={group.prefecture}>
+            <section key={group.prefecture} id={group.prefecture}>
               <h2
                 style={{
                   fontSize: "1.125rem",

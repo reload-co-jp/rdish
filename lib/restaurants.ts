@@ -83,3 +83,60 @@ export const restaurantsForDishes = (dishIds: string[]) => {
     .filter(({ count }) => count > 0)
     .sort((a, b) => b.count - a.count)
 }
+
+const cityOf = (r: RestaurantItem) => r.area?.split(" ")[0]
+
+// スコア上位の営業中店舗を返す（自店・score 0 以下は除外）。
+// 同点時は自店の次の掲載順から選び、特定の店へリンクが偏らないようにする
+const rankRestaurants = (
+  self: RestaurantItem,
+  score: (r: RestaurantItem) => number,
+  limit: number
+) => {
+  const start = openRestaurants.findIndex((r) => r.id === self.id) + 1
+  return [...openRestaurants.slice(start), ...openRestaurants.slice(0, start)]
+    .filter((r) => r.id !== self.id)
+    .map((restaurant) => ({ restaurant, score: score(restaurant) }))
+    .filter((x) => x.score > 0)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, limit)
+    .map(({ restaurant }) => restaurant)
+}
+
+// 近くの店。同エリア → 同市区町村 → 同都道府県の順
+export const nearbyRestaurants = (self: RestaurantItem, limit = 6) =>
+  rankRestaurants(
+    self,
+    (r) => {
+      if (r.prefecture !== self.prefecture) return 0
+      if (!self.area || !r.area) return 1
+      if (r.area === self.area) return 3
+      return cityOf(r) === cityOf(self) ? 2 : 1
+    },
+    limit
+  )
+
+// 同じ料理を出す店を共通する料理の多い順に。料理圏が同じ店を優先
+export const similarRestaurants = (
+  self: RestaurantItem,
+  excludeIds: string[] = [],
+  limit = 6
+) => {
+  const dishIds = new Set(self.dishes.map((d) => d.id))
+  const exclude = new Set(excludeIds)
+  return rankRestaurants(
+    self,
+    (r) => {
+      if (exclude.has(r.id)) return 0
+      const shared = r.dishes.filter((d) => dishIds.has(d.id)).length
+      const sameCuisine = r.cuisines.some((c) => self.cuisines.includes(c))
+      return shared * 2 + (sameCuisine ? 1 : 0)
+    },
+    limit
+  ).map((restaurant) => ({
+    restaurant,
+    sharedDishes: dishesForRestaurant(restaurant)
+      .map(({ dish }) => dish)
+      .filter((dish) => dishIds.has(dish.id)),
+  }))
+}

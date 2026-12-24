@@ -1,7 +1,11 @@
+import Link from "next/link"
 import { notFound } from "next/navigation"
 import { Breadcrumb } from "../../../components/elements/Breadcrumb"
 import AdSense from "../../../components/elements/AdSense"
+import { LinkedText } from "../../../components/elements/LinkedText"
 import { DishCard } from "../../../components/features/DishCard"
+import { RestaurantRelated } from "../../../components/features/RestaurantRelated"
+import { allDishes } from "../../../lib/dishes"
 import {
   allRestaurants,
   dishesForRestaurant,
@@ -9,6 +13,7 @@ import {
   restaurantLocation,
   restaurantPath,
 } from "../../../lib/restaurants"
+import { tagPath } from "../../../lib/taxonomy"
 
 const SITE_URL = "https://rdish.reload.co.jp"
 
@@ -94,8 +99,29 @@ export default async function RestaurantPage({
   }
 
   const facts: [string, React.ReactNode][] = [
-    ["ジャンル", restaurant.cuisines.join("・")],
-    ["エリア", restaurantLocation(restaurant)],
+    [
+      "ジャンル",
+      restaurant.cuisines.map((cuisine, i) => (
+        <span key={cuisine}>
+          {i > 0 && "・"}
+          <Link href={tagPath(cuisine)} style={{ color: "var(--c-accent)" }}>
+            {cuisine}
+          </Link>
+        </span>
+      )),
+    ],
+    [
+      "エリア",
+      <span key="area">
+        <Link
+          href={`/restaurants/#${restaurant.prefecture}`}
+          style={{ color: "var(--c-accent)" }}
+        >
+          {restaurant.prefecture}
+        </Link>
+        {restaurant.area && ` ${restaurant.area}`}
+      </span>,
+    ],
     ...(restaurant.address
       ? [["住所", restaurant.address] as [string, string]]
       : []),
@@ -180,7 +206,11 @@ export default async function RestaurantPage({
           margin: "0 0 1.25rem",
         }}
       >
-        {restaurant.description}
+        <LinkedText
+          text={restaurant.description}
+          dishes={allDishes}
+          currentId=""
+        />
       </p>
       <dl
         style={{
@@ -264,6 +294,7 @@ export default async function RestaurantPage({
           </div>
         ))}
       </div>
+      <RestaurantRelated restaurant={restaurant} />
       <AdSense />
     </div>
   )
