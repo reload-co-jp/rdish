@@ -2,6 +2,7 @@ import Link from "next/link"
 import type { Metadata } from "next"
 import { Breadcrumb } from "../../components/elements/Breadcrumb"
 import { allDishes } from "../../lib/dishes"
+import { prefectureForRegionLabel } from "../../lib/prefectures"
 import { regionLabel } from "../../lib/region"
 import { countryPath } from "../../lib/taxonomy"
 
@@ -59,7 +60,18 @@ export default function CountriesPage() {
   const areaMap = new Map<string, number>()
 
   for (const dish of allDishes) {
+    const prefectures = new Set<string>()
     for (const region of dish.regions) {
+      // 日本の都道府県は郷土料理ページへ集約するため、市町村を分けず1品1回だけ数える
+      const prefecture = prefectureForRegionLabel(regionLabel(region))
+      if (prefecture) {
+        if (prefectures.has(prefecture.name)) continue
+        prefectures.add(prefecture.name)
+        const label = `日本（${prefecture.name}）`
+        prefOnlyMap.set(label, (prefOnlyMap.get(label) ?? 0) + 1)
+        countryForPrefMap.set("日本", (countryForPrefMap.get("日本") ?? 0) + 1)
+        continue
+      }
       if (region.country && region.prefecture && region.locality) {
         const label = regionLabel(region)
         localityMap.set(label, (localityMap.get(label) ?? 0) + 1)
@@ -165,9 +177,6 @@ export default function CountriesPage() {
         region: prefLabel,
         count: prefCount,
       }))
-    ),
-    ...countryGroups.flatMap(({ prefectureGroups }) =>
-      prefectureGroups.flatMap(({ localities }) => localities)
     ),
     ...areas,
   ]

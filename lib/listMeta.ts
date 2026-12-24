@@ -100,6 +100,32 @@ export function comboListDescription(
   )
 }
 
+// ---- 都道府県別の郷土料理 ---------------------------------------------------
+
+export function localFoodTitle(
+  prefecture: string,
+  count: number,
+  names: string[]
+): string {
+  const base = `${prefecture}の郷土料理一覧【全${count}品】`
+  return fitTitle([
+    `${base}${names.slice(0, 3).join("・")}など`,
+    `${base}${names.slice(0, 2).join("・")}など`,
+    `${base}名物・ご当地料理`,
+  ])
+}
+
+export function localFoodDescription(
+  prefecture: string,
+  count: number,
+  names: string[]
+): string {
+  return fitDescription(
+    `${prefecture}の郷土料理・名物を一覧で紹介。${names.slice(0, 5).join("、")}など全${count}品。`,
+    "鍋・汁物、寿司、麺、餅・菓子など種類別に、どんな料理か・味・由来がわかります。"
+  )
+}
+
 // ---- 比較ページ -----------------------------------------------------------
 
 export function comparisonPageTitle(a: DishItem, b: DishItem): string {

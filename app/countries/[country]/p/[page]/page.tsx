@@ -9,9 +9,11 @@ import {
   paginateCountryDishes,
 } from "../../../../../components/features/CountryPageContent"
 import { allDishes } from "../../../../../lib/dishes"
+import { prefectureForRegionLabel } from "../../../../../lib/prefectures"
 import { dishMatchesRegion } from "../../../../../lib/region"
 import {
   buildItemListJsonLd,
+  canonicalCountryPath,
   countryItems,
   taxonomyById,
 } from "../../../../../lib/taxonomy"
@@ -48,11 +50,14 @@ export async function generateMetadata({
   if (isNaN(page) || page < 2 || page > total) return {}
   const title = countryListTitle(item.label, count, page)
   const description = countryListDescription(item.label, countryResults, page)
+  const path = prefectureForRegionLabel(item.label)
+    ? canonicalCountryPath(item)
+    : countryPageUrl(item.id, page)
   return {
     title,
     description,
-    alternates: { canonical: countryPageUrl(item.id, page) },
-    openGraph: { title, description, url: countryPageUrl(item.id, page) },
+    alternates: { canonical: path },
+    openGraph: { title, description, url: path },
   }
 }
 

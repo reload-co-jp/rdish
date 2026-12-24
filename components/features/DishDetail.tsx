@@ -13,6 +13,7 @@ import {
   comboTagName,
 } from "../../lib/countryTagCombos"
 import { articleCover, CATEGORY_EN, formatDate } from "../../lib/editorial"
+import { prefectureForRegionLabel } from "../../lib/prefectures"
 import { regionLabel } from "../../lib/region"
 import {
   restaurantLocation,
@@ -300,6 +301,8 @@ export const DishDetail: FC<Props> = ({ dish, allDishes, updatedAt }) => {
   const usedInDishes = isSpiceOrCondiment(dish)
     ? dishesUsingSpice(dish, allDishes)
     : []
+  const prefecture =
+    dish.regions[0] && prefectureForRegionLabel(regionLabel(dish.regions[0]))
   const [mainImage, ...subImages] = dish.images ?? []
   const isDish = dish.category === "料理" || dish.category === "デザート"
   const history = parseHistory(dish.history)
@@ -830,7 +833,9 @@ export const DishDetail: FC<Props> = ({ dish, allDishes, updatedAt }) => {
               ? [
                   {
                     href: countryPath(regionLabel(dish.regions[0])),
-                    label: `${regionLabel(dish.regions[0])}の他の料理`,
+                    label: prefecture
+                      ? `${prefecture.name}の郷土料理一覧`
+                      : `${regionLabel(dish.regions[0])}の他の料理`,
                   },
                 ]
               : []),

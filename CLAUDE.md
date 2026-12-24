@@ -92,6 +92,11 @@
 
 - `data/dishes.json` — 全料理エントリ
 - `types/dish.ts` — 型定義
+- `data/prefectures.json` — 都道府県別の郷土料理ページ（`/local-food/<slug>/`）の紹介文と代表料理。掲載料理は dishes.json の `regions[].prefecture` から自動で集まる
+  - 郷土料理を追加するときは `regions` に必ず `prefecture`（例: `山形県`）を入れる
+  - `signatureDishIds` に存在しない料理id・その県の `regions` を持たない料理idがあるとビルド時にエラー
+  - `/countries/` 側の都道府県・市町村ページは canonical を郷土料理ページに向け、sitemap には載せない
+- `data/country-ids.json` — `/countries/<id>/` のURLに使う地域ラベル→idの固定表。既存の番号は変更しない（未登録の地域は末尾の番号から自動採番）
 - `data/restaurants.json` — 料理が食べられる飲食店（型: `types/restaurant.ts`）。`dishes[].id` で dishes.json と紐づけ（店→料理の片方向のみ保持。料理ページ側の「食べられるお店」は `lib/restaurants.ts` が逆引き生成）
   - 存在しない料理id・重複店舗idはビルド時にエラー
   - `cuisines` は次元1の料理圏タグを使用

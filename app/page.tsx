@@ -313,6 +313,13 @@ export default function TopPage() {
                 フランス、タイ、メキシコ──料理圏ごとに定番と隠れた名物をたどる。
               </span>
             </Link>
+            <Link href="/local-food/" className="callout-line story">
+              <span className="eyebrow">Local Food</span>
+              <strong>47都道府県の郷土料理</strong>
+              <span className="story__desc">
+                芋煮、きりたんぽ鍋、鯛めし──旅先や地元の名物を都道府県ごとに。
+              </span>
+            </Link>
             <Link href="/compare/" className="callout-line story">
               <span className="eyebrow">Compare</span>
               <strong>似ている料理の違いを比較</strong>

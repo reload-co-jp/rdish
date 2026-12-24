@@ -309,6 +309,11 @@ input:focus-visible {
   }
 }
 
+/* 固定ヘッダーにページ内リンクの見出しが隠れないようにする */
+section[id] {
+  scroll-margin-top: 5rem;
+}
+
 /* ---------- Editorial primitives ---------- */
 .eyebrow {
   display: inline-flex;

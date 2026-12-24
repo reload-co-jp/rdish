@@ -1,0 +1,660 @@
+[
+  {
+    "slug": "hokkaido",
+    "name": "北海道",
+    "region": "北海道・東北",
+    "intro": "鮭やにしん、ほたてなど北の海の幸と、じゃがいもや豆、羊肉といった大地の恵みが料理の柱です。鮭を野菜と味噌仕立ての鍋にする石狩鍋や、塩漬けの魚を使う三平汁のような汁物に加え、ジンギスカンやザンギ、豚丼など、街の食堂で親しまれてきた名物も豊富です。",
+    "signatureDishIds": [
+      "ishikari-nabe-hokkaido",
+      "jingisukan-hokkaido",
+      "sakenochanchanyaki-hokkaido",
+      "butadon-hokkaido",
+      "zangi-hokkaido",
+      "ikameshi-hokkaido"
+    ]
+  },
+  {
+    "slug": "aomori",
+    "name": "青森県",
+    "region": "北海道・東北",
+    "intro": "津軽海峡・日本海・太平洋・陸奥湾と海に囲まれ、たらやほたて、いかを使う料理が豊富です。南部地方ではせんべい汁やひっつみなど小麦やそばの粉もの、津軽地方では野菜や山菜を細かく刻んで煮るけの汁が受け継がれています。",
+    "signatureDishIds": [
+      "senbei-jiru-aomori",
+      "ichigoni-aomori",
+      "ke-no-jiru-aomori",
+      "tara-no-jappa-jiru-aomori",
+      "kaiyaki-miso-aomori",
+      "ika-menchi-aomori"
+    ]
+  },
+  {
+    "slug": "iwate",
+    "name": "岩手県",
+    "region": "北海道・東北",
+    "intro": "雑穀や小麦、そばを使った粉もの・だんご類が多く、県南部には行事ごとに餅を食べる餅文化が根づいています。小麦粉の生地をちぎって煮るひっつみ、くるみ入りのだんごを煮るまめぶ汁など、寒い土地ならではの温かい汁物が代表格です。",
+    "signatureDishIds": [
+      "28-1-iwate",
+      "28-3-iwate",
+      "28-6-iwate",
+      "kurumizouni-iwate",
+      "28-16-iwate",
+      "imo-no-ko-jiru-iwate"
+    ]
+  },
+  {
+    "slug": "miyagi",
+    "name": "宮城県",
+    "region": "北海道・東北",
+    "intro": "三陸の海の幸と仙台平野の米に恵まれた地域です。鮭の煮汁で炊いたご飯に身といくらをのせるはらこ飯、枝豆をすりつぶしたずんだ餅、焼きハゼでだしをとる仙台雑煮のほか、笹かまぼこや油麩、白石温麺などの加工品も広く知られています。",
+    "signatureDishIds": [
+      "harako-meshi-miyagi",
+      "zunda-mochi-miyagi",
+      "sendai-zoni",
+      "sasa-kamaboko",
+      "aburafu-don-miyagi",
+      "hatto-jiru-miyagi"
+    ]
+  },
+  {
+    "slug": "akita",
+    "name": "秋田県",
+    "region": "北海道・東北",
+    "intro": "米どころらしく、つぶしたご飯を使うきりたんぽ鍋やだまこ鍋が代表格です。ハタハタを発酵させた魚醤で味をつけるしょっつる鍋やハタハタ寿し、大根を燻してから漬けるいぶりがっこなど、冬に備える発酵・保存の知恵が味の個性になっています。",
+    "signatureDishIds": [
+      "kiritanpo-nabe-akita",
+      "iburigakko-akita",
+      "shottsurunabe-akita",
+      "hatahatazushi-akita",
+      "damakonabe-akita",
+      "junsai-nabe-akita"
+    ]
+  },
+  {
+    "slug": "yamagata",
+    "name": "山形県",
+    "region": "北海道・東北",
+    "intro": "内陸と庄内で味つけや具材が変わる芋煮をはじめ、夏野菜を刻んでご飯や豆腐にかけるだし、醤油味の玉こんにゃくなど、野菜を生かす料理が豊富です。日本海側には寒鱈を丸ごと使うどんがら汁があり、冷たい肉そばや冷やしラーメンといった麺の名物もそろいます。",
+    "signatureDishIds": [
+      "imoni",
+      "dashi-yamagata",
+      "tama-konnyaku",
+      "dongara-jiru-yamagata",
+      "niku-soba",
+      "hiyashi-ramen"
+    ]
+  },
+  {
+    "slug": "fukushima",
+    "name": "福島県",
+    "region": "北海道・東北",
+    "intro": "浜通り・中通り・会津の3地域で食文化が異なります。海から遠い会津では、貝柱でだしをとるこづゆや、にしんの山椒漬けのように乾物・保存魚を生かした料理が発達しました。県北のいかにんじん、浜通りのサンマのポーポー焼きも土地を代表する味です。",
+    "signatureDishIds": [
+      "kozuyu",
+      "ika-ninjin",
+      "nishin-sansho-zuke",
+      "sanma-no-popoyaki-fukushima",
+      "30-21-fukushima",
+      "enban-gyoza"
+    ]
+  },
+  {
+    "slug": "ibaraki",
+    "name": "茨城県",
+    "region": "関東",
+    "intro": "鹿島灘の海の幸に加え、霞ヶ浦の川魚、れんこんやさつまいもなど畑の産物を使う料理が並びます。冬のあんこう鍋や、切り干し大根と納豆を合わせるそぼろ納豆、干しいもは茨城を代表する味です。",
+    "signatureDishIds": [
+      "anko-nabe",
+      "soboro-natto-ibaraki",
+      "hoshi-imo-ibaraki",
+      "tsuke-kenchin-ibaraki",
+      "ankou-no-tomozu-ibaraki",
+      "hamagurigohan-ibaraki"
+    ]
+  },
+  {
+    "slug": "tochigi",
+    "name": "栃木県",
+    "region": "関東",
+    "intro": "海のない県で、鮭の頭と大根おろし、大豆などを煮るしもつかれや、サメを煮つけるモロの料理が受け継がれてきました。特産のかんぴょうを使う卵とじや巻き寿司、日光の湯波、きのこのちたけを使ううどんも栃木らしい料理です。",
+    "signatureDishIds": [
+      "shimotsukare-tochigi",
+      "chitake-udon-tochigi",
+      "31-3-tochigi",
+      "31-10-tochigi",
+      "31-2-tochigi",
+      "31-16-tochigi"
+    ]
+  },
+  {
+    "slug": "gunma",
+    "name": "群馬県",
+    "region": "関東",
+    "intro": "小麦の栽培が盛んで、幅広の麺を野菜と煮込むおきりこみ、甘い味噌だれを塗る焼きまんじゅうなど粉もの文化が根づいています。下仁田ねぎやこんにゃくといった特産を生かした料理も多く、水沢などのうどんも名物です。",
+    "signatureDishIds": [
+      "32-1-gunma",
+      "32-26-gunma",
+      "32-11-gunma",
+      "32-24-gunma",
+      "32-20-gunma",
+      "konnyakumisooden-gunma"
+    ]
+  },
+  {
+    "slug": "saitama",
+    "name": "埼玉県",
+    "region": "関東",
+    "intro": "うどん作りが盛んで、煮込みうどんから冷たい汁につけて食べるすったてまで、小麦の料理が多彩です。秩父のみそポテトやつとっこ、行田のゼリーフライなど、小腹を満たす軽食も豊富で、くわいや八ツ頭など里の野菜も使われます。",
+    "signatureDishIds": [
+      "33-1-saitama",
+      "hiyajiru-suttate-saitama",
+      "nibouto-himokawa-saitama",
+      "33-11-saitama",
+      "33-8-saitama",
+      "33-6-saitama"
+    ]
+  },
+  {
+    "slug": "chiba",
+    "name": "千葉県",
+    "region": "関東",
+    "intro": "三方を海に囲まれた房総半島では、あじなどを味噌とたたくなめろうや、それを焼いたさんが焼きといった漁師料理が生まれました。断面に花などの模様を描く太巻ずし、特産の落花生を使うゆで落花生や落花生味噌も千葉の味です。",
+    "signatureDishIds": [
+      "namerou-chiba",
+      "sanga-yaki-chiba",
+      "futomaki-zushi-chiba",
+      "yude-rakkasei-chiba",
+      "iwashino-dango-jiru-chiba",
+      "kujirano-tare-chiba"
+    ]
+  },
+  {
+    "slug": "tokyo",
+    "name": "東京都",
+    "region": "関東",
+    "intro": "にぎりずし、そば、天ぷら、鰻のかば焼きなど、江戸の町で広まった料理が今も東京の味の中心です。あさりを使う深川めしや下町のもんじゃ焼き、佃煮に加え、伊豆諸島には島ずしやくさやといった島ならではの食文化があります。",
+    "signatureDishIds": [
+      "34-1-tokyo",
+      "34-2-tokyo",
+      "monjayaki",
+      "yanagawa-nabe-dojo-jiru-tokyo",
+      "34-19-tokyo",
+      "34-28-tokyo"
+    ]
+  },
+  {
+    "slug": "kanagawa",
+    "name": "神奈川県",
+    "region": "関東",
+    "intro": "港町横浜の牛鍋やシューマイ、サンマーメン、横須賀の海軍カレーなど、開港後の歴史を映す名物が目立ちます。一方で、小田原のかまぼこ、湘南の生しらす丼、大山の豆腐料理、鎌倉の建長寺が由来とも伝わるけんちん汁など、土地に根づいた料理も豊富です。",
+    "signatureDishIds": [
+      "kenchin-jiru-kanagawa",
+      "35-17-kanagawa",
+      "35-16-kanagawa",
+      "35-5-kanagawa",
+      "nama-shirasu-don",
+      "odawara-kamaboko-kanagawa"
+    ]
+  },
+  {
+    "slug": "niigata",
+    "name": "新潟県",
+    "region": "中部",
+    "intro": "米どころ新潟では、笹団子や笹寿司、しょうゆおこわなど米の料理が充実しています。里芋などを煮るのっぺは家庭の定番で、布海苔をつなぎに使うへぎそばや、鮭の焼漬け、雪にさらした唐辛子を発酵させるかんずりも代表的な味です。",
+    "signatureDishIds": [
+      "noppe-niigata",
+      "hegisoba-niigata-niigata",
+      "sasa-dango",
+      "sasa-zushi-niigata",
+      "tare-katsudon-niigata",
+      "kanzuri-niigata"
+    ]
+  },
+  {
+    "slug": "toyama",
+    "name": "富山県",
+    "region": "中部",
+    "intro": "富山湾のぶりや白えび、ほたるいかを生かした料理が豊富です。笹で包んで押すます寿司、魚を昆布で挟む昆布〆、とろろ昆布のおにぎりなど、昆布を多用するのも特徴で、いかの塩辛に墨を加える黒づくりも古くから親しまれています。",
+    "signatureDishIds": [
+      "masuzushi",
+      "konbujime",
+      "shiroebi-kakiage",
+      "hotaruika-sumiso-ae",
+      "buri-daikon",
+      "37-13-toyama"
+    ]
+  },
+  {
+    "slug": "ishikawa",
+    "name": "石川県",
+    "region": "中部",
+    "intro": "加賀藩の城下町金沢の治部煮や鯛の唐蒸しに、加賀野菜や能登の海の幸が加わります。塩漬けのぶりをかぶで挟んで発酵させるかぶらずし、いかなどの魚醤を使ういしる鍋のように、発酵を生かした料理も石川の特徴です。",
+    "signatureDishIds": [
+      "jibuni-ishikawa",
+      "kaburazushi",
+      "tai-no-karamushi",
+      "hasu-mushi-ishikawa",
+      "ishiru-nabe-ishikawa",
+      "mettajiru-ishikawa"
+    ]
+  },
+  {
+    "slug": "fukui",
+    "name": "福井県",
+    "region": "中部",
+    "intro": "若狭湾の鯖は福井の食に欠かせず、ぬか漬けのへしこや丸焼き鯖、焼き鯖寿司に姿を変えます。大根おろしで食べるおろしそば、ほんこさん（報恩講）の精進料理、里芋のころ煮など、日々の食卓と信仰が結びついた料理も残っています。",
+    "signatureDishIds": [
+      "heshiko-fukui",
+      "oroshi-soba-fukui",
+      "yaki-saba-zushi",
+      "maruyaki-saba-fukui",
+      "satoimo-no-koroni-fukui",
+      "honkosan-fukui"
+    ]
+  },
+  {
+    "slug": "yamanashi",
+    "name": "山梨県",
+    "region": "中部",
+    "intro": "平打ちの麺をかぼちゃなどの野菜と味噌で煮込むほうとうが代表格で、小豆で作る小豆ほうとうや、麺をつけて食べるおざらもあります。硬くこしの強い吉田のうどん、甲府の鳥もつ煮、海のない土地で珍重されたあわびの煮貝も名物です。",
+    "signatureDishIds": [
+      "houtou",
+      "yoshida-no-udon-yama-nashi",
+      "torimotsu-ni",
+      "ozara-yamanashi",
+      "awabino-nigai-yama-nashi",
+      "seida-no-tamaji"
+    ]
+  },
+  {
+    "slug": "nagano",
+    "name": "長野県",
+    "region": "中部",
+    "intro": "山に囲まれ、そばや小麦、野菜を中心にした料理が発達しました。具を包んで焼いたり蒸したりするおやき、戸隠そばや手打ちそば、野沢菜漬、塩を使わず乳酸発酵させるすんき漬けのほか、鯉こくや小鮒の甘露煮など川魚の料理も受け継がれています。",
+    "signatureDishIds": [
+      "oyaki-nagano",
+      "togakushi-soba",
+      "nozawana-zuke-nagano",
+      "gohei-mochi",
+      "sunki-zuke-nagano",
+      "koikoku-nagano"
+    ]
+  },
+  {
+    "slug": "gifu",
+    "name": "岐阜県",
+    "region": "中部",
+    "intro": "飛騨の山の幸と美濃の川の幸が料理を支えます。朴の葉を使う朴葉味噌や朴葉ずし、味つけした鶏肉を野菜と焼く鶏ちゃん、長良川などの鮎を使う塩焼きやぞうすいが代表的で、栗きんとんや五平餅といった甘味・軽食も有名です。",
+    "signatureDishIds": [
+      "hoobamiso-gifu",
+      "keichan-gifu",
+      "hoba-zushi-gifu",
+      "ayu-zosui-gifu",
+      "kuri-kinton-gifu",
+      "gohei-mochi"
+    ]
+  },
+  {
+    "slug": "shizuoka",
+    "name": "静岡県",
+    "region": "中部",
+    "intro": "駿河湾の桜えびやしらす、天城や安倍川流域のわさびなど、海と山の特産を生かした料理がそろいます。黒はんぺんを入れる静岡おでん、とろろ汁、かつおやまぐろのまご茶漬け、安倍川もちなど、東海道の宿場や漁師町に由来する味も楽しめます。",
+    "signatureDishIds": [
+      "shizuokaoden-shizuoka",
+      "sakuraebi-no-kakiage-shizuoka",
+      "tororo-jiru-shizuoka",
+      "nama-shirasu-don",
+      "abekawamochi-shizuoka",
+      "36-1-shizuoka"
+    ]
+  },
+  {
+    "slug": "aichi",
+    "name": "愛知県",
+    "region": "中部",
+    "intro": "大豆だけで仕込む豆味噌の文化が根づき、味噌煮込みうどんや味噌おでん、煮味噌など濃厚な味つけの料理が多いのが特徴です。きしめんや手羽先唐揚げ、鶏肉をすき焼き風に煮るかしわのひきずり、鬼まんじゅうも愛知を代表する味です。",
+    "signatureDishIds": [
+      "miso-nikomi-udon",
+      "kishimen",
+      "kashiwanohikizuri-aichi",
+      "tebasaki-karaage",
+      "hakozushi-aichi",
+      "oni-manju"
+    ]
+  },
+  {
+    "slug": "mie",
+    "name": "三重県",
+    "region": "近畿",
+    "intro": "伊勢湾と熊野灘の魚を使ったすしが豊富で、醤油に漬けたかつおなどをのせるてこねずしや、さんまずしが代表的です。やわらかい太麺にたまり醤油のたれをからめる伊勢うどん、伊賀の豆腐でんがくなど、地域ごとの名物がそろいます。",
+    "signatureDishIds": [
+      "tekone-zushi-mie",
+      "iseudon-mie",
+      "sanmazushi-mie",
+      "toufu-dengaku-mie",
+      "sakana-no-jifu-mie",
+      "kounago-no-kugini-mie"
+    ]
+  },
+  {
+    "slug": "shiga",
+    "name": "滋賀県",
+    "region": "近畿",
+    "intro": "琵琶湖の魚を抜きにして滋賀の食は語れません。ニゴロブナを塩とご飯で発酵させるふなずし、ビワマスの刺身、小あゆの山椒煮、えび豆などの湖魚料理に、北近江の鯖そうめん、すき焼き風の鍋じゅんじゅん、赤こんにゃくが加わります。",
+    "signatureDishIds": [
+      "funazushi",
+      "saba-somen",
+      "junjun-shiga",
+      "biwamasu-sashimi",
+      "koayu-no-sansho-ni",
+      "aka-konnyaku-ni-shiga"
+    ]
+  },
+  {
+    "slug": "kyoto",
+    "name": "京都府",
+    "region": "近畿",
+    "intro": "賀茂なすや聖護院かぶ、万願寺とうがらしなどの京野菜を、だしで炊いた「炊いたん」が家庭の味です。千枚漬け・すぐき・しば漬けの漬物、白味噌の雑煮、海から離れた都で工夫されたはもやにしん、棒だらの料理にも京都らしさが表れています。",
+    "signatureDishIds": [
+      "shiromiso-no-zoni-kyoto",
+      "senmai-zuke-kyoto",
+      "nishin-soba",
+      "kamonasu-no-dengaku-kyoto",
+      "hamo-no-otoshi",
+      "shibazuke-kyoto"
+    ]
+  },
+  {
+    "slug": "osaka",
+    "name": "大阪府",
+    "region": "近畿",
+    "intro": "たこ焼き、お好み焼き、串カツなど粉もの・大衆料理の印象が強い一方、昆布だしの文化が箱寿司やきつねうどんを育てました。魚のあらを使いきる船場汁や半助豆腐には、無駄を出さない商人の町の「始末」の考え方が残っています。",
+    "signatureDishIds": [
+      "takoyaki",
+      "okonomiyaki",
+      "39-17-osaka",
+      "39-14-osaka",
+      "39-28-osaka",
+      "senba-jiru"
+    ]
+  },
+  {
+    "slug": "hyogo",
+    "name": "兵庫県",
+    "region": "近畿",
+    "intro": "瀬戸内海と日本海の両方に面し、丹波や但馬の山の幸にも恵まれています。春の風物詩いかなごのくぎ煮、丹波のぼたん鍋、だしにつけて食べる明石焼、出石皿そば、生姜醤油で味わう姫路おでんなど、地域ごとに名物がはっきり分かれます。",
+    "signatureDishIds": [
+      "ikanago-no-kugini",
+      "botannabe-hyogo",
+      "40-2-hyogo",
+      "40-10-hyogo",
+      "himejioden-hyogo",
+      "tanba-kuromame-gohan-hyogo"
+    ]
+  },
+  {
+    "slug": "nara",
+    "name": "奈良県",
+    "region": "近畿",
+    "intro": "海のない土地で、塩鯖などを柿の葉で包む柿の葉寿司が生まれました。朝の食卓に親しまれてきた茶粥、三輪そうめんを温かく食べるにゅうめん、牛乳を使う飛鳥鍋、酒粕に漬け込む奈良漬など、寺社や古都の歴史と結びついた料理が残っています。",
+    "signatureDishIds": [
+      "kakinoha-zushi-nara",
+      "chagayu-nara",
+      "nyuumen-nara",
+      "asuka-nabe-nara",
+      "narazuke",
+      "nara-noppei-nara"
+    ]
+  },
+  {
+    "slug": "wakayama",
+    "name": "和歌山県",
+    "region": "近畿",
+    "intro": "高菜の漬物でご飯を包むめはりずしや、熊野灘のさんまずしなど、すしの種類が豊富です。高野山のごま豆腐や高野豆腐、なめ味噌の一種である金山寺味噌、うつぼや太刀魚の料理、茶がゆの「おかいさん」も紀州の暮らしに根づいています。",
+    "signatureDishIds": [
+      "mehari-zushi-wakayama",
+      "sanma-zushi-wakayama",
+      "goma-toufu-wakayama",
+      "kinzanji-miso-wakayama",
+      "okaisan-wakayama",
+      "shirasu-don-wakayama"
+    ]
+  },
+  {
+    "slug": "tottori",
+    "name": "鳥取県",
+    "region": "中国",
+    "intro": "松葉ガニの産地で、雌の親ガニを丸ごと使うみそ汁は冬の味覚です。油揚げに米や野菜を詰めて炊くいただき、大山おこわ、豆腐と魚のすり身で作るとうふちくわ、あごちくわ、砂丘のらっきょう漬けなど、海と山の素材を使った料理が並びます。",
+    "signatureDishIds": [
+      "itadaki",
+      "oyagani-no-misoshiru",
+      "daisen-okowa",
+      "toufu-chikuwa",
+      "azuki-zoni",
+      "rakkyou-zuke"
+    ]
+  },
+  {
+    "slug": "shimane",
+    "name": "島根県",
+    "region": "中国",
+    "intro": "そばの実を殻ごと挽く出雲そばや、宍道湖の幸を生かしたスズキの奉書焼き・うなぎ・白魚の料理が知られています。具をご飯の下に隠すうずめ飯、赤貝の殻蒸し、すき焼き風に煮るへか、隠岐のさざえ飯など、地域ごとの味も豊かです。",
+    "signatureDishIds": [
+      "izumo-soba-shimane",
+      "suzuki-no-hoshoyaki-shimane",
+      "uzumemeshi-shimane",
+      "sazaemeshi-shimane",
+      "akagai-garanmushi-shimane",
+      "heka-shimane"
+    ]
+  },
+  {
+    "slug": "okayama",
+    "name": "岡山県",
+    "region": "中国",
+    "intro": "瀬戸内の魚と野菜を彩りよく盛るばらずし（まつりずし）が代表格で、小魚のママカリも酢漬けやすしで親しまれています。県北には蒜山おこわやホルモンうどん、鯖ずしがあり、岡山市周辺のデミかつ丼や黄ニラの料理も名物です。",
+    "signatureDishIds": [
+      "41-1-okayama",
+      "mamakari-zushi-okayama",
+      "hiruzen-okowa-okayama",
+      "41-20-okayama",
+      "41-19-okayama",
+      "takomeshi-okayama"
+    ]
+  },
+  {
+    "slug": "hiroshima",
+    "name": "広島県",
+    "region": "中国",
+    "intro": "かきの養殖が盛んで、土手鍋やかき飯、かき雑煮など冬の料理に欠かせません。宮島のあなご飯、福山のうずみ、西条の美酒鍋、県北でワニと呼ばれるサメの刺身、広島菜漬など、海沿いと山間部で異なる食文化を持ちます。",
+    "signatureDishIds": [
+      "kakinodotenabe-hiroshima",
+      "42-30-hiroshima",
+      "okonomiyaki",
+      "42-28-hiroshima",
+      "uzumi-hiroshima",
+      "bishunabe-hiroshima"
+    ]
+  },
+  {
+    "slug": "yamaguchi",
+    "name": "山口県",
+    "region": "中国",
+    "intro": "ふぐを「ふく」と呼び、刺身やから揚げで味わう下関の食文化が有名です。大きな木枠で重ねて作る岩国寿司、大根と豆腐を煮るけんちょう、くじらの料理などが受け継がれ、熱した瓦に茶そばをのせる瓦そばも名物になっています。",
+    "signatureDishIds": [
+      "fukusashi-yamaguchi",
+      "43-5-yamaguchi",
+      "43-30-yamaguchi",
+      "43-2-yamaguchi",
+      "43-25-yamaguchi",
+      "43-17-yamaguchi"
+    ]
+  },
+  {
+    "slug": "tokushima",
+    "name": "徳島県",
+    "region": "四国",
+    "intro": "山深い祖谷地方では、そば米雑炊や祖谷そば、串に刺して焼くでこまわしなど、そばと芋の料理が発達しました。すだちやゆずの酸味を生かすボウゼの姿寿司、金時豆入りのばら寿司、太めの半田そうめんなど、個性的な味がそろいます。",
+    "signatureDishIds": [
+      "44-1-tokushima",
+      "44-3-tokushima",
+      "bouze-no-sugatazushi-tokushima",
+      "44-4-tokushima",
+      "kintokimame-barazushi",
+      "44-5-tokushima"
+    ]
+  },
+  {
+    "slug": "kagawa",
+    "name": "香川県",
+    "region": "四国",
+    "intro": "うどんの国として知られ、野菜とともに煮込むしっぽくうどんや打ち込み汁は秋冬の定番です。白味噌の汁にあん入りの餅を入れるあんもち雑煮、春の押し抜きずし、まんばのけんちゃん、いりこ飯など、讃岐ならではの家庭料理も残っています。",
+    "signatureDishIds": [
+      "sippoku-udon-kagawa",
+      "anmochi-zouni-kagawa",
+      "oshinuki-zushi",
+      "manbano-kenchan-kagawa",
+      "uchikomi-jiru-kagawa",
+      "iriko-meshi-kagawa"
+    ]
+  },
+  {
+    "slug": "ehime",
+    "name": "愛媛県",
+    "region": "四国",
+    "intro": "鯛を炊き込む、または刺身をたれと卵でご飯にのせる鯛めしなど、宇和海と瀬戸内海の魚が主役です。小魚のすり身を揚げるじゃこ天、焼いた魚と麦味噌の汁をご飯にかけるさつま、今治のせんざんき、河原で囲むいもたきも親しまれています。",
+    "signatureDishIds": [
+      "taimeshi-ehime",
+      "jakoten-ehime",
+      "satsuma-kagawa",
+      "senzanki-ehime",
+      "imotaki-ehime",
+      "taruto-ehime"
+    ]
+  },
+  {
+    "slug": "kochi",
+    "name": "高知県",
+    "region": "四国",
+    "intro": "かつおのたたきと、大皿に料理を盛り合わせる皿鉢料理が代表格です。さばの姿ずしや、こんにゃく・たけのこ・りゅうきゅうをのせる田舎ずしなどすしの種類が多く、ゆずの酢や葉にんにくのぬたを使った香り豊かな味つけも特徴です。",
+    "signatureDishIds": [
+      "katsuo-no-tataki-kochi",
+      "sawachi-ryori",
+      "sabanosugatazushi-kochi",
+      "inakazushi-kochi",
+      "ha-ninniku-no-nuta-kochi",
+      "guru-ni-kochi"
+    ]
+  },
+  {
+    "slug": "fukuoka",
+    "name": "福岡県",
+    "region": "九州・沖縄",
+    "intro": "がめ煮、若鶏の水炊き、博多雑煮、胡麻鯖など、祝いの席から日常までを彩る料理が豊富です。もつ鍋ととんこつラーメンは全国に広まりました。有明海沿いではくつぞこやえつ、柳川ではどじょうを使った柳川なべが味わえます。",
+    "signatureDishIds": [
+      "gameni-gukuoka",
+      "wakadori-no-mizutaki-fukuoka",
+      "motsunabe",
+      "tonkotsu-ramen",
+      "hakatano-gomasaba-fukuoka",
+      "hakata-zouni-fukuoka"
+    ]
+  },
+  {
+    "slug": "saga",
+    "name": "佐賀県",
+    "region": "九州・沖縄",
+    "intro": "干満差の大きい有明海の幸が個性的で、むつごろうの蒲焼やわらすぼのみそ汁、くちぞこの煮付けが知られています。慶弔の席で出されるだぶ、箱に詰めて切り分ける須古ずし、鹿島の祭りで食べるふなんこぐいなど、行事の料理も受け継がれています。",
+    "signatureDishIds": [
+      "mutsugoro-no-kabayaki-saga",
+      "45-4-saga",
+      "45-6-saga",
+      "funanko-gui-saga",
+      "kuchizoko-no-nitsuke-saga",
+      "45-14-saga"
+    ]
+  },
+  {
+    "slug": "nagasaki",
+    "name": "長崎県",
+    "region": "九州・沖縄",
+    "intro": "海外との交流の歴史が食に色濃く残り、ちゃんぽんや皿うどん、ハトシ、ヒカド、カステラなど中国や西洋の影響を受けた料理が豊富です。島原の具雑煮、五島や島原の地獄炊き、大村寿司、対馬のいりやきなど、島や半島ごとの郷土料理もあります。",
+    "signatureDishIds": [
+      "46-8-nagasaki",
+      "sara-udon",
+      "guzouni-nagasaki",
+      "46-5-nagasaki",
+      "castella",
+      "46-12-nagasaki"
+    ]
+  },
+  {
+    "slug": "kumamoto",
+    "name": "熊本県",
+    "region": "九州・沖縄",
+    "intro": "れんこんの穴にからし味噌を詰めて揚げるからし蓮根と、馬刺しが代表格です。小麦粉のだごを野菜と煮るだご汁、さつまいもを包むいきなり団子、人吉・球磨のつぼん汁、阿蘇の高菜漬け、春雨を使う太平燕など、地域ごとの味が楽しめます。",
+    "signatureDishIds": [
+      "karashi-renkon-kumamoto",
+      "basashi-kumamoto",
+      "ikinari-dango-kumamoto",
+      "dagojiru-kumamoto",
+      "taipiien-kumamoto",
+      "itimonji-no-guruguru-kumamoto"
+    ]
+  },
+  {
+    "slug": "oita",
+    "name": "大分県",
+    "region": "九州・沖縄",
+    "intro": "小麦粉の平たい麺を使うだんご汁と、それにきな粉をまぶすやせうまが家庭の味です。とり天や鶏めしなど鶏肉の料理も多く、刺身をたれに漬けるりゅうきゅう、佐伯のごまだし、臼杵の黄飯など、海沿いの町にも名物があります。",
+    "signatureDishIds": [
+      "dangojiru-oita",
+      "toriten-oita",
+      "ryukyu-oita",
+      "yaseuma-oita",
+      "torimeshi-oita",
+      "gomadashi-oita"
+    ]
+  },
+  {
+    "slug": "miyazaki",
+    "name": "宮崎県",
+    "region": "九州・沖縄",
+    "intro": "焼いた魚と味噌をすり合わせ、冷たい汁にしてご飯にかける冷や汁が代表格です。延岡発祥とされるチキン南蛮、日南のおび天、鶏を使ったかっぽ鶏や地鶏料理に加え、椎葉など山間部には菜豆腐や稗を使う料理が伝わっています。",
+    "signatureDishIds": [
+      "hiyajiru-miyazaki",
+      "chikin-nanban-miyazaki",
+      "obiten-miyazaki",
+      "nadoufu-miyazaki",
+      "sakana-zushi-miyazaki",
+      "mehikari-no-karaage-miyazaki"
+    ]
+  },
+  {
+    "slug": "kagoshima",
+    "name": "鹿児島県",
+    "region": "九州・沖縄",
+    "intro": "黒豚やさつまいも、きびなごなど特産を生かした料理が豊富です。骨付き肉を味噌などで煮る豚骨、つけあげ（さつま揚げ）、さつま汁、地酒を使う酒ずしに、奄美の鶏飯や油ゾーメンなど島の料理が加わり、あくまきやかるかんといった菓子も有名です。",
+    "signatureDishIds": [
+      "keihan-kagoshima",
+      "tsukeage-kagoshima",
+      "tonkotsu-kagoshima",
+      "satsumajiru-kagoshima",
+      "kibinagonosashimi-kagoshima",
+      "karukan-kagoshima"
+    ]
+  },
+  {
+    "slug": "okinawa",
+    "name": "沖縄県",
+    "region": "九州・沖縄",
+    "intro": "琉球王国の宮廷料理と庶民の料理、海外との交流が重なって独自の食文化が育ちました。豚を余すことなく使うラフテーや足ティビチ、中身汁、豆腐と野菜を炒めるチャンプルー、沖縄そば、昆布を炒め煮にするクーブイリチーなどが代表的です。",
+    "signatureDishIds": [
+      "47-20-okinawa",
+      "47-11-okinawa",
+      "47-6-okinawa",
+      "47-18-okinawa",
+      "47-2-okinawa",
+      "47-8-okinawa"
+    ]
+  }
+]

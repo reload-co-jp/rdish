@@ -8,6 +8,7 @@ import {
   comparisonTitle,
 } from "../../lib/comparisons"
 import { allDishes } from "../../lib/dishes"
+import { prefectureByName, prefecturePath } from "../../lib/prefectures"
 import {
   dishesForRestaurant,
   nearbyRestaurants,
@@ -113,6 +114,8 @@ export const RestaurantRelated: FC<{ restaurant: RestaurantItem }> = ({
     dishes.flatMap((d) => articlesForDish(d.id))
   ).slice(0, MAX_ARTICLES)
 
+  const prefecture = prefectureByName(restaurant.prefecture)
+
   const collections = allCollections.filter((c) =>
     restaurant.cuisines.some((cuisine) => c.title.includes(cuisine))
   )
@@ -188,6 +191,11 @@ export const RestaurantRelated: FC<{ restaurant: RestaurantItem }> = ({
               {cuisine}の一覧
             </Link>
           ))}
+          {prefecture && (
+            <Link href={prefecturePath(prefecture.slug)}>
+              {prefecture.name}の郷土料理
+            </Link>
+          )}
           {collections.map((c) => (
             <Link key={c.slug} href={collectionPath(c.slug)}>
               {c.title}
