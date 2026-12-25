@@ -107,7 +107,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/confit/1.webp",
-      "/images/dishes/confit/3.webp"
+      "/images/dishes/confit/3.webp",
+      "/images/dishes/confit/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Confit",
@@ -216,7 +217,8 @@
     "spicinessScore": 1,
     "images": [
       "/images/dishes/ahijo/2.webp",
-      "/images/dishes/ahijo/3.webp"
+      "/images/dishes/ahijo/3.webp",
+      "/images/dishes/ahijo/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Al_ajillo",
@@ -1078,7 +1080,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/braise/1.webp",
-      "/images/dishes/braise/3.webp"
+      "/images/dishes/braise/3.webp",
+      "/images/dishes/braise/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Braising",
@@ -1710,7 +1713,8 @@
     "heavinessScore": 3,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/pate/1.webp"
+      "/images/dishes/pate/1.webp",
+      "/images/dishes/pate/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/P%C3%A2t%C3%A9",
@@ -2624,7 +2628,9 @@
     "heavinessScore": 1,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/kale/1.webp"
+      "/images/dishes/kale/1.webp",
+      "/images/dishes/kale/2.webp",
+      "/images/dishes/kale/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Kale",
@@ -2776,7 +2782,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/porcini/1.webp",
-      "/images/dishes/porcini/3.webp"
+      "/images/dishes/porcini/3.webp",
+      "/images/dishes/porcini/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Boletus_edulis",
@@ -3148,7 +3155,9 @@
     "heavinessScore": 1,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/dill/1.webp"
+      "/images/dishes/dill/1.webp",
+      "/images/dishes/dill/2.webp",
+      "/images/dishes/dill/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Dill",
@@ -4835,7 +4844,9 @@
     "heavinessScore": 2,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/aioli/1.webp"
+      "/images/dishes/aioli/1.webp",
+      "/images/dishes/aioli/2.webp",
+      "/images/dishes/aioli/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Aioli",
@@ -5121,7 +5132,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/tapenade/1.webp",
-      "/images/dishes/tapenade/3.webp"
+      "/images/dishes/tapenade/3.webp",
+      "/images/dishes/tapenade/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Tapenade",
@@ -6460,7 +6472,8 @@
     "heavinessScore": 1,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/fonds/2.webp"
+      "/images/dishes/fonds/2.webp",
+      "/images/dishes/fonds/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Stock",
@@ -8367,7 +8380,9 @@
     "heavinessScore": 3,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/gnocchi/1.webp"
+      "/images/dishes/gnocchi/1.webp",
+      "/images/dishes/gnocchi/2.webp",
+      "/images/dishes/gnocchi/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Gnocchi",
@@ -8446,7 +8461,11 @@
     "uniquenessScore": 4,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/galette/1.webp",
+      "/images/dishes/galette/2.webp",
+      "/images/dishes/galette/3.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Galette",
       "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%AC%E3%83%83%E3%83%88",
@@ -9485,7 +9504,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/quiche/1.webp",
-      "/images/dishes/quiche/2.webp"
+      "/images/dishes/quiche/2.webp",
+      "/images/dishes/quiche/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Quiche",
@@ -9860,7 +9880,9 @@
     "heavinessScore": 2,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/salade_nicoise/1.webp"
+      "/images/dishes/salade_nicoise/1.webp",
+      "/images/dishes/salade_nicoise/2.webp",
+      "/images/dishes/salade_nicoise/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Salade_ni%C3%A7oise",
@@ -9972,7 +9994,8 @@
     "heavinessScore": 4,
     "spicinessScore": 1,
     "images": [
-      "/images/dishes/moussaka/1.webp"
+      "/images/dishes/moussaka/1.webp",
+      "/images/dishes/moussaka/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Moussaka",
@@ -11526,7 +11549,9 @@
     "heavinessScore": 5,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/fondue/1.webp"
+      "/images/dishes/fondue/1.webp",
+      "/images/dishes/fondue/2.webp",
+      "/images/dishes/fondue/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Fondue",
@@ -12049,7 +12074,8 @@
     "heavinessScore": 2,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/tempura/1.webp"
+      "/images/dishes/tempura/1.webp",
+      "/images/dishes/tempura/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Tempura",
@@ -12723,7 +12749,10 @@
     "uniquenessScore": 1,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/mushroom/1.webp",
+      "/images/dishes/mushroom/2.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Mushroom",
       "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AB%E3%83%BC%E3%83%A0",
@@ -13589,7 +13618,9 @@
     "heavinessScore": 2,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/pilaf/1.webp"
+      "/images/dishes/pilaf/1.webp",
+      "/images/dishes/pilaf/2.webp",
+      "/images/dishes/pilaf/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Pilaf",
@@ -13735,7 +13766,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/croque_madame/2.webp",
-      "/images/dishes/croque_madame/3.webp"
+      "/images/dishes/croque_madame/3.webp",
+      "/images/dishes/croque_madame/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Croque_monsieur",
@@ -14800,7 +14832,8 @@
     "spicinessScore": 1,
     "images": [
       "/images/dishes/peking-duck/1.webp",
-      "/images/dishes/peking-duck/3.webp"
+      "/images/dishes/peking-duck/3.webp",
+      "/images/dishes/peking-duck/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Peking_duck",
@@ -15068,7 +15101,8 @@
     "heavinessScore": 2,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/san-nakji/3.webp"
+      "/images/dishes/san-nakji/3.webp",
+      "/images/dishes/san-nakji/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/San-nakji",
@@ -15362,7 +15396,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/fricassee/1.webp",
-      "/images/dishes/fricassee/2.webp"
+      "/images/dishes/fricassee/2.webp",
+      "/images/dishes/fricassee/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Fricassee",
@@ -15473,7 +15508,8 @@
     "spicinessScore": 1,
     "images": [
       "/images/dishes/aglio-e-olio/1.webp",
-      "/images/dishes/aglio-e-olio/2.webp"
+      "/images/dishes/aglio-e-olio/2.webp",
+      "/images/dishes/aglio-e-olio/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Spaghetti_aglio_e_olio",
@@ -16875,7 +16911,10 @@
     "uniquenessScore": 3,
     "heavinessScore": 2,
     "spicinessScore": 2,
-    "images": [],
+    "images": [
+      "/images/dishes/yu-xiang-rou-si/1.webp",
+      "/images/dishes/yu-xiang-rou-si/2.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Fish-fragrant_eggplant",
       "https://ja.wikipedia.org/wiki/%E9%AD%9A%E9%A6%99%E8%82%89%E7%B5%B2",
@@ -18475,7 +18514,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/dong-po-rou/1.webp",
-      "/images/dishes/dong-po-rou/3.webp"
+      "/images/dishes/dong-po-rou/3.webp",
+      "/images/dishes/dong-po-rou/2.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%9D%A1%E8%82%89",
@@ -18812,7 +18852,11 @@
     "uniquenessScore": 4,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/ikanago/1.webp",
+      "/images/dishes/ikanago/2.webp",
+      "/images/dishes/ikanago/3.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%AB%E3%83%8A%E3%82%B4",
       "https://web-japan.org/kidsweb/cool/21/202103_ikanago-en.html"
@@ -19416,7 +19460,10 @@
     "uniquenessScore": 4,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/obi-ten/1.webp",
+      "/images/dishes/obi-ten/2.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Kamaboko",
       "https://ja.wikipedia.org/wiki/%E9%A3%AB%E8%82%A5%E5%A4%A9",
@@ -20319,7 +20366,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/minestrone/1.webp",
-      "/images/dishes/minestrone/3.webp"
+      "/images/dishes/minestrone/3.webp",
+      "/images/dishes/minestrone/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Minestrone",
@@ -20839,7 +20887,9 @@
     "uniquenessScore": 4,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/ganjang-gejang/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%82%B8%E3%83%A3%E3%83%B3",
       "https://www.maangchi.com/recipe/ganjang-gejang"
@@ -20920,7 +20970,11 @@
     "uniquenessScore": 2,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/japchae/1.webp",
+      "/images/dishes/japchae/2.webp",
+      "/images/dishes/japchae/3.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Japchae",
       "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%97%E3%83%81%E3%82%A7",
@@ -21023,7 +21077,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 3,
     "spicinessScore": 1,
-    "images": [],
+    "images": [
+      "/images/dishes/dak-hanmari/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Dak_hanmari",
       "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%83%83%E3%82%AB%E3%83%B3%E3%83%9E%E3%83%AA",
@@ -21218,7 +21274,10 @@
     "uniquenessScore": 3,
     "heavinessScore": 4,
     "spicinessScore": 4,
-    "images": [],
+    "images": [
+      "/images/dishes/gamjatang/1.webp",
+      "/images/dishes/gamjatang/2.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Gamjatang",
       "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%A0%E3%82%B8%E3%83%A3%E3%82%BF%E3%83%B3",
@@ -21515,7 +21574,11 @@
     "uniquenessScore": 1,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/jumeokbap/1.webp",
+      "/images/dishes/jumeokbap/2.webp",
+      "/images/dishes/jumeokbap/3.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Jumeokbap",
       "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A5%E3%83%A2%E3%83%83%E3%83%91",
@@ -22025,7 +22088,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/gelee/1.webp",
-      "/images/dishes/gelee/3.webp"
+      "/images/dishes/gelee/3.webp",
+      "/images/dishes/gelee/2.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%AA%E3%83%BC",
@@ -22101,7 +22165,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/roti/1.webp",
-      "/images/dishes/roti/3.webp"
+      "/images/dishes/roti/3.webp",
+      "/images/dishes/roti/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Roasting",
@@ -22839,7 +22904,8 @@
     "heavinessScore": 2,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/deglaze/1.webp"
+      "/images/dishes/deglaze/1.webp",
+      "/images/dishes/deglaze/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Deglazing_(cooking)",
@@ -22984,7 +23050,8 @@
     "heavinessScore": 1,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/infuse/1.jpg"
+      "/images/dishes/infuse/1.jpg",
+      "/images/dishes/infuse/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Infusion",
@@ -23250,7 +23317,9 @@
     "uniquenessScore": 2,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/coating/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Coating",
       "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0",
@@ -23680,7 +23749,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/baba-ganoush/1.webp",
-      "/images/dishes/baba-ganoush/2.webp"
+      "/images/dishes/baba-ganoush/2.webp",
+      "/images/dishes/baba-ganoush/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Baba_ghanoush",
@@ -24848,7 +24918,8 @@
     "heavinessScore": 1,
     "spicinessScore": 3,
     "images": [
-      "/images/dishes/horseradish/1.webp"
+      "/images/dishes/horseradish/1.webp",
+      "/images/dishes/horseradish/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Horseradish",
@@ -25183,7 +25254,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/paprika/1.webp",
-      "/images/dishes/paprika/2.webp"
+      "/images/dishes/paprika/2.webp",
+      "/images/dishes/paprika/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Bell_pepper",
@@ -25612,7 +25684,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/truffle/1.webp",
-      "/images/dishes/truffle/3.webp"
+      "/images/dishes/truffle/3.webp",
+      "/images/dishes/truffle/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Truffle",
@@ -26981,7 +27054,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/mussel/1.webp",
-      "/images/dishes/mussel/2.webp"
+      "/images/dishes/mussel/2.webp",
+      "/images/dishes/mussel/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Mussel",
@@ -27692,7 +27766,9 @@
     "heavinessScore": 4,
     "spicinessScore": 2,
     "images": [
-      "/images/dishes/butter-chicken-curry/2.webp"
+      "/images/dishes/butter-chicken-curry/2.webp",
+      "/images/dishes/butter-chicken-curry/1.webp",
+      "/images/dishes/butter-chicken-curry/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Butter_chicken",
@@ -28039,7 +28115,8 @@
     "spicinessScore": 1,
     "images": [
       "/images/dishes/bun-cha/1.webp",
-      "/images/dishes/bun-cha/3.webp"
+      "/images/dishes/bun-cha/3.webp",
+      "/images/dishes/bun-cha/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Bun_cha",
@@ -28358,7 +28435,9 @@
     "heavinessScore": 3,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/piroshki/1.webp"
+      "/images/dishes/piroshki/1.webp",
+      "/images/dishes/piroshki/2.webp",
+      "/images/dishes/piroshki/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Pirozhki",
@@ -28476,7 +28555,8 @@
     "spicinessScore": 3,
     "images": [
       "/images/dishes/enchilada/1.webp",
-      "/images/dishes/enchilada/2.webp"
+      "/images/dishes/enchilada/2.webp",
+      "/images/dishes/enchilada/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Enchilada",
@@ -28920,7 +29000,9 @@
     "uniquenessScore": 2,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/bouillon/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Bouillon",
       "https://ja.wikipedia.org/wiki/%E3%83%96%E3%82%A4%E3%83%A8%E3%83%B3",
@@ -31132,7 +31214,8 @@
     "heavinessScore": 2,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/hiyashi-ramen/2.webp"
+      "/images/dishes/hiyashi-ramen/2.webp",
+      "/images/dishes/hiyashi-ramen/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E5%86%B7%E3%82%84%E3%81%97%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3",
@@ -31404,7 +31487,8 @@
     "heavinessScore": 1,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/tama-konnyaku/2.jpg"
+      "/images/dishes/tama-konnyaku/2.jpg",
+      "/images/dishes/tama-konnyaku/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%B3%E3%83%8B%E3%83%A3%E3%82%AF",
@@ -36204,7 +36288,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/pita-bread/1.webp",
-      "/images/dishes/pita-bread/2.webp"
+      "/images/dishes/pita-bread/2.webp",
+      "/images/dishes/pita-bread/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Pita",
@@ -36798,7 +36883,8 @@
     "spicinessScore": 1,
     "images": [
       "/images/dishes/trippa/1.webp",
-      "/images/dishes/trippa/2.webp"
+      "/images/dishes/trippa/2.webp",
+      "/images/dishes/trippa/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Tripe",
@@ -38143,7 +38229,9 @@
     "heavinessScore": 3,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/baked-beans/1.webp"
+      "/images/dishes/baked-beans/1.webp",
+      "/images/dishes/baked-beans/2.webp",
+      "/images/dishes/baked-beans/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Baked_beans",
@@ -38803,7 +38891,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/wonton/1.webp",
-      "/images/dishes/wonton/2.webp"
+      "/images/dishes/wonton/2.webp",
+      "/images/dishes/wonton/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Wonton",
@@ -39966,7 +40055,8 @@
     "spicinessScore": 1,
     "images": [
       "/images/dishes/spring-roll/1.webp",
-      "/images/dishes/spring-roll/3.webp"
+      "/images/dishes/spring-roll/3.webp",
+      "/images/dishes/spring-roll/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Spring_roll",
@@ -42035,7 +42125,9 @@
     "uniquenessScore": 2,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/qing-jiao-rou-si/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Sichuan_cuisine",
       "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%A4%92%E8%82%89%E7%B5%B2",
@@ -42428,7 +42520,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 2,
     "spicinessScore": 2,
-    "images": [],
+    "images": [
+      "/images/dishes/suan-ni-bai-rou/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Sichuan_cuisine",
       "https://ja.wikipedia.org/wiki/%E5%9B%9B%E5%B7%9D%E6%96%99%E7%90%86",
@@ -42896,7 +42990,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 3,
     "spicinessScore": 2,
-    "images": [],
+    "images": [
+      "/images/dishes/yu-xiang-qie-zi/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Sichuan_cuisine",
       "https://ja.wikipedia.org/wiki/%E9%BA%BB%E5%A9%86%E8%8C%84%E5%AD%90",
@@ -43011,7 +43107,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 4,
     "spicinessScore": 4,
-    "images": [],
+    "images": [
+      "/images/dishes/shui-zhu-rou-pian/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E6%B0%B4%E7%85%AE%E8%82%89%E7%89%87",
       "https://www.chinasichuanfood.com/water-boiled-pork-slices/"
@@ -44924,7 +45022,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/ika-ninjin/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%81%84%E3%81%8B%E3%81%AB%E3%82%93%E3%81%98%E3%82%93",
       "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/ika_ninjin_fukushima.html"
@@ -45275,7 +45375,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/radium-tamago/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E6%B8%A9%E6%B3%89%E5%8D%B5",
       "https://www.f-kankou.jp/souvenir/1296"
@@ -45989,7 +46091,10 @@
     "uniquenessScore": 4,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/tessa/1.webp",
+      "/images/dishes/tessa/2.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%81%B5%E3%81%90%E6%96%99%E7%90%86",
       "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/"
@@ -47505,7 +47610,8 @@
     "heavinessScore": 1,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/arame/1.png"
+      "/images/dishes/arame/1.png",
+      "/images/dishes/arame/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Arame",
@@ -47580,7 +47686,11 @@
     "uniquenessScore": 3,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/sasage/1.webp",
+      "/images/dishes/sasage/2.webp",
+      "/images/dishes/sasage/3.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Vigna_unguiculata",
       "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%B5%E3%82%B2",
@@ -49723,7 +49833,9 @@
     "uniquenessScore": 4,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/jiu-niang/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Jiuniang",
       "https://ja.wikipedia.org/wiki/%E9%85%92%E9%86%B8",
@@ -50873,7 +50985,8 @@
     "spicinessScore": 3,
     "images": [
       "/images/dishes/hua-jiao/1.jpg",
-      "/images/dishes/hua-jiao/3.jpg"
+      "/images/dishes/hua-jiao/3.jpg",
+      "/images/dishes/hua-jiao/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Sichuan_pepper",
@@ -51813,7 +51926,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/beef-stew/1.webp",
-      "/images/dishes/beef-stew/3.webp"
+      "/images/dishes/beef-stew/3.webp",
+      "/images/dishes/beef-stew/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Stew",
@@ -52098,7 +52212,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 4,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/pate-de-campagne/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/P%C3%A2t%C3%A9_de_campagne",
       "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%86%E3%83%BB%E3%83%89%E3%83%BB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%BC%E3%83%8B%E3%83%A5",
@@ -52564,7 +52680,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/anglaise/1.webp",
-      "/images/dishes/anglaise/2.webp"
+      "/images/dishes/anglaise/2.webp",
+      "/images/dishes/anglaise/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/%C3%80_l%27anglaise",
@@ -54294,7 +54411,8 @@
     "heavinessScore": 1,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/fariner/1.webp"
+      "/images/dishes/fariner/1.webp",
+      "/images/dishes/fariner/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Flour",
@@ -54470,7 +54588,10 @@
     "uniquenessScore": 3,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/fines-herbes/1.webp",
+      "/images/dishes/fines-herbes/2.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Fines_herbes",
       "https://www.britannica.com/topic/fines-herbes"
@@ -55014,7 +55135,8 @@
     "heavinessScore": 1,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/herbes-de-provence/1.webp"
+      "/images/dishes/herbes-de-provence/1.webp",
+      "/images/dishes/herbes-de-provence/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Herbes_de_Provence",
@@ -56475,7 +56597,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/yorkshire-pudding/1.webp",
-      "/images/dishes/yorkshire-pudding/2.webp"
+      "/images/dishes/yorkshire-pudding/2.webp",
+      "/images/dishes/yorkshire-pudding/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Yorkshire_pudding",
@@ -58531,7 +58654,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/chapati/1.webp",
-      "/images/dishes/chapati/3.webp"
+      "/images/dishes/chapati/3.webp",
+      "/images/dishes/chapati/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Chapati",
@@ -59261,7 +59385,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/croqueta/1.webp",
-      "/images/dishes/croqueta/2.webp"
+      "/images/dishes/croqueta/2.webp",
+      "/images/dishes/croqueta/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Croquette",
@@ -60021,7 +60146,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/sofrito/1.webp",
-      "/images/dishes/sofrito/2.webp"
+      "/images/dishes/sofrito/2.webp",
+      "/images/dishes/sofrito/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Sofrito",
@@ -60180,7 +60306,9 @@
     "heavinessScore": 3,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/bocadillo/1.webp"
+      "/images/dishes/bocadillo/1.webp",
+      "/images/dishes/bocadillo/2.webp",
+      "/images/dishes/bocadillo/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Bocadillo",
@@ -60256,7 +60384,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/pisto-manchego/1.webp",
-      "/images/dishes/pisto-manchego/3.webp"
+      "/images/dishes/pisto-manchego/3.webp",
+      "/images/dishes/pisto-manchego/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Pisto",
@@ -60731,7 +60860,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/pan-con-tomate/1.webp",
-      "/images/dishes/pan-con-tomate/3.webp"
+      "/images/dishes/pan-con-tomate/3.webp",
+      "/images/dishes/pan-con-tomate/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Pa_amb_tom%C3%A0quet",
@@ -61504,7 +61634,9 @@
     "uniquenessScore": 4,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/ajo-blanco/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Ajoblanco",
       "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%9B%E3%83%BB%E3%83%96%E3%83%A9%E3%83%B3%E3%82%B3",
@@ -61737,7 +61869,10 @@
     "uniquenessScore": 2,
     "heavinessScore": 1,
     "spicinessScore": 2,
-    "images": [],
+    "images": [
+      "/images/dishes/curry-powder/1.webp",
+      "/images/dishes/curry-powder/2.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Curry_powder",
       "https://www.mccormick.com/products/mccormick-curry-powder-1-75-oz"
@@ -62660,7 +62795,8 @@
     "spicinessScore": 2,
     "images": [
       "/images/dishes/pakora/1.webp",
-      "/images/dishes/pakora/3.webp"
+      "/images/dishes/pakora/3.webp",
+      "/images/dishes/pakora/2.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%91%E3%82%B3%E3%83%A9",
@@ -63514,7 +63650,10 @@
     "uniquenessScore": 2,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/yaki-nasu/1.webp",
+      "/images/dishes/yaki-nasu/2.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Eggplant",
       "https://ja.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E3%81%AA%E3%81%99",
@@ -65300,7 +65439,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/stamppot/1.webp",
-      "/images/dishes/stamppot/3.webp"
+      "/images/dishes/stamppot/3.webp",
+      "/images/dishes/stamppot/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Stamppot",
@@ -65942,7 +66082,10 @@
     "uniquenessScore": 4,
     "heavinessScore": 3,
     "spicinessScore": 4,
-    "images": [],
+    "images": [
+      "/images/dishes/bo-bo-ji/1.webp",
+      "/images/dishes/bo-bo-ji/2.webp"
+    ],
     "source": [
       "https://www.tasteatlas.com/bobo-ji"
     ]
@@ -68353,7 +68496,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/karubi/1.webp",
-      "/images/dishes/karubi/2.webp"
+      "/images/dishes/karubi/2.webp",
+      "/images/dishes/karubi/3.webp"
     ]
   },
   {
@@ -68764,7 +68908,9 @@
     "uniquenessScore": 5,
     "heavinessScore": 5,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/zabuton/1.webp"
+    ]
   },
   {
     "id": "hire",
@@ -70218,7 +70364,8 @@
     "heavinessScore": 2,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/pizza-marinara/1.webp"
+      "/images/dishes/pizza-marinara/1.webp",
+      "/images/dishes/pizza-marinara/2.webp"
     ]
   },
   {
@@ -76723,7 +76870,9 @@
     "heavinessScore": 4,
     "spicinessScore": 2,
     "images": [
-      "/images/dishes/khao-soi/1.webp"
+      "/images/dishes/khao-soi/1.webp",
+      "/images/dishes/khao-soi/2.webp",
+      "/images/dishes/khao-soi/3.webp"
     ]
   },
   {
@@ -78434,7 +78583,8 @@
     "heavinessScore": 2,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/bami/3.webp"
+      "/images/dishes/bami/3.webp",
+      "/images/dishes/bami/1.webp"
     ]
   },
   {
@@ -79814,7 +79964,11 @@
     "uniquenessScore": 4,
     "heavinessScore": 4,
     "spicinessScore": 1,
-    "images": []
+    "images": [
+      "/images/dishes/or-suan/1.webp",
+      "/images/dishes/or-suan/2.webp",
+      "/images/dishes/or-suan/3.webp"
+    ]
   },
   {
     "id": "ho-mok-thale",
@@ -82489,7 +82643,9 @@
     "heavinessScore": 1,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/aspic/2.webp"
+      "/images/dishes/aspic/2.webp",
+      "/images/dishes/aspic/1.webp",
+      "/images/dishes/aspic/3.webp"
     ]
   },
   {
@@ -84226,7 +84382,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/wonton-noodles/2.webp",
-      "/images/dishes/wonton-noodles/3.webp"
+      "/images/dishes/wonton-noodles/3.webp",
+      "/images/dishes/wonton-noodles/1.webp"
     ]
   },
   {
@@ -86447,7 +86604,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/chomphu/1.webp"
+    ]
   },
   {
     "id": "lamyai",
@@ -87055,7 +87214,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/custard-apple/1.jpg",
-      "/images/dishes/custard-apple/2.jpg"
+      "/images/dishes/custard-apple/2.jpg",
+      "/images/dishes/custard-apple/3.webp"
     ]
   },
   {
@@ -87198,7 +87358,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/guava/1.jpg",
-      "/images/dishes/guava/3.jpg"
+      "/images/dishes/guava/3.jpg",
+      "/images/dishes/guava/2.webp"
     ]
   },
   {
@@ -87409,7 +87570,9 @@
     "uniquenessScore": 4,
     "heavinessScore": 2,
     "spicinessScore": 3,
-    "images": []
+    "images": [
+      "/images/dishes/nam-prik-phao/1.webp"
+    ]
   },
   {
     "id": "krathiam-dong",
@@ -88502,7 +88665,10 @@
     "uniquenessScore": 3,
     "heavinessScore": 4,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/tontoro/1.webp",
+      "/images/dishes/tontoro/2.webp"
+    ]
   },
   {
     "id": "creme-fraiche",
@@ -89464,7 +89630,11 @@
     "uniquenessScore": 4,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/che/1.webp",
+      "/images/dishes/che/2.webp",
+      "/images/dishes/che/3.webp"
+    ]
   },
   {
     "id": "snowball-cookie",
@@ -89783,7 +89953,9 @@
     "uniquenessScore": 2,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/chinese-noodles/1.webp"
+    ]
   },
   {
     "id": "o-a-chian",
@@ -90886,7 +91058,10 @@
     "uniquenessScore": 5,
     "heavinessScore": 3,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/blodpudding/1.webp",
+      "/images/dishes/blodpudding/2.webp"
+    ]
   },
   {
     "id": "blodkorv",
@@ -91894,7 +92069,9 @@
     "uniquenessScore": 4,
     "heavinessScore": 5,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/palt/1.webp"
+    ]
   },
   {
     "id": "pitepalt",
@@ -93083,7 +93260,11 @@
     "uniquenessScore": 5,
     "heavinessScore": 4,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/smorgastarta/1.webp",
+      "/images/dishes/smorgastarta/2.webp",
+      "/images/dishes/smorgastarta/3.webp"
+    ]
   },
   {
     "id": "stekt-stromming",
@@ -93596,7 +93777,9 @@
     "uniquenessScore": 4,
     "heavinessScore": 3,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/zeeuwse-bolus/1.webp"
+    ]
   },
   {
     "id": "waterzooi",
@@ -93679,7 +93862,9 @@
     "heavinessScore": 3,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/waterzooi/2.webp"
+      "/images/dishes/waterzooi/2.webp",
+      "/images/dishes/waterzooi/1.webp",
+      "/images/dishes/waterzooi/3.webp"
     ]
   },
   {
@@ -94478,7 +94663,8 @@
     "heavinessScore": 3,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/gerookte-paling/1.webp"
+      "/images/dishes/gerookte-paling/1.webp",
+      "/images/dishes/gerookte-paling/2.webp"
     ]
   },
   {
@@ -94795,7 +94981,10 @@
     "uniquenessScore": 4,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/pao-de-queijo/1.webp",
+      "/images/dishes/pao-de-queijo/2.webp"
+    ]
   },
   {
     "id": "moqueca",
@@ -95214,7 +95403,9 @@
     "heavinessScore": 2,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/acai/2.jpg"
+      "/images/dishes/acai/2.jpg",
+      "/images/dishes/acai/1.webp",
+      "/images/dishes/acai/3.webp"
     ]
   },
   {
@@ -97049,7 +97240,9 @@
     "uniquenessScore": 4,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/long-jing-xia-ren/1.webp"
+    ]
   },
   {
     "id": "jiao-hua-ji",
@@ -98155,7 +98348,8 @@
     "spicinessScore": 2,
     "images": [
       "/images/dishes/general-tso-chicken/1.jpg",
-      "/images/dishes/general-tso-chicken/3.jpg"
+      "/images/dishes/general-tso-chicken/3.jpg",
+      "/images/dishes/general-tso-chicken/2.webp"
     ]
   },
   {
@@ -101053,7 +101247,8 @@
     "spicinessScore": 2,
     "images": [
       "/images/dishes/beef-noodle-soup/1.jpg",
-      "/images/dishes/beef-noodle-soup/3.jpg"
+      "/images/dishes/beef-noodle-soup/3.jpg",
+      "/images/dishes/beef-noodle-soup/2.webp"
     ]
   },
   {
@@ -101124,7 +101319,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/hua-sheng-tang/1.webp"
+    ]
   },
   {
     "similarItems": [
@@ -103772,7 +103969,9 @@
       "https://en.wikipedia.org/wiki/Sauerkraut"
     ],
     "images": [
-      "/images/dishes/sauerkraut/2.jpg"
+      "/images/dishes/sauerkraut/2.jpg",
+      "/images/dishes/sauerkraut/1.webp",
+      "/images/dishes/sauerkraut/3.webp"
     ]
   },
   {
@@ -103853,7 +104052,8 @@
     ],
     "images": [
       "/images/dishes/umeboshi/1.jpg",
-      "/images/dishes/umeboshi/2.jpg"
+      "/images/dishes/umeboshi/2.jpg",
+      "/images/dishes/umeboshi/3.webp"
     ]
   },
   {
@@ -104954,7 +105154,8 @@
     ],
     "images": [
       "/images/dishes/snakehead-fish/1.png",
-      "/images/dishes/snakehead-fish/3.jpg"
+      "/images/dishes/snakehead-fish/3.jpg",
+      "/images/dishes/snakehead-fish/2.webp"
     ]
   },
   {
@@ -107678,7 +107879,9 @@
       "https://www.honda.co.jp/tiller/yasai/unique/shadow-queen/",
       "https://www.yasainavi.com/blog/archive/687"
     ],
-    "images": []
+    "images": [
+      "/images/dishes/shadow-queen/1.webp"
+    ]
   },
   {
     "id": "swiss-chard",
@@ -108203,7 +108406,8 @@
       "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/nozawana_zuke.html"
     ],
     "images": [
-      "/images/dishes/nozawana/1.jpg"
+      "/images/dishes/nozawana/1.jpg",
+      "/images/dishes/nozawana/2.webp"
     ]
   },
   {
@@ -109094,7 +109298,8 @@
       "https://www.cotta.jp/special/article/?p=70466"
     ],
     "images": [
-      "/images/dishes/rhubarb/1.jpg"
+      "/images/dishes/rhubarb/1.jpg",
+      "/images/dishes/rhubarb/2.webp"
     ]
   },
   {
@@ -109279,7 +109484,9 @@
       "https://foodslink.jp/syokuzaihyakka/syun/vegitable/iceplant2.htm",
       "https://vegetable.alic.go.jp/yasaijoho/iroiro/1006_iroiro.html"
     ],
-    "images": []
+    "images": [
+      "/images/dishes/ice-plant/1.webp"
+    ]
   },
   {
     "id": "kiwano",
@@ -112784,7 +112991,9 @@
     "uniquenessScore": 5,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/tochi-mochi-tottori/1.webp"
+    ]
   },
   {
     "id": "oyagani-no-misoshiru",
@@ -151448,7 +151657,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/keihan-kagoshima/1.webp"
+    ]
   },
   {
     "id": "tsukeage-kagoshima",
@@ -152951,7 +153162,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/butadon-hokkaido/1.jpg",
-      "/images/dishes/butadon-hokkaido/2.jpg"
+      "/images/dishes/butadon-hokkaido/2.jpg",
+      "/images/dishes/butadon-hokkaido/3.webp"
     ]
   },
   {
@@ -155176,7 +155388,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 3,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/gomadashi-oita/1.webp"
+    ]
   },
   {
     "id": "ayuuruka-oita",
@@ -181380,7 +181594,9 @@
     "uniquenessScore": 4,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/koori-doufu-miyagi/1.webp"
+    ]
   },
   {
     "id": "shimi-daikon-miyagi",
@@ -181525,7 +181741,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/zunda/1.jpg",
-      "/images/dishes/zunda/2.jpg"
+      "/images/dishes/zunda/2.jpg",
+      "/images/dishes/zunda/3.webp"
     ]
   },
   {
@@ -183727,7 +183944,8 @@
       "https://ja.wikipedia.org/wiki/五香粉"
     ],
     "images": [
-      "/images/dishes/wu-xiang-fen/1.jpg"
+      "/images/dishes/wu-xiang-fen/1.jpg",
+      "/images/dishes/wu-xiang-fen/2.webp"
     ]
   },
   {
@@ -183800,7 +184018,8 @@
     ],
     "images": [
       "/images/dishes/allspice/1.jpg",
-      "/images/dishes/allspice/2.jpg"
+      "/images/dishes/allspice/2.jpg",
+      "/images/dishes/allspice/3.webp"
     ]
   },
   {
@@ -184207,7 +184426,8 @@
     ],
     "images": [
       "/images/dishes/clove/1.jpg",
-      "/images/dishes/clove/2.jpg"
+      "/images/dishes/clove/2.jpg",
+      "/images/dishes/clove/3.webp"
     ]
   },
   {
@@ -184373,7 +184593,9 @@
       "https://ja.wikipedia.org/wiki/サンショウ"
     ],
     "images": [
-      "/images/dishes/sansho/1.jpg"
+      "/images/dishes/sansho/1.jpg",
+      "/images/dishes/sansho/2.webp",
+      "/images/dishes/sansho/3.webp"
     ]
   },
   {
@@ -184788,7 +185010,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/spearmint/1.jpg",
-      "/images/dishes/spearmint/2.jpg"
+      "/images/dishes/spearmint/2.jpg",
+      "/images/dishes/spearmint/3.webp"
     ]
   },
   {
@@ -185223,7 +185446,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/vanilla/1.jpg",
-      "/images/dishes/vanilla/3.jpg"
+      "/images/dishes/vanilla/3.jpg",
+      "/images/dishes/vanilla/2.webp"
     ]
   },
   {
@@ -185682,7 +185906,10 @@
       "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/yuzu_gosyo_fukuoka.html",
       "https://www.sbfoods.co.jp/recipe/pickup/detail/036.html"
     ],
-    "images": []
+    "images": [
+      "/images/dishes/yuzu-kosho/1.webp",
+      "/images/dishes/yuzu-kosho/2.webp"
+    ]
   },
   {
     "id": "wasabi",
@@ -185763,7 +185990,8 @@
     ],
     "images": [
       "/images/dishes/wasabi/1.jpg",
-      "/images/dishes/wasabi/3.jpg"
+      "/images/dishes/wasabi/3.jpg",
+      "/images/dishes/wasabi/2.webp"
     ]
   },
   {
@@ -185938,7 +186166,8 @@
       "https://ja.wikipedia.org/wiki/%E3%82%B2%E3%83%83%E3%82%B1%E3%82%A4%E3%82%B8%E3%83%A5"
     ],
     "images": [
-      "/images/dishes/bay-leaf/1.jpg"
+      "/images/dishes/bay-leaf/1.jpg",
+      "/images/dishes/bay-leaf/2.webp"
     ]
   },
   {
@@ -187261,7 +187490,9 @@
     "heavinessScore": 3,
     "spicinessScore": 1,
     "images": [
-      "/images/dishes/satay/1.jpg"
+      "/images/dishes/satay/1.jpg",
+      "/images/dishes/satay/2.webp",
+      "/images/dishes/satay/3.webp"
     ]
   },
   {
@@ -190426,7 +190657,8 @@
     "spicinessScore": 1,
     "images": [
       "/images/dishes/ba-wan/1.jpg",
-      "/images/dishes/ba-wan/2.jpg"
+      "/images/dishes/ba-wan/2.jpg",
+      "/images/dishes/ba-wan/3.webp"
     ]
   },
   {
@@ -191153,7 +191385,9 @@
     "uniquenessScore": 5,
     "heavinessScore": 2,
     "spicinessScore": 1,
-    "images": []
+    "images": [
+      "/images/dishes/tiet-canh/1.webp"
+    ]
   },
   {
     "id": "tongzi-dan",
@@ -191749,7 +191983,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/karaage/1.jpg",
-      "/images/dishes/karaage/2.jpg"
+      "/images/dishes/karaage/2.jpg",
+      "/images/dishes/karaage/3.webp"
     ]
   },
   {
@@ -191846,7 +192081,9 @@
     "heavinessScore": 2,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/yu-wan/1.jpg"
+      "/images/dishes/yu-wan/1.jpg",
+      "/images/dishes/yu-wan/2.webp",
+      "/images/dishes/yu-wan/3.webp"
     ]
   },
   {
@@ -192285,7 +192522,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/ganmodoki/1.jpg",
-      "/images/dishes/ganmodoki/2.jpg"
+      "/images/dishes/ganmodoki/2.jpg",
+      "/images/dishes/ganmodoki/3.webp"
     ]
   },
   {
@@ -192833,7 +193071,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/mochi/1.jpg",
-      "/images/dishes/mochi/2.jpg"
+      "/images/dishes/mochi/2.jpg",
+      "/images/dishes/mochi/3.webp"
     ]
   },
   {
@@ -195015,7 +195254,9 @@
     "heavinessScore": 1,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/chazuke/1.jpg"
+      "/images/dishes/chazuke/1.jpg",
+      "/images/dishes/chazuke/2.webp",
+      "/images/dishes/chazuke/3.webp"
     ]
   },
   {
@@ -195158,7 +195399,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/hatcho-miso/2.jpg",
-      "/images/dishes/hatcho-miso/3.jpg"
+      "/images/dishes/hatcho-miso/3.jpg",
+      "/images/dishes/hatcho-miso/1.webp"
     ]
   },
   {
@@ -195293,7 +195535,9 @@
     "uniquenessScore": 1,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/yaki-fu/1.webp"
+    ]
   },
   {
     "id": "motsu-nikomi",
@@ -197196,7 +197440,8 @@
     "spicinessScore": 1,
     "images": [
       "/images/dishes/empanada/1.jpg",
-      "/images/dishes/empanada/2.jpg"
+      "/images/dishes/empanada/2.jpg",
+      "/images/dishes/empanada/3.webp"
     ]
   },
   {
@@ -197344,7 +197589,8 @@
     "spicinessScore": 1,
     "images": [
       "/images/dishes/curry-pan/1.jpg",
-      "/images/dishes/curry-pan/2.jpg"
+      "/images/dishes/curry-pan/2.jpg",
+      "/images/dishes/curry-pan/3.webp"
     ]
   },
   {
@@ -197579,7 +197825,8 @@
     "spicinessScore": 1,
     "images": [
       "/images/dishes/groundnut-stew/1.jpg",
-      "/images/dishes/groundnut-stew/2.jpg"
+      "/images/dishes/groundnut-stew/2.jpg",
+      "/images/dishes/groundnut-stew/3.webp"
     ]
   },
   {
@@ -197729,7 +197976,8 @@
     "heavinessScore": 4,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/cordon-bleu/3.jpg"
+      "/images/dishes/cordon-bleu/3.jpg",
+      "/images/dishes/cordon-bleu/1.webp"
     ]
   },
   {
@@ -198042,7 +198290,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/pastitsio/1.jpg",
-      "/images/dishes/pastitsio/2.jpg"
+      "/images/dishes/pastitsio/2.jpg",
+      "/images/dishes/pastitsio/3.webp"
     ]
   },
   {
@@ -198370,7 +198619,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/mimolette/2.jpg",
-      "/images/dishes/mimolette/3.jpg"
+      "/images/dishes/mimolette/3.jpg",
+      "/images/dishes/mimolette/1.webp"
     ]
   },
   {
@@ -199626,7 +199876,9 @@
     "uniquenessScore": 2,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/qing-zheng-yu/1.webp"
+    ]
   },
   {
     "id": "har-gow",
@@ -199934,7 +200186,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/shepherds-pie/1.jpg",
-      "/images/dishes/shepherds-pie/2.jpg"
+      "/images/dishes/shepherds-pie/2.jpg",
+      "/images/dishes/shepherds-pie/3.webp"
     ]
   },
   {
@@ -201312,7 +201565,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/cappuccino/1.jpg",
-      "/images/dishes/cappuccino/2.jpg"
+      "/images/dishes/cappuccino/2.jpg",
+      "/images/dishes/cappuccino/3.webp"
     ]
   },
   {
@@ -201469,7 +201723,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/narazuke/1.webp"
+    ]
   },
   {
     "id": "karashi",
@@ -203210,7 +203466,8 @@
     "spicinessScore": 1,
     "images": [
       "/images/dishes/toltott-kaposzta/1.jpg",
-      "/images/dishes/toltott-kaposzta/2.jpg"
+      "/images/dishes/toltott-kaposzta/2.jpg",
+      "/images/dishes/toltott-kaposzta/3.webp"
     ]
   },
   {
@@ -203381,7 +203638,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/mangalica/1.jpg",
-      "/images/dishes/mangalica/2.jpg"
+      "/images/dishes/mangalica/2.jpg",
+      "/images/dishes/mangalica/3.webp"
     ]
   },
   {
@@ -203811,7 +204069,8 @@
     "heavinessScore": 4,
     "spicinessScore": 1,
     "images": [
-      "/images/dishes/porkolt/1.jpg"
+      "/images/dishes/porkolt/1.jpg",
+      "/images/dishes/porkolt/2.webp"
     ]
   },
   {
@@ -204072,7 +204331,8 @@
     "spicinessScore": 3,
     "images": [
       "/images/dishes/halaszle/1.jpg",
-      "/images/dishes/halaszle/2.jpg"
+      "/images/dishes/halaszle/2.jpg",
+      "/images/dishes/halaszle/3.webp"
     ]
   },
   {
@@ -204824,7 +205084,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/pork-chop/1.jpg",
-      "/images/dishes/pork-chop/2.jpg"
+      "/images/dishes/pork-chop/2.jpg",
+      "/images/dishes/pork-chop/3.webp"
     ]
   },
   {
@@ -205305,7 +205566,8 @@
     "spicinessScore": 3,
     "images": [
       "/images/dishes/salsa-sauce/1.jpg",
-      "/images/dishes/salsa-sauce/3.jpg"
+      "/images/dishes/salsa-sauce/3.jpg",
+      "/images/dishes/salsa-sauce/2.webp"
     ]
   },
   {
@@ -205393,7 +205655,8 @@
     "heavinessScore": 2,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/onion-sauce/1.jpg"
+      "/images/dishes/onion-sauce/1.jpg",
+      "/images/dishes/onion-sauce/2.webp"
     ]
   },
   {
@@ -205478,7 +205741,8 @@
     "spicinessScore": 1,
     "images": [
       "/images/dishes/brown-sauce/1.jpg",
-      "/images/dishes/brown-sauce/3.jpg"
+      "/images/dishes/brown-sauce/3.jpg",
+      "/images/dishes/brown-sauce/2.webp"
     ]
   },
   {
@@ -206032,7 +206296,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/ravigote-sauce/1.jpg",
-      "/images/dishes/ravigote-sauce/2.jpg"
+      "/images/dishes/ravigote-sauce/2.jpg",
+      "/images/dishes/ravigote-sauce/3.webp"
     ]
   },
   {
@@ -207748,7 +208013,8 @@
     "heavinessScore": 3,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/brodet/1.jpg"
+      "/images/dishes/brodet/1.jpg",
+      "/images/dishes/brodet/2.webp"
     ]
   },
   {
@@ -210939,7 +211205,9 @@
     "heavinessScore": 1,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/meju/1.jpg"
+      "/images/dishes/meju/1.jpg",
+      "/images/dishes/meju/2.webp",
+      "/images/dishes/meju/3.webp"
     ]
   },
   {
@@ -211630,7 +211898,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/makgeolli/1.jpg",
-      "/images/dishes/makgeolli/3.jpg"
+      "/images/dishes/makgeolli/3.jpg",
+      "/images/dishes/makgeolli/2.webp"
     ]
   },
   {
@@ -212149,7 +212418,8 @@
     "heavinessScore": 5,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/fatta/1.jpg"
+      "/images/dishes/fatta/1.jpg",
+      "/images/dishes/fatta/2.webp"
     ]
   },
   {
@@ -214823,7 +215093,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/frijoles-refritos/1.jpg",
-      "/images/dishes/frijoles-refritos/2.jpg"
+      "/images/dishes/frijoles-refritos/2.jpg",
+      "/images/dishes/frijoles-refritos/3.webp"
     ]
   },
   {
@@ -215183,7 +215454,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/atole/1.jpg",
-      "/images/dishes/atole/2.jpg"
+      "/images/dishes/atole/2.jpg",
+      "/images/dishes/atole/3.webp"
     ]
   },
   {
@@ -216728,7 +217000,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/kuzuyu/1.webp"
+    ]
   },
   {
     "id": "shogayaki",
@@ -217159,7 +217433,8 @@
     "heavinessScore": 3,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/nira-reba/1.jpg"
+      "/images/dishes/nira-reba/1.jpg",
+      "/images/dishes/nira-reba/2.webp"
     ]
   },
   {
@@ -217397,7 +217672,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/roll-cabbage/1.jpg",
-      "/images/dishes/roll-cabbage/2.jpg"
+      "/images/dishes/roll-cabbage/2.jpg",
+      "/images/dishes/roll-cabbage/3.webp"
     ]
   },
   {
@@ -219437,7 +219713,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/rice-pudding/1.jpg",
-      "/images/dishes/rice-pudding/2.jpg"
+      "/images/dishes/rice-pudding/2.jpg",
+      "/images/dishes/rice-pudding/3.webp"
     ]
   },
   {
@@ -219507,7 +219784,8 @@
     "heavinessScore": 1,
     "spicinessScore": 1,
     "images": [
-      "/images/dishes/lyutenitsa/1.jpg"
+      "/images/dishes/lyutenitsa/1.jpg",
+      "/images/dishes/lyutenitsa/2.webp"
     ]
   },
   {
@@ -223930,7 +224208,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/galette-des-rois/1.jpg",
-      "/images/dishes/galette-des-rois/2.jpg"
+      "/images/dishes/galette-des-rois/2.jpg",
+      "/images/dishes/galette-des-rois/3.webp"
     ]
   },
   {
@@ -224266,7 +224545,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/kheer/1.jpg",
-      "/images/dishes/kheer/2.jpg"
+      "/images/dishes/kheer/2.jpg",
+      "/images/dishes/kheer/3.webp"
     ]
   },
   {
@@ -225470,7 +225750,9 @@
     "heavinessScore": 4,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/moules-frites/1.jpg"
+      "/images/dishes/moules-frites/1.jpg",
+      "/images/dishes/moules-frites/2.webp",
+      "/images/dishes/moules-frites/3.webp"
     ]
   },
   {
@@ -225882,7 +226164,9 @@
     "heavinessScore": 1,
     "spicinessScore": 2,
     "images": [
-      "/images/dishes/hihatsumodoki/1.jpg"
+      "/images/dishes/hihatsumodoki/1.jpg",
+      "/images/dishes/hihatsumodoki/2.webp",
+      "/images/dishes/hihatsumodoki/3.webp"
     ]
   },
   {
@@ -226594,7 +226878,8 @@
     "heavinessScore": 1,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/okayu/1.jpg"
+      "/images/dishes/okayu/1.jpg",
+      "/images/dishes/okayu/2.webp"
     ]
   },
   {
@@ -226744,7 +227029,9 @@
     "uniquenessScore": 1,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/arajiru/1.webp"
+    ]
   },
   {
     "id": "amaebi-no-sashimi",
@@ -227021,7 +227308,8 @@
     "heavinessScore": 1,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/tsubugai/1.jpg"
+      "/images/dishes/tsubugai/1.jpg",
+      "/images/dishes/tsubugai/2.webp"
     ]
   },
   {
@@ -227302,7 +227590,9 @@
     "heavinessScore": 1,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/shishamo/1.jpg"
+      "/images/dishes/shishamo/1.jpg",
+      "/images/dishes/shishamo/2.webp",
+      "/images/dishes/shishamo/3.webp"
     ]
   },
   {
@@ -227975,7 +228265,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/saya-ingen/1.jpg",
-      "/images/dishes/saya-ingen/2.jpg"
+      "/images/dishes/saya-ingen/2.jpg",
+      "/images/dishes/saya-ingen/3.webp"
     ]
   },
   {
@@ -229032,7 +229323,8 @@
     "heavinessScore": 1,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/sakekasu/1.jpg"
+      "/images/dishes/sakekasu/1.jpg",
+      "/images/dishes/sakekasu/2.webp"
     ]
   },
   {
@@ -230322,7 +230614,9 @@
     "heavinessScore": 1,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/tororo/2.jpg"
+      "/images/dishes/tororo/2.jpg",
+      "/images/dishes/tororo/1.webp",
+      "/images/dishes/tororo/3.webp"
     ]
   },
   {
@@ -230635,7 +230929,10 @@
     "uniquenessScore": 3,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/mahata/1.webp",
+      "/images/dishes/mahata/2.webp"
+    ]
   },
   {
     "id": "kanso-wakame",
@@ -232701,7 +232998,8 @@
     "spicinessScore": 1,
     "images": [
       "/images/dishes/cao-lau/1.jpg",
-      "/images/dishes/cao-lau/2.jpg"
+      "/images/dishes/cao-lau/2.jpg",
+      "/images/dishes/cao-lau/3.webp"
     ]
   },
   {
@@ -232971,7 +233269,11 @@
     "uniquenessScore": 3,
     "heavinessScore": 3,
     "spicinessScore": 1,
-    "images": []
+    "images": [
+      "/images/dishes/banh-xeo/1.webp",
+      "/images/dishes/banh-xeo/2.webp",
+      "/images/dishes/banh-xeo/3.webp"
+    ]
   },
   {
     "id": "xoi",
@@ -233132,7 +233434,9 @@
     "uniquenessScore": 4,
     "heavinessScore": 1,
     "spicinessScore": 1,
-    "images": []
+    "images": [
+      "/images/dishes/banh-beo/1.webp"
+    ]
   },
   {
     "id": "bun-rieu",
@@ -233220,7 +233524,8 @@
     "spicinessScore": 1,
     "images": [
       "/images/dishes/bun-rieu/1.jpg",
-      "/images/dishes/bun-rieu/3.jpg"
+      "/images/dishes/bun-rieu/3.jpg",
+      "/images/dishes/bun-rieu/2.webp"
     ]
   },
   {
@@ -233387,7 +233692,10 @@
     "uniquenessScore": 4,
     "heavinessScore": 2,
     "spicinessScore": 1,
-    "images": []
+    "images": [
+      "/images/dishes/banh-can/1.webp",
+      "/images/dishes/banh-can/2.webp"
+    ]
   },
   {
     "id": "hu-tieu-nam-vang",
@@ -233817,7 +234125,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 2,
     "spicinessScore": 1,
-    "images": []
+    "images": [
+      "/images/dishes/bun-cha-ca/1.webp"
+    ]
   },
   {
     "id": "bo-la-lot",
@@ -236230,7 +236540,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/solyanka/1.jpg",
-      "/images/dishes/solyanka/3.jpg"
+      "/images/dishes/solyanka/3.jpg",
+      "/images/dishes/solyanka/2.webp"
     ]
   },
   {
@@ -236670,7 +236981,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/olivier-salad/1.jpg",
-      "/images/dishes/olivier-salad/3.jpg"
+      "/images/dishes/olivier-salad/3.jpg",
+      "/images/dishes/olivier-salad/2.webp"
     ]
   },
   {
@@ -236758,7 +237070,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/vinegret/1.jpg",
-      "/images/dishes/vinegret/2.jpg"
+      "/images/dishes/vinegret/2.jpg",
+      "/images/dishes/vinegret/3.webp"
     ]
   },
   {
@@ -239734,7 +240047,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/sel-roti/1.jpg",
-      "/images/dishes/sel-roti/3.jpg"
+      "/images/dishes/sel-roti/3.jpg",
+      "/images/dishes/sel-roti/2.webp"
     ]
   },
   {
@@ -242161,7 +242475,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/sunagimo/2.jpg",
-      "/images/dishes/sunagimo/3.jpg"
+      "/images/dishes/sunagimo/3.jpg",
+      "/images/dishes/sunagimo/1.webp"
     ]
   },
   {
@@ -243461,7 +243776,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/soriresu/1.png",
-      "/images/dishes/soriresu/2.jpg"
+      "/images/dishes/soriresu/2.jpg",
+      "/images/dishes/soriresu/3.webp"
     ]
   },
   {
@@ -247415,7 +247731,8 @@
     "spicinessScore": 2,
     "images": [
       "/images/dishes/kokorec/1.jpg",
-      "/images/dishes/kokorec/2.jpg"
+      "/images/dishes/kokorec/2.jpg",
+      "/images/dishes/kokorec/3.webp"
     ]
   },
   {
@@ -248505,7 +248822,8 @@
     "spicinessScore": 3,
     "images": [
       "/images/dishes/la-you/1.jpg",
-      "/images/dishes/la-you/3.jpg"
+      "/images/dishes/la-you/3.jpg",
+      "/images/dishes/la-you/2.webp"
     ]
   },
   {
@@ -248602,7 +248920,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/eomuk/1.jpg",
-      "/images/dishes/eomuk/2.jpg"
+      "/images/dishes/eomuk/2.jpg",
+      "/images/dishes/eomuk/3.webp"
     ]
   },
   {
@@ -248695,7 +249014,9 @@
     "heavinessScore": 3,
     "spicinessScore": 2,
     "images": [
-      "/images/dishes/pempek/1.jpg"
+      "/images/dishes/pempek/1.jpg",
+      "/images/dishes/pempek/2.webp",
+      "/images/dishes/pempek/3.webp"
     ]
   },
   {
@@ -251075,7 +251396,9 @@
     "heavinessScore": 3,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/mince-pie/1.jpg"
+      "/images/dishes/mince-pie/1.jpg",
+      "/images/dishes/mince-pie/2.webp",
+      "/images/dishes/mince-pie/3.webp"
     ]
   },
   {
@@ -251249,7 +251572,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/gluhwein/1.jpg",
-      "/images/dishes/gluhwein/2.jpg"
+      "/images/dishes/gluhwein/2.jpg",
+      "/images/dishes/gluhwein/3.webp"
     ]
   },
   {
