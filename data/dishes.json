@@ -140960,7 +140960,10 @@
     "uniquenessScore": 4,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/ebiimo-to-bodara-no-taitan-kyoto/1.webp",
+      "/images/dishes/ebiimo-to-bodara-no-taitan-kyoto/2.webp"
+    ],
     "aliases": [
       "いもぼう",
       "芋棒"
@@ -270479,7 +270482,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kamo-nabe/1.webp"
+    ]
   },
   {
     "id": "tonyu-nabe",
@@ -270550,7 +270556,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tonyu-nabe/1.webp"
+    ]
   },
   {
     "id": "tomato-nabe",
@@ -270690,7 +270699,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/curry-nabe/1.webp"
+    ]
   },
   {
     "id": "chiri-nabe",
@@ -270837,7 +270849,12 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/yosenabe/1.webp",
+      "/images/dishes/yosenabe/2.webp",
+      "/images/dishes/yosenabe/3.webp"
+    ]
   },
   {
     "id": "hirezake",
@@ -270908,7 +270925,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hirezake/1.webp",
+      "/images/dishes/hirezake/2.webp"
+    ]
   },
   {
     "id": "chawanmushi",
@@ -270978,7 +270999,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chawanmushi/1.webp"
+    ]
   },
   {
     "id": "azuki-gayu",
@@ -271053,7 +271077,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/azuki-gayu/1.webp"
+    ]
   },
   {
     "id": "tamagozake",
@@ -271123,7 +271150,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tamagozake/1.webp"
+    ]
   },
   {
     "id": "shogayu",
@@ -271197,7 +271227,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/shogayu/1.webp"
+    ]
   },
   {
     "id": "kamo-nanban",
@@ -271273,7 +271306,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kamo-nanban/1.webp",
+      "/images/dishes/kamo-nanban/2.webp"
+    ]
   },
   {
     "id": "curry-udon",
@@ -271347,7 +271384,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/curry-udon/1.webp"
+    ]
   },
   {
     "id": "chukaman",
@@ -271421,7 +271461,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chukaman/1.webp",
+      "/images/dishes/chukaman/2.webp"
+    ]
   },
   {
     "id": "yang-rou-lu",
@@ -271496,7 +271540,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/yang-rou-lu/1.webp"
+    ]
   },
   {
     "id": "poon-choi",
@@ -271577,7 +271624,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/poon-choi/1.webp"
+    ]
   },
   {
     "id": "glogg",
@@ -271661,7 +271711,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/glogg/1.webp"
+    ]
   },
   {
     "id": "vanillekipferl",
@@ -271739,7 +271792,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/vanillekipferl/1.webp"
+    ]
   },
   {
     "id": "bredele",
@@ -271816,7 +271872,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bredele/1.webp"
+    ]
   },
   {
     "id": "cullen-skink",
@@ -271891,7 +271950,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cullen-skink/1.webp"
+    ]
   },
   {
     "id": "cawl",
@@ -271966,7 +272028,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cawl/1.webp"
+    ]
   },
   {
     "id": "lancashire-hotpot",
@@ -272040,7 +272105,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/lancashire-hotpot/1.webp"
+    ]
   },
   {
     "id": "polvoron",
@@ -272113,7 +272181,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/polvoron/1.webp"
+    ]
   },
   {
     "id": "escudella",
@@ -272190,7 +272261,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/escudella/1.webp"
+    ]
   },
   {
     "id": "caldo-gallego",
@@ -272267,7 +272341,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/caldo-gallego/1.webp"
+    ]
   },
   {
     "id": "caldo-verde",
@@ -272342,7 +272419,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/caldo-verde/1.webp"
+    ]
   },
   {
     "id": "lussekatt",
@@ -272420,7 +272500,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/lussekatt/1.webp"
+    ]
   },
   {
     "id": "julekake",
@@ -272496,7 +272579,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/julekake/1.webp"
+    ]
   },
   {
     "id": "smalahove",
@@ -272569,7 +272655,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/smalahove/1.webp"
+    ]
   },
   {
     "id": "melomakarona",
@@ -272644,7 +272733,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/melomakarona/1.webp"
+    ]
   },
   {
     "id": "cozonac",
@@ -272726,7 +272818,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cozonac/1.webp",
+      "/images/dishes/cozonac/2.webp"
+    ]
   },
   {
     "id": "vanocka",
@@ -272807,7 +272903,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/vanocka/1.webp"
+    ]
   },
   {
     "id": "dampfnudel",
@@ -272883,7 +272982,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/dampfnudel/1.webp",
+      "/images/dishes/dampfnudel/2.webp"
+    ]
   },
   {
     "id": "pichelsteiner",
@@ -272959,7 +273062,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pichelsteiner/1.webp"
+    ]
   },
   {
     "id": "pinkel",
@@ -273036,7 +273142,12 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pinkel/1.webp",
+      "/images/dishes/pinkel/2.webp",
+      "/images/dishes/pinkel/3.webp"
+    ]
   },
   {
     "id": "irish-coffee",
@@ -273108,7 +273219,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/irish-coffee/1.webp"
+    ]
   },
   {
     "id": "hot-toddy",
@@ -273186,7 +273300,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hot-toddy/1.webp"
+    ]
   },
   {
     "id": "gingerbread",
@@ -273266,7 +273383,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gingerbread/1.webp"
+    ]
   },
   {
     "id": "dressed-herring",
@@ -273346,7 +273466,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/dressed-herring/1.webp"
+    ]
   },
   {
     "id": "sbiten",
@@ -273419,7 +273542,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sbiten/1.webp"
+    ]
   },
   {
     "id": "boza",
@@ -273499,7 +273625,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/boza/1.webp"
+    ]
   },
   {
     "id": "ashure",
@@ -273576,7 +273705,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ashure/1.webp"
+    ]
   },
   {
     "id": "cholent",
@@ -273655,7 +273787,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cholent/1.webp"
+    ]
   },
   {
     "id": "fesenjan",
@@ -273730,7 +273865,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/fesenjan/1.webp"
+    ]
   },
   {
     "id": "haleem",
@@ -273815,7 +273953,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 5,
-    "spicinessScore": 3
+    "spicinessScore": 3,
+    "images": [
+      "/images/dishes/haleem/1.webp"
+    ]
   },
   {
     "id": "sarson-ka-saag",
@@ -273890,7 +274031,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/sarson-ka-saag/1.webp"
+    ]
   },
   {
     "id": "hot-buttered-rum",
@@ -273963,7 +274107,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hot-buttered-rum/1.webp"
+    ]
   },
   {
     "id": "black-cake",
@@ -274108,7 +274255,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/coquito/1.webp"
+    ]
   },
   {
     "id": "pasteles",
@@ -274182,7 +274332,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pasteles/1.webp"
+    ]
   },
   {
     "id": "pan-de-jamon",
@@ -274255,7 +274408,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pan-de-jamon/1.webp"
+    ]
   },
   {
     "id": "kiviak",
