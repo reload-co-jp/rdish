@@ -53522,7 +53522,11 @@
     "uniquenessScore": 2,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/chene/1.webp",
+      "/images/dishes/chene/2.webp",
+      "/images/dishes/chene/3.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Oak",
       "https://www.specialtyproduce.com/produce/Oak_Leaf_Lettuce_4038.php"
@@ -88097,7 +88101,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/bai-horapha/1.webp"
+    ]
   },
   {
     "id": "krachai",
@@ -91458,7 +91464,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/inkokt-lax/1.webp"
+    ]
   },
   {
     "id": "isterband",
@@ -202383,7 +202391,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 4,
     "spicinessScore": 1,
-    "images": []
+    "images": [
+      "/images/dishes/kavarma/1.webp"
+    ]
   },
   {
     "id": "kebapche",
@@ -207728,7 +207738,10 @@
     "uniquenessScore": 5,
     "heavinessScore": 5,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/peka/1.webp",
+      "/images/dishes/peka/2.webp"
+    ]
   },
   {
     "id": "punjena-paprika",
@@ -224975,7 +224988,9 @@
     "uniquenessScore": 1,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/hot-milk/1.webp"
+    ]
   },
   {
     "id": "roast-chicken",
