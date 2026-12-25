@@ -13,6 +13,7 @@ import {
   comboTagName,
 } from "../../lib/countryTagCombos"
 import { articleCover, CATEGORY_EN, formatDate } from "../../lib/editorial"
+import { imageCreditsForDish } from "../../lib/imageCredits"
 import { genrePagesForDish } from "../../lib/localFoodPages"
 import { prefectureForRegionLabel } from "../../lib/prefectures"
 import { regionLabel } from "../../lib/region"
@@ -305,6 +306,7 @@ export const DishDetail: FC<Props> = ({ dish, allDishes, updatedAt }) => {
   const prefecture =
     dish.regions[0] && prefectureForRegionLabel(regionLabel(dish.regions[0]))
   const [mainImage, ...subImages] = dish.images ?? []
+  const imageCredits = imageCreditsForDish(dish)
   const isDish = dish.category === "料理" || dish.category === "デザート"
   const history = parseHistory(dish.history)
 
@@ -819,6 +821,70 @@ export const DishDetail: FC<Props> = ({ dish, allDishes, updatedAt }) => {
                   <time dateTime={updatedAt}>{formatDate(updatedAt)}</time>
                 </p>
               )}
+            </div>
+          </Section>
+        )}
+
+        {imageCredits.length > 0 && (
+          <Section title="写真クレジット">
+            <div>
+              <ul
+                style={{
+                  listStyle: "none",
+                  margin: 0,
+                  padding: 0,
+                  color: "var(--c-text-2)",
+                  fontSize: "var(--fs-xs)",
+                  lineHeight: 1.8,
+                  overflowWrap: "anywhere",
+                }}
+              >
+                {imageCredits.map((credit) => (
+                  <li key={credit.path}>
+                    写真{credit.position}：
+                    <a
+                      href={credit.sourceUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{ color: "var(--c-text-2)" }}
+                    >
+                      {credit.title}
+                      <span aria-hidden="true"> ↗</span>
+                      <span className="visually-hidden">
+                        （外部サイト・新しいタブで開く）
+                      </span>
+                    </a>
+                    {" / "}
+                    {credit.author}
+                    {" / "}
+                    {credit.licenseUrl ? (
+                      <a
+                        href={credit.licenseUrl}
+                        target="_blank"
+                        rel="noopener noreferrer license"
+                        style={{ color: "var(--c-text-2)" }}
+                      >
+                        {credit.license}
+                        <span className="visually-hidden">
+                          （外部サイト・新しいタブで開く）
+                        </span>
+                      </a>
+                    ) : (
+                      credit.license
+                    )}
+                  </li>
+                ))}
+              </ul>
+              <p
+                style={{
+                  color: "var(--c-text-sub)",
+                  fontSize: "var(--fs-xs)",
+                  marginTop: "var(--sp-2)",
+                }}
+              >
+                Wikimedia Commons
+                の写真を縮小・形式変換して使用。表示時に一部を切り抜く場合があります。
+              </p>
             </div>
           </Section>
         )}
