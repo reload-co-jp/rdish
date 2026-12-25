@@ -267739,7 +267739,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/yudofu/1.webp",
+      "/images/dishes/yudofu/2.webp"
+    ]
   },
   {
     "id": "joya-nabe",
@@ -267812,7 +267816,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/joya-nabe/1.webp"
+    ]
   },
   {
     "id": "sakura-nabe",
@@ -267893,7 +267900,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sakura-nabe/1.webp"
+    ]
   },
   {
     "id": "mizore-nabe",
@@ -267961,7 +267971,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mizore-nabe/1.webp"
+    ]
   },
   {
     "id": "udon-suki",
@@ -268038,7 +268051,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/udon-suki/1.webp"
+    ]
   },
   {
     "id": "nabeyaki-udon",
@@ -268113,7 +268129,12 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/nabeyaki-udon/1.webp",
+      "/images/dishes/nabeyaki-udon/2.webp",
+      "/images/dishes/nabeyaki-udon/3.webp"
+    ]
   },
   {
     "id": "nanakusa-gayu",
@@ -268190,7 +268211,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/nanakusa-gayu/1.webp",
+      "/images/dishes/nanakusa-gayu/2.webp"
+    ]
   },
   {
     "id": "kaki-fry",
@@ -268272,7 +268297,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kaki-fry/1.webp",
+      "/images/dishes/kaki-fry/2.webp"
+    ]
   },
   {
     "id": "datemaki",
@@ -268345,7 +268374,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/datemaki/1.webp",
+      "/images/dishes/datemaki/2.webp"
+    ]
   },
   {
     "id": "tazukuri",
@@ -268418,7 +268451,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tazukuri/1.webp",
+      "/images/dishes/tazukuri/2.webp"
+    ]
   },
   {
     "id": "cream-stew",
@@ -268493,7 +268530,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cream-stew/1.webp"
+    ]
   },
   {
     "id": "yaki-imo",
@@ -268564,7 +268604,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/yaki-imo/1.webp"
+    ]
   },
   {
     "id": "tartiflette",
@@ -268643,7 +268686,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tartiflette/1.webp"
+    ]
   },
   {
     "id": "aligot",
@@ -268712,7 +268758,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/aligot/1.webp"
+    ]
   },
   {
     "id": "garbure",
@@ -268784,7 +268833,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/garbure/1.webp"
+    ]
   },
   {
     "id": "ribollita",
@@ -268859,7 +268911,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ribollita/1.webp"
+    ]
   },
   {
     "id": "bollito-misto",
@@ -268933,7 +268988,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bollito-misto/1.webp"
+    ]
   },
   {
     "id": "cotechino",
@@ -269005,7 +269063,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cotechino/1.webp"
+    ]
   },
   {
     "id": "cassoeula",
@@ -269081,7 +269142,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cassoeula/1.webp"
+    ]
   },
   {
     "id": "bagna-cauda",
@@ -269154,7 +269218,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bagna-cauda/1.webp"
+    ]
   },
   {
     "id": "bigos",
@@ -269228,7 +269295,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bigos/1.webp"
+    ]
   },
   {
     "id": "carbonade-flamande",
@@ -269302,7 +269372,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/carbonade-flamande/1.webp"
+    ]
   },
   {
     "id": "cock-a-leekie",
@@ -269375,7 +269448,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cock-a-leekie/1.webp"
+    ]
   },
   {
     "id": "pinnekjott",
@@ -269444,7 +269520,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pinnekjott/1.webp"
+    ]
   },
   {
     "id": "feuerzangenbowle",
@@ -269516,7 +269595,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/feuerzangenbowle/1.webp"
+    ]
   },
   {
     "id": "eggnog",
@@ -269593,7 +269675,12 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/eggnog/1.webp",
+      "/images/dishes/eggnog/2.webp",
+      "/images/dishes/eggnog/3.webp"
+    ]
   },
   {
     "id": "tourtiere",
@@ -269662,7 +269749,12 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tourtiere/1.webp",
+      "/images/dishes/tourtiere/2.webp",
+      "/images/dishes/tourtiere/3.webp"
+    ]
   },
   {
     "id": "tangyuan",
@@ -269741,7 +269833,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tangyuan/1.webp",
+      "/images/dishes/tangyuan/2.webp"
+    ]
   },
   {
     "id": "laba-congee",
@@ -269824,7 +269920,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/laba-congee/1.webp"
+    ]
   },
   {
     "id": "jiang-mu-ya",
@@ -269901,7 +270000,11 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/jiang-mu-ya/1.webp",
+      "/images/dishes/jiang-mu-ya/2.webp"
+    ]
   },
   {
     "id": "ma-you-ji",
@@ -269976,7 +270079,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ma-you-ji/1.webp"
+    ]
   },
   {
     "id": "patjuk",
@@ -270051,7 +270157,12 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/patjuk/1.webp",
+      "/images/dishes/patjuk/2.webp",
+      "/images/dishes/patjuk/3.webp"
+    ]
   },
   {
     "id": "bungeo-ppang",
@@ -270127,7 +270238,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bungeo-ppang/1.webp",
+      "/images/dishes/bungeo-ppang/2.webp"
+    ]
   },
   {
     "id": "nihari",
@@ -270206,7 +270321,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 5,
-    "spicinessScore": 3
+    "spicinessScore": 3,
+    "images": [
+      "/images/dishes/nihari/1.webp"
+    ]
   },
   {
     "id": "gajar-ka-halwa",
@@ -270284,6 +270402,9 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gajar-ka-halwa/1.webp"
+    ]
   }
 ]
