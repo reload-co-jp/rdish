@@ -1619,7 +1619,9 @@
     "heavinessScore": 4,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/rillette/1.webp"
+      "/images/dishes/rillette/1.webp",
+      "/images/dishes/rillette/2.webp",
+      "/images/dishes/rillette/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Rillettes",
@@ -1995,7 +1997,11 @@
     "uniquenessScore": 4,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/cartoccio/1.webp",
+      "/images/dishes/cartoccio/2.webp",
+      "/images/dishes/cartoccio/3.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/En_papillote",
       "https://www.lacucinaitaliana.com/italian-food/how-to-cook/pesce-al-cartoccio-puttanesca-style-fish-in-a-packet-packed-with-flavor"
@@ -6957,7 +6963,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/taboule/1.webp",
-      "/images/dishes/taboule/3.webp"
+      "/images/dishes/taboule/3.webp",
+      "/images/dishes/taboule/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Tabbouleh",
@@ -13835,7 +13842,9 @@
     "heavinessScore": 4,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/kataifi/1.webp"
+      "/images/dishes/kataifi/1.webp",
+      "/images/dishes/kataifi/2.webp",
+      "/images/dishes/kataifi/3.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%BF%E3%82%A4%E3%83%95",
@@ -16157,7 +16166,10 @@
     "uniquenessScore": 4,
     "heavinessScore": 2,
     "spicinessScore": 1,
-    "images": [],
+    "images": [
+      "/images/dishes/tartare/1.webp",
+      "/images/dishes/tartare/2.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Steak_tartare",
       "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%83%AB%E3%82%BF%E3%83%AB",
@@ -16537,7 +16549,8 @@
     "spicinessScore": 2,
     "images": [
       "/images/dishes/suan-la-tang/1.webp",
-      "/images/dishes/suan-la-tang/3.webp"
+      "/images/dishes/suan-la-tang/3.webp",
+      "/images/dishes/suan-la-tang/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Hot_and_sour_soup",
@@ -32327,7 +32340,11 @@
     "uniquenessScore": 3,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/non/1.webp",
+      "/images/dishes/non/2.webp",
+      "/images/dishes/non/3.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Non",
       "https://ja.wikipedia.org/wiki/%E3%83%8E%E3%83%B3",
@@ -34986,7 +35003,8 @@
     "heavinessScore": 1,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/laurier/1.webp"
+      "/images/dishes/laurier/1.webp",
+      "/images/dishes/laurier/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Bay_leaf",
@@ -35605,7 +35623,9 @@
     "heavinessScore": 1,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/bouquet-garni/1.webp"
+      "/images/dishes/bouquet-garni/1.webp",
+      "/images/dishes/bouquet-garni/2.webp",
+      "/images/dishes/bouquet-garni/3.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Bouquet_garni",
@@ -37375,7 +37395,8 @@
     "heavinessScore": 1,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/consomme/1.webp"
+      "/images/dishes/consomme/1.webp",
+      "/images/dishes/consomme/2.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Consomm%C3%A9",
@@ -50037,7 +50058,10 @@
     "uniquenessScore": 4,
     "heavinessScore": 3,
     "spicinessScore": 4,
-    "images": [],
+    "images": [
+      "/images/dishes/you-po-la-zi/1.webp",
+      "/images/dishes/you-po-la-zi/2.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Chili_oil",
       "https://thewoksoflife.com/how-to-make-chili-oil/"
@@ -50870,7 +50894,9 @@
     "uniquenessScore": 4,
     "heavinessScore": 1,
     "spicinessScore": 4,
-    "images": [],
+    "images": [
+      "/images/dishes/pao-la-jiao/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Pickled_pepper",
       "https://ja.wikipedia.org/wiki/%E6%B3%A1%E8%BE%A3%E6%A4%92",
@@ -51617,7 +51643,10 @@
     "uniquenessScore": 3,
     "heavinessScore": 4,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/bourguignon/1.webp",
+      "/images/dishes/bourguignon/2.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Beef_bourguignon",
       "https://www.greatbritishchefs.com/recipes/beef-bourguignon-recipe"
@@ -52596,7 +52625,10 @@
     "uniquenessScore": 2,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/abaisser/1.webp",
+      "/images/dishes/abaisser/2.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Shortcrust_pastry",
       "https://chefsimon.com/lexique/abaisser"
@@ -53133,7 +53165,11 @@
     "uniquenessScore": 2,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/blanchir/1.webp",
+      "/images/dishes/blanchir/2.webp",
+      "/images/dishes/blanchir/3.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Blanching_(cooking)",
       "https://ja.wikipedia.org/wiki/%E6%B9%AF%E9%80%9A%E3%81%97",
@@ -53397,7 +53433,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 4,
     "spicinessScore": 0,
-    "images": [],
+    "images": [
+      "/images/dishes/carre/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Rack_of_lamb",
       "https://www.britannica.com/topic/lamb-meat"
@@ -68751,7 +68789,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/sagari/1.webp"
+    ]
   },
   {
     "id": "misuji",
@@ -78112,7 +78152,11 @@
     "uniquenessScore": 5,
     "heavinessScore": 3,
     "spicinessScore": 1,
-    "images": []
+    "images": [
+      "/images/dishes/kuai-chap/1.webp",
+      "/images/dishes/kuai-chap/2.webp",
+      "/images/dishes/kuai-chap/3.webp"
+    ]
   },
   {
     "id": "khanom-chin",
@@ -79388,7 +79432,8 @@
     "spicinessScore": 4,
     "images": [
       "/images/dishes/gaeng-phet/1.webp",
-      "/images/dishes/gaeng-phet/3.webp"
+      "/images/dishes/gaeng-phet/3.webp",
+      "/images/dishes/gaeng-phet/2.webp"
     ]
   },
   {
@@ -89705,7 +89750,10 @@
     "heavinessScore": 3,
     "spicinessScore": 0,
     "caution": "ナッツ入りが多い。",
-    "images": []
+    "images": [
+      "/images/dishes/snowball-cookie/1.webp",
+      "/images/dishes/snowball-cookie/2.webp"
+    ]
   },
   {
     "id": "marron-glace",
@@ -96321,7 +96369,9 @@
     "heavinessScore": 4,
     "spicinessScore": 4,
     "images": [
-      "/images/dishes/wat/3.jpg"
+      "/images/dishes/wat/3.jpg",
+      "/images/dishes/wat/1.webp",
+      "/images/dishes/wat/2.webp"
     ]
   },
   {
@@ -100698,7 +100748,11 @@
     "uniquenessScore": 2,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/mi-gao/1.webp",
+      "/images/dishes/mi-gao/2.webp",
+      "/images/dishes/mi-gao/3.webp"
+    ]
   },
   {
     "similarItems": [
@@ -102024,7 +102078,11 @@
     "uniquenessScore": 4,
     "heavinessScore": 3,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/zha-wu-xiang/1.webp",
+      "/images/dishes/zha-wu-xiang/2.webp",
+      "/images/dishes/zha-wu-xiang/3.webp"
+    ]
   },
   {
     "similarItems": [
@@ -108146,7 +108204,11 @@
       "https://foodslink.jp/syokuzaihyakka/syun/vegitable/nasu-shiro.htm",
       "https://gourmet-note.jp/posts/5036"
     ],
-    "images": []
+    "images": [
+      "/images/dishes/white-eggplant/1.webp",
+      "/images/dishes/white-eggplant/2.webp",
+      "/images/dishes/white-eggplant/3.webp"
+    ]
   },
   {
     "id": "okanori",
@@ -109241,7 +109303,8 @@
     ],
     "images": [
       "/images/dishes/fave/2.jpg",
-      "/images/dishes/fave/3.jpg"
+      "/images/dishes/fave/3.jpg",
+      "/images/dishes/fave/1.webp"
     ]
   },
   {
@@ -109701,7 +109764,10 @@
     "uniquenessScore": 4,
     "heavinessScore": 3,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/white-borscht/1.webp",
+      "/images/dishes/white-borscht/2.webp"
+    ]
   },
   {
     "id": "desosser",
@@ -183628,7 +183694,9 @@
     "uniquenessScore": 4,
     "heavinessScore": 1,
     "spicinessScore": 1,
-    "images": []
+    "images": [
+      "/images/dishes/selvatico/1.webp"
+    ]
   },
   {
     "id": "chervil",
@@ -184511,7 +184579,9 @@
       "https://ja.wikipedia.org/wiki/コショウ"
     ],
     "images": [
-      "/images/dishes/black-pepper/1.jpg"
+      "/images/dishes/black-pepper/1.jpg",
+      "/images/dishes/black-pepper/2.webp",
+      "/images/dishes/black-pepper/3.webp"
     ]
   },
   {
@@ -188916,7 +188986,10 @@
     "uniquenessScore": 4,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/bandung/1.webp",
+      "/images/dishes/bandung/2.webp"
+    ]
   },
   {
     "id": "ais-kacang",
@@ -193372,7 +193445,8 @@
     "spicinessScore": 0,
     "images": [
       "/images/dishes/inari-zushi/2.jpg",
-      "/images/dishes/inari-zushi/3.jpg"
+      "/images/dishes/inari-zushi/3.jpg",
+      "/images/dishes/inari-zushi/1.webp"
     ]
   },
   {
@@ -193820,7 +193894,9 @@
     "heavinessScore": 3,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/chirashi-zushi/2.jpg"
+      "/images/dishes/chirashi-zushi/2.jpg",
+      "/images/dishes/chirashi-zushi/1.webp",
+      "/images/dishes/chirashi-zushi/3.webp"
     ]
   },
   {
@@ -216713,7 +216789,10 @@
     "uniquenessScore": 3,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/koji/1.webp",
+      "/images/dishes/koji/2.webp"
+    ]
   },
   {
     "id": "karumeyaki",
@@ -219236,7 +219315,9 @@
     "heavinessScore": 1,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/tej/1.jpg"
+      "/images/dishes/tej/1.jpg",
+      "/images/dishes/tej/2.webp",
+      "/images/dishes/tej/3.webp"
     ]
   },
   {
@@ -241436,7 +241517,10 @@
     "uniquenessScore": 2,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/hatsu/1.webp",
+      "/images/dishes/hatsu/2.webp"
+    ]
   },
   {
     "id": "reba",
@@ -241522,7 +241606,10 @@
     "uniquenessScore": 2,
     "heavinessScore": 3,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/reba/1.webp",
+      "/images/dishes/reba/2.webp"
+    ]
   },
   {
     "id": "giara",
