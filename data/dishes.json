@@ -274624,7 +274624,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sugar/1.webp"
+    ]
   },
   {
     "id": "vinegar",
@@ -274771,7 +274774,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/rice-vinegar/1.webp"
+    ]
   },
   {
     "id": "kurozu",
@@ -274985,7 +274991,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/apple-cider-vinegar/1.webp"
+    ]
   },
   {
     "id": "wine-vinegar",
@@ -275130,7 +275139,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sherry-vinegar/1.webp"
+    ]
   },
   {
     "id": "malt-vinegar",
@@ -275419,7 +275431,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mirin/1.webp"
+    ]
   },
   {
     "id": "ryorishu",
@@ -275561,7 +275576,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/miso/1.webp"
+    ]
   },
   {
     "id": "saikyo-miso",
@@ -275780,7 +275798,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/edo-amamiso/1.webp"
+    ]
   },
   {
     "id": "tsugaru-miso",
@@ -276500,7 +276521,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/shottsuru/1.webp"
+    ]
   },
   {
     "id": "ishiru",
@@ -276709,7 +276733,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/shio-koji-chomiryo/1.webp"
+    ]
   },
   {
     "id": "sanshozuke",
@@ -276859,7 +276886,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 4
+    "spicinessScore": 4,
+    "images": [
+      "/images/dishes/koregusu/1.webp"
+    ]
   },
   {
     "id": "yakiniku-tare",
@@ -277202,7 +277232,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/rock-salt/1.webp"
+    ]
   },
   {
     "id": "sea-salt",
@@ -277270,7 +277303,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sea-salt/1.webp"
+    ]
   },
   {
     "id": "fleur-de-sel",
@@ -277412,7 +277448,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kala-namak/1.webp"
+    ]
   },
   {
     "id": "granulated-sugar",
@@ -277545,7 +277584,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/powdered-sugar/1.webp"
+    ]
   },
   {
     "id": "rock-sugar",
@@ -277619,7 +277661,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/rock-sugar/1.webp"
+    ]
   },
   {
     "id": "honey",
@@ -277688,7 +277733,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/honey/1.webp"
+    ]
   },
   {
     "id": "maple-syrup",
@@ -277761,7 +277809,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/maple-syrup/1.webp"
+    ]
   },
   {
     "id": "agave-syrup",
@@ -277903,7 +277954,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/molasses/1.webp"
+    ]
   },
   {
     "id": "golden-syrup",
@@ -277970,7 +278024,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/golden-syrup/1.webp"
+    ]
   },
   {
     "id": "mizuame",
@@ -278038,7 +278095,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mizuame/1.webp"
+    ]
   },
   {
     "id": "kuromitsu",
@@ -278255,7 +278315,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sumiso/1.webp"
+    ]
   },
   {
     "id": "dengaku-miso",
@@ -278326,7 +278389,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/dengaku-miso/1.webp"
+    ]
   },
   {
     "id": "gomashio",
@@ -278468,7 +278534,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/furikake/1.webp"
+    ]
   },
   {
     "id": "nori-tsukudani",
@@ -278614,7 +278683,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/niku-miso/1.webp"
+    ]
   },
   {
     "id": "andansu",
@@ -279246,7 +279318,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kabayaki-tare/1.webp"
+    ]
   },
   {
     "id": "goma-dare",
@@ -279544,7 +279619,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hoisin-sauce/1.webp"
+    ]
   },
   {
     "id": "zhi-ma-jiang",
@@ -279693,7 +279771,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/sha-cha-jiang/1.webp"
+    ]
   },
   {
     "id": "furu",
@@ -279770,7 +279851,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/furu/1.webp"
+    ]
   },
   {
     "id": "dou-chi",
@@ -279845,7 +279929,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/dou-chi/1.webp"
+    ]
   },
   {
     "id": "huang-dou-jiang",
@@ -279994,7 +280081,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/lao-chou/1.webp"
+    ]
   },
   {
     "id": "sheng-chou",
@@ -280216,7 +280306,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/chili-crisp/1.webp"
+    ]
   },
   {
     "id": "cong-you",
@@ -280362,7 +280455,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chiyu/1.webp"
+    ]
   },
   {
     "id": "jiang-you-gao",
@@ -280650,7 +280746,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/doenjang/1.webp"
+    ]
   },
   {
     "id": "ganjang",
@@ -280721,7 +280820,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ganjang/1.webp"
+    ]
   },
   {
     "id": "cheonggukjang",
@@ -280794,7 +280896,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cheonggukjang/1.webp"
+    ]
   },
   {
     "id": "saeu-jeot",
@@ -280867,7 +280972,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/saeu-jeot/1.webp"
+    ]
   },
   {
     "id": "maesil-cheong",
@@ -280937,7 +281045,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/maesil-cheong/1.webp"
+    ]
   },
   {
     "id": "gochugaru",
@@ -281378,7 +281489,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/terasi/1.webp"
+    ]
   },
   {
     "id": "belacan",
@@ -281527,7 +281641,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bagoong/1.webp"
+    ]
   },
   {
     "id": "patis",
@@ -281663,7 +281780,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/banana-ketchup/1.webp"
+    ]
   },
   {
     "id": "nam-chim",
@@ -281735,7 +281855,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 3
+    "spicinessScore": 3,
+    "images": [
+      "/images/dishes/nam-chim/1.webp"
+    ]
   },
   {
     "id": "maggi-seasoning",
@@ -281887,7 +282010,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/peanut-sauce/1.webp"
+    ]
   },
   {
     "id": "coconut-milk",
@@ -281962,7 +282088,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/coconut-milk/1.webp"
+    ]
   },
   {
     "id": "green-curry-paste",
@@ -282177,7 +282306,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 4
+    "spicinessScore": 4,
+    "images": [
+      "/images/dishes/sambal-oelek/1.webp"
+    ]
   },
   {
     "id": "mango-chutney",
@@ -282553,7 +282685,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/panch-phoron/1.webp"
+    ]
   },
   {
     "id": "asafoetida",
@@ -282697,7 +282832,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/amchur/1.webp"
+    ]
   },
   {
     "id": "fenugreek",
@@ -283144,7 +283282,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/zaatar/1.webp"
+    ]
   },
   {
     "id": "sumac",
@@ -283291,7 +283432,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/dukkah/1.webp"
+    ]
   },
   {
     "id": "zhug",
@@ -283368,7 +283512,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 4
+    "spicinessScore": 4,
+    "images": [
+      "/images/dishes/zhug/1.webp"
+    ]
   },
   {
     "id": "baharat",
@@ -283507,7 +283654,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ras-el-hanout/1.webp"
+    ]
   },
   {
     "id": "preserved-lemon",
