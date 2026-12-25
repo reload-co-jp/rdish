@@ -43279,7 +43279,9 @@
     "uniquenessScore": 4,
     "heavinessScore": 3,
     "spicinessScore": 5,
-    "images": [],
+    "images": [
+      "/images/dishes/shui-zhu-yu/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Shui_zhu",
       "https://ja.wikipedia.org/wiki/%E6%B0%B4%E7%85%AE%E9%AD%9A",
@@ -43460,7 +43462,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 4,
     "spicinessScore": 1,
-    "images": [],
+    "images": [
+      "/images/dishes/xiao-su-rou/1.webp"
+    ],
     "source": [
       "https://zh.wikipedia.org/wiki/%E5%B0%8F%E9%85%A5%E8%82%89",
       "https://www.chinasichuanfood.com/sichuan-crispy-fried-pork/"
@@ -83202,7 +83206,8 @@
     "heavinessScore": 1,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/zeste/2.webp"
+      "/images/dishes/zeste/2.webp",
+      "/images/dishes/zeste/1.webp"
     ]
   },
   {
@@ -92644,7 +92649,9 @@
     "uniquenessScore": 2,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/plattar/1.webp"
+    ]
   },
   {
     "id": "inlagd-sill",
@@ -97745,7 +97752,10 @@
     "uniquenessScore": 5,
     "heavinessScore": 2,
     "spicinessScore": 1,
-    "images": []
+    "images": [
+      "/images/dishes/wild-mushroom-hot-pot/1.webp",
+      "/images/dishes/wild-mushroom-hot-pot/2.webp"
+    ]
   },
   {
     "id": "guo-qiao-mi-xian",
@@ -109099,7 +109109,8 @@
     ],
     "images": [
       "/images/dishes/leek/1.jpg",
-      "/images/dishes/leek/3.jpg"
+      "/images/dishes/leek/3.jpg",
+      "/images/dishes/leek/2.webp"
     ]
   },
   {
@@ -112078,7 +112089,10 @@
     "uniquenessScore": 2,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/surimi-age/1.webp",
+      "/images/dishes/surimi-age/2.webp"
+    ]
   },
   {
     "id": "genge-no-misoshiru",
@@ -119329,7 +119343,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/kounago-no-kugini-mie/1.webp"
+    ]
   },
   {
     "id": "aso-takana-zuke-kumamoto",
@@ -126296,7 +126312,11 @@
     "uniquenessScore": 3,
     "heavinessScore": 1,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/dashi-yamagata/1.webp",
+      "/images/dishes/dashi-yamagata/2.webp",
+      "/images/dishes/dashi-yamagata/3.webp"
+    ]
   },
   {
     "id": "nasu-somen-ishikawa",
@@ -155981,7 +156001,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 3,
     "spicinessScore": 0,
-    "images": []
+    "images": [
+      "/images/dishes/torimeshi-oita/1.webp"
+    ]
   },
   {
     "id": "hyugadon-oita",
@@ -203793,7 +203815,9 @@
     "uniquenessScore": 3,
     "heavinessScore": 4,
     "spicinessScore": 1,
-    "images": []
+    "images": [
+      "/images/dishes/cigany-pecsenye/1.webp"
+    ]
   },
   {
     "id": "hortobagyi-palacsinta",
