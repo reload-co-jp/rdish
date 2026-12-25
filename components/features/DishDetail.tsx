@@ -827,61 +827,65 @@ export const DishDetail: FC<Props> = ({ dish, allDishes, updatedAt }) => {
 
         {imageCredits.length > 0 && (
           <Section title="写真クレジット">
-            <ul
-              style={{
-                listStyle: "none",
-                color: "var(--c-text-2)",
-                fontSize: "var(--fs-xs)",
-                lineHeight: 1.8,
-                overflowWrap: "anywhere",
-              }}
-            >
-              {imageCredits.map((credit) => (
-                <li key={credit.path}>
-                  写真{credit.position}：
-                  <a
-                    href={credit.sourceUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    style={{ color: "var(--c-text-2)" }}
-                  >
-                    {credit.title}
-                    <span aria-hidden="true"> ↗</span>
-                    <span className="visually-hidden">
-                      （外部サイト・新しいタブで開く）
-                    </span>
-                  </a>
-                  {" / "}
-                  {credit.author}
-                  {" / "}
-                  {credit.licenseUrl ? (
+            <div>
+              <ul
+                style={{
+                  listStyle: "none",
+                  margin: 0,
+                  padding: 0,
+                  color: "var(--c-text-2)",
+                  fontSize: "var(--fs-xs)",
+                  lineHeight: 1.8,
+                  overflowWrap: "anywhere",
+                }}
+              >
+                {imageCredits.map((credit) => (
+                  <li key={credit.path}>
+                    写真{credit.position}：
                     <a
-                      href={credit.licenseUrl}
+                      href={credit.sourceUrl}
                       target="_blank"
-                      rel="noopener noreferrer license"
+                      rel="noopener noreferrer"
                       style={{ color: "var(--c-text-2)" }}
                     >
-                      {credit.license}
+                      {credit.title}
+                      <span aria-hidden="true"> ↗</span>
                       <span className="visually-hidden">
                         （外部サイト・新しいタブで開く）
                       </span>
                     </a>
-                  ) : (
-                    credit.license
-                  )}
-                </li>
-              ))}
-            </ul>
-            <p
-              style={{
-                color: "var(--c-text-sub)",
-                fontSize: "var(--fs-xs)",
-                marginTop: "var(--sp-2)",
-              }}
-            >
-              Wikimedia Commons
-              の写真を縮小・形式変換して使用。表示時に一部を切り抜く場合があります。
-            </p>
+                    {" / "}
+                    {credit.author}
+                    {" / "}
+                    {credit.licenseUrl ? (
+                      <a
+                        href={credit.licenseUrl}
+                        target="_blank"
+                        rel="noopener noreferrer license"
+                        style={{ color: "var(--c-text-2)" }}
+                      >
+                        {credit.license}
+                        <span className="visually-hidden">
+                          （外部サイト・新しいタブで開く）
+                        </span>
+                      </a>
+                    ) : (
+                      credit.license
+                    )}
+                  </li>
+                ))}
+              </ul>
+              <p
+                style={{
+                  color: "var(--c-text-sub)",
+                  fontSize: "var(--fs-xs)",
+                  marginTop: "var(--sp-2)",
+                }}
+              >
+                Wikimedia Commons
+                の写真を縮小・形式変換して使用。表示時に一部を切り抜く場合があります。
+              </p>
+            </div>
           </Section>
         )}
       </div>
