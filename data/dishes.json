@@ -140960,7 +140960,11 @@
     "uniquenessScore": 4,
     "heavinessScore": 2,
     "spicinessScore": 0,
-    "images": []
+    "images": [],
+    "aliases": [
+      "いもぼう",
+      "芋棒"
+    ]
   },
   {
     "id": "guru-ni-kochi",
@@ -270406,5 +270410,3923 @@
     "images": [
       "/images/dishes/gajar-ka-halwa/1.webp"
     ]
+  },
+  {
+    "id": "kamo-nabe",
+    "name": "鴨鍋",
+    "kana": "かもなべ",
+    "englishName": "Duck hot pot (Kamo nabe)",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "鴨肉をねぎなどの野菜や豆腐と一緒に煮る鍋料理。鴨の脂とねぎの相性を楽しむ冬の味。",
+    "menuDescription": "鴨の薄切りとねぎを、だしを張った鍋で煮ながらいただく。",
+    "whatComesOut": [
+      "薄切りの鴨肉",
+      "太めのねぎ",
+      "豆腐や青菜",
+      "だしの張られた鍋"
+    ],
+    "tasteAndTexture": [
+      "脂の甘みとこく",
+      "赤身の濃いうま味",
+      "脂を吸ったねぎの甘さ"
+    ],
+    "orderAdvice": "鴨は煮すぎるとかたくなるので、色が変わったら早めに食べるとよい。締めにはそばやうどんが合う。",
+    "similarItems": [
+      {
+        "id": "jibuni-ishikawa",
+        "name": "じぶ煮",
+        "difference": "じぶ煮は鴨肉に粉をまぶし、とろみをつけて煮る石川の料理"
+      },
+      {
+        "id": "kamo-nanban",
+        "name": "鴨南蛮",
+        "difference": "鴨南蛮は鴨とねぎをのせた温かいそば"
+      }
+    ],
+    "relatedIds": [
+      "jibuni-ishikawa",
+      "kamo-nanban",
+      "sukiyaki",
+      "yosenabe",
+      "jiang-mu-ya"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E9%B4%A8%E9%8D%8B"
+    ],
+    "tags": [
+      "日本料理",
+      "鍋料理",
+      "主菜",
+      "ジビエ",
+      "野菜",
+      "煮込み",
+      "こってり",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "魚介の鍋",
+      "辛い鍋",
+      "油の少ない料理"
+    ],
+    "avoidedBy": [
+      "鴨肉が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "tonyu-nabe",
+    "name": "豆乳鍋",
+    "kana": "とうにゅうなべ",
+    "englishName": "Soy milk hot pot",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "豆乳とだしを合わせたスープで、肉や野菜を煮る鍋料理。まろやかで辛みがなく、家庭でも作りやすい。",
+    "menuDescription": "豆乳とだしのまろやかなスープで、豚肉や野菜、豆腐を煮る鍋。",
+    "whatComesOut": [
+      "白いスープの鍋",
+      "豚肉や鶏肉",
+      "白菜・きのこ・水菜",
+      "豆腐"
+    ],
+    "tasteAndTexture": [
+      "まろやかでやさしいこく",
+      "大豆のほのかな甘み",
+      "具のうま味がなじむ"
+    ],
+    "orderAdvice": "辛い鍋が苦手な人にも向く。煮立てると豆乳が分離しやすいので、弱めの火で煮るとよい。",
+    "caution": "大豆を使用。",
+    "similarItems": [
+      {
+        "id": "kimchi-jjigae",
+        "name": "キムチチゲ",
+        "difference": "キムチチゲは発酵白菜の辛みと酸味が主役"
+      },
+      {
+        "id": "yudofu",
+        "name": "湯豆腐",
+        "difference": "湯豆腐は昆布だしで豆腐を温めるだけで、味をつけない"
+      }
+    ],
+    "relatedIds": [
+      "yudofu",
+      "shabu-shabu",
+      "mizore-nabe",
+      "yosenabe",
+      "yuba"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E8%B1%86%E4%B9%B3%E9%8D%8B"
+    ],
+    "tags": [
+      "日本料理",
+      "鍋料理",
+      "豆類",
+      "豚肉",
+      "野菜",
+      "クリーミー",
+      "家庭料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "辛いスープ",
+      "澄んだだし",
+      "焼き肉"
+    ],
+    "avoidedBy": [
+      "大豆アレルギー"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "tomato-nabe",
+    "name": "トマト鍋",
+    "kana": "とまとなべ",
+    "englishName": "Tomato hot pot",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "トマトを使ったスープで具を煮る、日本生まれの鍋料理。作り方や具に決まりはなく、洋風の鍋として親しまれる。",
+    "menuDescription": "トマトの酸味を生かしたスープで、鶏肉やソーセージ、野菜を煮る洋風鍋。",
+    "whatComesOut": [
+      "赤いトマトスープの鍋",
+      "鶏肉・ソーセージ・魚介など",
+      "キャベツやきのこ",
+      "締めのご飯やパスタ、チーズ"
+    ],
+    "tasteAndTexture": [
+      "トマトの酸味とうま味",
+      "野菜の甘み",
+      "チーズを足すとこくが出る"
+    ],
+    "orderAdvice": "和風だしに飽きたときに向く。締めをリゾット風にするかパスタにするかで選ぶとよい。",
+    "caution": "締めにチーズや小麦を使うことがある。",
+    "similarItems": [
+      {
+        "id": "minestrone",
+        "name": "ミネストローネ",
+        "difference": "ミネストローネは具を小さく切ったイタリアのスープ"
+      },
+      {
+        "id": "bouillabaisse",
+        "name": "ブイヤベース",
+        "difference": "ブイヤベースは魚介が主役の南仏の煮込み"
+      }
+    ],
+    "relatedIds": [
+      "minestrone",
+      "bouillabaisse",
+      "yosenabe",
+      "curry-nabe"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%9E%E3%83%88%E9%8D%8B"
+    ],
+    "tags": [
+      "日本料理",
+      "鍋料理",
+      "野菜",
+      "鶏肉",
+      "煮込み",
+      "酸味",
+      "家庭料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "和風だしの鍋",
+      "こってり味噌味",
+      "辛い鍋"
+    ],
+    "avoidedBy": [
+      "酸味が苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "curry-nabe",
+    "name": "カレー鍋",
+    "kana": "かれーなべ",
+    "englishName": "Curry hot pot",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "和風だしにカレーの香辛料をきかせたスープで具を煮る鍋料理。締めにご飯や麺を入れ、最後まで食べられる。",
+    "menuDescription": "だしの効いたカレー風味のスープで、肉と野菜を煮ながら味わう鍋。",
+    "whatComesOut": [
+      "カレー色のスープの鍋",
+      "豚肉や鶏肉",
+      "キャベツ・じゃがいも・きのこ",
+      "締めのうどんやご飯"
+    ],
+    "tasteAndTexture": [
+      "だしと香辛料の香り",
+      "ほどよい辛み",
+      "野菜の甘みが溶けたスープ"
+    ],
+    "orderAdvice": "カレー好きで汁物が欲しい人向き。服に跳ねやすく香りも残るので、服装に気をつけたい。",
+    "caution": "カレールウを使う場合は小麦・乳製品を含むことがある。",
+    "similarItems": [
+      {
+        "id": "curry-udon",
+        "name": "カレーうどん",
+        "difference": "カレーうどんは一人前ずつ器で出す麺料理"
+      },
+      {
+        "id": "tomato-nabe",
+        "name": "トマト鍋",
+        "difference": "トマト鍋は酸味が主体で香辛料は控えめ"
+      }
+    ],
+    "relatedIds": [
+      "curry-udon",
+      "tomato-nabe",
+      "yosenabe"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%AC%E3%83%BC%E9%8D%8B"
+    ],
+    "tags": [
+      "日本料理",
+      "鍋料理",
+      "スパイス",
+      "野菜",
+      "豚肉",
+      "煮込み",
+      "ピリ辛",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "薄味の鍋",
+      "酸味のある料理",
+      "生の魚介"
+    ],
+    "avoidedBy": [
+      "辛いものが苦手",
+      "小麦アレルギー"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 2,
+    "heavinessScore": 3,
+    "spicinessScore": 2
+  },
+  {
+    "id": "chiri-nabe",
+    "name": "ちり鍋",
+    "kana": "ちりなべ",
+    "aliases": [
+      "ちり",
+      "たらちり"
+    ],
+    "englishName": "Chiri nabe",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "白身魚の切り身を野菜や豆腐とともに水炊きにする鍋料理。煮汁には味をつけず、ぽん酢などで食べる。冬の季語でもある。",
+    "menuDescription": "たらなどの白身魚と豆腐、野菜を水炊きにし、ぽん酢でいただく鍋。",
+    "whatComesOut": [
+      "白身魚の切り身",
+      "豆腐と白菜",
+      "昆布を入れた湯の鍋",
+      "ぽん酢と薬味"
+    ],
+    "tasteAndTexture": [
+      "淡泊で上品な白身",
+      "ふっくらした身",
+      "ぽん酢の爽やかな酸味"
+    ],
+    "orderAdvice": "魚をさっぱり食べたいときに向く。骨が残っていることが多いので、気をつけて食べたい。",
+    "caution": "魚を使用。骨に注意。",
+    "similarItems": [
+      {
+        "id": "tetchiri",
+        "name": "てっちり",
+        "difference": "てっちりはふぐを使うちり鍋"
+      },
+      {
+        "id": "mizore-nabe",
+        "name": "みぞれ鍋",
+        "difference": "みぞれ鍋はだしに大根おろしを加える"
+      }
+    ],
+    "relatedIds": [
+      "tetchiri",
+      "yudofu",
+      "yosenabe",
+      "mizore-nabe"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E3%81%A1%E3%82%8A%E9%8D%8B"
+    ],
+    "tags": [
+      "日本料理",
+      "鍋料理",
+      "主菜",
+      "魚介",
+      "豆類",
+      "あっさり",
+      "家庭料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "濃い味のスープ",
+      "肉の鍋",
+      "辛い鍋"
+    ],
+    "avoidedBy": [
+      "魚介アレルギー",
+      "魚介が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 2,
+    "heavinessScore": 1,
+    "spicinessScore": 0
+  },
+  {
+    "id": "yosenabe",
+    "name": "寄せ鍋",
+    "kana": "よせなべ",
+    "englishName": "Yosenabe",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "だしを張った鍋に、野菜や魚介、肉などを入れて煮る鍋料理。具に決まりがなく、日本の鍋の基本形といえる。",
+    "menuDescription": "魚介、鶏肉、季節の野菜を、味つけしただしで一緒に煮る具だくさんの鍋。",
+    "whatComesOut": [
+      "だしの張られた土鍋",
+      "魚介や鶏肉、つくね",
+      "白菜・ねぎ・きのこ",
+      "豆腐や春雨"
+    ],
+    "tasteAndTexture": [
+      "具のうま味が重なるだし",
+      "薄味で飽きにくい",
+      "締めの雑炊まで楽しめる"
+    ],
+    "orderAdvice": "好みが分かれる集まりでも選びやすい。甲殻類や貝が入ることが多いので、苦手な具は先に伝えるとよい。",
+    "caution": "魚介・甲殻類・貝類を含むことが多い。",
+    "similarItems": [
+      {
+        "id": "udon-suki",
+        "name": "うどんすき",
+        "difference": "うどんすきは寄せ鍋の一種で、うどんを最初から煮る"
+      },
+      {
+        "id": "34-28-tokyo",
+        "name": "ちゃんこ鍋",
+        "difference": "ちゃんこ鍋は相撲部屋の食事に由来する"
+      }
+    ],
+    "relatedIds": [
+      "udon-suki",
+      "34-28-tokyo",
+      "chiri-nabe",
+      "mizore-nabe",
+      "jeongol"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E5%AF%84%E3%81%9B%E9%8D%8B"
+    ],
+    "tags": [
+      "日本料理",
+      "鍋料理",
+      "主菜",
+      "魚介",
+      "鶏肉",
+      "野菜",
+      "あっさり",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "濃厚なスープ",
+      "揚げ物",
+      "辛い鍋"
+    ],
+    "avoidedBy": [
+      "甲殻類アレルギー",
+      "魚介アレルギー"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 1,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "hirezake",
+    "name": "ひれ酒",
+    "kana": "ひれざけ",
+    "aliases": [
+      "ふぐひれ酒"
+    ],
+    "englishName": "Hirezake",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "干した魚のひれを飴色にあぶり、熱燗を注いで香りを移した日本酒の飲み方。ふぐのひれ酒が代表で、冬の季語でもある。",
+    "menuDescription": "香ばしくあぶったふぐのひれに、熱い日本酒を注いだ一杯。",
+    "whatComesOut": [
+      "蓋付きの湯のみやコップ",
+      "あぶったひれ",
+      "琥珀色の熱燗"
+    ],
+    "tasteAndTexture": [
+      "焼き魚のような香ばしさ",
+      "酒に溶け出すうま味",
+      "熱さでまろやかに感じる口当たり"
+    ],
+    "orderAdvice": "ふぐ料理と合わせると収まりがよい。蓋をして少し待つと香りがよく出る。",
+    "caution": "アルコールと魚を含む。非常に熱い。",
+    "similarItems": [
+      {
+        "id": "gluhwein",
+        "name": "グリューワイン",
+        "difference": "グリューワインは香辛料と砂糖で甘く温めるワイン"
+      },
+      {
+        "id": "tamagozake",
+        "name": "卵酒",
+        "difference": "卵酒は卵と砂糖を加えた甘い温かい酒"
+      }
+    ],
+    "relatedIds": [
+      "tetchiri",
+      "tessa",
+      "fugunokaraage-yamaguchi",
+      "tamagozake"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E3%81%B2%E3%82%8C%E9%85%92"
+    ],
+    "tags": [
+      "日本料理",
+      "魚介",
+      "香ばしい",
+      "伝統料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "甘い酒",
+      "冷たい飲み物",
+      "果実の香りの酒"
+    ],
+    "avoidedBy": [
+      "アルコール不可",
+      "ノンアルコール",
+      "魚介アレルギー"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 1,
+    "spicinessScore": 0
+  },
+  {
+    "id": "chawanmushi",
+    "name": "茶碗蒸し",
+    "kana": "ちゃわんむし",
+    "englishName": "Chawanmushi",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "具を入れた器に、だしで割った卵液を注いで蒸した料理。和食の献立では吸い物の代わりに出ることもある。",
+    "menuDescription": "海老や鶏肉、銀杏を入れ、だしと卵でなめらかに蒸し上げた一品。",
+    "whatComesOut": [
+      "蓋付きの器",
+      "やわらかい卵の蒸し物",
+      "海老・鶏肉・かまぼこ",
+      "銀杏・椎茸・三つ葉"
+    ],
+    "tasteAndTexture": [
+      "つるりとなめらか",
+      "だしのやさしいうま味",
+      "具ごとの食感の違い"
+    ],
+    "orderAdvice": "温かい前菜として選びやすい。器の中は熱いので、匙で少しずつ食べるとよい。",
+    "caution": "卵を使用。海老・鶏肉・銀杏が入ることが多い。",
+    "similarItems": [
+      {
+        "id": "coddling",
+        "name": "コドリング",
+        "difference": "コドリングは卵を器ごと湯で静かに火を通す技法"
+      },
+      {
+        "id": "34-11-tokyo",
+        "name": "玉子焼き",
+        "difference": "玉子焼きは卵を巻きながら焼く"
+      }
+    ],
+    "relatedIds": [
+      "34-11-tokyo",
+      "coddling",
+      "udon-suki"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E8%8C%B6%E7%A2%97%E8%92%B8%E3%81%97"
+    ],
+    "tags": [
+      "日本料理",
+      "前菜",
+      "卵",
+      "鶏肉",
+      "魚介",
+      "蒸し料理",
+      "あっさり",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "甘い卵料理",
+      "揚げ物",
+      "辛い料理"
+    ],
+    "avoidedBy": [
+      "卵アレルギー",
+      "甲殻類アレルギー"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 1,
+    "spicinessScore": 0
+  },
+  {
+    "id": "azuki-gayu",
+    "name": "小豆粥",
+    "kana": "あずきがゆ",
+    "englishName": "Azuki-gayu",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "米と小豆を炊き込んだ粥で、ハレの日に食べられてきた。1月15日の小正月などに、赤い色で邪気を払うとされる。",
+    "menuDescription": "小豆を米とともにやわらかく炊いた、淡い赤色の行事粥。",
+    "whatComesOut": [
+      "淡い赤色の粥",
+      "小豆",
+      "塩",
+      "餅を入れることもある"
+    ],
+    "tasteAndTexture": [
+      "小豆の素朴な風味",
+      "さらりとした粥",
+      "ごく薄い塩味"
+    ],
+    "orderAdvice": "甘いぜんざいとは違い、塩味で食べる粥。小正月の頃に限って出す店もある。",
+    "similarItems": [
+      {
+        "id": "patjuk",
+        "name": "パッチュク",
+        "difference": "パッチュクは小豆の量が多く、白玉を入れる韓国の粥"
+      },
+      {
+        "id": "nanakusa-gayu",
+        "name": "七草粥",
+        "difference": "七草粥は1月7日に春の七草を入れて食べる"
+      },
+      {
+        "id": "zenzai",
+        "name": "ぜんざい",
+        "difference": "ぜんざいは砂糖で甘く煮る"
+      }
+    ],
+    "relatedIds": [
+      "patjuk",
+      "nanakusa-gayu",
+      "okayu",
+      "zenzai",
+      "laba-congee"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%B1%86%E7%B2%A5"
+    ],
+    "tags": [
+      "日本料理",
+      "ご飯もの",
+      "米",
+      "豆類",
+      "煮込み",
+      "あっさり",
+      "伝統料理",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "肉料理",
+      "甘い菓子",
+      "濃い味付け"
+    ],
+    "avoidedBy": [
+      "豆が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 1,
+    "spicinessScore": 0
+  },
+  {
+    "id": "tamagozake",
+    "name": "卵酒",
+    "kana": "たまござけ",
+    "aliases": [
+      "玉子酒"
+    ],
+    "englishName": "Tamagozake",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "日本酒に卵と砂糖を混ぜて温めた飲み物。ホットカクテルの一種で、風邪のときの民間の習慣としても知られる。冬の季語でもある。",
+    "menuDescription": "日本酒に卵と砂糖を溶き、とろりと温めた昔ながらの一杯。",
+    "whatComesOut": [
+      "湯のみに入った淡い黄色の酒",
+      "細かい泡"
+    ],
+    "tasteAndTexture": [
+      "とろりとした口当たり",
+      "卵のこくと甘み",
+      "温めた酒の香り"
+    ],
+    "orderAdvice": "甘く温かい酒が欲しい夜に向く。アルコールが残るので、体調が悪いときは無理に飲まないほうがよい。",
+    "caution": "卵とアルコールを含む。",
+    "similarItems": [
+      {
+        "id": "eggnog",
+        "name": "エッグノッグ",
+        "difference": "エッグノッグは牛乳やクリームを使う北米の飲み物"
+      },
+      {
+        "id": "hirezake",
+        "name": "ひれ酒",
+        "difference": "ひれ酒は魚のひれの香りを移した甘くない酒"
+      }
+    ],
+    "relatedIds": [
+      "eggnog",
+      "hirezake",
+      "shogayu"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E5%8D%B5%E9%85%92"
+    ],
+    "tags": [
+      "日本料理",
+      "卵",
+      "甘み",
+      "クリーミー",
+      "家庭料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "辛口の酒",
+      "炭酸飲料",
+      "冷たい飲み物"
+    ],
+    "avoidedBy": [
+      "卵アレルギー",
+      "アルコール不可",
+      "ノンアルコール"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "shogayu",
+    "name": "生姜湯",
+    "kana": "しょうがゆ",
+    "aliases": [
+      "しょうが湯"
+    ],
+    "englishName": "Shogayu (Ginger tea)",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "生姜を湯で溶いたり煮出したりした飲み物。砂糖や蜂蜜で甘みをつけ、葛や片栗粉でとろみを加えることもある。",
+    "menuDescription": "すりおろした生姜に甘みを加え、熱い湯で溶いた体の温まる飲み物。",
+    "whatComesOut": [
+      "湯のみに入った熱い飲み物",
+      "とろみのある場合もある"
+    ],
+    "tasteAndTexture": [
+      "生姜の辛みと香り",
+      "やさしい甘さ",
+      "飲んだ後の温かさ"
+    ],
+    "orderAdvice": "酒を使わない温かい飲み物を探す人向き。辛みが気になれば、蜂蜜を足すとよい。",
+    "caution": "蜂蜜入りは1歳未満の乳児に与えない。",
+    "similarItems": [
+      {
+        "id": "kuzuyu",
+        "name": "葛湯",
+        "difference": "葛湯は葛粉のとろみが主役で、生姜は必須ではない"
+      },
+      {
+        "id": "hiyashiame",
+        "name": "冷やし飴",
+        "difference": "冷やし飴は生姜風味の水飴を冷やして飲む"
+      },
+      {
+        "id": "yuja-cha",
+        "name": "ユジャチャ",
+        "difference": "ユジャチャは柚子の砂糖漬けを湯で割る"
+      }
+    ],
+    "relatedIds": [
+      "kuzuyu",
+      "hiyashiame",
+      "yuja-cha",
+      "ginger"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E7%94%9F%E5%A7%9C%E6%B9%AF"
+    ],
+    "tags": [
+      "日本料理",
+      "スパイス",
+      "甘み",
+      "ピリ辛",
+      "家庭料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "冷たい飲み物",
+      "コーヒー",
+      "炭酸飲料"
+    ],
+    "avoidedBy": [
+      "生姜が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 2,
+    "heavinessScore": 1,
+    "spicinessScore": 1
+  },
+  {
+    "id": "kamo-nanban",
+    "name": "鴨南蛮",
+    "kana": "かもなんばん",
+    "aliases": [
+      "かもなんば",
+      "鴨なんばん",
+      "鴨南蛮そば"
+    ],
+    "englishName": "Kamo nanban",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "鴨肉とねぎを入れた熱い汁をかけるそば。「南蛮」はねぎを指す。鴨の代わりに鶏肉を使うと、鶏南蛮やかしわ南蛮と呼ぶ。",
+    "menuDescription": "鴨肉と焼きねぎのうま味が溶けた、熱いつゆのそば。",
+    "whatComesOut": [
+      "丼入りの温かいそば",
+      "鴨肉の薄切り",
+      "ねぎ",
+      "柚子の皮や山椒"
+    ],
+    "tasteAndTexture": [
+      "鴨の脂が浮いたこくのあるつゆ",
+      "ねぎの甘み",
+      "そばの香り"
+    ],
+    "orderAdvice": "冬のそば屋で温かいものを選ぶなら定番。安価な店では鶏肉や合鴨を使うことが多い。",
+    "caution": "そば・小麦（醤油、つなぎ）を含む。",
+    "similarItems": [
+      {
+        "id": "nishin-soba",
+        "name": "にしんそば",
+        "difference": "にしんそばは甘く煮た身欠きにしんをのせる"
+      },
+      {
+        "id": "kamo-nabe",
+        "name": "鴨鍋",
+        "difference": "鴨鍋は同じ取り合わせを鍋で食べる"
+      }
+    ],
+    "relatedIds": [
+      "nishin-soba",
+      "kamo-nabe",
+      "baniku-soba"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E9%B4%A8%E5%8D%97%E8%9B%AE"
+    ],
+    "tags": [
+      "日本料理",
+      "麺料理",
+      "ジビエ",
+      "野菜",
+      "煮込み",
+      "香ばしい",
+      "大衆料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "冷たいそば",
+      "洋風の麺",
+      "辛い麺"
+    ],
+    "avoidedBy": [
+      "そばアレルギー",
+      "小麦アレルギー",
+      "鴨肉が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "curry-udon",
+    "name": "カレーうどん",
+    "kana": "かれーうどん",
+    "aliases": [
+      "カレー饂飩",
+      "カレー南蛮"
+    ],
+    "englishName": "Curry udon",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "だしでのばしたカレーをうどんにかけた料理。明治時代に生まれた和洋折衷の麺で、片栗粉でとろみをつけることが多い。",
+    "menuDescription": "だしの効いたとろみのあるカレー汁を、太いうどんにかけた一杯。",
+    "whatComesOut": [
+      "丼入りのうどん",
+      "とろみのあるカレー汁",
+      "牛肉・豚肉・鶏肉など",
+      "ねぎや油揚げ"
+    ],
+    "tasteAndTexture": [
+      "だしと香辛料の香り",
+      "とろみで冷めにくい",
+      "もちもちの麺"
+    ],
+    "orderAdvice": "しっかり温まりたい日に向く。汁が跳ねやすいので、紙エプロンがあれば使うとよい。",
+    "caution": "小麦を含む。",
+    "similarItems": [
+      {
+        "id": "miso-nikomi-udon",
+        "name": "味噌煮込みうどん",
+        "difference": "味噌煮込みうどんは豆味噌のつゆで麺を煮込む"
+      },
+      {
+        "id": "curry-nabe",
+        "name": "カレー鍋",
+        "difference": "カレー鍋は大勢で具を煮ながら食べる"
+      }
+    ],
+    "relatedIds": [
+      "udon",
+      "miso-nikomi-udon",
+      "curry-nabe",
+      "nabeyaki-udon"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%AC%E3%83%BC%E3%81%86%E3%81%A9%E3%82%93"
+    ],
+    "tags": [
+      "日本料理",
+      "麺料理",
+      "小麦",
+      "スパイス",
+      "ピリ辛",
+      "もちもち",
+      "大衆料理"
+    ],
+    "reverseKeywords": [
+      "あっさりしたつゆ",
+      "冷たい麺",
+      "辛くない料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "辛いものが苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 3,
+    "spicinessScore": 2
+  },
+  {
+    "id": "chukaman",
+    "name": "中華まん",
+    "kana": "ちゅうかまん",
+    "aliases": [
+      "あんまん",
+      "豚まん"
+    ],
+    "englishName": "Chukaman",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "発酵させた小麦の生地で具を包み、蒸した日本の軽食。肉まんやあんまんなど種類が多く、寒い季節のコンビニでもおなじみ。",
+    "menuDescription": "ふっくら蒸した白い生地に、豚肉や小豆餡を包んだ温かい軽食。",
+    "whatComesOut": [
+      "蒸したての丸いまんじゅう",
+      "豚肉と玉ねぎ、筍などの餡",
+      "または小豆や胡麻の餡",
+      "からしや酢醤油"
+    ],
+    "tasteAndTexture": [
+      "ふわふわで少し甘い生地",
+      "肉汁のある餡",
+      "熱々の湯気"
+    ],
+    "orderAdvice": "小腹が空いたときに向く。甘い種類もあるので、肉まんかあんまんかを確かめて選ぶとよい。",
+    "caution": "小麦を含む。肉まんは豚肉を使用。",
+    "similarItems": [
+      {
+        "id": "baozi",
+        "name": "包子",
+        "difference": "包子は中国の具入り蒸しまんじゅう。中華まんはそれをもとに日本で広まった"
+      },
+      {
+        "id": "xiaolongbao",
+        "name": "小籠包",
+        "difference": "小籠包は皮が薄く、中にスープがある"
+      }
+    ],
+    "relatedIds": [
+      "baozi",
+      "xiaolongbao",
+      "yaki-imo"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E3%81%BE%E3%82%93"
+    ],
+    "tags": [
+      "日本料理",
+      "軽食",
+      "小麦",
+      "豚肉",
+      "蒸し料理",
+      "ふわふわ",
+      "ジューシー",
+      "大衆料理"
+    ],
+    "reverseKeywords": [
+      "揚げ物の軽食",
+      "冷たいデザート",
+      "麺料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "豚肉不可"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "yang-rou-lu",
+    "name": "羊肉炉",
+    "kana": "やんろうるー",
+    "aliases": [
+      "羊肉爐"
+    ],
+    "englishName": "Taiwanese goat hot pot",
+    "originalName": "羊肉爐",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "台湾"
+      }
+    ],
+    "summary": "骨付きのヤギ肉（または羊肉）を、漢方薬材、生姜、米酒のスープで野菜や豆腐とともに煮る台湾の薬膳鍋。南部の名物として知られる。",
+    "menuDescription": "ヤギ肉を漢方と生姜、米酒でじっくり煮た、体を温める台湾の鍋。",
+    "whatComesOut": [
+      "骨付きのヤギ肉",
+      "漢方の香るスープ",
+      "キャベツ・とうもろこし・豆腐",
+      "つけだれ"
+    ],
+    "tasteAndTexture": [
+      "漢方の深い香り",
+      "かみごたえのある肉",
+      "生姜の温かみ"
+    ],
+    "orderAdvice": "ヤギや羊の香りが平気な人向き。メニューの「羊肉」はヤギであることが多い。",
+    "caution": "米酒のアルコールが残る場合がある。",
+    "similarItems": [
+      {
+        "id": "jiang-mu-ya",
+        "name": "薑母鴨",
+        "difference": "薑母鴨はアヒル肉を使い、生姜の香りがより強い"
+      },
+      {
+        "id": "huo-guo",
+        "name": "火鍋",
+        "difference": "火鍋は具をスープにくぐらせて食べる中国の鍋全般"
+      }
+    ],
+    "relatedIds": [
+      "jiang-mu-ya",
+      "ma-you-ji",
+      "huo-guo",
+      "lamb"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E7%BE%8A%E8%82%89%E7%82%89"
+    ],
+    "tags": [
+      "台湾料理",
+      "鍋料理",
+      "羊肉",
+      "野菜",
+      "スパイス",
+      "煮込み",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "あっさりした魚の鍋",
+      "甘い料理",
+      "漢方の香りがない料理"
+    ],
+    "avoidedBy": [
+      "羊肉が苦手",
+      "アルコール不可",
+      "漢方の香りが苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 1
+  },
+  {
+    "id": "poon-choi",
+    "name": "盆菜",
+    "kana": "ぷんちょい",
+    "aliases": [
+      "プンチョイ",
+      "ポンチョイ"
+    ],
+    "englishName": "Poon choi",
+    "originalName": "盆菜",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "香港"
+      },
+      {
+        "country": "中国",
+        "locality": "広東省"
+      }
+    ],
+    "summary": "大きな盆に肉や魚介、野菜を何層にも重ねた、広東・香港の宴会料理。香港・新界の村の祭礼や婚礼で食べられ、正月料理としても人気がある。",
+    "menuDescription": "あわび、海老、鶏、豚肉、大根などを大きな盆に重ねた、皆で囲む祝いの料理。",
+    "whatComesOut": [
+      "大皿や鍋に重ねた具",
+      "上層の海老・あわび・鶏肉",
+      "中ほどの豚肉や椎茸",
+      "下層の大根や湯葉"
+    ],
+    "tasteAndTexture": [
+      "具のうま味が下へ染みる",
+      "濃いめの醤油だれ",
+      "層ごとに変わる食感"
+    ],
+    "orderAdvice": "大人数で囲む料理で、少人数には向かない。予約制のことが多いので、早めに確認するとよい。",
+    "caution": "魚介・甲殻類・貝類・豚肉を含むことが多い。",
+    "similarItems": [
+      {
+        "id": "fo-tiao-qiang",
+        "name": "仏跳墻",
+        "difference": "仏跳墻は乾物の高級食材を壺で蒸し煮にするスープ"
+      },
+      {
+        "id": "huo-guo",
+        "name": "火鍋",
+        "difference": "火鍋は生の具を煮ながら食べる"
+      }
+    ],
+    "relatedIds": [
+      "fo-tiao-qiang",
+      "huo-guo",
+      "la-wei",
+      "char-siu"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Poon_choi"
+    ],
+    "tags": [
+      "中国料理",
+      "広東料理",
+      "主菜",
+      "魚介",
+      "豚肉",
+      "煮込み",
+      "こってり",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "一人前の軽食",
+      "薄味の料理",
+      "野菜だけの料理"
+    ],
+    "avoidedBy": [
+      "甲殻類アレルギー",
+      "魚介アレルギー",
+      "豚肉不可"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "glogg",
+    "name": "グロッグ",
+    "kana": "ぐろっぐ",
+    "aliases": [
+      "グレッグ",
+      "グリョッギ"
+    ],
+    "englishName": "Glögg",
+    "originalName": "Glögg",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "スウェーデン"
+      },
+      {
+        "country": "フィンランド"
+      },
+      {
+        "country": "デンマーク"
+      },
+      {
+        "country": "ノルウェー"
+      }
+    ],
+    "summary": "香辛料入りのワインや蒸留酒を温めた、スウェーデン発祥の飲み物。北欧の冬、特にクリスマスの定番で、酒を使わないものもある。",
+    "menuDescription": "シナモンやカルダモン、クローブを香らせた、北欧の温かいワイン。",
+    "whatComesOut": [
+      "小さなカップの温かい赤い酒",
+      "干しぶどうとアーモンド",
+      "ジンジャークッキーが添えられることもある"
+    ],
+    "tasteAndTexture": [
+      "甘く濃い香辛料の香り",
+      "オレンジの皮の風味",
+      "干しぶどうの甘み"
+    ],
+    "orderAdvice": "甘く香りの強い酒が好きな人向き。蒸留酒を足すこともあるので、強さを確認するとよい。",
+    "caution": "アルコールを含むものが多い。アーモンドを添えることがある。",
+    "similarItems": [
+      {
+        "id": "gluhwein",
+        "name": "グリューワイン",
+        "difference": "グリューワインはドイツ語圏のもの。グロッグはアーモンドや干しぶどうを入れる"
+      },
+      {
+        "id": "forralt-bor",
+        "name": "フォラルト・ボル",
+        "difference": "フォラルト・ボルはハンガリーのホットワイン"
+      }
+    ],
+    "relatedIds": [
+      "gluhwein",
+      "forralt-bor",
+      "feuerzangenbowle",
+      "lussekatt"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Gl%C3%B6gg"
+    ],
+    "tags": [
+      "スウェーデン料理",
+      "北欧料理",
+      "スパイス",
+      "果物",
+      "甘み",
+      "祝祭料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "冷たいビール",
+      "辛口の酒",
+      "苦い飲み物"
+    ],
+    "avoidedBy": [
+      "アルコール不可",
+      "ノンアルコール",
+      "ナッツアレルギー"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "vanillekipferl",
+    "name": "ヴァニラキプフェル",
+    "kana": "ゔぁにらきぷふぇる",
+    "aliases": [
+      "バニラキプフェル"
+    ],
+    "englishName": "Vanillekipferl",
+    "originalName": "Vanillekipferl",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "オーストリア"
+      },
+      {
+        "country": "ドイツ"
+      }
+    ],
+    "summary": "ナッツ入りの生地を三日月形に焼き、バニラ砂糖をたっぷりまぶした小さな焼き菓子。もとはくるみで作り、アーモンドやヘーゼルナッツも使う。",
+    "menuDescription": "アーモンドの香る三日月形の生地に、バニラ砂糖をまとわせたクリスマスの焼き菓子。",
+    "whatComesOut": [
+      "三日月形の小さなクッキー",
+      "バニラ砂糖の衣"
+    ],
+    "tasteAndTexture": [
+      "口の中でほろりと崩れる",
+      "バターとナッツのこく",
+      "バニラの甘い香り"
+    ],
+    "orderAdvice": "コーヒーや紅茶に合う軽い菓子。粉砂糖がこぼれやすいので、一口で食べるとよい。",
+    "caution": "ナッツ・小麦・乳製品を含む。",
+    "similarItems": [
+      {
+        "id": "polvoron",
+        "name": "ポルボロン",
+        "difference": "ポルボロンは炒った小麦粉を使い、より粉っぽく崩れる"
+      },
+      {
+        "id": "kourabiedes",
+        "name": "クラビエデス",
+        "difference": "クラビエデスは粉砂糖で覆ったギリシャの焼き菓子"
+      }
+    ],
+    "relatedIds": [
+      "kourabiedes",
+      "polvoron",
+      "lebkuchen",
+      "stollen",
+      "bredele"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Vanillekipferl"
+    ],
+    "tags": [
+      "オーストリア料理",
+      "ドイツ料理",
+      "菓子",
+      "ナッツ",
+      "小麦",
+      "焼き物",
+      "甘み",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "塩味の軽食",
+      "生クリームの菓子",
+      "果物のデザート"
+    ],
+    "avoidedBy": [
+      "ナッツアレルギー",
+      "小麦アレルギー",
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "bredele",
+    "name": "ブレデレ",
+    "kana": "ぶれでれ",
+    "aliases": [
+      "ブレデル",
+      "ブレーデレ"
+    ],
+    "englishName": "Bredele",
+    "originalName": "Bredele",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "フランス",
+        "locality": "アルザス"
+      }
+    ],
+    "summary": "アルザスやモーゼル地方でクリスマスに焼く小さな焼き菓子の総称。アニス、バター、オレンジとシナモンなど種類が多く、詰め合わせて楽しむ。",
+    "menuDescription": "アニスやシナモン、バターの風味を取り合わせた、アルザスのクリスマスの小菓子。",
+    "whatComesOut": [
+      "数種類の小さなクッキーの詰め合わせ",
+      "星やハートの型抜き",
+      "アニス風味の白い菓子"
+    ],
+    "tasteAndTexture": [
+      "サクサクからしっとりまで多様",
+      "香辛料とバターの香り",
+      "小ぶりで軽い"
+    ],
+    "orderAdvice": "いろいろな味を少しずつ試したい人や手土産に向く。アニスの香りが苦手なら、種類を選ぶとよい。",
+    "caution": "小麦・卵・乳製品を含む。ナッツ入りもある。",
+    "similarItems": [
+      {
+        "id": "vanillekipferl",
+        "name": "ヴァニラキプフェル",
+        "difference": "ヴァニラキプフェルは三日月形のナッツ菓子一種類を指す"
+      },
+      {
+        "id": "lebkuchen",
+        "name": "レープクーヘン",
+        "difference": "レープクーヘンは蜂蜜と香辛料の焼き菓子"
+      }
+    ],
+    "relatedIds": [
+      "vanillekipferl",
+      "lebkuchen",
+      "stollen",
+      "gingerbread"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Bredele"
+    ],
+    "tags": [
+      "フランス料理",
+      "菓子",
+      "小麦",
+      "スパイス",
+      "焼き物",
+      "サクサク",
+      "甘み",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "塩味の軽食",
+      "冷たいデザート",
+      "濃厚なケーキ"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "卵アレルギー",
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "cullen-skink",
+    "name": "カレンスキンク",
+    "kana": "かれんすきんく",
+    "aliases": [
+      "カレン・スキンク"
+    ],
+    "englishName": "Cullen skink",
+    "originalName": "Cullen skink",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "イギリス",
+        "locality": "スコットランド"
+      }
+    ],
+    "summary": "燻製のハドック（たらの仲間）、じゃがいも、玉ねぎで作る、スコットランドのとろみのあるスープ。北東部を中心に広く食べられ、改まった食事の前菜にもなる。",
+    "menuDescription": "燻製ハドックとじゃがいもを煮込んだ、濃厚なスコットランドのスープ。",
+    "whatComesOut": [
+      "白くとろみのあるスープ",
+      "ほぐした燻製の魚",
+      "じゃがいもと玉ねぎ",
+      "パン"
+    ],
+    "tasteAndTexture": [
+      "燻製の深い香り",
+      "じゃがいものとろみ",
+      "牛乳のまろやかさ"
+    ],
+    "orderAdvice": "クラムチャウダーが好きなら試しやすい。燻製の塩気があるので、まず味を見てから塩を足すとよい。",
+    "caution": "魚・乳製品を含む。",
+    "similarItems": [
+      {
+        "id": "clam-chowder",
+        "name": "クラムチャウダー",
+        "difference": "クラムチャウダーは二枚貝を使い、燻製の香りはない"
+      },
+      {
+        "id": "cock-a-leekie",
+        "name": "コッカリーキ",
+        "difference": "コッカリーキは鶏とリーキの澄んだスープ"
+      }
+    ],
+    "relatedIds": [
+      "clam-chowder",
+      "cock-a-leekie",
+      "gravlax"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Cullen_skink"
+    ],
+    "tags": [
+      "イギリス料理",
+      "スープ",
+      "前菜",
+      "魚介",
+      "乳製品",
+      "燻製",
+      "クリーミー",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "澄んだスープ",
+      "肉の煮込み",
+      "冷たい前菜"
+    ],
+    "avoidedBy": [
+      "魚介アレルギー",
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "cawl",
+    "name": "カウル",
+    "kana": "かうる",
+    "aliases": [
+      "カウル・カムライグ",
+      "ウェールズ風スープ"
+    ],
+    "englishName": "Cawl",
+    "originalName": "Cawl",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "イギリス",
+        "locality": "ウェールズ"
+      }
+    ],
+    "summary": "羊肉または牛肉を、リーキ、じゃがいも、スウェーデンかぶ、にんじんなどと煮込むウェールズのスープ。国民食とされる。",
+    "menuDescription": "羊肉とリーキ、根菜をじっくり煮込んだウェールズの家庭のスープ。",
+    "whatComesOut": [
+      "具だくさんのスープ",
+      "羊肉または牛肉",
+      "リーキとじゃがいも、根菜",
+      "パンとチーズ"
+    ],
+    "tasteAndTexture": [
+      "羊のうま味が出た素朴な汁",
+      "根菜の甘み",
+      "リーキのやさしい香り"
+    ],
+    "orderAdvice": "寒い日の食事になる一杯。羊肉が苦手なら、牛肉のものかどうかを確認するとよい。",
+    "caution": "羊肉または牛肉を使用。",
+    "similarItems": [
+      {
+        "id": "lancashire-hotpot",
+        "name": "ランカシャー・ホットポット",
+        "difference": "ランカシャー・ホットポットはじゃがいもをのせてオーブンで焼く"
+      },
+      {
+        "id": "cock-a-leekie",
+        "name": "コッカリーキ",
+        "difference": "コッカリーキは鶏肉を使うスコットランドのスープ"
+      }
+    ],
+    "relatedIds": [
+      "lancashire-hotpot",
+      "cock-a-leekie",
+      "farikal",
+      "leek"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Cawl"
+    ],
+    "tags": [
+      "イギリス料理",
+      "スープ",
+      "羊肉",
+      "野菜",
+      "煮込み",
+      "家庭料理",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "クリームスープ",
+      "辛いスープ",
+      "魚介料理"
+    ],
+    "avoidedBy": [
+      "羊肉が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "lancashire-hotpot",
+    "name": "ランカシャー・ホットポット",
+    "kana": "らんかしゃーほっとぽっと",
+    "aliases": [
+      "ランカシャーホットポット"
+    ],
+    "englishName": "Lancashire hotpot",
+    "originalName": "Lancashire hotpot",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "イギリス",
+        "locality": "ランカシャー"
+      }
+    ],
+    "summary": "羊肉と玉ねぎに薄切りのじゃがいもを重ね、低温のオーブンでゆっくり焼くイングランド北西部の料理。",
+    "menuDescription": "羊肉と玉ねぎの煮込みをじゃがいもで覆い、こんがり焼き上げた郷土料理。",
+    "whatComesOut": [
+      "深い陶器の鍋",
+      "表面を覆う薄切りじゃがいも",
+      "羊肉と玉ねぎの煮込み",
+      "赤キャベツの酢漬け"
+    ],
+    "tasteAndTexture": [
+      "カリッと焼けたじゃがいも",
+      "ほろほろの羊肉",
+      "肉汁を吸った下の層"
+    ],
+    "orderAdvice": "パブで温かい主菜を選ぶときに向く。鍋といっても汁は少なく、オーブン料理と考えるとよい。",
+    "caution": "羊肉を使用。",
+    "similarItems": [
+      {
+        "id": "cawl",
+        "name": "カウル",
+        "difference": "カウルは汁の多いウェールズのスープ"
+      },
+      {
+        "id": "meat-pie",
+        "name": "ミートパイ",
+        "difference": "ミートパイは表面をパイ生地で覆う"
+      }
+    ],
+    "relatedIds": [
+      "cawl",
+      "meat-pie",
+      "lamb"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Lancashire_hotpot"
+    ],
+    "tags": [
+      "イギリス料理",
+      "主菜",
+      "羊肉",
+      "野菜",
+      "煮込み",
+      "香ばしい",
+      "郷土料理",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "軽いサラダ",
+      "辛い料理",
+      "魚料理"
+    ],
+    "avoidedBy": [
+      "羊肉が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "polvoron",
+    "name": "ポルボロン",
+    "kana": "ぽるぼろん",
+    "aliases": [
+      "ポルボローネ"
+    ],
+    "englishName": "Polvorón",
+    "originalName": "Polvorón",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "スペイン",
+        "locality": "アンダルシア"
+      }
+    ],
+    "summary": "小麦粉、砂糖、アーモンドなどで作る、非常に崩れやすいスペインの焼き菓子。名前は「粉」を意味する語に由来し、クリスマスに欠かせない。",
+    "menuDescription": "アーモンドの香る、口の中でほろりと崩れるアンダルシアの祝い菓子。",
+    "whatComesOut": [
+      "紙に包まれた小さな焼き菓子",
+      "粉砂糖"
+    ],
+    "tasteAndTexture": [
+      "粉のようにほどける",
+      "アーモンドのこく",
+      "シナモンの香りが付くこともある"
+    ],
+    "orderAdvice": "コーヒーや甘い酒に合う。崩れやすいので、包み紙ごと軽く握ってから開くとよい。",
+    "caution": "小麦・ナッツを含む。伝統的にはラードを使用。",
+    "similarItems": [
+      {
+        "id": "turron",
+        "name": "トゥロン",
+        "difference": "トゥロンはアーモンドを蜂蜜などで固めた菓子"
+      },
+      {
+        "id": "vanillekipferl",
+        "name": "ヴァニラキプフェル",
+        "difference": "ヴァニラキプフェルは三日月形でバニラの香りが強い"
+      }
+    ],
+    "relatedIds": [
+      "turron",
+      "kourabiedes",
+      "vanillekipferl"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Polvor%C3%B3n"
+    ],
+    "tags": [
+      "スペイン料理",
+      "菓子",
+      "小麦",
+      "ナッツ",
+      "焼き物",
+      "甘み",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "しっとりしたケーキ",
+      "塩味の軽食",
+      "冷たいデザート"
+    ],
+    "avoidedBy": [
+      "ナッツアレルギー",
+      "小麦アレルギー",
+      "豚肉不可"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "escudella",
+    "name": "エスクデーリャ",
+    "kana": "えすくでーりゃ",
+    "aliases": [
+      "エスクデリャ",
+      "エスクデーリャ・イ・カルン・ドリャ"
+    ],
+    "englishName": "Escudella",
+    "originalName": "Escudella i carn d'olla",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "スペイン",
+        "locality": "カタルーニャ"
+      }
+    ],
+    "summary": "肉と野菜を煮たカタルーニャの伝統スープ。にんにくとパセリをきかせた大きな肉団子「ピロータ」が特徴で、14世紀の記録にも登場する。",
+    "menuDescription": "大きな肉団子、腸詰め、骨付き肉と野菜を煮込んだカタルーニャの冬の煮込み。",
+    "whatComesOut": [
+      "パスタ入りのスープ",
+      "大きな肉団子ピロータ",
+      "ブティファラなどの腸詰め",
+      "キャベツやにんじん"
+    ],
+    "tasteAndTexture": [
+      "肉と野菜の厚みのあるだし",
+      "にんにくの香る肉団子",
+      "やわらかい野菜"
+    ],
+    "orderAdvice": "スープと具を二皿に分けて出すことが多い。量があるので、前菜は控えめにするとよい。",
+    "caution": "豚肉を含むことが多い。パスタ入りは小麦を含む。",
+    "similarItems": [
+      {
+        "id": "pot-au-feu",
+        "name": "ポトフ",
+        "difference": "ポトフは肉団子を入れず、牛肉が中心"
+      },
+      {
+        "id": "caldo-gallego",
+        "name": "カルド・ガリェゴ",
+        "difference": "カルド・ガリェゴは青菜と白いんげん豆のスープ"
+      }
+    ],
+    "relatedIds": [
+      "pot-au-feu",
+      "bollito-misto",
+      "caldo-gallego",
+      "fabada"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Escudella"
+    ],
+    "tags": [
+      "スペイン料理",
+      "スープ",
+      "主菜",
+      "豚肉",
+      "野菜",
+      "煮込み",
+      "伝統料理",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "軽い前菜",
+      "魚介料理",
+      "冷たいスープ"
+    ],
+    "avoidedBy": [
+      "豚肉不可",
+      "小麦アレルギー"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 3,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "caldo-gallego",
+    "name": "カルド・ガリェゴ",
+    "kana": "かるどがりぇご",
+    "aliases": [
+      "カルド・ガジェゴ",
+      "ガリシア風スープ"
+    ],
+    "englishName": "Caldo gallego",
+    "originalName": "Caldo galego",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "スペイン",
+        "locality": "ガリシア"
+      }
+    ],
+    "summary": "キャベツやかぶの葉などの青菜、じゃがいも、白いんげん豆をラードで風味づけしたガリシアのスープ。チョリソーやハムを加えることもある。",
+    "menuDescription": "かぶの若葉と白いんげん豆、じゃがいもを煮込んだガリシアの素朴なスープ。",
+    "whatComesOut": [
+      "陶器の椀のスープ",
+      "青菜",
+      "じゃがいもと白いんげん豆",
+      "チョリソーや豚肉"
+    ],
+    "tasteAndTexture": [
+      "青菜のほろ苦さ",
+      "豆とじゃがいものとろみ",
+      "豚の脂のこく"
+    ],
+    "orderAdvice": "軽い食事や最初の一皿に向く。肉なしに見えてもラードを使うことが多いので、避けたい場合は確認したい。",
+    "caution": "豚の脂や豚肉を使うことが多い。",
+    "similarItems": [
+      {
+        "id": "caldo-verde",
+        "name": "カルド・ヴェルデ",
+        "difference": "カルド・ヴェルデはポルトガルのスープで、豆を入れない"
+      },
+      {
+        "id": "fabada",
+        "name": "ファバーダ",
+        "difference": "ファバーダは大粒の白豆と腸詰めの濃い煮込み"
+      }
+    ],
+    "relatedIds": [
+      "caldo-verde",
+      "fabada",
+      "escudella",
+      "garbure"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Caldo_galego"
+    ],
+    "tags": [
+      "スペイン料理",
+      "スープ",
+      "野菜",
+      "豆類",
+      "豚肉",
+      "煮込み",
+      "郷土料理",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "クリームスープ",
+      "冷たいスープ",
+      "揚げ物"
+    ],
+    "avoidedBy": [
+      "豚肉不可",
+      "豆が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "caldo-verde",
+    "name": "カルド・ヴェルデ",
+    "kana": "かるどゔぇるで",
+    "aliases": [
+      "カルドヴェルデ"
+    ],
+    "englishName": "Caldo verde",
+    "originalName": "Caldo verde",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ポルトガル"
+      }
+    ],
+    "summary": "細切りの青菜とじゃがいも、オリーブオイルで作るポルトガルのスープ。名前は「緑のスープ」の意味で、腸詰めの薄切りととうもろこしパンを添える。",
+    "menuDescription": "なめらかなじゃがいものスープに、細切りの青菜とチョリソーを加えた国民的な一杯。",
+    "whatComesOut": [
+      "緑色のスープ",
+      "細切りの青菜",
+      "チョリソーの薄切り",
+      "とうもろこしパン「ブロア」"
+    ],
+    "tasteAndTexture": [
+      "じゃがいものなめらかさ",
+      "青菜のしゃきっとした歯ざわり",
+      "燻製の腸詰めの香り"
+    ],
+    "orderAdvice": "癖が少なく、ポルトガル料理の最初の一皿に選びやすい。腸詰めを抜けるか聞いてみるのもよい。",
+    "caution": "豚肉の腸詰めを添えることが多い。",
+    "similarItems": [
+      {
+        "id": "caldo-gallego",
+        "name": "カルド・ガリェゴ",
+        "difference": "カルド・ガリェゴは白いんげん豆が入る"
+      },
+      {
+        "id": "minestrone",
+        "name": "ミネストローネ",
+        "difference": "ミネストローネは多種の野菜を角切りで煮る"
+      }
+    ],
+    "relatedIds": [
+      "caldo-gallego",
+      "bacalhau",
+      "minestrone",
+      "chorizo",
+      "kale"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Caldo_verde"
+    ],
+    "tags": [
+      "ポルトガル料理",
+      "スープ",
+      "野菜",
+      "豚肉",
+      "煮込み",
+      "あっさり",
+      "伝統料理",
+      "大衆料理"
+    ],
+    "reverseKeywords": [
+      "濃厚な肉の煮込み",
+      "辛いスープ",
+      "冷たい前菜"
+    ],
+    "avoidedBy": [
+      "豚肉不可"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "lussekatt",
+    "name": "ルッセカット",
+    "kana": "るっせかっと",
+    "aliases": [
+      "ルッセブッレ",
+      "サフランパン"
+    ],
+    "englishName": "Lussekatt",
+    "originalName": "Lussekatt",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "スウェーデン"
+      },
+      {
+        "country": "ノルウェー"
+      }
+    ],
+    "summary": "サフランで黄色く色づけた、甘い発酵生地の菓子パン。渦を巻いたS字形に干しぶどうを飾り、12月13日の聖ルシア祭に食べる。",
+    "menuDescription": "サフランの香る黄色い生地をS字に巻き、干しぶどうを飾って焼いた北欧の菓子パン。",
+    "whatComesOut": [
+      "S字形の黄色いパン",
+      "干しぶどう",
+      "コーヒーやグロッグ"
+    ],
+    "tasteAndTexture": [
+      "ふんわりした生地",
+      "サフラン独特の香り",
+      "控えめな甘さ"
+    ],
+    "orderAdvice": "12月の北欧で見つけたら試したい季節の品。乾きやすいので、焼きたてか温め直したものがよい。",
+    "caution": "小麦・乳製品・卵を含むことが多い。",
+    "similarItems": [
+      {
+        "id": "julekake",
+        "name": "ユーレカーケ",
+        "difference": "ユーレカーケはカルダモンと果物の砂糖漬けを入れる大きなパン"
+      },
+      {
+        "id": "brioche",
+        "name": "ブリオッシュ",
+        "difference": "ブリオッシュはサフランを使わず、卵とバターが多い"
+      }
+    ],
+    "relatedIds": [
+      "glogg",
+      "julekake",
+      "brioche",
+      "saffron"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Saffron_bun"
+    ],
+    "tags": [
+      "スウェーデン料理",
+      "パン",
+      "小麦",
+      "スパイス",
+      "焼き物",
+      "ふわふわ",
+      "甘み",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "塩味のパン",
+      "濃厚なケーキ",
+      "辛いもの"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "julekake",
+    "name": "ユーレカーケ",
+    "kana": "ゆーれかーけ",
+    "aliases": [
+      "ユールカーケ",
+      "ノルウェーのクリスマスブレッド"
+    ],
+    "englishName": "Julekake",
+    "originalName": "Julekake",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ノルウェー"
+      }
+    ],
+    "summary": "カルダモンを香らせ、砂糖漬けの果物や干しぶどうを入れたノルウェーのクリスマスの発酵菓子。温めるか、焼いてバターを塗って食べる。",
+    "menuDescription": "カルダモンの香る生地に、果物の砂糖漬けと干しぶどうを混ぜて焼いた祝いのパン。",
+    "whatComesOut": [
+      "丸い大きなパンの薄切り",
+      "干しぶどうと果物の砂糖漬け",
+      "バターやブラウンチーズ"
+    ],
+    "tasteAndTexture": [
+      "しっとりふんわり",
+      "カルダモンの爽やかな香り",
+      "果物の甘み"
+    ],
+    "orderAdvice": "朝食やコーヒーの時間に向く。軽くトーストすると香りが立つ。",
+    "caution": "小麦・乳製品・卵を含む。アーモンド入りもある。",
+    "similarItems": [
+      {
+        "id": "panettone",
+        "name": "パネトーネ",
+        "difference": "パネトーネはイタリアの背の高い発酵菓子でカルダモンは使わない"
+      },
+      {
+        "id": "stollen",
+        "name": "シュトーレン",
+        "difference": "シュトーレンは生地が詰まり、粉砂糖で覆う"
+      }
+    ],
+    "relatedIds": [
+      "panettone",
+      "stollen",
+      "lussekatt",
+      "vanocka"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Julekake"
+    ],
+    "tags": [
+      "ノルウェー料理",
+      "パン",
+      "小麦",
+      "果物",
+      "スパイス",
+      "焼き物",
+      "ふわふわ",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "塩味の食事パン",
+      "チョコレート菓子",
+      "冷たいデザート"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "乳製品不可",
+      "ナッツアレルギー"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "smalahove",
+    "name": "スマラホーヴェ",
+    "kana": "すまらほーゔぇ",
+    "aliases": [
+      "羊の頭料理"
+    ],
+    "englishName": "Smalahove",
+    "originalName": "Smalahove",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ノルウェー"
+      }
+    ],
+    "summary": "羊の頭の毛を焼き、塩漬けや燻製、乾燥を経て、約3時間ゆでるか蒸すノルウェー西部の伝統料理。もとはクリスマス前に食べた。",
+    "menuDescription": "塩漬けにした羊の頭をじっくり蒸し、ルタバガのピュレとじゃがいもを添えた料理。",
+    "whatComesOut": [
+      "半分に割った羊の頭",
+      "ルタバガのピュレ",
+      "茹でじゃがいも",
+      "アクアヴィット"
+    ],
+    "tasteAndTexture": [
+      "頬肉のほろりとしたやわらかさ",
+      "塩と燻製の濃い味",
+      "部位で変わる食感"
+    ],
+    "orderAdvice": "見た目の衝撃が大きいので、伝統料理に挑戦したい人向き。まず頬肉から食べるとよい。",
+    "caution": "羊肉を使用。塩分が多い。",
+    "similarItems": [
+      {
+        "id": "pinnekjott",
+        "name": "ピンネショット",
+        "difference": "ピンネショットは羊のあばら肉を使い、見た目も食べやすい"
+      },
+      {
+        "id": "farikal",
+        "name": "フォーリコール",
+        "difference": "フォーリコールは羊肉とキャベツの煮込み"
+      }
+    ],
+    "relatedIds": [
+      "pinnekjott",
+      "farikal",
+      "lamb"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Smalahove"
+    ],
+    "tags": [
+      "ノルウェー料理",
+      "主菜",
+      "羊肉",
+      "燻製",
+      "蒸し料理",
+      "郷土料理",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "食べやすい肉料理",
+      "魚料理",
+      "軽い前菜"
+    ],
+    "avoidedBy": [
+      "羊肉が苦手",
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "melomakarona",
+    "name": "メロマカロナ",
+    "kana": "めろまかろな",
+    "aliases": [
+      "メロマカロノ",
+      "フィニキア"
+    ],
+    "englishName": "Melomakarona",
+    "originalName": "Μελομακάρονα",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ギリシャ"
+      }
+    ],
+    "summary": "小麦粉やセモリナ、オリーブオイル、オレンジで作り、蜂蜜を染み込ませたギリシャの卵形の菓子。クリスマスにクラビエデスと並んで食べられる。",
+    "menuDescription": "オレンジとシナモンの香る生地に蜂蜜を染み込ませ、くるみを散らしたギリシャの祝い菓子。",
+    "whatComesOut": [
+      "卵形の茶色い焼き菓子",
+      "蜂蜜のシロップ",
+      "砕いたくるみ"
+    ],
+    "tasteAndTexture": [
+      "しっとりほろほろ",
+      "蜂蜜の濃い甘さ",
+      "オレンジとシナモンの香り"
+    ],
+    "orderAdvice": "かなり甘いので、濃いコーヒーと一緒に一、二個がちょうどよい。",
+    "caution": "小麦・ナッツを含むことが多い。蜂蜜を使用。",
+    "similarItems": [
+      {
+        "id": "kourabiedes",
+        "name": "クラビエデス",
+        "difference": "クラビエデスは粉砂糖で覆った白い菓子で、蜂蜜は使わない"
+      },
+      {
+        "id": "baklava",
+        "name": "バクラヴァ",
+        "difference": "バクラヴァは薄い生地を何層も重ねてシロップをかける"
+      }
+    ],
+    "relatedIds": [
+      "kourabiedes",
+      "baklava",
+      "vasilopita"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Melomakarono"
+    ],
+    "tags": [
+      "ギリシャ料理",
+      "菓子",
+      "小麦",
+      "ナッツ",
+      "スパイス",
+      "焼き物",
+      "甘み",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "甘さ控えめの菓子",
+      "塩味の軽食",
+      "冷たいデザート"
+    ],
+    "avoidedBy": [
+      "ナッツアレルギー",
+      "小麦アレルギー",
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "cozonac",
+    "name": "コゾナック",
+    "kana": "こぞなっく",
+    "aliases": [
+      "コズナック",
+      "コズナク"
+    ],
+    "englishName": "Cozonac",
+    "originalName": "Cozonac",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ルーマニア"
+      },
+      {
+        "country": "ブルガリア"
+      },
+      {
+        "country": "モルドバ"
+      }
+    ],
+    "summary": "卵、牛乳、バターをたっぷり使った甘い発酵パン。干しぶどうを混ぜたり、くるみやけしの実の餡を巻いたりし、クリスマスや復活祭に焼く。",
+    "menuDescription": "くるみやけしの実の餡を巻き込んで焼いた、東欧の祝いの甘いパン。",
+    "whatComesOut": [
+      "渦巻き模様の厚い薄切り",
+      "くるみやけしの実の餡",
+      "コーヒーや牛乳"
+    ],
+    "tasteAndTexture": [
+      "ふんわり糸を引くような生地",
+      "くるみ餡のこく",
+      "柑橘やバニラの香り"
+    ],
+    "orderAdvice": "パネトーネが好きな人に向く。餡の種類が違うので、好みを確認して選ぶとよい。",
+    "caution": "小麦・卵・乳製品を含む。くるみ入りが多い。",
+    "similarItems": [
+      {
+        "id": "panettone",
+        "name": "パネトーネ",
+        "difference": "パネトーネは餡を巻かず、果物の砂糖漬けを混ぜる"
+      },
+      {
+        "id": "vanocka",
+        "name": "ヴァーノチカ",
+        "difference": "ヴァーノチカは編み込んで焼くチェコのパン"
+      }
+    ],
+    "relatedIds": [
+      "panettone",
+      "vanocka",
+      "brioche",
+      "stollen"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Cozonac"
+    ],
+    "tags": [
+      "ルーマニア料理",
+      "ブルガリア料理",
+      "パン",
+      "小麦",
+      "卵",
+      "ナッツ",
+      "甘み",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "塩味のパン",
+      "冷たいデザート",
+      "軽い焼き菓子"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "卵アレルギー",
+      "ナッツアレルギー"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "vanocka",
+    "name": "ヴァーノチカ",
+    "kana": "ゔぁーのちか",
+    "aliases": [
+      "ヴィアノチカ",
+      "チェコのクリスマスパン"
+    ],
+    "englishName": "Vánočka",
+    "originalName": "Vánočka",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "チェコ"
+      },
+      {
+        "country": "スロバキア"
+      }
+    ],
+    "summary": "白い小麦粉の生地を編み込んで焼くチェコとスロバキアのクリスマスのパン。1400年頃の記録に登場し、布に包まれた幼子キリストを表すとされた。",
+    "menuDescription": "干しぶどうとアーモンドを入れ、編み込んで焼いたチェコのクリスマスの甘いパン。",
+    "whatComesOut": [
+      "編み込まれた大きなパン",
+      "アーモンドの飾り",
+      "干しぶどう",
+      "バターやジャム"
+    ],
+    "tasteAndTexture": [
+      "ふんわり軽い生地",
+      "控えめな甘さ",
+      "香ばしいアーモンド"
+    ],
+    "orderAdvice": "甘さが控えめで、クリスマスの朝食に向く。バターやジャムを塗って食べるとよい。",
+    "caution": "小麦・卵・乳製品を含む。アーモンドを使うことが多い。",
+    "similarItems": [
+      {
+        "id": "challah",
+        "name": "ハッラー",
+        "difference": "ハッラーは同じ編みパンだが、乳製品を使わないユダヤのパン"
+      },
+      {
+        "id": "stollen",
+        "name": "シュトーレン",
+        "difference": "シュトーレンは詰まった生地で粉砂糖をまぶす"
+      }
+    ],
+    "relatedIds": [
+      "challah",
+      "stollen",
+      "cozonac",
+      "brioche",
+      "smazeny-kapr"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/V%C3%A1no%C4%8Dka"
+    ],
+    "tags": [
+      "チェコ料理",
+      "パン",
+      "小麦",
+      "卵",
+      "焼き物",
+      "ふわふわ",
+      "甘み",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "塩味のパン",
+      "濃厚なケーキ",
+      "冷たいデザート"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "卵アレルギー",
+      "ナッツアレルギー"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "dampfnudel",
+    "name": "ダンプフヌードル",
+    "kana": "だんぷふぬーどる",
+    "aliases": [
+      "ダンプヌーデル"
+    ],
+    "englishName": "Dampfnudel",
+    "originalName": "Dampfnudel",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ドイツ"
+      },
+      {
+        "country": "オーストリア"
+      }
+    ],
+    "summary": "発酵生地を鍋で蒸し焼きにする南ドイツの大きな団子。食事にもデザートにもなり、甘いソースのほか、塩味の料理とも合わせる。",
+    "menuDescription": "ふっくら蒸した発酵生地の団子に、バニラソースを添えた南ドイツの一皿。",
+    "whatComesOut": [
+      "大きな丸い団子",
+      "バニラソースや果物の煮込み",
+      "塩味の場合はスープやキャベツ"
+    ],
+    "tasteAndTexture": [
+      "ふわふわもちもちの生地",
+      "底だけカリッと香ばしい場合もある",
+      "ソースがよく染みる"
+    ],
+    "orderAdvice": "見た目以上に腹にたまる。甘い食事が気にならなければ昼食に、そうでなければ分け合うとよい。",
+    "caution": "小麦・乳製品・卵を含むことが多い。",
+    "similarItems": [
+      {
+        "id": "chukaman",
+        "name": "中華まん",
+        "difference": "中華まんは中に具を包む"
+      },
+      {
+        "id": "brioche",
+        "name": "ブリオッシュ",
+        "difference": "ブリオッシュはオーブンで焼く"
+      }
+    ],
+    "relatedIds": [
+      "chukaman",
+      "brioche",
+      "pichelsteiner"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Dampfnudel"
+    ],
+    "tags": [
+      "ドイツ料理",
+      "オーストリア料理",
+      "デザート",
+      "小麦",
+      "蒸し料理",
+      "ふわふわ",
+      "もちもち",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "サクサクした菓子",
+      "肉の主菜",
+      "軽いデザート"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "pichelsteiner",
+    "name": "ピヒェルシュタイナー",
+    "kana": "ぴひぇるしゅたいなー",
+    "aliases": [
+      "ピヒェルシュタイナー・アイントプフ"
+    ],
+    "englishName": "Pichelsteiner",
+    "originalName": "Pichelsteiner",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ドイツ",
+        "locality": "バイエルン"
+      }
+    ],
+    "summary": "数種類の肉と野菜を一つの鍋で煮るドイツの煮込み。じゃがいもやにんじんなどの根菜を層にして入れ、汁ごと食べる。",
+    "menuDescription": "牛・豚などの肉と根菜を一鍋でじっくり煮た、南ドイツの具だくさんの煮込み。",
+    "whatComesOut": [
+      "深皿の煮込み",
+      "数種の角切り肉",
+      "じゃがいも・にんじん・キャベツ",
+      "黒パン"
+    ],
+    "tasteAndTexture": [
+      "肉のうま味が重なる汁",
+      "やわらかい根菜",
+      "香草の穏やかな香り"
+    ],
+    "orderAdvice": "一皿で肉と野菜がとれる昼食向き。肉の種類は店で違うので、避けたい肉があれば確認するとよい。",
+    "caution": "牛肉・豚肉を含むことが多い。",
+    "similarItems": [
+      {
+        "id": "pot-au-feu",
+        "name": "ポトフ",
+        "difference": "ポトフは大きな塊で煮て、肉と汁を分けて出す"
+      },
+      {
+        "id": "goulash",
+        "name": "グーラッシュ",
+        "difference": "グーラッシュはパプリカの風味が強い"
+      }
+    ],
+    "relatedIds": [
+      "pot-au-feu",
+      "goulash",
+      "cawl",
+      "garbure"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Pichelsteiner"
+    ],
+    "tags": [
+      "ドイツ料理",
+      "主菜",
+      "スープ",
+      "牛肉",
+      "豚肉",
+      "野菜",
+      "煮込み",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "クリーム煮",
+      "魚料理",
+      "冷たい前菜"
+    ],
+    "avoidedBy": [
+      "豚肉不可",
+      "牛肉を食べない"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "pinkel",
+    "name": "ピンケル",
+    "kana": "ぴんける",
+    "aliases": [
+      "グリュンコール・ミット・ピンケル"
+    ],
+    "englishName": "Pinkel",
+    "originalName": "Pinkel",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ドイツ",
+        "locality": "ブレーメン"
+      }
+    ],
+    "summary": "ひき割り穀物と豚の脂などを詰めた、ドイツ北西部の燻製ソーセージ。ブレーメンやオルデンブルク周辺で、冬に煮たケールと合わせて食べる。",
+    "menuDescription": "穀物入りの燻製ソーセージを、くたくたに煮たケールとともに味わう北ドイツの冬の皿。",
+    "whatComesOut": [
+      "燻製ソーセージ",
+      "煮込んだケール",
+      "茹でじゃがいも",
+      "塩漬け豚の厚切り"
+    ],
+    "tasteAndTexture": [
+      "脂のこくと穀物の粒感",
+      "燻製の香り",
+      "ケールの甘みとほろ苦さ"
+    ],
+    "orderAdvice": "寒い時期の北ドイツで選びたい重めの一皿。脂が強いので、マスタードを添えるとよい。",
+    "caution": "豚肉を使用。麦類を含む。",
+    "similarItems": [
+      {
+        "id": "blood-sausage",
+        "name": "ブラッドソーセージ",
+        "difference": "ブラッドソーセージは血を加える"
+      },
+      {
+        "id": "boerenkoolstamppot",
+        "name": "Boerenkoolstamppot",
+        "difference": "オランダのケール料理で、じゃがいもと一緒につぶす"
+      }
+    ],
+    "relatedIds": [
+      "kale",
+      "boerenkoolstamppot",
+      "blood-sausage",
+      "sauerkraut"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Pinkel"
+    ],
+    "tags": [
+      "ドイツ料理",
+      "主菜",
+      "豚肉",
+      "野菜",
+      "燻製",
+      "煮込み",
+      "こってり",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "あっさりした魚料理",
+      "生野菜",
+      "甘い料理"
+    ],
+    "avoidedBy": [
+      "豚肉不可",
+      "小麦アレルギー",
+      "脂っこいものが苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 4,
+    "heavinessScore": 5,
+    "spicinessScore": 0
+  },
+  {
+    "id": "irish-coffee",
+    "name": "アイリッシュコーヒー",
+    "kana": "あいりっしゅこーひー",
+    "aliases": [
+      "アイリッシュ・コーヒー"
+    ],
+    "englishName": "Irish coffee",
+    "originalName": "Caife Gaelach",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "アイルランド"
+      }
+    ],
+    "summary": "温かいコーヒーにアイリッシュウイスキーと砂糖を混ぜ、クリームを浮かべた酒。クリームは混ぜず、その層越しに飲む。",
+    "menuDescription": "熱いコーヒーとアイリッシュウイスキーに、なめらかなクリームを浮かべた一杯。",
+    "whatComesOut": [
+      "脚付きの耐熱グラス",
+      "黒いコーヒーと白いクリームの二層"
+    ],
+    "tasteAndTexture": [
+      "冷たいクリームと熱いコーヒーの差",
+      "ウイスキーの香り",
+      "ほろ苦さと甘み"
+    ],
+    "orderAdvice": "食後のデザート代わりに向く。酒とカフェインの両方を含むので、夜遅くは控えめにするとよい。",
+    "caution": "アルコール・カフェイン・乳製品を含む。",
+    "similarItems": [
+      {
+        "id": "hot-toddy",
+        "name": "ホット・トディ",
+        "difference": "ホット・トディはコーヒーを使わず、湯と蜂蜜、レモンで割る"
+      },
+      {
+        "id": "hot-chocolate",
+        "name": "ホットチョコレート",
+        "difference": "ホットチョコレートは基本的に酒を含まない"
+      }
+    ],
+    "relatedIds": [
+      "hot-toddy",
+      "hot-chocolate",
+      "espresso"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Irish_coffee"
+    ],
+    "tags": [
+      "アイルランド料理",
+      "乳製品",
+      "クリーミー",
+      "甘み",
+      "香ばしい",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "冷たいカクテル",
+      "果実の酒",
+      "甘くない飲み物"
+    ],
+    "avoidedBy": [
+      "アルコール不可",
+      "ノンアルコール",
+      "乳製品不可",
+      "カフェイン不可"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "hot-toddy",
+    "name": "ホット・トディ",
+    "kana": "ほっととでぃ",
+    "aliases": [
+      "ホットウイスキー",
+      "ホット・ウイスキー・トディ"
+    ],
+    "englishName": "Hot toddy",
+    "originalName": "Hot toddy",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "イギリス",
+        "locality": "スコットランド"
+      },
+      {
+        "country": "アイルランド"
+      }
+    ],
+    "summary": "ウイスキーなどの蒸留酒を湯で割り、蜂蜜、レモン、香辛料を加えた温かい酒。寒い日や寝る前の一杯として飲まれる。",
+    "menuDescription": "ウイスキーを湯で割り、蜂蜜とレモン、クローブを添えた温かいカクテル。",
+    "whatComesOut": [
+      "取っ手付きの耐熱グラス",
+      "レモンの薄切り",
+      "クローブやシナモン"
+    ],
+    "tasteAndTexture": [
+      "蜂蜜のやさしい甘み",
+      "レモンの酸味",
+      "立ち上るウイスキーの香り"
+    ],
+    "orderAdvice": "強い酒が苦手でも、湯で割るため飲みやすい。風邪の薬ではないので、体調が悪いときは控えたい。",
+    "caution": "アルコールを含む。蜂蜜を使用。",
+    "similarItems": [
+      {
+        "id": "irish-coffee",
+        "name": "アイリッシュコーヒー",
+        "difference": "アイリッシュコーヒーはコーヒーで割り、クリームをのせる"
+      },
+      {
+        "id": "hot-buttered-rum",
+        "name": "ホット・バタード・ラム",
+        "difference": "ホット・バタード・ラムはラムとバターを使い、こくがある"
+      }
+    ],
+    "relatedIds": [
+      "irish-coffee",
+      "hot-buttered-rum",
+      "gluhwein",
+      "shogayu"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Hot_toddy"
+    ],
+    "tags": [
+      "イギリス料理",
+      "アイルランド料理",
+      "スパイス",
+      "果物",
+      "甘み",
+      "酸味",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "冷たいビール",
+      "濃厚なクリームの飲み物",
+      "苦い酒"
+    ],
+    "avoidedBy": [
+      "アルコール不可",
+      "ノンアルコール"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 2,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "gingerbread",
+    "name": "ジンジャーブレッド",
+    "kana": "じんじゃーぶれっど",
+    "aliases": [
+      "ジンジャーブレッドマン",
+      "ジンジャーブレッドクッキー"
+    ],
+    "englishName": "Gingerbread",
+    "originalName": "Gingerbread",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "イギリス"
+      },
+      {
+        "country": "アメリカ"
+      }
+    ],
+    "summary": "生姜、クローブ、ナツメグ、シナモンを香らせ、蜂蜜や糖蜜で甘みをつけた焼き菓子の総称。しっとりしたケーキから硬いクッキーまであり、クリスマスの人形形が有名。",
+    "menuDescription": "生姜と香辛料、糖蜜を練り込んで焼いたクリスマスの焼き菓子。",
+    "whatComesOut": [
+      "人形や星形のクッキー",
+      "または四角いしっとりしたケーキ",
+      "砂糖衣の飾り"
+    ],
+    "tasteAndTexture": [
+      "生姜とシナモンの温かい香り",
+      "糖蜜の深い甘み",
+      "種類によりカリッと、またはしっとり"
+    ],
+    "orderAdvice": "クッキーかケーキかで食感がまったく違うので、注文前に確かめるとよい。温かい牛乳や紅茶に合う。",
+    "caution": "小麦を含む。卵・乳製品を使うことが多い。",
+    "similarItems": [
+      {
+        "id": "lebkuchen",
+        "name": "レープクーヘン",
+        "difference": "レープクーヘンはドイツの菓子で、蜂蜜やナッツを多く使う"
+      },
+      {
+        "id": "fruitcake",
+        "name": "フルーツケーキ",
+        "difference": "フルーツケーキは干し果物が主役"
+      }
+    ],
+    "relatedIds": [
+      "lebkuchen",
+      "fruitcake",
+      "bredele",
+      "ginger",
+      "mince-pie"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Gingerbread"
+    ],
+    "tags": [
+      "イギリス料理",
+      "アメリカ料理",
+      "菓子",
+      "小麦",
+      "スパイス",
+      "焼き物",
+      "甘み",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "生クリームのケーキ",
+      "塩味の軽食",
+      "冷たいデザート"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "生姜が苦手",
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "dressed-herring",
+    "name": "毛皮のコートを着たニシン",
+    "kana": "けがわのこーとをきたにしん",
+    "aliases": [
+      "シューバ",
+      "セリョトカ・ポド・シューボイ"
+    ],
+    "englishName": "Dressed herring",
+    "originalName": "Сельдь под шубой",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      },
+      {
+        "country": "ウクライナ"
+      }
+    ],
+    "summary": "塩漬けニシンの上に、じゃがいも、にんじん、卵、玉ねぎ、ビーツをマヨネーズと重ねた層状のサラダ。年越しやクリスマスの食卓によく並ぶ。",
+    "menuDescription": "塩漬けニシンをじゃがいも、卵、ビーツの層で覆った、鮮やかな紫色のサラダ。",
+    "whatComesOut": [
+      "ケーキのように切り分けた一片",
+      "紫色のビーツの層",
+      "塩漬けニシン",
+      "卵とマヨネーズ"
+    ],
+    "tasteAndTexture": [
+      "ニシンの塩気とうま味",
+      "ビーツの甘み",
+      "マヨネーズのまろやかさ"
+    ],
+    "orderAdvice": "冷たい前菜としてウォッカや黒パンに合う。ニシンの香りが気になるなら、少量から試すとよい。",
+    "caution": "魚・卵を含む。",
+    "similarItems": [
+      {
+        "id": "vinegret",
+        "name": "ヴィネグレット（サラダ）",
+        "difference": "ヴィネグレットもビーツのサラダだが、層にせず油で和える"
+      },
+      {
+        "id": "gravlax",
+        "name": "グラブラックス",
+        "difference": "グラブラックスは塩と砂糖で締めた鮭"
+      }
+    ],
+    "relatedIds": [
+      "vinegret",
+      "borscht",
+      "aspic",
+      "gravlax"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Dressed_herring"
+    ],
+    "tags": [
+      "ロシア料理",
+      "ウクライナ料理",
+      "前菜",
+      "サラダ",
+      "魚介",
+      "野菜",
+      "卵",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "温かい主菜",
+      "肉料理",
+      "葉野菜の軽いサラダ"
+    ],
+    "avoidedBy": [
+      "魚介アレルギー",
+      "卵アレルギー",
+      "魚介が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "sbiten",
+    "name": "スビテン",
+    "kana": "すびてん",
+    "aliases": [
+      "ズビテン"
+    ],
+    "englishName": "Sbiten",
+    "originalName": "Сбитень",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "ロシア"
+      },
+      {
+        "country": "ウクライナ"
+      }
+    ],
+    "summary": "蜂蜜に香辛料と香草を加えて煮る東スラブの冬の飲み物。茶が広まる前のロシアで親しまれ、普通は酒を含まない。",
+    "menuDescription": "蜂蜜と香辛料、香草を湯で煮た、昔ながらのロシアの温かい飲み物。",
+    "whatComesOut": [
+      "湯気の立つ濃い色の飲み物",
+      "蜂蜜と香辛料の香り"
+    ],
+    "tasteAndTexture": [
+      "蜂蜜の濃い甘み",
+      "生姜やクローブの刺激",
+      "香草の余韻"
+    ],
+    "orderAdvice": "酒を飲まずにホットワインのような香りを楽しみたい人向き。夏は冷やして出すこともある。",
+    "caution": "蜂蜜を使用。まれに酒入りもある。",
+    "similarItems": [
+      {
+        "id": "gluhwein",
+        "name": "グリューワイン",
+        "difference": "グリューワインはワインが主体の酒"
+      },
+      {
+        "id": "shogayu",
+        "name": "生姜湯",
+        "difference": "生姜湯は生姜だけの素朴な味"
+      }
+    ],
+    "relatedIds": [
+      "gluhwein",
+      "shogayu",
+      "medovik"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Sbiten"
+    ],
+    "tags": [
+      "ロシア料理",
+      "ウクライナ料理",
+      "スパイス",
+      "ハーブ",
+      "甘み",
+      "伝統料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "冷たい炭酸飲料",
+      "コーヒー",
+      "甘くない飲み物"
+    ],
+    "avoidedBy": [
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 1,
+    "spicinessScore": 0
+  },
+  {
+    "id": "boza",
+    "name": "ボザ",
+    "kana": "ぼざ",
+    "aliases": [
+      "ボーザ"
+    ],
+    "englishName": "Boza",
+    "originalName": "Boza",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "トルコ"
+      },
+      {
+        "country": "ブルガリア"
+      },
+      {
+        "country": "アルバニア"
+      }
+    ],
+    "summary": "きびや小麦、とうもろこしなどの穀物を発酵させた、とろみのある飲み物。酒精は約1%と低く、トルコでは冬の夜にシナモンを振って飲む。",
+    "menuDescription": "穀物を発酵させ、シナモンと煎ったひよこ豆を添えたとろりとした飲み物。",
+    "whatComesOut": [
+      "とろりとした淡い黄色の飲み物",
+      "シナモン",
+      "煎ったひよこ豆"
+    ],
+    "tasteAndTexture": [
+      "どろりと濃い",
+      "ほのかな酸味と甘み",
+      "発酵した穀物の香り"
+    ],
+    "orderAdvice": "匙ですくうほど濃いので、飲み物というより軽食に近い。まず小さい杯で試すとよい。",
+    "caution": "微量のアルコールを含む。小麦を使うことがある。",
+    "similarItems": [
+      {
+        "id": "lassi",
+        "name": "ラッシー",
+        "difference": "ラッシーはヨーグルトが原料"
+      },
+      {
+        "id": "sbiten",
+        "name": "スビテン",
+        "difference": "スビテンは発酵させず、蜂蜜と香辛料を煮る"
+      }
+    ],
+    "relatedIds": [
+      "lassi",
+      "sbiten",
+      "ashure"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Boza"
+    ],
+    "tags": [
+      "トルコ料理",
+      "ブルガリア料理",
+      "小麦",
+      "発酵",
+      "酸味",
+      "甘み",
+      "伝統料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "さらっとした飲み物",
+      "炭酸飲料",
+      "苦い飲み物"
+    ],
+    "avoidedBy": [
+      "アルコール不可",
+      "小麦アレルギー",
+      "発酵食品が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "ashure",
+    "name": "アシュレ",
+    "kana": "あしゅれ",
+    "aliases": [
+      "アーシューラー",
+      "ノアのプディング"
+    ],
+    "englishName": "Ashure",
+    "originalName": "Aşure",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "トルコ"
+      }
+    ],
+    "summary": "穀物、豆、干し果物、ナッツを煮た甘いプディング。「ノアのプディング」とも呼ばれる。トルコではムハッラム月に作り、アルメニアではクリスマスや新年に食べる。",
+    "menuDescription": "小麦や豆、干し果物を煮てとろみをつけ、ざくろとナッツを飾った祝いの甘味。",
+    "whatComesOut": [
+      "器に入ったとろみのある甘味",
+      "小麦や豆",
+      "干しあんずやいちじく",
+      "ざくろとくるみ"
+    ],
+    "tasteAndTexture": [
+      "穀物のぷちぷち感",
+      "果物の自然な甘み",
+      "ナッツの香ばしさ"
+    ],
+    "orderAdvice": "いろいろな食感が好きな人向き。冷たくして出ることが多く、軽い間食にもなる。",
+    "caution": "小麦・ナッツを含むことが多い。",
+    "similarItems": [
+      {
+        "id": "laba-congee",
+        "name": "臘八粥",
+        "difference": "臘八粥は米が主体の中国の行事粥で、温かく食べる"
+      },
+      {
+        "id": "rice-pudding",
+        "name": "ライスプディング",
+        "difference": "ライスプディングは米と牛乳だけで作る"
+      }
+    ],
+    "relatedIds": [
+      "laba-congee",
+      "rice-pudding",
+      "baklava",
+      "boza"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Ashure"
+    ],
+    "tags": [
+      "トルコ料理",
+      "デザート",
+      "小麦",
+      "豆類",
+      "果物",
+      "ナッツ",
+      "甘み",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "なめらかなプリン",
+      "チョコレート菓子",
+      "塩味の軽食"
+    ],
+    "avoidedBy": [
+      "ナッツアレルギー",
+      "小麦アレルギー",
+      "豆が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "cholent",
+    "name": "チョレント",
+    "kana": "ちょれんと",
+    "aliases": [
+      "ショレント",
+      "ハミン"
+    ],
+    "englishName": "Cholent",
+    "originalName": "טשאָלנט",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "イスラエル"
+      },
+      {
+        "country": "ヨーロッパ"
+      }
+    ],
+    "summary": "肉、豆、麦、じゃがいもなどを一晩かけて弱火で煮る、ユダヤの安息日の煮込み。火を使えない安息日の前に仕込み、翌日の昼に食べる。",
+    "menuDescription": "牛肉と豆、大麦、じゃがいもを一晩煮込んだ、安息日のための料理。",
+    "whatComesOut": [
+      "濃い茶色の煮込み",
+      "牛肉",
+      "豆と大麦",
+      "じゃがいもと丸ごとの卵"
+    ],
+    "tasteAndTexture": [
+      "とろりと煮崩れた豆",
+      "肉のうま味を吸った麦",
+      "穏やかな塩味"
+    ],
+    "orderAdvice": "非常に腹にたまるので、寒い日の昼食向き。少なめに頼んで様子を見るとよい。",
+    "caution": "牛肉・大麦を含むことが多い。",
+    "similarItems": [
+      {
+        "id": "cassoulet",
+        "name": "カスレ",
+        "difference": "カスレは白いんげん豆と豚肉や鴨を使うフランスの煮込み"
+      },
+      {
+        "id": "haleem",
+        "name": "ハリーム",
+        "difference": "ハリームは麦と肉を粥状になるまで練る"
+      }
+    ],
+    "relatedIds": [
+      "cassoulet",
+      "haleem",
+      "challah"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Cholent"
+    ],
+    "tags": [
+      "中東料理",
+      "東欧料理",
+      "主菜",
+      "牛肉",
+      "豆類",
+      "煮込み",
+      "こってり",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "軽いサラダ",
+      "焼き魚",
+      "さっぱりしたスープ"
+    ],
+    "avoidedBy": [
+      "牛肉を食べない",
+      "豆が苦手",
+      "小麦アレルギー"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 3,
+    "heavinessScore": 5,
+    "spicinessScore": 0
+  },
+  {
+    "id": "fesenjan",
+    "name": "フェセンジャン",
+    "kana": "ふぇせんじゃん",
+    "aliases": [
+      "フェセンジューン",
+      "ホレシュテ・フェセンジャン"
+    ],
+    "englishName": "Fesenjān",
+    "originalName": "فسنجان",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "イラン"
+      }
+    ],
+    "summary": "ざくろとくるみのソースで鴨や鶏を煮込んだ、甘酸っぱいイランの料理。起源はササン朝の時代にさかのぼるとされ、ご飯にかけて食べる。",
+    "menuDescription": "くるみとざくろの濃厚なソースで鶏肉を煮込み、サフランライスを添えた一皿。",
+    "whatComesOut": [
+      "濃い茶色の煮込み",
+      "鶏肉・鴨肉または肉団子",
+      "白いご飯",
+      "ざくろの粒"
+    ],
+    "tasteAndTexture": [
+      "ざくろの甘酸っぱさ",
+      "くるみの深いこく",
+      "とろりと濃いソース"
+    ],
+    "orderAdvice": "甘酸っぱい肉料理が好きな人向き。店により甘口と酸味強めがあるので、好みを伝えるとよい。",
+    "caution": "くるみを使用。",
+    "similarItems": [
+      {
+        "id": "korma",
+        "name": "コルマ",
+        "difference": "コルマもナッツを使うが、ヨーグルトの風味で酸味は穏やか"
+      },
+      {
+        "id": "lamb-tagine-with-prunes",
+        "name": "ラムとプルーンのタジン",
+        "difference": "モロッコの料理で、プルーンの甘みが中心"
+      }
+    ],
+    "relatedIds": [
+      "korma",
+      "lamb-tagine-with-prunes",
+      "ash-reshteh"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Fesenj%C4%81n"
+    ],
+    "tags": [
+      "中東料理",
+      "主菜",
+      "鶏肉",
+      "ナッツ",
+      "果物",
+      "煮込み",
+      "酸味",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "あっさりした塩味",
+      "辛い料理",
+      "魚料理"
+    ],
+    "avoidedBy": [
+      "ナッツアレルギー",
+      "酸味が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "haleem",
+    "name": "ハリーム",
+    "kana": "はりーむ",
+    "aliases": [
+      "ハリム"
+    ],
+    "englishName": "Haleem",
+    "originalName": "حلیم",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "パキスタン"
+      },
+      {
+        "country": "インド"
+      },
+      {
+        "country": "イラン"
+      },
+      {
+        "country": "バングラデシュ"
+      }
+    ],
+    "summary": "小麦や大麦、豆、肉を香辛料とともに長時間煮て、粥状に練り上げた料理。西アジアから南アジアまで広く食べられ、地域で作り方が違う。",
+    "menuDescription": "麦と豆、肉をとろとろになるまで煮込み、揚げ玉ねぎとレモンを添えた濃厚な一皿。",
+    "whatComesOut": [
+      "ねっとりした粥状の煮込み",
+      "揚げ玉ねぎ",
+      "しょうが・香草・レモン",
+      "ナン"
+    ],
+    "tasteAndTexture": [
+      "肉の繊維が溶け込んだ粘り",
+      "香辛料の深い香り",
+      "レモンで軽くなる後味"
+    ],
+    "orderAdvice": "少量でも腹にたまる。ナンを添えるか、単品で食べるかを先に決めるとよい。",
+    "caution": "小麦・大麦・肉を含む。",
+    "similarItems": [
+      {
+        "id": "nihari",
+        "name": "ニハリ",
+        "difference": "ニハリは肉の形を残した汁気のある煮込み"
+      },
+      {
+        "id": "harira",
+        "name": "ハリラ",
+        "difference": "ハリラはモロッコの豆入りスープで、さらっとしている"
+      }
+    ],
+    "relatedIds": [
+      "nihari",
+      "harira",
+      "naan",
+      "biryani"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Haleem"
+    ],
+    "tags": [
+      "インド料理",
+      "中東料理",
+      "主菜",
+      "羊肉",
+      "小麦",
+      "豆類",
+      "スパイス",
+      "煮込み"
+    ],
+    "reverseKeywords": [
+      "さらっとしたスープ",
+      "生野菜",
+      "薄味の料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "辛いものが苦手",
+      "羊肉が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 3,
+    "heavinessScore": 5,
+    "spicinessScore": 3
+  },
+  {
+    "id": "sarson-ka-saag",
+    "name": "サルソン・カ・サーグ",
+    "kana": "さるそんかさーぐ",
+    "aliases": [
+      "サルソンカサーグ",
+      "からし菜のカレー"
+    ],
+    "englishName": "Sarson ka saag",
+    "originalName": "सरसों का साग",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "インド",
+        "locality": "パンジャーブ"
+      },
+      {
+        "country": "パキスタン"
+      }
+    ],
+    "summary": "からし菜を香辛料とともに煮た、南アジアの青菜料理。パンジャーブの冬の味として知られ、とうもろこし粉のロティを添える。",
+    "menuDescription": "からし菜を香辛料とじっくり煮て、バターやギーを落とした北インドの青菜の煮込み。",
+    "whatComesOut": [
+      "濃い緑色の煮込み",
+      "白いバターまたはギー",
+      "とうもろこし粉のロティ",
+      "生姜や玉ねぎ"
+    ],
+    "tasteAndTexture": [
+      "からし菜のほろ苦さと軽い辛み",
+      "とろりとした口当たり",
+      "ギーのこく"
+    ],
+    "orderAdvice": "野菜だけで満足したいときに向く。苦みが気になるなら、バターを多めに混ぜるとよい。",
+    "caution": "乳製品を含むことが多い。",
+    "similarItems": [
+      {
+        "id": "dal",
+        "name": "ダル",
+        "difference": "ダルは豆の煮込みで、青菜のほろ苦さはない"
+      }
+    ],
+    "relatedIds": [
+      "nihari",
+      "gajar-ka-halwa",
+      "roti",
+      "ghee"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Sarson_ka_saag"
+    ],
+    "tags": [
+      "インド料理",
+      "主菜",
+      "野菜",
+      "スパイス",
+      "煮込み",
+      "ピリ辛",
+      "家庭料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "肉の煮込み",
+      "甘い料理",
+      "揚げ物"
+    ],
+    "avoidedBy": [
+      "乳製品不可",
+      "辛いものが苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 3,
+    "heavinessScore": 2,
+    "spicinessScore": 2
+  },
+  {
+    "id": "hot-buttered-rum",
+    "name": "ホット・バタード・ラム",
+    "kana": "ほっとばたーどらむ",
+    "aliases": [
+      "ホットバタードラム"
+    ],
+    "englishName": "Hot buttered rum",
+    "originalName": "Hot buttered rum",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "アメリカ"
+      }
+    ],
+    "summary": "ラムにバター、湯または熱いりんご果汁、甘み、香辛料を加えた温かい酒。米国では植民地時代から飲まれ、秋冬や年末の一杯として親しまれる。",
+    "menuDescription": "ラムを熱い湯で割り、バターと砂糖、シナモンを溶かした冬のカクテル。",
+    "whatComesOut": [
+      "耐熱のマグカップ",
+      "表面に溶けたバター",
+      "シナモンスティック"
+    ],
+    "tasteAndTexture": [
+      "バターのまろやかなこく",
+      "ラムの甘い香り",
+      "シナモンとナツメグの温かみ"
+    ],
+    "orderAdvice": "甘い酒を食後に少し飲みたいときに向く。バターが浮くので、よく混ぜながら飲むとよい。",
+    "caution": "アルコール・乳製品を含む。",
+    "similarItems": [
+      {
+        "id": "hot-toddy",
+        "name": "ホット・トディ",
+        "difference": "ホット・トディはバターを使わず、レモンでさっぱりしている"
+      },
+      {
+        "id": "eggnog",
+        "name": "エッグノッグ",
+        "difference": "エッグノッグは卵と牛乳が主体"
+      }
+    ],
+    "relatedIds": [
+      "hot-toddy",
+      "eggnog",
+      "irish-coffee",
+      "coquito"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Hot_buttered_rum"
+    ],
+    "tags": [
+      "アメリカ料理",
+      "乳製品",
+      "スパイス",
+      "こってり",
+      "甘み",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "さっぱりした酒",
+      "冷たいカクテル",
+      "甘くない飲み物"
+    ],
+    "avoidedBy": [
+      "アルコール不可",
+      "ノンアルコール",
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "black-cake",
+    "name": "ブラックケーキ",
+    "kana": "ぶらっくけーき",
+    "aliases": [
+      "ラムケーキ",
+      "カリビアン・フルーツケーキ"
+    ],
+    "englishName": "Black cake (Rum cake)",
+    "originalName": "Black cake",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ジャマイカ"
+      }
+    ],
+    "summary": "ラムに長く漬けた干し果物を、焦がし砂糖入りの生地に混ぜて焼くカリブ海のケーキ。英国の祝日のプディングを受け継ぐもので、年末の祝いに食べる。",
+    "menuDescription": "ラム漬けの果物と焦がし砂糖で黒く焼き上げた、カリブのクリスマスケーキ。",
+    "whatComesOut": [
+      "黒に近い濃い色のケーキ",
+      "細かい果物が混ざった断面",
+      "粉砂糖や砂糖衣"
+    ],
+    "tasteAndTexture": [
+      "しっとり重い生地",
+      "ラムの強い香り",
+      "果物と焦がし砂糖の深い甘み"
+    ],
+    "orderAdvice": "薄く切って少しずつ食べるのがよい。焼いた後にも酒を染み込ませることが多く、酒に弱い人は注意したい。",
+    "caution": "アルコール・小麦・卵・乳製品を含む。",
+    "similarItems": [
+      {
+        "id": "fruitcake",
+        "name": "フルーツケーキ",
+        "difference": "フルーツケーキは果物の形が残る。ブラックケーキは細かくして混ぜ、生地が黒い"
+      },
+      {
+        "id": "christmas-pudding",
+        "name": "クリスマスプディング",
+        "difference": "クリスマスプディングは焼かずに蒸す"
+      }
+    ],
+    "relatedIds": [
+      "fruitcake",
+      "christmas-pudding",
+      "coquito"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Rum_cake"
+    ],
+    "tags": [
+      "南米料理",
+      "デザート",
+      "小麦",
+      "果物",
+      "焼き物",
+      "甘み",
+      "こってり",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "軽いスポンジケーキ",
+      "塩味の軽食",
+      "冷たいデザート"
+    ],
+    "avoidedBy": [
+      "アルコール不可",
+      "小麦アレルギー",
+      "卵アレルギー"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "coquito",
+    "name": "コキート",
+    "kana": "こきーと",
+    "aliases": [
+      "プエルトリコ風エッグノッグ"
+    ],
+    "englishName": "Coquito",
+    "originalName": "Coquito",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "アメリカ",
+        "locality": "プエルトリコ"
+      }
+    ],
+    "summary": "ラム、ココナッツミルク、練乳、香辛料で作るプエルトリコのクリスマスの酒。名前は「小さなココナッツ」の意味。",
+    "menuDescription": "ココナッツミルクと練乳にラムを合わせ、シナモンを香らせた冷たい祝いの酒。",
+    "whatComesOut": [
+      "小さなグラスの白い飲み物",
+      "シナモンやナツメグ"
+    ],
+    "tasteAndTexture": [
+      "ココナッツの濃い香り",
+      "練乳の甘さ",
+      "ラムの余韻"
+    ],
+    "orderAdvice": "甘く飲みやすいが酒は強め。食後に小さなグラスで味わうとよい。",
+    "caution": "アルコール・乳製品を含む。",
+    "similarItems": [
+      {
+        "id": "eggnog",
+        "name": "エッグノッグ",
+        "difference": "エッグノッグは卵が主体で、ココナッツは使わない"
+      }
+    ],
+    "relatedIds": [
+      "eggnog",
+      "hot-buttered-rum",
+      "black-cake",
+      "pasteles"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Coquito"
+    ],
+    "tags": [
+      "アメリカ料理",
+      "南米料理",
+      "乳製品",
+      "スパイス",
+      "クリーミー",
+      "甘み",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "さっぱりした酒",
+      "温かい飲み物",
+      "苦い飲み物"
+    ],
+    "avoidedBy": [
+      "アルコール不可",
+      "ノンアルコール",
+      "乳製品不可",
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "pasteles",
+    "name": "パステレス",
+    "kana": "ぱすてれす",
+    "aliases": [
+      "パステル（プエルトリコ）"
+    ],
+    "englishName": "Pasteles",
+    "originalName": "Pasteles",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "アメリカ",
+        "locality": "プエルトリコ"
+      }
+    ],
+    "summary": "すりおろした青バナナや芋の生地で肉を包み、葉にくるんでゆでるカリブの料理。タマルに似ており、クリスマスに家族で大量に作る。",
+    "menuDescription": "青バナナと芋の生地に豚肉の煮込みを包み、バナナの葉でゆでた祝いの料理。",
+    "whatComesOut": [
+      "葉に包まれた四角い包み",
+      "やわらかい生地",
+      "豚肉やオリーブ、ひよこ豆"
+    ],
+    "tasteAndTexture": [
+      "ねっとりした生地",
+      "味の濃い豚肉",
+      "葉のほのかな香り"
+    ],
+    "orderAdvice": "葉は食べずに開いて中身だけを食べる。一つでも食べごたえがあるので、まず一個から頼むとよい。",
+    "caution": "豚肉を使うことが多い。",
+    "similarItems": [
+      {
+        "id": "tamales",
+        "name": "タマル",
+        "difference": "タマルはとうもろこし粉の生地を使う"
+      },
+      {
+        "id": "hallaca",
+        "name": "アジャカ",
+        "difference": "アジャカはとうもろこし生地のベネズエラの料理"
+      }
+    ],
+    "relatedIds": [
+      "tamales",
+      "hallaca",
+      "coquito",
+      "pan-de-jamon"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Pasteles"
+    ],
+    "tags": [
+      "アメリカ料理",
+      "南米料理",
+      "主菜",
+      "豚肉",
+      "野菜",
+      "もちもち",
+      "祝祭料理",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "サクサクの揚げ物",
+      "軽いサラダ",
+      "魚料理"
+    ],
+    "avoidedBy": [
+      "豚肉不可"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "pan-de-jamon",
+    "name": "パン・デ・ハモン",
+    "kana": "ぱんではもん",
+    "aliases": [
+      "ハムパン"
+    ],
+    "englishName": "Pan de jamón",
+    "originalName": "Pan de jamón",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ベネズエラ"
+      }
+    ],
+    "summary": "ハム、干しぶどう、緑のオリーブを巻き込んで焼いたベネズエラのクリスマスのパン。20世紀初めに登場し、年末の定番になった。",
+    "menuDescription": "ハムと干しぶどう、オリーブをやわらかい生地で巻いて焼いた祝いのパン。",
+    "whatComesOut": [
+      "渦巻き状の厚い輪切り",
+      "ハム",
+      "干しぶどうと緑のオリーブ"
+    ],
+    "tasteAndTexture": [
+      "ふんわり甘い生地",
+      "ハムの塩気",
+      "干しぶどうの甘みとオリーブの酸味"
+    ],
+    "orderAdvice": "甘じょっぱい味が好きな人向き。アジャカと一緒に食べるのが年末の定番の組み合わせ。",
+    "caution": "小麦・豚肉を含む。",
+    "similarItems": [
+      {
+        "id": "hallaca",
+        "name": "アジャカ",
+        "difference": "アジャカは同じ年末の料理だが、とうもろこし生地を葉で包んでゆでる"
+      },
+      {
+        "id": "panettone",
+        "name": "パネトーネ",
+        "difference": "パネトーネは塩気のない甘いパン"
+      }
+    ],
+    "relatedIds": [
+      "hallaca",
+      "arepa",
+      "panettone"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Pan_de_jam%C3%B3n"
+    ],
+    "tags": [
+      "南米料理",
+      "パン",
+      "小麦",
+      "豚肉",
+      "焼き物",
+      "ふわふわ",
+      "甘み",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "甘いだけの菓子パン",
+      "野菜料理",
+      "汁物"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "豚肉不可"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "kiviak",
+    "name": "キビヤック",
+    "kana": "きびやっく",
+    "aliases": [
+      "キビャック",
+      "キヴィアック"
+    ],
+    "englishName": "Kiviak",
+    "originalName": "Kiviaq",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "グリーンランド"
+      }
+    ],
+    "summary": "ヒメウミスズメという海鳥を、数百羽まるごとアザラシの皮に詰めて発酵させるイヌイットの冬の食べ物。脂で封をし、石の下で約3か月寝かせる。",
+    "menuDescription": "海鳥をアザラシの皮の中で数か月発酵させた、グリーンランドの伝統的な冬の保存食。",
+    "whatComesOut": [
+      "発酵した小さな海鳥",
+      "羽を除いて取り出した身"
+    ],
+    "tasteAndTexture": [
+      "強烈な発酵臭",
+      "熟成チーズに似た濃い味",
+      "とろけるような内臓"
+    ],
+    "orderAdvice": "祝いの場で食べる共同体の料理で、旅行者が店で出会う機会はほとんどない。知識として知っておくのがよい。",
+    "caution": "別の鳥で作った際にボツリヌス中毒の死亡例があり、自作は危険。",
+    "similarItems": [
+      {
+        "id": "surstromming",
+        "name": "シュールストレミング",
+        "difference": "シュールストレミングはニシンを発酵させた缶詰"
+      },
+      {
+        "id": "hakarl",
+        "name": "ハカール",
+        "difference": "ハカールはサメを発酵させて干したアイスランドの食品"
+      }
+    ],
+    "relatedIds": [
+      "surstromming",
+      "hakarl",
+      "muktuk"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Kiviak"
+    ],
+    "tags": [
+      "北欧料理",
+      "ジビエ",
+      "発酵",
+      "伝統料理",
+      "祝祭料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "焼いた鶏肉",
+      "香りの穏やかな料理",
+      "新鮮な刺身"
+    ],
+    "avoidedBy": [
+      "発酵臭が苦手",
+      "見た目が苦手",
+      "内臓が苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0
   }
 ]
