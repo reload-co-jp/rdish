@@ -314411,7 +314411,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/venison/1.webp"
+    ]
   },
   {
     "id": "wild-boar-meat",
@@ -314495,7 +314498,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/wild-boar-meat/1.webp"
+    ]
   },
   {
     "id": "bear-meat",
@@ -314570,7 +314576,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bear-meat/1.webp"
+    ]
   },
   {
     "id": "hare-meat",
@@ -314649,7 +314658,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hare-meat/1.webp"
+    ]
   },
   {
     "id": "rabbit-meat",
@@ -314735,7 +314747,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/rabbit-meat/1.webp",
+      "/images/dishes/rabbit-meat/2.webp"
+    ]
   },
   {
     "id": "pheasant-meat",
@@ -314816,7 +314832,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pheasant-meat/1.webp"
+    ]
   },
   {
     "id": "squab",
@@ -314897,7 +314916,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/squab/1.webp",
+      "/images/dishes/squab/2.webp"
+    ]
   },
   {
     "id": "quail-meat",
@@ -314974,7 +314997,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/quail-meat/1.webp",
+      "/images/dishes/quail-meat/2.webp"
+    ]
   },
   {
     "id": "perdreau",
@@ -315056,7 +315083,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/perdreau/1.webp",
+      "/images/dishes/perdreau/2.webp"
+    ]
   },
   {
     "id": "red-grouse",
@@ -315129,7 +315160,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/red-grouse/1.webp"
+    ]
   },
   {
     "id": "woodcock-meat",
@@ -315204,7 +315238,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/woodcock-meat/1.webp"
+    ]
   },
   {
     "id": "mallard-meat",
@@ -315281,7 +315318,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mallard-meat/1.webp"
+    ]
   },
   {
     "id": "wood-pigeon-meat",
@@ -315359,7 +315399,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/wood-pigeon-meat/1.webp"
+    ]
   },
   {
     "id": "guineafowl-meat",
@@ -315436,7 +315479,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/guineafowl-meat/1.webp"
+    ]
   },
   {
     "id": "reindeer-meat",
@@ -315515,7 +315561,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/reindeer-meat/1.webp"
+    ]
   },
   {
     "id": "moose-meat",
@@ -315594,7 +315643,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/moose-meat/1.webp"
+    ]
   },
   {
     "id": "roe-deer-meat",
@@ -315674,7 +315726,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/roe-deer-meat/1.webp"
+    ]
   },
   {
     "id": "ezoshika-meat",
@@ -315748,7 +315803,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ezoshika-meat/1.webp"
+    ]
   },
   {
     "id": "kyon-meat",
@@ -315824,7 +315882,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kyon-meat/1.webp"
+    ]
   },
   {
     "id": "badger-meat",
@@ -315899,7 +315960,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/badger-meat/1.webp"
+    ]
   },
   {
     "id": "hakubishin-meat",
@@ -315974,7 +316038,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hakubishin-meat/1.webp"
+    ]
   },
   {
     "id": "kangaroo-meat",
@@ -316044,7 +316111,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kangaroo-meat/1.webp"
+    ]
   },
   {
     "id": "crocodile-meat",
@@ -316120,7 +316190,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/crocodile-meat/1.webp"
+    ]
   },
   {
     "id": "ostrich-meat",
@@ -316192,7 +316265,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ostrich-meat/1.webp"
+    ]
   },
   {
     "id": "emu-meat",
@@ -316258,7 +316334,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/emu-meat/1.webp"
+    ]
   },
   {
     "id": "bison-meat",
@@ -316330,7 +316409,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bison-meat/1.webp"
+    ]
   },
   {
     "id": "elk-meat",
@@ -316472,7 +316554,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/raccoon-meat/1.webp"
+    ]
   },
   {
     "id": "nutria-meat",
@@ -316549,7 +316634,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/nutria-meat/1.webp"
+    ]
   },
   {
     "id": "beaver-meat",
@@ -316622,7 +316710,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/beaver-meat/1.webp"
+    ]
   },
   {
     "id": "squirrel-meat",
@@ -316696,7 +316787,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/squirrel-meat/1.webp"
+    ]
   },
   {
     "id": "muskrat-meat",
@@ -316764,7 +316858,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/muskrat-meat/1.webp"
+    ]
   },
   {
     "id": "seal-meat",
@@ -316840,7 +316937,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/seal-meat/1.webp"
+    ]
   },
   {
     "id": "iguana-meat",
