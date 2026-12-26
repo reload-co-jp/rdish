@@ -291649,7 +291649,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/steak-and-kidney-pie/1.webp"
+    ]
   },
   {
     "id": "steak-sandwich",
@@ -291875,7 +291878,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/delmonico-steak/1.webp"
+    ]
   },
   {
     "id": "salisbury-steak",
@@ -292693,7 +292699,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/italian-beef/1.webp"
+    ]
   },
   {
     "id": "corned-beef",
@@ -293420,7 +293429,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tri-tip/1.webp"
+    ]
   },
   {
     "id": "lomo-saltado",
@@ -293877,7 +293889,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bandeja-paisa/1.webp"
+    ]
   },
   {
     "id": "ropa-vieja",
@@ -293950,7 +293965,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ropa-vieja/1.webp"
+    ]
   },
   {
     "id": "pabellon-criollo",
@@ -295139,7 +295157,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/bo-kho/1.webp"
+    ]
   },
   {
     "id": "moo-ping",
@@ -295820,7 +295841,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/shish-kebab/1.webp"
+    ]
   },
   {
     "id": "shish-taouk",
@@ -297030,7 +297054,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/duck-a-lorange/1.webp"
+    ]
   },
   {
     "id": "magret-de-canard",
@@ -297246,7 +297273,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/andouillette/1.webp"
+    ]
   },
   {
     "id": "chicken-marengo",
@@ -298814,7 +298844,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cornish-pasty/1.webp"
+    ]
   },
   {
     "id": "scotch-egg",
@@ -298958,7 +298991,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/coronation-chicken/1.webp"
+    ]
   },
   {
     "id": "irish-stew",
@@ -299099,7 +299135,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/flaeskesteg/1.webp"
+    ]
   },
   {
     "id": "karjalanpaisti",
@@ -299478,7 +299517,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chicken-kiev/1.webp"
+    ]
   },
   {
     "id": "kielbasa",
@@ -299549,7 +299591,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kielbasa/1.webp"
+    ]
   },
   {
     "id": "rabo-de-toro",
@@ -299598,6 +299643,9 @@
     "relatedIds": [
       "estofado",
       "callos"
+    ],
+    "source": [
+      "https://es.wikipedia.org/wiki/Rabo_de_toro"
     ],
     "tags": [
       "スペイン料理",
@@ -300068,7 +300116,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mu-xu-rou/1.webp"
+    ]
   },
   {
     "id": "shi-zi-tou",
@@ -300265,6 +300316,9 @@
     "relatedIds": [
       "you-fan",
       "lu-rou-fan"
+    ],
+    "source": [
+      "https://zh.wikipedia.org/wiki/%E7%82%B8%E9%9B%9E%E6%8E%92"
     ],
     "tags": [
       "台湾料理",
@@ -300528,7 +300582,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bakkwa/1.webp"
+    ]
   },
   {
     "id": "hamburg-steak",
@@ -300607,7 +300664,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hamburg-steak/1.webp"
+    ]
   },
   {
     "id": "saikoro-steak",
@@ -301045,7 +301105,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gyudon/1.webp"
+    ]
   },
   {
     "id": "gyukatsu",
@@ -301120,7 +301183,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gyukatsu/1.webp"
+    ]
   },
   {
     "id": "buta-kakuni",
@@ -301261,7 +301327,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tsukune/1.webp"
+    ]
   },
   {
     "id": "tonteki",

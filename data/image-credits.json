@@ -76,6 +76,13 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:AllspiceBowl.JPG"
   },
+  "/images/dishes/andouillette/1.webp": {
+    "title": "Andouillette AAAAA cuite.jpg",
+    "author": "DocteurCosmos",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andouillette_AAAAA_cuite.jpg"
+  },
   "/images/dishes/anglaise/3.webp": {
     "title": "Creme anglaise et pain d'epices DSC00137.JPG",
     "author": "David.Monniaux",
@@ -174,12 +181,26 @@
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:BakedBeansAndEggOnToast.jpg"
   },
+  "/images/dishes/bakkwa/1.webp": {
+    "title": "Bak kwa.jpg",
+    "author": "Alpha",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bak_kwa.jpg"
+  },
   "/images/dishes/bami/1.webp": {
     "title": "Bamii naam.jpg",
     "author": "AB12 (uploader)",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bamii_naam.jpg"
+  },
+  "/images/dishes/bandeja-paisa/1.webp": {
+    "title": "Bandeja paisa, plato Colombiano.jpg",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bandeja_paisa,_plato_Colombiano.jpg"
   },
   "/images/dishes/bandung/1.webp": {
     "title": "Bandung Drinks.jpg",
@@ -355,6 +376,13 @@
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chengdu_bobo_chicken_skewers.jpg"
+  },
+  "/images/dishes/bo-kho/1.webp": {
+    "title": "Bo kho.jpg",
+    "author": "Nam Ngo",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bo_kho.jpg"
   },
   "/images/dishes/bocadillo/2.webp": {
     "title": "Bocadillo Español.jpg",
@@ -615,6 +643,13 @@
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Cutlet_001_(cropped).jpg"
   },
+  "/images/dishes/chicken-kiev/1.webp": {
+    "title": "Chicken Kiev - Ukrainian East Village restaurant.jpg",
+    "author": "Jason Lam",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Kiev_-_Ukrainian_East_Village_restaurant.jpg"
+  },
   "/images/dishes/chicken-parmigiana/1.webp": {
     "title": "Chicken parm at a diner.jpg",
     "author": "Oknazevad",
@@ -713,6 +748,20 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cooked_corned_beef.JPG"
   },
+  "/images/dishes/cornish-pasty/1.webp": {
+    "title": "Cornish Pasty (cropped).jpeg",
+    "author": "David Johnson [1]",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cornish_Pasty_(cropped).jpeg"
+  },
+  "/images/dishes/coronation-chicken/1.webp": {
+    "title": "English Coronation Chicken.jpg",
+    "author": "BrigadierG",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:English_Coronation_Chicken.jpg"
+  },
   "/images/dishes/croque_madame/1.webp": {
     "title": "Croque Madame, Paris July 6, 2011.jpg",
     "author": "Nicki Dugan",
@@ -797,6 +846,13 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fondwhite.jpg"
   },
+  "/images/dishes/delmonico-steak/1.webp": {
+    "title": "Delmonico Steak.jpg",
+    "author": "ZhengZhou",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delmonico_Steak.jpg"
+  },
   "/images/dishes/dill/2.webp": {
     "title": "Dill1 (cropped).jpg",
     "author": "Rillke",
@@ -817,6 +873,13 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:DongPoRou.jpg"
+  },
+  "/images/dishes/duck-a-lorange/1.webp": {
+    "title": "Canard à l'orange 01.jpg",
+    "author": "Arnaud 25",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canard_%C3%A0_l'orange_01.jpg"
   },
   "/images/dishes/empanada/3.webp": {
     "title": "Empanadas cordobesas (Argentina) caseras.JPG",
@@ -873,6 +936,13 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Allium_schoenoprasum(01).jpg"
+  },
+  "/images/dishes/flaeskesteg/1.webp": {
+    "title": "Flaeskesteg med svaer.jpg",
+    "author": "fru_green",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flaeskesteg_med_svaer.jpg"
   },
   "/images/dishes/fonds/1.webp": {
     "title": "Fish fond.jpg",
@@ -1056,12 +1126,33 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Allahabadi_Amrood_-_Allahabadi_guava.jpg"
   },
+  "/images/dishes/gyudon/1.webp": {
+    "title": "Gyuu-don 002.jpg",
+    "author": "Ocdp",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gyuu-don_002.jpg"
+  },
+  "/images/dishes/gyukatsu/1.webp": {
+    "title": "牛カツ京都勝牛の和牛カツ.jpg",
+    "author": "Gourmet police",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%89%9B%E3%82%AB%E3%83%84%E4%BA%AC%E9%83%BD%E5%8B%9D%E7%89%9B%E3%81%AE%E5%92%8C%E7%89%9B%E3%82%AB%E3%83%84.jpg"
+  },
   "/images/dishes/halaszle/3.webp": {
     "title": "Halászlé.jpg",
     "author": "User:Themightyquill",
     "license": "CC BY-SA 2.5",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hal%C3%A1szl%C3%A9.jpg"
+  },
+  "/images/dishes/hamburg-steak/1.webp": {
+    "title": "Hamburg-Steak.jpg",
+    "author": "MaedaAkihiko",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamburg-Steak.jpg"
   },
   "/images/dishes/hatcho-miso/1.webp": {
     "title": "Hatcho-Miso-Kakukyu-6.jpg",
@@ -1202,6 +1293,13 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Irish_Beef_Stew_(34046928633).jpg"
+  },
+  "/images/dishes/italian-beef/1.webp": {
+    "title": "Buona Chicago's Original Italian Beef.jpg",
+    "author": "The Buona Companies",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buona_Chicago's_Original_Italian_Beef.jpg"
   },
   "/images/dishes/japchae/1.webp": {
     "title": "Korean.food-Japchae-02.JPG",
@@ -1363,6 +1461,13 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kibbeh3.jpg"
+  },
+  "/images/dishes/kielbasa/1.webp": {
+    "title": "Kielbasa.jpg",
+    "author": "Mariuszjbie",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kielbasa.jpg"
   },
   "/images/dishes/koji/1.webp": {
     "title": "Koji Mold Rice.jpg",
@@ -1671,6 +1776,13 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moussaka_and_Greek_Salad_at_a_taverna_in_Greece.jpg"
+  },
+  "/images/dishes/mu-xu-rou/1.webp": {
+    "title": "Mu xu rou.jpg",
+    "author": "Ynotswim at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mu_xu_rou.jpg"
   },
   "/images/dishes/mushroom/1.webp": {
     "title": "ChampignonMushroom.jpg",
@@ -2120,6 +2232,13 @@
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golubci8.jpg"
   },
+  "/images/dishes/ropa-vieja/1.webp": {
+    "title": "RealRopaVieja.jpg",
+    "author": "TGrey89",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:RealRopaVieja.jpg"
+  },
   "/images/dishes/roti/2.webp": {
     "title": "A thali with daal roti bhindi ki sabzi and mango pickle.jpg",
     "author": "Devika",
@@ -2309,6 +2428,13 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%8B%AE%E5%AD%90%E6%A5%BC%E7%8B%AE%E5%AD%90%E5%A4%B4.jpg"
   },
+  "/images/dishes/shish-kebab/1.webp": {
+    "title": "Şiş kebap.jpg",
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C5%9Ei%C5%9F_kebap.jpg"
+  },
   "/images/dishes/shish-taouk/1.webp": {
     "title": "Tavuk Şiş.jpg",
     "author": "Garrett Ziegler",
@@ -2441,6 +2567,13 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wagyu_rump_steak_and_eggs_-_Jones_the_Grocer,_Chadstone.jpg"
+  },
+  "/images/dishes/steak-and-kidney-pie/1.webp": {
+    "title": "Steak and kidney pie.jpg",
+    "author": "Sean Whitton (User:Xyrael)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steak_and_kidney_pie.jpg"
   },
   "/images/dishes/steak-de-burgo/1.webp": {
     "title": "Steak-de-Burgo-01.jpg",
@@ -2666,6 +2799,13 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tororo_soba_2_by_verigi_in_Takao,_Tokyo.jpg"
   },
+  "/images/dishes/tri-tip/1.webp": {
+    "title": "SantaMaria-StyleBBQ.jpg",
+    "author": "Eugene Kim from San Francisco, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SantaMaria-StyleBBQ.jpg"
+  },
   "/images/dishes/trippa/3.webp": {
     "title": "Trippa alla Romana.jpg",
     "author": "Schellack at en.wikipedia",
@@ -2686,6 +2826,13 @@
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsubugai-Kushiyaki.jpg"
+  },
+  "/images/dishes/tsukune/1.webp": {
+    "title": "つくね、ネギソース.jpg",
+    "author": "Syced",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E3%81%A4%E3%81%8F%E3%81%AD%E3%80%81%E3%83%8D%E3%82%AE%E3%82%BD%E3%83%BC%E3%82%B9.jpg"
   },
   "/images/dishes/tteokgalbi/1.webp": {
     "title": "Tteok-galbi.jpg",
