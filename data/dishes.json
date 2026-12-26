@@ -290970,7 +290970,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/steak-au-poivre/1.webp"
+    ]
   },
   {
     "id": "chicken-fried-steak",
@@ -291271,7 +291274,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cheesesteak/1.webp"
+    ]
   },
   {
     "id": "carpetbag-steak",
@@ -292850,7 +292856,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sloppy-joe/1.webp"
+    ]
   },
   {
     "id": "pulled-pork",
@@ -292992,7 +293001,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/burnt-ends/1.webp"
+    ]
   },
   {
     "id": "loco-moco",
@@ -293064,7 +293076,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/loco-moco/1.webp"
+    ]
   },
   {
     "id": "huli-huli-chicken",
@@ -293283,7 +293298,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/beef-jerky/1.webp"
+    ]
   },
   {
     "id": "steak-de-burgo",
@@ -293585,7 +293603,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/milanesa/1.webp"
+    ]
   },
   {
     "id": "matambre",
@@ -294351,7 +294372,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pernil/1.webp"
+    ]
   },
   {
     "id": "sisig",
@@ -294716,7 +294740,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bistek-tagalog/1.webp"
+    ]
   },
   {
     "id": "galbi-jjim",
@@ -295542,7 +295569,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 3
+    "spicinessScore": 3,
+    "images": [
+      "/images/dishes/chapli-kebab/1.webp"
+    ]
   },
   {
     "id": "chicken-65",
@@ -295769,7 +295799,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/iskender-kebap/1.webp"
+    ]
   },
   {
     "id": "shish-kebab",
@@ -296299,7 +296332,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mansaf/1.webp"
+    ]
   },
   {
     "id": "maqluba",
@@ -297349,7 +297385,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chicken-marengo/1.webp"
+    ]
   },
   {
     "id": "daube",
@@ -298694,7 +298733,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/toad-in-the-hole/1.webp"
+    ]
   },
   {
     "id": "bangers-and-mash",
@@ -299815,7 +299857,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 5,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/francesinha/1.webp"
+    ]
   },
   {
     "id": "fondue-bourguignonne",
@@ -300043,7 +300088,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/guo-bao-rou/1.webp"
+    ]
   },
   {
     "id": "mu-xu-rou",
