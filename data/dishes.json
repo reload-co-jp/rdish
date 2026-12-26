@@ -299027,7 +299027,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/irish-stew/1.webp"
+    ]
   },
   {
     "id": "flaeskesteg",
@@ -299168,7 +299171,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/karjalanpaisti/1.webp"
+    ]
   },
   {
     "id": "poronkaristys",
@@ -299316,7 +299322,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/svickova/1.webp"
+    ]
   },
   {
     "id": "kotlet-schabowy",
@@ -299389,7 +299398,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kotlet-schabowy/1.webp"
+    ]
   },
   {
     "id": "chicken-kiev",
@@ -299905,7 +299917,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/jing-jiang-rou-si/1.webp"
+    ]
   },
   {
     "id": "guo-bao-rou",
@@ -300126,7 +300141,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/shi-zi-tou/1.webp"
+    ]
   },
   {
     "id": "yan-shui-ya",
@@ -300348,7 +300366,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/san-bei-ji/1.webp"
+    ]
   },
   {
     "id": "lu-rou-fan",
@@ -300422,7 +300443,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/lu-rou-fan/1.webp"
+    ]
   },
   {
     "id": "bakkwa",
@@ -300874,7 +300898,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/menchi-katsu/1.webp"
+    ]
   },
   {
     "id": "chicken-katsu",
@@ -300945,7 +300972,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chicken-katsu/1.webp"
+    ]
   },
   {
     "id": "gyudon",
@@ -301597,7 +301627,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bacon/1.webp"
+    ]
   },
   {
     "id": "ayam-goreng",
@@ -301673,6 +301706,9 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/ayam-goreng/1.webp"
+    ]
   }
 ]
