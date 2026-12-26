@@ -301898,7 +301898,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/asiago/1.webp"
+    ]
   },
   {
     "id": "fontina",
@@ -301969,7 +301972,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/fontina/1.webp"
+    ]
   },
   {
     "id": "provolone",
@@ -302045,7 +302051,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/provolone/1.webp"
+    ]
   },
   {
     "id": "caciocavallo",
@@ -302124,7 +302133,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/caciocavallo/1.webp"
+    ]
   },
   {
     "id": "stracciatella-cheese",
@@ -302198,7 +302210,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/stracciatella-cheese/1.webp"
+    ]
   },
   {
     "id": "stracchino",
@@ -302415,7 +302430,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/montasio/1.webp"
+    ]
   },
   {
     "id": "castelmagno",
@@ -302483,7 +302501,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/castelmagno/1.webp"
+    ]
   },
   {
     "id": "toma-cheese",
@@ -302554,7 +302575,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/toma-cheese/1.webp"
+    ]
   },
   {
     "id": "bra-cheese",
@@ -302625,7 +302649,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bra-cheese/1.webp"
+    ]
   },
   {
     "id": "ragusano",
@@ -302692,7 +302719,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ragusano/1.webp"
+    ]
   },
   {
     "id": "buffalo-mozzarella",
@@ -302768,7 +302798,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/buffalo-mozzarella/1.webp"
+    ]
   },
   {
     "id": "casciotta-d-urbino",
@@ -302910,7 +302943,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bel-paese/1.webp"
+    ]
   },
   {
     "id": "pecorino-sardo",
@@ -302982,7 +303018,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pecorino-sardo/1.webp"
+    ]
   },
   {
     "id": "piave-cheese",
@@ -303053,7 +303092,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/piave-cheese/1.webp"
+    ]
   },
   {
     "id": "raschera",
@@ -303120,7 +303162,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/raschera/1.webp"
+    ]
   },
   {
     "id": "pecorino-romano",
@@ -303197,7 +303242,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pecorino-romano/1.webp"
+    ]
   },
   {
     "id": "pecorino-toscano",
@@ -303268,7 +303316,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pecorino-toscano/1.webp"
+    ]
   },
   {
     "id": "caciotta",
@@ -303338,7 +303389,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/caciotta/1.webp"
+    ]
   },
   {
     "id": "squacquerone",
@@ -303411,7 +303465,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/squacquerone/1.webp"
+    ]
   },
   {
     "id": "monte-veronese",
@@ -303479,7 +303536,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/monte-veronese/1.webp"
+    ]
   },
   {
     "id": "quartirolo-lombardo",
@@ -303550,7 +303610,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/quartirolo-lombardo/1.webp"
+    ]
   },
   {
     "id": "reblochon",
@@ -303622,7 +303685,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/reblochon/1.webp"
+    ]
   },
   {
     "id": "tomme-de-savoie",
@@ -303694,7 +303760,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tomme-de-savoie/1.webp"
+    ]
   },
   {
     "id": "morbier",
@@ -303761,7 +303830,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/morbier/1.webp"
+    ]
   },
   {
     "id": "cantal",
@@ -303833,7 +303905,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cantal/1.webp"
+    ]
   },
   {
     "id": "saint-nectaire",
@@ -303904,7 +303979,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/saint-nectaire/1.webp"
+    ]
   },
   {
     "id": "bleu-d-auvergne",
@@ -303976,7 +304054,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bleu-d-auvergne/1.webp"
+    ]
   },
   {
     "id": "bleu-de-bresse",
@@ -304047,7 +304128,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bleu-de-bresse/1.webp"
+    ]
   },
   {
     "id": "bleu-des-causses",
@@ -304115,7 +304199,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bleu-des-causses/1.webp"
+    ]
   },
   {
     "id": "bleu-de-gex",
@@ -304188,7 +304275,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bleu-de-gex/1.webp"
+    ]
   },
   {
     "id": "brillat-savarin",
@@ -304264,7 +304354,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/brillat-savarin/1.webp"
+    ]
   },
   {
     "id": "neufchatel",
@@ -304335,7 +304428,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/neufchatel/1.webp"
+    ]
   },
   {
     "id": "boursin",
@@ -304409,7 +304505,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/boursin/1.webp"
+    ]
   },
   {
     "id": "banon",
@@ -304480,7 +304579,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/banon/1.webp"
+    ]
   },
   {
     "id": "ossau-iraty",
@@ -304557,7 +304659,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ossau-iraty/1.webp"
+    ]
   },
   {
     "id": "langres",
@@ -304625,7 +304730,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/langres/1.webp"
+    ]
   },
   {
     "id": "maroilles",
@@ -304697,7 +304805,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/maroilles/1.webp"
+    ]
   },
   {
     "id": "abondance",
@@ -304765,7 +304876,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/abondance/1.webp"
+    ]
   },
   {
     "id": "selles-sur-cher",
@@ -304836,7 +304950,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/selles-sur-cher/1.webp"
+    ]
   },
   {
     "id": "pelardon",
@@ -304905,7 +305022,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pelardon/1.webp"
+    ]
   },
   {
     "id": "picodon",
@@ -304972,7 +305092,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/picodon/1.webp"
+    ]
   },
   {
     "id": "rocamadour",
@@ -305045,7 +305168,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/rocamadour/1.webp"
+    ]
   },
   {
     "id": "brocciu",
@@ -305117,7 +305243,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/brocciu/1.webp"
+    ]
   },
   {
     "id": "port-salut",
@@ -305188,7 +305317,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/port-salut/1.webp"
+    ]
   },
   {
     "id": "cancoillotte",
@@ -305261,7 +305393,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cancoillotte/1.webp"
+    ]
   },
   {
     "id": "salers",
@@ -305329,7 +305464,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/salers/1.webp"
+    ]
   },
   {
     "id": "laguiole",
@@ -305400,7 +305538,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/laguiole/1.webp"
+    ]
   },
   {
     "id": "pouligny-saint-pierre",
@@ -305472,7 +305613,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pouligny-saint-pierre/1.webp"
+    ]
   },
   {
     "id": "chabichou",
@@ -305544,7 +305688,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chabichou/1.webp"
+    ]
   },
   {
     "id": "saint-agur",
@@ -305616,7 +305763,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/saint-agur/1.webp"
+    ]
   },
   {
     "id": "faisselle",
@@ -305687,7 +305837,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/faisselle/1.webp"
+    ]
   },
   {
     "id": "saint-paulin",
@@ -305757,7 +305910,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/saint-paulin/1.webp"
+    ]
   },
   {
     "id": "appenzeller",
@@ -305830,7 +305986,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/appenzeller/1.webp"
+    ]
   },
   {
     "id": "tete-de-moine",
@@ -305902,7 +306061,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tete-de-moine/1.webp"
+    ]
   },
   {
     "id": "sbrinz",
@@ -305971,7 +306133,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sbrinz/1.webp"
+    ]
   },
   {
     "id": "schabziger",
@@ -306044,7 +306209,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/schabziger/1.webp"
+    ]
   },
   {
     "id": "vacherin-fribourgeois",
@@ -306115,7 +306283,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/vacherin-fribourgeois/1.webp"
+    ]
   },
   {
     "id": "limburger",
@@ -306193,7 +306364,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/limburger/1.webp"
+    ]
   },
   {
     "id": "quark",
@@ -306283,7 +306457,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/quark/1.webp"
+    ]
   },
   {
     "id": "harzer",
@@ -306356,7 +306533,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/harzer/1.webp"
+    ]
   },
   {
     "id": "butterkase",
@@ -306426,7 +306606,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/butterkase/1.webp"
+    ]
   },
   {
     "id": "tilsiter",
@@ -306502,7 +306685,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tilsiter/1.webp"
+    ]
   },
   {
     "id": "bergkase",
@@ -306582,7 +306768,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bergkase/1.webp"
+    ]
   },
   {
     "id": "milbenkase",
@@ -306655,7 +306844,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/milbenkase/1.webp"
+    ]
   },
   {
     "id": "handkase",
@@ -306728,7 +306920,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/handkase/1.webp"
+    ]
   },
   {
     "id": "graukase",
@@ -306802,7 +306997,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/graukase/1.webp"
+    ]
   },
   {
     "id": "leyden-cheese",
@@ -306876,7 +307074,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/leyden-cheese/1.webp"
+    ]
   },
   {
     "id": "maasdam",
@@ -306946,7 +307147,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/maasdam/1.webp"
+    ]
   },
   {
     "id": "red-leicester",
@@ -307017,7 +307221,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/red-leicester/1.webp"
+    ]
   },
   {
     "id": "gloucester-cheese",
@@ -307159,7 +307366,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cheshire-cheese/1.webp"
+    ]
   },
   {
     "id": "lancashire-cheese",
@@ -307230,7 +307440,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/lancashire-cheese/1.webp"
+    ]
   },
   {
     "id": "wensleydale",
@@ -307300,7 +307513,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/wensleydale/1.webp"
+    ]
   },
   {
     "id": "caerphilly",
@@ -307372,7 +307588,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/caerphilly/1.webp"
+    ]
   },
   {
     "id": "cornish-yarg",
@@ -307442,7 +307661,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cornish-yarg/1.webp"
+    ]
   },
   {
     "id": "stinking-bishop",
@@ -307514,7 +307736,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/stinking-bishop/1.webp"
+    ]
   },
   {
     "id": "shropshire-blue",
@@ -307583,7 +307808,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/shropshire-blue/1.webp"
+    ]
   },
   {
     "id": "derby-cheese",
@@ -307656,7 +307884,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/derby-cheese/1.webp"
+    ]
   },
   {
     "id": "cabrales",
@@ -307727,7 +307958,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cabrales/1.webp"
+    ]
   },
   {
     "id": "mahon-cheese",
@@ -307798,7 +308032,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mahon-cheese/1.webp"
+    ]
   },
   {
     "id": "idiazabal",
@@ -307869,7 +308106,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/idiazabal/1.webp"
+    ]
   },
   {
     "id": "tetilla",
@@ -307940,7 +308180,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tetilla/1.webp"
+    ]
   },
   {
     "id": "torta-del-casar",
@@ -308010,7 +308253,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/torta-del-casar/1.webp"
+    ]
   },
   {
     "id": "murcia-al-vino",
@@ -308081,7 +308327,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/murcia-al-vino/1.webp"
+    ]
   },
   {
     "id": "zamorano",
@@ -308151,7 +308400,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/zamorano/1.webp"
+    ]
   },
   {
     "id": "roncal",
@@ -308222,7 +308474,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/roncal/1.webp"
+    ]
   },
   {
     "id": "majorero",
@@ -308364,7 +308619,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mato/1.webp"
+    ]
   },
   {
     "id": "valdeon",
@@ -308437,7 +308695,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/valdeon/1.webp"
+    ]
   },
   {
     "id": "garrotxa",
@@ -308507,7 +308768,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/garrotxa/1.webp"
+    ]
   },
   {
     "id": "serra-da-estrela",
@@ -308578,7 +308842,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/serra-da-estrela/1.webp"
+    ]
   },
   {
     "id": "sao-jorge-cheese",
@@ -308648,7 +308915,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sao-jorge-cheese/1.webp"
+    ]
   },
   {
     "id": "requeijao",
@@ -308725,7 +308995,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/requeijao/1.webp"
+    ]
   },
   {
     "id": "kefalotyri",
@@ -308803,7 +309076,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kefalotyri/1.webp"
+    ]
   },
   {
     "id": "kasseri",
@@ -308872,7 +309148,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kasseri/1.webp"
+    ]
   },
   {
     "id": "graviera",
@@ -308944,7 +309223,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/graviera/1.webp"
+    ]
   },
   {
     "id": "mizithra",
@@ -309017,7 +309299,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mizithra/1.webp"
+    ]
   },
   {
     "id": "manouri",
@@ -309091,7 +309376,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/manouri/1.webp"
+    ]
   },
   {
     "id": "metsovone",
@@ -309162,7 +309450,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/metsovone/1.webp"
+    ]
   },
   {
     "id": "akkawi",
@@ -309244,7 +309535,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/akkawi/1.webp"
+    ]
   },
   {
     "id": "nabulsi",
@@ -309320,7 +309614,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/nabulsi/1.webp"
+    ]
   },
   {
     "id": "shanklish",
@@ -309398,7 +309695,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/shanklish/1.webp"
+    ]
   },
   {
     "id": "kashkaval",
@@ -309483,7 +309783,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kashkaval/1.webp"
+    ]
   },
   {
     "id": "beyaz-peynir",
@@ -309555,7 +309858,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/beyaz-peynir/1.webp"
+    ]
   },
   {
     "id": "tulum-peyniri",
@@ -309625,7 +309931,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tulum-peyniri/1.webp"
+    ]
   },
   {
     "id": "domiati",
@@ -309697,7 +310006,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/domiati/1.webp"
+    ]
   },
   {
     "id": "sirene",
@@ -309769,7 +310081,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sirene/1.webp"
+    ]
   },
   {
     "id": "sulguni",
@@ -309845,7 +310160,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sulguni/1.webp"
+    ]
   },
   {
     "id": "bryndza",
@@ -309924,7 +310242,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bryndza/1.webp"
+    ]
   },
   {
     "id": "korbacik",
@@ -309996,7 +310317,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/korbacik/1.webp"
+    ]
   },
   {
     "id": "parenica",
@@ -310068,7 +310392,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/parenica/1.webp"
+    ]
   },
   {
     "id": "olomoucke-tvaruzky",
@@ -310142,7 +310469,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/olomoucke-tvaruzky/1.webp"
+    ]
   },
   {
     "id": "hermelin",
@@ -310213,7 +310543,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hermelin/1.webp"
+    ]
   },
   {
     "id": "telemea",
@@ -310284,7 +310617,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/telemea/1.webp"
+    ]
   },
   {
     "id": "urda",
@@ -310365,7 +310701,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/urda/1.webp"
+    ]
   },
   {
     "id": "trappista",
@@ -310439,7 +310778,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/trappista/1.webp"
+    ]
   },
   {
     "id": "bundz",
@@ -310515,7 +310857,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bundz/1.webp"
+    ]
   },
   {
     "id": "janu-siers",
@@ -310587,7 +310932,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/janu-siers/1.webp"
+    ]
   },
   {
     "id": "livno-cheese",
@@ -310659,7 +311007,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/livno-cheese/1.webp"
+    ]
   },
   {
     "id": "havarti",
@@ -310801,7 +311152,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/jarlsberg/1.webp"
+    ]
   },
   {
     "id": "esrom",
@@ -310871,7 +311225,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/esrom/1.webp"
+    ]
   },
   {
     "id": "danbo",
@@ -310939,7 +311296,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/danbo/1.webp"
+    ]
   },
   {
     "id": "vasterbottensost",
@@ -311011,7 +311371,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/vasterbottensost/1.webp"
+    ]
   },
   {
     "id": "chechil",
@@ -311161,7 +311524,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gamalost/1.webp"
+    ]
   },
   {
     "id": "nokkelost",
@@ -311305,7 +311671,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/leipajuusto/1.webp"
+    ]
   },
   {
     "id": "skyr",
@@ -311377,7 +311746,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/skyr/1.webp"
+    ]
   },
   {
     "id": "prastost",
@@ -311447,7 +311819,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/prastost/1.webp"
+    ]
   },
   {
     "id": "monterey-jack",
@@ -311526,7 +311901,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/monterey-jack/1.webp"
+    ]
   },
   {
     "id": "pepper-jack",
@@ -311671,7 +312049,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/colby/1.webp"
+    ]
   },
   {
     "id": "american-cheese",
@@ -311743,7 +312124,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/american-cheese/1.webp"
+    ]
   },
   {
     "id": "provel",
@@ -311815,7 +312199,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/provel/1.webp"
+    ]
   },
   {
     "id": "humboldt-fog",
@@ -311888,7 +312275,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/humboldt-fog/1.webp"
+    ]
   },
   {
     "id": "brick-cheese",
@@ -311958,7 +312348,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/brick-cheese/1.webp"
+    ]
   },
   {
     "id": "maytag-blue",
@@ -312029,7 +312422,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/maytag-blue/1.webp"
+    ]
   },
   {
     "id": "muenster-us",
@@ -312099,7 +312495,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/muenster-us/1.webp"
+    ]
   },
   {
     "id": "string-cheese",
@@ -312253,7 +312652,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pimento-cheese/1.webp"
+    ]
   },
   {
     "id": "oka",
@@ -312322,7 +312724,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/oka/1.webp"
+    ]
   },
   {
     "id": "queso-blanco",
@@ -312478,7 +312883,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/oaxaca-cheese/1.webp"
+    ]
   },
   {
     "id": "cotija",
@@ -312550,7 +312958,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cotija/1.webp"
+    ]
   },
   {
     "id": "panela-cheese",
@@ -312627,7 +313038,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/panela-cheese/1.webp"
+    ]
   },
   {
     "id": "chihuahua-cheese",
@@ -312773,7 +313187,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/queijo-minas/1.webp"
+    ]
   },
   {
     "id": "queijo-coalho",
@@ -312846,7 +313263,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/queijo-coalho/1.webp"
+    ]
   },
   {
     "id": "catupiry",
@@ -312918,7 +313338,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/catupiry/1.webp"
+    ]
   },
   {
     "id": "reggianito",
@@ -312988,7 +313411,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/reggianito/1.webp"
+    ]
   },
   {
     "id": "paneer",
@@ -313072,7 +313498,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/paneer/1.webp"
+    ]
   },
   {
     "id": "chhena",
@@ -313151,7 +313580,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chhena/1.webp"
+    ]
   },
   {
     "id": "chhurpi",
@@ -313229,7 +313661,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chhurpi/1.webp"
+    ]
   },
   {
     "id": "rushan",
@@ -313301,7 +313736,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/rushan/1.webp"
+    ]
   },
   {
     "id": "kesong-puti",
@@ -313381,7 +313819,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kesong-puti/1.webp"
+    ]
   },
   {
     "id": "dangke",
@@ -313451,7 +313892,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/dangke/1.webp"
+    ]
   },
   {
     "id": "bandel-cheese",
@@ -313522,7 +313966,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bandel-cheese/1.webp"
+    ]
   },
   {
     "id": "wagasi",
@@ -313601,7 +314048,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/wagasi/1.webp"
+    ]
   },
   {
     "id": "lighvan",
@@ -313674,7 +314124,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/lighvan/1.webp"
+    ]
   },
   {
     "id": "blue-cheese",
@@ -313764,7 +314217,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/blue-cheese/1.webp"
+    ]
   },
   {
     "id": "processed-cheese",
@@ -313843,6 +314299,9 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/processed-cheese/1.webp"
+    ]
   }
 ]
