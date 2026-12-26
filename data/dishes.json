@@ -290654,7 +290654,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/t-bone-steak/1.webp"
+    ]
   },
   {
     "id": "tomahawk-steak",
@@ -290810,7 +290813,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/steak-frites/1.webp"
+    ]
   },
   {
     "id": "steak-diane",
@@ -290886,7 +290892,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/steak-diane/1.webp"
+    ]
   },
   {
     "id": "steak-au-poivre",
@@ -291034,7 +291043,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chicken-fried-steak/1.webp"
+    ]
   },
   {
     "id": "swiss-steak",
@@ -291104,7 +291116,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/swiss-steak/1.webp"
+    ]
   },
   {
     "id": "steak-and-eggs",
@@ -291178,7 +291193,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/steak-and-eggs/1.webp"
+    ]
   },
   {
     "id": "cheesesteak",
@@ -291555,7 +291573,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/beef-wellington/1.webp"
+    ]
   },
   {
     "id": "steak-and-kidney-pie",
@@ -291701,7 +291722,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/steak-sandwich/1.webp"
+    ]
   },
   {
     "id": "pepper-steak",
@@ -291777,7 +291801,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pepper-steak/1.webp"
+    ]
   },
   {
     "id": "delmonico-steak",
@@ -292137,7 +292164,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/mongolian-beef/1.webp"
+    ]
   },
   {
     "id": "london-broil",
@@ -292209,7 +292239,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/london-broil/1.webp"
+    ]
   },
   {
     "id": "prime-rib",
@@ -292285,7 +292318,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/prime-rib/1.webp"
+    ]
   },
   {
     "id": "roast-beef",
@@ -292355,7 +292391,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/roast-beef/1.webp"
+    ]
   },
   {
     "id": "sunday-roast",
@@ -292431,7 +292470,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sunday-roast/1.webp"
+    ]
   },
   {
     "id": "beef-on-weck",
@@ -292504,7 +292546,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/beef-on-weck/1.webp"
+    ]
   },
   {
     "id": "reuben-sandwich",
@@ -292723,7 +292768,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/corned-beef/1.webp"
+    ]
   },
   {
     "id": "sloppy-joe",
@@ -293297,7 +293345,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/steak-de-burgo/1.webp"
+    ]
   },
   {
     "id": "tri-tip",
@@ -293440,7 +293491,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/lomo-saltado/1.webp"
+    ]
   },
   {
     "id": "milanesa",
@@ -293594,7 +293648,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/matambre/1.webp"
+    ]
   },
   {
     "id": "choripan",
@@ -293671,7 +293728,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/choripan/1.webp"
+    ]
   },
   {
     "id": "chivito",
@@ -293962,7 +294022,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pabellon-criollo/1.webp"
+    ]
   },
   {
     "id": "machaca",
@@ -294035,7 +294098,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/machaca/1.webp"
+    ]
   },
   {
     "id": "chicharron",
@@ -294114,7 +294180,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chicharron/1.webp"
+    ]
   },
   {
     "id": "birria",
@@ -294189,7 +294258,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/birria/1.webp"
+    ]
   },
   {
     "id": "pernil",
@@ -294333,7 +294405,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/sisig/1.webp"
+    ]
   },
   {
     "id": "crispy-pata",
@@ -294476,7 +294551,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bulalo/1.webp"
+    ]
   },
   {
     "id": "kare-kare",
@@ -294691,7 +294769,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/galbi-jjim/1.webp"
+    ]
   },
   {
     "id": "jokbal",
@@ -294835,7 +294916,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tteokgalbi/1.webp"
+    ]
   },
   {
     "id": "jeyuk-bokkeum",
@@ -294979,7 +295063,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 3
+    "spicinessScore": 3,
+    "images": [
+      "/images/dishes/dak-bokkeum-tang/1.webp"
+    ]
   },
   {
     "id": "bo-kho",
@@ -295123,7 +295210,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/moo-ping/1.webp"
+    ]
   },
   {
     "id": "chicken-tikka-masala",
@@ -295198,7 +295288,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/chicken-tikka-masala/1.webp"
+    ]
   },
   {
     "id": "rogan-josh",
@@ -295271,7 +295364,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/rogan-josh/1.webp"
+    ]
   },
   {
     "id": "seekh-kebab",
@@ -295347,7 +295443,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 3
+    "spicinessScore": 3,
+    "images": [
+      "/images/dishes/seekh-kebab/1.webp"
+    ]
   },
   {
     "id": "chapli-kebab",
@@ -295495,7 +295594,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 4
+    "spicinessScore": 4,
+    "images": [
+      "/images/dishes/chicken-65/1.webp"
+    ]
   },
   {
     "id": "adana-kebabi",
@@ -295569,7 +295671,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 3
+    "spicinessScore": 3,
+    "images": [
+      "/images/dishes/adana-kebabi/1.webp"
+    ]
   },
   {
     "id": "iskender-kebap",
@@ -295791,7 +295896,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/shish-taouk/1.webp"
+    ]
   },
   {
     "id": "kibbeh",
@@ -295869,7 +295977,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/kibbeh/1.webp"
+    ]
   },
   {
     "id": "kabab-koobideh",
@@ -295939,7 +296050,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kabab-koobideh/1.webp"
+    ]
   },
   {
     "id": "joojeh-kabab",
@@ -296011,7 +296125,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/joojeh-kabab/1.webp"
+    ]
   },
   {
     "id": "gheimeh",
@@ -296083,7 +296200,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gheimeh/1.webp"
+    ]
   },
   {
     "id": "mansaf",
@@ -296230,7 +296350,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/maqluba/1.webp"
+    ]
   },
   {
     "id": "merguez",
@@ -296383,7 +296506,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/beshbarmak/1.webp"
+    ]
   },
   {
     "id": "kuurdak",
@@ -296457,7 +296583,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kuurdak/1.webp"
+    ]
   },
   {
     "id": "plov",
@@ -296534,7 +296663,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/plov/1.webp"
+    ]
   },
   {
     "id": "yassa",
@@ -296674,7 +296806,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/boerewors/1.webp"
+    ]
   },
   {
     "id": "choucroute-garnie",
@@ -296749,7 +296884,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/choucroute-garnie/1.webp"
+    ]
   },
   {
     "id": "navarin",
@@ -296819,7 +296957,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/navarin/1.webp"
+    ]
   },
   {
     "id": "duck-a-lorange",
@@ -297326,7 +297467,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/vitello-tonnato/1.webp"
+    ]
   },
   {
     "id": "arrosticini",
@@ -297397,7 +297541,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/arrosticini/1.webp"
+    ]
   },
   {
     "id": "scaloppine",
@@ -297467,7 +297614,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/scaloppine/1.webp"
+    ]
   },
   {
     "id": "chicken-parmigiana",
@@ -297543,7 +297693,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chicken-parmigiana/1.webp"
+    ]
   },
   {
     "id": "nduja",
@@ -297617,7 +297770,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 4
+    "spicinessScore": 4,
+    "images": [
+      "/images/dishes/nduja/1.webp"
+    ]
   },
   {
     "id": "bresaola",
@@ -297759,7 +297915,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/schweinshaxe/1.webp"
+    ]
   },
   {
     "id": "eisbein",
@@ -297906,7 +298065,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/leberkaese/1.webp"
+    ]
   },
   {
     "id": "koenigsberger-klopse",
@@ -298051,7 +298213,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/labskaus/1.webp"
+    ]
   },
   {
     "id": "frikadeller",
@@ -298127,7 +298292,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/frikadeller/1.webp"
+    ]
   },
   {
     "id": "weisswurst",
@@ -298200,7 +298368,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/weisswurst/1.webp"
+    ]
   },
   {
     "id": "thueringer-rostbratwurst",
@@ -298342,7 +298513,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tafelspitz/1.webp"
+    ]
   },
   {
     "id": "zwiebelrostbraten",
@@ -298565,7 +298739,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bangers-and-mash/1.webp"
+    ]
   },
   {
     "id": "cornish-pasty",
@@ -298707,7 +298884,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/scotch-egg/1.webp"
+    ]
   },
   {
     "id": "coronation-chicken",
