@@ -292982,6 +292982,9 @@
       "kalua",
       "huli-huli-chicken"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Loco_moco"
+    ],
     "tags": [
       "ハワイ料理",
       "ご飯もの",
@@ -293644,6 +293647,9 @@
       "chorizo",
       "asado"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Chorip%C3%A1n"
+    ],
     "tags": [
       "アルゼンチン料理",
       "軽食",
@@ -293930,6 +293936,9 @@
     "relatedIds": [
       "arepa",
       "hallaca"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Pabell%C3%B3n_criollo"
     ],
     "tags": [
       "南米料理",
@@ -294730,6 +294739,9 @@
       "ssamjang",
       "ssam"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Jokbal"
+    ],
     "tags": [
       "韓国料理",
       "主菜",
@@ -294870,6 +294882,9 @@
       "gochujang",
       "ssam",
       "bokkeum"
+    ],
+    "source": [
+      "https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%9C%A1%EB%B3%B6%EC%9D%8C"
     ],
     "tags": [
       "韓国料理",
@@ -295083,6 +295098,9 @@
     "relatedIds": [
       "khao-kha-mu",
       "gai-yang"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Mu_ping"
     ],
     "tags": [
       "タイ料理",
@@ -295304,6 +295322,9 @@
       "mint-sauce",
       "naan"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Seekh_kebab"
+    ],
     "tags": [
       "インド料理",
       "前菜",
@@ -295376,6 +295397,9 @@
       "naan",
       "cumin"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Chapli_kebab"
+    ],
     "tags": [
       "インド料理",
       "主菜",
@@ -295444,6 +295468,9 @@
     "relatedIds": [
       "biryani",
       "tandoori-masala"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Chicken_65"
     ],
     "tags": [
       "インド料理",
@@ -295517,6 +295544,9 @@
       "mangal",
       "iskender-kebap"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Adana_kebab%C4%B1"
+    ],
     "tags": [
       "トルコ料理",
       "主菜",
@@ -295586,6 +295616,9 @@
     "relatedIds": [
       "doner-kebab",
       "sumac"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/%C4%B0skender_kebap"
     ],
     "tags": [
       "トルコ料理",
@@ -295658,6 +295691,9 @@
       "kofte",
       "lamb"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Shish_kebab"
+    ],
     "tags": [
       "トルコ料理",
       "主菜",
@@ -295728,6 +295764,9 @@
     "relatedIds": [
       "hummus",
       "sumac"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Shish_taouk"
     ],
     "tags": [
       "レバノン料理",
@@ -295804,6 +295843,9 @@
       "hummus",
       "baharat"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Kibbeh"
+    ],
     "tags": [
       "レバノン料理",
       "前菜",
@@ -295874,6 +295916,9 @@
       "sumac",
       "saffron"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Kabab_koobideh"
+    ],
     "tags": [
       "中東料理",
       "主菜",
@@ -295941,6 +295986,9 @@
       "saffron",
       "sumac",
       "khoresh"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Jujeh_kabab"
     ],
     "tags": [
       "中東料理",
@@ -296010,6 +296058,9 @@
       "saffron",
       "french-fries"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Gheimeh"
+    ],
     "tags": [
       "中東料理",
       "主菜",
@@ -296077,6 +296128,9 @@
     "relatedIds": [
       "kleftiko",
       "maqluba"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Mansaf"
     ],
     "tags": [
       "アラブ料理",
@@ -296150,6 +296204,9 @@
     "relatedIds": [
       "mansaf",
       "baharat"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Maqluba"
     ],
     "tags": [
       "アラブ料理",
@@ -296227,6 +296284,9 @@
       "couscous",
       "cumin"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Merguez"
+    ],
     "tags": [
       "北アフリカ料理",
       "主菜",
@@ -296298,6 +296358,9 @@
     "relatedIds": [
       "kuurdak",
       "shurpa"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Beshbarmak"
     ],
     "tags": [
       "アジア料理",
@@ -296371,6 +296434,9 @@
       "reba",
       "lamb"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Kuurdak"
+    ],
     "tags": [
       "アジア料理",
       "主菜",
@@ -296443,6 +296509,9 @@
       "lagman",
       "shashlik"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Pilaf"
+    ],
     "tags": [
       "ウズベキスタン料理",
       "ご飯もの",
@@ -296510,6 +296579,9 @@
     ],
     "relatedIds": [
       "mustard"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Yassa_(food)"
     ],
     "tags": [
       "アフリカ料理",
@@ -296579,6 +296651,9 @@
       "biltong",
       "bobotie"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Boerewors"
+    ],
     "tags": [
       "アフリカ料理",
       "主菜",
@@ -296647,6 +296722,9 @@
       "frankfurter",
       "juniper-berry",
       "mustard"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Choucroute_garnie"
     ],
     "tags": [
       "フランス料理",
@@ -296718,6 +296796,9 @@
       "lamb",
       "fricassee"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Navarin_(food)"
+    ],
     "tags": [
       "フランス料理",
       "主菜",
@@ -296785,6 +296866,9 @@
       "gastrique",
       "duck"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Duck_%C3%A0_l'orange"
+    ],
     "tags": [
       "フランス料理",
       "主菜",
@@ -296825,7 +296909,7 @@
       }
     ],
     "summary": "フォワグラ用に育てた鴨の胸肉を、皮目からじっくり焼いてロゼ色に仕上げる料理。",
-    "menuDescription": "厚い脂に格子状の切り込みを入れて焼き、薄切りにする。1950年代末にガスコーニュの料理人アンドレ・ダガンが、ステーキのように焼く食べ方を広めた。",
+    "menuDescription": "厚い脂に格子状の切り込みを入れて焼き、薄切りにする。フランス南西部のガスコーニュ地方の名物で、皮目は香ばしく、中心は赤みを残して焼くのが伝統的。",
     "whatComesOut": [
       "ロゼ色の鴨胸肉の薄切り",
       "カリッと焼けた皮",
@@ -296836,7 +296920,7 @@
       "皮の脂の甘み",
       "弾力のある歯応え"
     ],
-    "orderAdvice": "牛ステーキが好きで違う肉を試したい人に。中心が赤い仕上がりが基本なので、苦手なら焼き加減を相談する。",
+    "orderAdvice": "牛ステーキが好きで違う肉を試したい人に。中心が赤い仕上がりが基本なので、よく火を通した肉が好きなら不向き。",
     "similarItems": [
       {
         "id": "confit",
@@ -296853,6 +296937,9 @@
       "duck",
       "foie-gras",
       "salmis"
+    ],
+    "source": [
+      "https://fr.wikipedia.org/wiki/Magret"
     ],
     "tags": [
       "フランス料理",
@@ -296920,6 +297007,9 @@
       "pot-au-feu",
       "mince",
       "confit"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Hachis_Parmentier"
     ],
     "tags": [
       "フランス料理",
@@ -296991,6 +297081,9 @@
       "dijon-mustard",
       "mustard"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Andouillette"
+    ],
     "tags": [
       "フランス料理",
       "主菜",
@@ -297061,6 +297154,9 @@
     "relatedIds": [
       "fricassee"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Chicken_Marengo"
+    ],
     "tags": [
       "フランス料理",
       "主菜",
@@ -297130,6 +297226,9 @@
     "relatedIds": [
       "bouquet-garni",
       "gyu-sune"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Daube"
     ],
     "tags": [
       "フランス料理",
@@ -297202,6 +297301,9 @@
       "anchovy",
       "mayonnaise"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Vitello_tonnato"
+    ],
     "tags": [
       "イタリア料理",
       "前菜",
@@ -297272,6 +297374,9 @@
       "lamb",
       "kushiyaki"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Arrosticini"
+    ],
     "tags": [
       "イタリア料理",
       "主菜",
@@ -297337,6 +297442,9 @@
     ],
     "relatedIds": [
       "veal"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Scaloppine"
     ],
     "tags": [
       "イタリア料理",
@@ -297408,6 +297516,9 @@
     ],
     "relatedIds": [
       "mozzarella"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Chicken_parmesan"
     ],
     "tags": [
       "アメリカ料理",
@@ -297481,6 +297592,9 @@
       "pizza-calabrese",
       "pizza-diavola"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/'Nduja"
+    ],
     "tags": [
       "イタリア料理",
       "軽食",
@@ -297551,6 +297665,9 @@
       "rucola",
       "affettato-misto"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Bresaola"
+    ],
     "tags": [
       "イタリア料理",
       "前菜",
@@ -297617,6 +297734,9 @@
     "relatedIds": [
       "sauerkraut",
       "schweinebraten"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Schweinshaxe"
     ],
     "tags": [
       "ドイツ料理",
@@ -297686,6 +297806,9 @@
       "sauerkraut",
       "mustard",
       "brining"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Ham_hock"
     ],
     "tags": [
       "ドイツ料理",
@@ -297759,6 +297882,9 @@
       "weisswurst",
       "mustard"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Leberk%C3%A4se"
+    ],
     "tags": [
       "ドイツ料理",
       "オーストリア料理",
@@ -297826,6 +297952,9 @@
     "relatedIds": [
       "anchovy",
       "veal"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/K%C3%B6nigsberger_Klopse"
     ],
     "tags": [
       "ドイツ料理",
@@ -297896,6 +298025,9 @@
     "relatedIds": [
       "pickles",
       "beet"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Labskaus"
     ],
     "tags": [
       "ドイツ料理",
@@ -297969,6 +298101,9 @@
     "relatedIds": [
       "mince"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Frikadeller"
+    ],
     "tags": [
       "北欧料理",
       "ドイツ料理",
@@ -298040,6 +298175,9 @@
       "leberkaese",
       "mustard"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Weisswurst"
+    ],
     "tags": [
       "ドイツ料理",
       "軽食",
@@ -298109,6 +298247,9 @@
     "relatedIds": [
       "mustard"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Thuringian_sausage"
+    ],
     "tags": [
       "ドイツ料理",
       "軽食",
@@ -298177,6 +298318,9 @@
       "apfelkren",
       "horseradish",
       "ichibo"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Tafelspitz"
     ],
     "tags": [
       "オーストリア料理",
@@ -298249,6 +298393,9 @@
       "sirloin",
       "gravy"
     ],
+    "source": [
+      "https://de.wikipedia.org/wiki/Rostbraten"
+    ],
     "tags": [
       "オーストリア料理",
       "ドイツ料理",
@@ -298317,6 +298464,9 @@
       "gravy",
       "sunday-roast"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Toad_in_the_hole"
+    ],
     "tags": [
       "イギリス料理",
       "主菜",
@@ -298362,7 +298512,7 @@
       }
     ],
     "summary": "焼いたソーセージにマッシュポテトと玉ねぎのグレイビーを合わせる、イギリスのパブの定番。",
-    "menuDescription": "「バンガー」はソーセージの俗称で、水分の多いものが加熱中にはじけたことに由来するとされる。",
+    "menuDescription": "「バンガー」はイギリスでソーセージを指す俗称。家庭でもパブでもよく食べる。",
     "whatComesOut": [
       "太い焼きソーセージ2〜3本",
       "たっぷりのマッシュポテト",
@@ -298389,6 +298539,9 @@
     "relatedIds": [
       "gravy",
       "sunday-roast"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Bangers_and_mash"
     ],
     "tags": [
       "イギリス料理",
@@ -298459,6 +298612,9 @@
     "relatedIds": [
       "pasutii-nagasaki"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Pasty"
+    ],
     "tags": [
       "イギリス料理",
       "軽食",
@@ -298525,6 +298681,9 @@
     "relatedIds": [
       "mince",
       "hamburg-steak"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Scotch_egg"
     ],
     "tags": [
       "イギリス料理",
@@ -298594,6 +298753,9 @@
       "mayonnaise",
       "curry-powder"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Coronation_chicken"
+    ],
     "tags": [
       "イギリス料理",
       "前菜",
@@ -298662,6 +298824,9 @@
       "lamb",
       "cawl"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Irish_stew"
+    ],
     "tags": [
       "アイルランド料理",
       "主菜",
@@ -298727,6 +298892,9 @@
     ],
     "relatedIds": [
       "frikadeller"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Fl%C3%A6skesteg"
     ],
     "tags": [
       "北欧料理",
@@ -298795,6 +298963,9 @@
     "relatedIds": [
       "poronkaristys",
       "allspice"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Karelian_hot_pot"
     ],
     "tags": [
       "北欧料理",
@@ -298870,6 +299041,9 @@
     "relatedIds": [
       "lamb"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Saut%C3%A9ed_reindeer"
+    ],
     "tags": [
       "北欧料理",
       "主菜",
@@ -298935,6 +299109,9 @@
     "relatedIds": [
       "sauerbraten",
       "veal"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Sv%C3%AD%C4%8Dkov%C3%A1"
     ],
     "tags": [
       "チェコ料理",
@@ -299006,6 +299183,9 @@
       "kielbasa",
       "pierogi",
       "dill"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Kotlet_schabowy"
     ],
     "tags": [
       "ポーランド料理",
@@ -299080,6 +299260,9 @@
       "chicken-katsu",
       "maitre-dhotel-butter"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Chicken_Kiev"
+    ],
     "tags": [
       "ウクライナ料理",
       "ロシア料理",
@@ -299150,6 +299333,9 @@
       "bigos",
       "white-borscht",
       "horseradish"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Kielbasa"
     ],
     "tags": [
       "ポーランド料理",
@@ -299290,6 +299476,9 @@
       "croqueta",
       "rabo-de-toro"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Flamenqu%C3%ADn"
+    ],
     "tags": [
       "スペイン料理",
       "主菜",
@@ -299359,6 +299548,9 @@
     "relatedIds": [
       "french-fries",
       "piri-piri"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Francesinha"
     ],
     "tags": [
       "ポルトガル料理",
@@ -299435,6 +299627,9 @@
       "bearnaise-sauce",
       "hire"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Fondue"
+    ],
     "tags": [
       "スイス料理",
       "フランス料理",
@@ -299504,6 +299699,9 @@
     "relatedIds": [
       "tianmianjiang",
       "mu-xu-rou"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%86%A4%E8%82%89%E7%B5%B2"
     ],
     "tags": [
       "中国料理",
@@ -299576,6 +299774,9 @@
       "tang-cu",
       "jiaozi"
     ],
+    "source": [
+      "https://zh.wikipedia.org/wiki/%E9%94%85%E5%8C%85%E8%82%89"
+    ],
     "tags": [
       "中国料理",
       "主菜",
@@ -299646,6 +299847,9 @@
     ],
     "relatedIds": [
       "hoisin-sauce"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Moo_shu_pork"
     ],
     "tags": [
       "中国料理",
@@ -299718,6 +299922,9 @@
       "hong-shao",
       "yangzhou-chao-fan"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Lion's_head_(food)"
+    ],
     "tags": [
       "中国料理",
       "主菜",
@@ -299789,6 +299996,9 @@
       "ya-xue-fen-si-tang",
       "duck",
       "hua-jiao"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Nanjing_salted_duck"
     ],
     "tags": [
       "中国料理",
@@ -299932,6 +300142,9 @@
       "sesame-oil",
       "da-ji-pai"
     ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Sanbeiji"
+    ],
     "tags": [
       "台湾料理",
       "中国料理",
@@ -300004,6 +300217,9 @@
       "you-fan",
       "star-anise",
       "hong-shao-rou"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Minced_pork_rice"
     ],
     "tags": [
       "台湾料理",
@@ -300082,6 +300298,9 @@
     "relatedIds": [
       "siu-mei",
       "curing"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Bakkwa"
     ],
     "tags": [
       "中国料理",
@@ -300954,6 +301173,9 @@
       "horseradish",
       "jus"
     ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%BC%E3%82%B9%E3%83%88%E3%83%93%E3%83%BC%E3%83%95"
+    ],
     "tags": [
       "日本料理",
       "ご飯もの",
@@ -300996,7 +301218,7 @@
       }
     ],
     "summary": "厚めに切った牛の舌を味付けして熟成させ、炭火で焼く仙台の名物。",
-    "menuDescription": "昭和20年代に仙台の焼き鳥店主、佐野啓四郎が始めたとされる。麦飯、テールスープ、青菜の漬物と組み合わせる定食が定番。",
+    "menuDescription": "薄切りの多い焼肉のタン塩と違い、厚切りで歯応えを残す。麦飯、テールスープ、青菜の漬物と組み合わせる定食が定番。",
     "whatComesOut": [
       "厚切りの牛タンの炭火焼き",
       "麦飯",
@@ -301023,6 +301245,9 @@
     "relatedIds": [
       "kushiyaki",
       "karubi"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E7%89%9B%E3%82%BF%E3%83%B3"
     ],
     "tags": [
       "日本料理",
@@ -301242,6 +301467,9 @@
       "sambal",
       "nasi-goreng",
       "satay"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Ayam_goreng"
     ],
     "tags": [
       "インドネシア料理",
