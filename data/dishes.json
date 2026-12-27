@@ -314500,7 +314500,8 @@
     "heavinessScore": 4,
     "spicinessScore": 0,
     "images": [
-      "/images/dishes/wild-boar-meat/1.webp"
+      "/images/dishes/wild-boar-meat/1.webp",
+      "/images/dishes/wild-boar-meat/2.webp"
     ]
   },
   {
@@ -315481,6 +315482,7 @@
     "heavinessScore": 2,
     "spicinessScore": 0,
     "images": [
+      "/images/dishes/guineafowl-meat/2.webp",
       "/images/dishes/guineafowl-meat/1.webp"
     ]
   },
@@ -315645,6 +315647,7 @@
     "heavinessScore": 3,
     "spicinessScore": 0,
     "images": [
+      "/images/dishes/moose-meat/2.webp",
       "/images/dishes/moose-meat/1.webp"
     ]
   },
@@ -316484,7 +316487,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/elk-meat/1.webp"
+    ]
   },
   {
     "id": "raccoon-meat",
@@ -317016,7 +317022,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/iguana-meat/1.webp"
+    ]
   },
   {
     "id": "capybara-meat",
@@ -317089,7 +317098,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/capybara-meat/1.webp"
+    ]
   },
   {
     "id": "cane-rat-meat",
@@ -317164,7 +317176,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cane-rat-meat/1.webp"
+    ]
   },
   {
     "id": "bushmeat",
@@ -317236,7 +317251,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bushmeat/1.webp"
+    ]
   },
   {
     "id": "springbok-meat",
@@ -317308,7 +317326,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/springbok-meat/1.webp"
+    ]
   },
   {
     "id": "ptarmigan-meat",
@@ -317384,7 +317405,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ptarmigan-meat/1.webp"
+    ]
   },
   {
     "id": "puffin-meat",
@@ -317455,7 +317479,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/puffin-meat/1.webp"
+    ]
   },
   {
     "id": "ortolan",
@@ -317523,7 +317550,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ortolan/1.webp"
+    ]
   },
   {
     "id": "armadillo-meat",
@@ -317595,7 +317625,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/armadillo-meat/1.webp"
+    ]
   },
   {
     "id": "yamadori-meat",
@@ -317666,7 +317699,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/yamadori-meat/1.webp"
+    ]
   },
   {
     "id": "hiyodori-meat",
@@ -317736,7 +317772,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hiyodori-meat/1.webp"
+    ]
   },
   {
     "id": "hazel-grouse-meat",
@@ -317812,7 +317851,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hazel-grouse-meat/1.webp"
+    ]
   },
   {
     "id": "rattlesnake-meat",
@@ -317879,7 +317921,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/rattlesnake-meat/1.webp"
+    ]
   },
   {
     "id": "civet-de-lievre",
@@ -317954,7 +317999,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/civet-de-lievre/1.webp"
+    ]
   },
   {
     "id": "lievre-a-la-royale",
@@ -318027,7 +318075,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/lievre-a-la-royale/1.webp"
+    ]
   },
   {
     "id": "civet-de-sanglier",
@@ -318099,7 +318150,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/civet-de-sanglier/1.webp",
+      "/images/dishes/civet-de-sanglier/2.webp"
+    ]
   },
   {
     "id": "civet-de-chevreuil",
@@ -318315,7 +318370,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/lapin-a-la-moutarde/1.webp"
+    ]
   },
   {
     "id": "gibelotte",
@@ -318386,7 +318444,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gibelotte/1.webp"
+    ]
   },
   {
     "id": "lapin-a-la-tournaisienne",
@@ -318675,7 +318736,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sauce-grand-veneur/1.webp"
+    ]
   },
   {
     "id": "sauce-poivrade",
@@ -318746,7 +318810,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/sauce-poivrade/1.webp"
+    ]
   },
   {
     "id": "game-pie",
@@ -318890,7 +318957,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/rabbit-pie/1.webp"
+    ]
   },
   {
     "id": "pigeon-pie",
@@ -318963,7 +319033,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pigeon-pie/1.webp"
+    ]
   },
   {
     "id": "rook-pie",
@@ -319914,7 +319987,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/coniglio-alla-ligure/1.webp"
+    ]
   },
   {
     "id": "pappardelle-al-cinghiale",
@@ -319986,7 +320062,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pappardelle-al-cinghiale/1.webp"
+    ]
   },
   {
     "id": "pappardelle-alla-lepre",
@@ -320355,7 +320434,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mocetta/1.webp"
+    ]
   },
   {
     "id": "spiedo-bresciano",
@@ -320428,7 +320510,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/spiedo-bresciano/1.webp"
+    ]
   },
   {
     "id": "tonno-di-coniglio",
@@ -320498,7 +320583,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tonno-di-coniglio/1.webp"
+    ]
   },
   {
     "id": "conejo-al-chocolate",
@@ -320571,7 +320659,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/conejo-al-chocolate/1.webp"
+    ]
   },
   {
     "id": "gazpacho-manchego",
@@ -320645,7 +320736,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gazpacho-manchego/1.webp"
+    ]
   },
   {
     "id": "perdiz-escabechada",
@@ -320787,7 +320881,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/conejo-en-salmorejo/1.webp"
+    ]
   },
   {
     "id": "arroz-con-liebre",
@@ -320859,7 +320956,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/arroz-con-liebre/1.webp"
+    ]
   },
   {
     "id": "coelho-a-cacador",
@@ -321002,7 +321102,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/stuffat-tal-fenek/1.webp"
+    ]
   },
   {
     "id": "kouneli-stifado",
@@ -321145,7 +321248,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ambelopoulia/1.webp"
+    ]
   },
   {
     "id": "suovas",
@@ -321295,7 +321401,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bidos/1.webp"
+    ]
   },
   {
     "id": "tjalknol",
@@ -321367,7 +321476,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tjalknol/1.webp"
+    ]
   },
   {
     "id": "kanci-se-sipkovou",
@@ -321586,7 +321698,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/brunswick-stew/1.webp"
+    ]
   },
   {
     "id": "burgoo",
@@ -321657,7 +321772,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/burgoo/1.webp"
+    ]
   },
   {
     "id": "pemmican",
@@ -321729,7 +321847,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pemmican/1.webp"
+    ]
   },
   {
     "id": "flipper-pie",
@@ -321801,7 +321922,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/flipper-pie/1.webp"
+    ]
   },
   {
     "id": "tzic-de-venado",
@@ -322016,7 +322140,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 4
+    "spicinessScore": 4,
+    "images": [
+      "/images/dishes/laal-maas/1.webp"
+    ]
   },
   {
     "id": "lengchi-tu",
@@ -322243,7 +322370,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hong-shao-ru-ge/1.webp"
+    ]
   },
   {
     "id": "taishi-she-geng",
@@ -322320,7 +322450,11 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/taishi-she-geng/1.webp",
+      "/images/dishes/taishi-she-geng/2.webp"
+    ]
   },
   {
     "id": "saengchi-mandu",
