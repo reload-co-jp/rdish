@@ -324041,6 +324041,9 @@
       "himono",
       "nanbanzuke"
     ],
+    "images": [
+      "/images/dishes/aji/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A2%E3%82%B8"
     ],
@@ -324204,6 +324207,9 @@
       "nuka-iwashi-yamagata",
       "anchovy"
     ],
+    "images": [
+      "/images/dishes/maiwashi/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A4%E3%83%AF%E3%82%B7"
     ],
@@ -324286,6 +324292,9 @@
       "tazukuri",
       "chirimen-sansho"
     ],
+    "images": [
+      "/images/dishes/katakuchi-iwashi/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%BF%E3%82%AF%E3%83%81%E3%82%A4%E3%83%AF%E3%82%B7"
     ],
@@ -324357,6 +324366,9 @@
     "relatedIds": [
       "himono",
       "nuka-iwashi-yamagata"
+    ],
+    "images": [
+      "/images/dishes/urume-iwashi/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%AB%E3%83%A1%E3%82%A4%E3%83%AF%E3%82%B7"
@@ -324510,6 +324522,9 @@
       "burizouni-okayama",
       "kaburazushi"
     ],
+    "images": [
+      "/images/dishes/buri/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AA"
     ],
@@ -324588,6 +324603,9 @@
       "sashimi",
       "shioyaki"
     ],
+    "images": [
+      "/images/dishes/kanpachi/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%B3%E3%83%91%E3%83%81"
     ],
@@ -324662,6 +324680,9 @@
     "relatedIds": [
       "sashimi"
     ],
+    "images": [
+      "/images/dishes/hiramasa/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%A9%E3%83%9E%E3%82%B5"
     ],
@@ -324733,6 +324754,9 @@
     ],
     "relatedIds": [
       "sashimi"
+    ],
+    "images": [
+      "/images/dishes/shima-aji/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%9E%E3%82%A2%E3%82%B8"
@@ -324817,6 +324841,9 @@
       "yubiki",
       "kombu-jime"
     ],
+    "images": [
+      "/images/dishes/madai/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%80%E3%82%A4"
     ],
@@ -324889,6 +324916,9 @@
       "acqua-pazza",
       "ikizukuri"
     ],
+    "images": [
+      "/images/dishes/kurodai/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AD%E3%83%80%E3%82%A4"
     ],
@@ -324960,6 +324990,9 @@
     "relatedIds": [
       "shioyaki",
       "osechi"
+    ],
+    "images": [
+      "/images/dishes/kidai/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%80%E3%82%A4"
@@ -325039,6 +325072,9 @@
       "saikyo-yaki",
       "kasuzuke"
     ],
+    "images": [
+      "/images/dishes/kinmedai/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%B3%E3%83%A1%E3%83%80%E3%82%A4"
     ],
@@ -325113,6 +325149,9 @@
       "yuan-yaki",
       "hasu-mushi-ishikawa"
     ],
+    "images": [
+      "/images/dishes/amadai/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%9E%E3%83%80%E3%82%A4"
     ],
@@ -325184,6 +325223,9 @@
     "relatedIds": [
       "yubiki",
       "ikizukuri"
+    ],
+    "images": [
+      "/images/dishes/ishidai/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%B7%E3%83%80%E3%82%A4"
@@ -325263,6 +325305,9 @@
       "kombu-jime",
       "sashimi",
       "munieru"
+    ],
+    "images": [
+      "/images/dishes/hirame/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%A9%E3%83%A1"
@@ -325344,6 +325389,9 @@
       "nameta-gareino-nitsuke-miyagi",
       "akagarei-no-komaburi"
     ],
+    "images": [
+      "/images/dishes/makogarei/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B3%E3%82%AC%E3%83%AC%E3%82%A4"
     ],
@@ -325423,6 +325471,9 @@
       "munieru",
       "meuniere-sauce"
     ],
+    "images": [
+      "/images/dishes/shitabirame/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%B7%E3%83%8E%E3%82%B7%E3%82%BF"
     ],
@@ -325498,6 +325549,9 @@
       "poele",
       "hosho-yaki"
     ],
+    "images": [
+      "/images/dishes/suzuki/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%BA%E3%82%AD_(%E9%AD%9A)"
     ],
@@ -325571,6 +325625,9 @@
       "34-18-tokyo",
       "kabayaki",
       "tempura"
+    ],
+    "images": [
+      "/images/dishes/anago/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A2%E3%83%8A%E3%82%B4"
@@ -325646,6 +325703,9 @@
       "34-24-tokyo",
       "shira-yaki",
       "kabayaki-tare"
+    ],
+    "images": [
+      "/images/dishes/unagi/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%9B%E3%83%B3%E3%82%A6%E3%83%8A%E3%82%AE"
@@ -325724,6 +325784,9 @@
       "hirezake",
       "fuguno-ko-no-kasuzuke-niigata"
     ],
+    "images": [
+      "/images/dishes/fugu/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A9%E3%83%95%E3%82%B0"
     ],
@@ -325798,6 +325861,9 @@
       "hamo-nabe",
       "hamosuki-hyogo",
       "hamo-no-yakimono-kyoto"
+    ],
+    "images": [
+      "/images/dishes/hamo/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%A2"
@@ -325879,6 +325945,9 @@
       "ankimo",
       "ankou-no-tomozu-ibaraki",
       "agwi-jjim"
+    ],
+    "images": [
+      "/images/dishes/anko/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%82%B3%E3%82%A6"
@@ -325966,6 +326035,9 @@
       "boudara-ni-yamagata",
       "tara-jiru"
     ],
+    "images": [
+      "/images/dishes/madara/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%80%E3%83%A9"
     ],
@@ -326043,6 +326115,9 @@
       "tarako-no-nitsuke",
       "chikuwa",
       "tachikama-hokkaido"
+    ],
+    "images": [
+      "/images/dishes/suketodara/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%B1%E3%83%88%E3%82%A6%E3%83%80%E3%83%A9"
@@ -326123,6 +326198,9 @@
       "haring",
       "surstromming"
     ],
+    "images": [
+      "/images/dishes/nishin/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%B7%E3%83%B3"
     ],
@@ -326196,6 +326274,9 @@
       "saikyo-yaki",
       "sawara-no-kouko-zushi",
       "bara-zushi"
+    ],
+    "images": [
+      "/images/dishes/sawara/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%AF%E3%83%A9"
@@ -326273,6 +326354,9 @@
       "tachiuo-maki-ehime",
       "shioyaki",
       "munieru"
+    ],
+    "images": [
+      "/images/dishes/tachiuo/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%83%81%E3%82%A6%E3%82%AA"
@@ -326353,6 +326437,9 @@
       "shioyaki",
       "himono"
     ],
+    "images": [
+      "/images/dishes/nodoguro/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AB%E3%83%A0%E3%83%84"
     ],
@@ -326424,6 +326511,9 @@
     "relatedIds": [
       "karei-no-nitsuke",
       "nimono"
+    ],
+    "images": [
+      "/images/dishes/mebaru/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%90%E3%83%AB"
@@ -326500,6 +326590,9 @@
       "bouillabaisse",
       "ushio-jiru"
     ],
+    "images": [
+      "/images/dishes/kasago/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%B5%E3%82%B4"
     ],
@@ -326574,6 +326667,9 @@
       "fugunokaraage-yamaguchi",
       "ushio-jiru"
     ],
+    "images": [
+      "/images/dishes/okoze/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%8B%E3%82%AA%E3%82%B3%E3%82%BC"
     ],
@@ -326647,6 +326743,9 @@
       "himono",
       "robatayaki"
     ],
+    "images": [
+      "/images/dishes/hokke/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%83%E3%82%B1"
     ],
@@ -326718,6 +326817,9 @@
     "relatedIds": [
       "tempura",
       "kombu-jime"
+    ],
+    "images": [
+      "/images/dishes/kisu/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%AD%E3%82%AE%E3%82%B9"
@@ -326871,6 +326973,9 @@
       "kusaya",
       "namerou-chiba"
     ],
+    "images": [
+      "/images/dishes/tobiuo/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%93%E3%82%A6%E3%82%AA"
     ],
@@ -326946,6 +327051,9 @@
       "himono",
       "shioyaki"
     ],
+    "images": [
+      "/images/dishes/kamasu/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AB%E3%82%AB%E3%83%9E%E3%82%B9"
     ],
@@ -327018,6 +327126,9 @@
     "relatedIds": [
       "shioyaki",
       "tataki"
+    ],
+    "images": [
+      "/images/dishes/isaki/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%B5%E3%82%AD"
@@ -327099,6 +327210,9 @@
       "chiri-nabe",
       "tohei-nabe-fukuoka"
     ],
+    "images": [
+      "/images/dishes/kue/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%A8"
     ],
@@ -327170,6 +327284,9 @@
     "relatedIds": [
       "chiri-nabe",
       "sashimi"
+    ],
+    "images": [
+      "/images/dishes/ara/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A9_(%E9%AD%9A)"
@@ -327332,6 +327449,9 @@
       "smoke",
       "shioyaki"
     ],
+    "images": [
+      "/images/dishes/nijimasu/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%B8%E3%83%9E%E3%82%B9"
     ],
@@ -327483,6 +327603,9 @@
       "iwana-no-shioyaki",
       "shioyaki"
     ],
+    "images": [
+      "/images/dishes/iwana/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%AF%E3%83%8A"
     ],
@@ -327560,6 +327683,9 @@
     "relatedIds": [
       "yamame-no-shioyaki"
     ],
+    "images": [
+      "/images/dishes/yamame/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%A4%E3%83%9E%E3%83%A1"
     ],
@@ -327632,6 +327758,9 @@
     ],
     "relatedIds": [
       "amago-no-kanroni-nara"
+    ],
+    "images": [
+      "/images/dishes/amago/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%84%E3%82%AD%E3%83%9E%E3%82%B9"
@@ -327706,6 +327835,9 @@
       "tempura",
       "nanbanzuke"
     ],
+    "images": [
+      "/images/dishes/wakasagi/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%AF%E3%82%AB%E3%82%B5%E3%82%AE"
     ],
@@ -327776,6 +327908,9 @@
     ],
     "relatedIds": [
       "shirauo-no-kakiage"
+    ],
+    "images": [
+      "/images/dishes/shirauo/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A9%E3%82%A6%E3%82%AA"
@@ -327849,6 +327984,9 @@
     "relatedIds": [
       "isaza-no-tamagotoji",
       "ikizukuri"
+    ],
+    "images": [
+      "/images/dishes/shirouo/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%AD%E3%82%A6%E3%82%AA"
@@ -327927,6 +328065,9 @@
       "sendai-zoni",
       "tempura"
     ],
+    "images": [
+      "/images/dishes/mahaze/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%8F%E3%82%BC"
     ],
@@ -328002,6 +328143,9 @@
       "shottsuru",
       "hatahata-no-karaage-hyogo"
     ],
+    "images": [
+      "/images/dishes/hatahata/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%BF%E3%83%8F%E3%82%BF"
     ],
@@ -328073,6 +328217,9 @@
     "relatedIds": [
       "mamakari-zushi-okayama",
       "mamakari-no-suzuke-okayama"
+    ],
+    "images": [
+      "/images/dishes/mamakari/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%83%E3%83%91"
@@ -328153,6 +328300,9 @@
       "shime-saba",
       "osechi"
     ],
+    "images": [
+      "/images/dishes/kohada/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%8E%E3%82%B7%E3%83%AD"
     ],
@@ -328225,6 +328375,9 @@
     "relatedIds": [
       "tetchiri",
       "sashimi"
+    ],
+    "images": [
+      "/images/dishes/kawahagi/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%AF%E3%83%8F%E3%82%AE"
@@ -328304,6 +328457,9 @@
       "chiri-nabe",
       "himono"
     ],
+    "images": [
+      "/images/dishes/umazurahagi/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%9E%E3%83%85%E3%83%A9%E3%83%8F%E3%82%AE"
     ],
@@ -328381,6 +328537,9 @@
       "bouillabaisse",
       "acqua-pazza",
       "cacciucco"
+    ],
+    "images": [
+      "/images/dishes/houbou/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%82%A6%E3%83%9C%E3%82%A6"
@@ -328469,6 +328628,9 @@
       "meuniere-sauce",
       "bouillabaisse"
     ],
+    "images": [
+      "/images/dishes/matoudai/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%88%E3%82%A6%E3%83%80%E3%82%A4"
     ],
@@ -328543,6 +328705,9 @@
     "relatedIds": [
       "tataki",
       "saikyo-yaki"
+    ],
+    "images": [
+      "/images/dishes/mejina/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%B8%E3%83%8A"
@@ -328624,6 +328789,9 @@
       "bottarga",
       "ikizukuri"
     ],
+    "images": [
+      "/images/dishes/bora/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%A9"
     ],
@@ -328702,6 +328870,9 @@
       "saikyo-yaki",
       "nimono"
     ],
+    "images": [
+      "/images/dishes/mutsu/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%A0%E3%83%84"
     ],
@@ -328774,6 +328945,9 @@
       "misozuke",
       "kasuzuke",
       "yuan-yaki"
+    ],
+    "images": [
+      "/images/dishes/medai/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%80%E3%82%A4_(%E9%AD%9A)"
@@ -328851,6 +329025,9 @@
     "relatedIds": [
       "bouze-no-sugatazushi-tokushima",
       "himono"
+    ],
+    "images": [
+      "/images/dishes/ibodai/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%9C%E3%83%80%E3%82%A4"
@@ -329015,6 +329192,9 @@
       "katsuobushi",
       "namaribushi-tamanegi-salad"
     ],
+    "images": [
+      "/images/dishes/katsuo/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%84%E3%82%AA"
     ],
@@ -329089,6 +329269,9 @@
     "relatedIds": [
       "katsuobushi",
       "mentsuyu"
+    ],
+    "images": [
+      "/images/dishes/soudagatsuo/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%82%A6%E3%83%80%E3%82%AC%E3%83%84%E3%82%AA"
@@ -329168,6 +329351,9 @@
       "tekkadon",
       "35-13-kanagawa"
     ],
+    "images": [
+      "/images/dishes/kuromaguro/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AD%E3%83%9E%E3%82%B0%E3%83%AD"
     ],
@@ -329242,6 +329428,9 @@
       "tekkadon",
       "sashimi"
     ],
+    "images": [
+      "/images/dishes/minami-maguro/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%8A%E3%83%9F%E3%83%9E%E3%82%B0%E3%83%AD"
     ],
@@ -329314,6 +329503,9 @@
     "relatedIds": [
       "tekkadon",
       "maguro"
+    ],
+    "images": [
+      "/images/dishes/mebachi/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%90%E3%83%81"
@@ -329392,6 +329584,9 @@
     "relatedIds": [
       "tataki",
       "tekkadon"
+    ],
+    "images": [
+      "/images/dishes/kihada/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%8F%E3%83%80"
@@ -329472,6 +329667,9 @@
       "vitello-tonnato",
       "salade_nicoise"
     ],
+    "images": [
+      "/images/dishes/binnaga/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%93%E3%83%B3%E3%83%8A%E3%82%AC"
     ],
@@ -329549,6 +329747,9 @@
       "saute",
       "grill"
     ],
+    "images": [
+      "/images/dishes/mekajiki/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%AB%E3%82%B8%E3%82%AD"
     ],
@@ -329619,6 +329820,9 @@
     "relatedIds": [
       "sashimi",
       "saikyo-yaki"
+    ],
+    "images": [
+      "/images/dishes/makajiki/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AB%E3%82%B8%E3%82%AD"
@@ -329698,6 +329902,9 @@
       "saute",
       "kusaya"
     ],
+    "images": [
+      "/images/dishes/shiira/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%82%A4%E3%83%A9"
     ],
@@ -329770,6 +329977,9 @@
     ],
     "relatedIds": [
       "hoya-no-sunomono-miyagi"
+    ],
+    "images": [
+      "/images/dishes/manbou/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%B3%E3%83%9C%E3%82%A6"
@@ -329856,6 +330066,9 @@
       "kasuzuke",
       "nimono"
     ],
+    "images": [
+      "/images/dishes/gindara/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%AE%E3%83%B3%E3%83%80%E3%83%A9"
     ],
@@ -329933,6 +330146,9 @@
       "teriyaki",
       "saikyo-yaki"
     ],
+    "images": [
+      "/images/dishes/mero/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B8%E3%82%A7%E3%83%A9%E3%83%B3%E3%82%A2%E3%82%A4%E3%83%8A%E3%83%A1"
     ],
@@ -330006,6 +330222,9 @@
       "himono",
       "nimono",
       "robatayaki"
+    ],
+    "images": [
+      "/images/dishes/kinki/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%81%E3%82%B8"
@@ -330092,6 +330311,9 @@
       "ikura-no-shoyuzuke-hokkaido",
       "saketoba-hokkaido"
     ],
+    "images": [
+      "/images/dishes/shirozake/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%B1"
     ],
@@ -330175,6 +330397,9 @@
     "relatedIds": [
       "sake-no-shioyaki",
       "smoked_salmon"
+    ],
+    "images": [
+      "/images/dishes/benizake/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%8B%E3%82%B6%E3%82%B1"
@@ -330412,6 +330637,9 @@
       "masuzushi",
       "fry"
     ],
+    "images": [
+      "/images/dishes/karafutomasu/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%A9%E3%83%95%E3%83%88%E3%83%9E%E3%82%B9"
     ],
@@ -330482,6 +330710,9 @@
     ],
     "relatedIds": [
       "shioyaki"
+    ],
+    "images": [
+      "/images/dishes/himemasu/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%A1%E3%83%9E%E3%82%B9"
@@ -330556,6 +330787,9 @@
       "biwamasu-sashimi",
       "amenoio-gohan-shiga"
     ],
+    "images": [
+      "/images/dishes/biwamasu/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%93%E3%83%AF%E3%83%9E%E3%82%B9"
     ],
@@ -330627,6 +330861,9 @@
     ],
     "relatedIds": [
       "sashimi"
+    ],
+    "images": [
+      "/images/dishes/ito/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%88%E3%82%A6"
@@ -330701,6 +330938,9 @@
       "yaki-moroko-no-dorozu-shiga",
       "morokozushi-aichi",
       "morokozushi-gifu"
+    ],
+    "images": [
+      "/images/dishes/moroko/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%B3%E3%83%A2%E3%83%AD%E3%82%B3"
@@ -330785,6 +331025,9 @@
       "ei-no-nikogori-nara",
       "hongeo-hoe"
     ],
+    "images": [
+      "/images/dishes/kasube/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%B3%E3%82%AE%E3%82%A8%E3%82%A4%E7%9B%AE"
     ],
@@ -330863,6 +331106,9 @@
       "same-namasu-mie",
       "kesennuma-fukahire",
       "hakarl"
+    ],
+    "images": [
+      "/images/dishes/same/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%8D%E3%82%BA%E3%83%9F%E3%82%B6%E3%83%A1"
@@ -330946,6 +331192,9 @@
       "yubiki",
       "ikizukuri"
     ],
+    "images": [
+      "/images/dishes/kochi/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B4%E3%83%81"
     ],
@@ -331024,6 +331273,9 @@
       "gaccho",
       "gaccho-no-karaage"
     ],
+    "images": [
+      "/images/dishes/megochi/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%8D%E3%82%BA%E3%83%9F%E3%82%B4%E3%83%81"
     ],
@@ -331095,6 +331347,9 @@
     "relatedIds": [
       "ushio-jiru",
       "nimono"
+    ],
+    "images": [
+      "/images/dishes/ainame/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%83%8A%E3%83%A1"
@@ -331172,6 +331427,9 @@
       "hoe",
       "shioyaki"
     ],
+    "images": [
+      "/images/dishes/kurosoi/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AD%E3%82%BD%E3%82%A4"
     ],
@@ -331246,6 +331504,9 @@
       "iriyaki-nagasaki",
       "sashimi"
     ],
+    "images": [
+      "/images/dishes/kibinago/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%93%E3%83%8A%E3%82%B4"
     ],
@@ -331319,6 +331580,9 @@
     "relatedIds": [
       "himono",
       "tempura"
+    ],
+    "images": [
+      "/images/dishes/mehikari/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AA%E3%83%A1%E3%82%A8%E3%82%BD"
@@ -331396,6 +331660,9 @@
       "odawara-kamaboko-kanagawa",
       "yaki-kamaboko"
     ],
+    "images": [
+      "/images/dishes/ishimochi/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%AD%E3%82%B0%E3%83%81"
     ],
@@ -331467,6 +331734,9 @@
     "relatedIds": [
       "shioyaki",
       "kusaya"
+    ],
+    "images": [
+      "/images/dishes/takabe/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%AB%E3%83%99"
@@ -331544,6 +331814,9 @@
       "qing-zheng-yu",
       "yubiki"
     ],
+    "images": [
+      "/images/dishes/itoyoridai/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%88%E3%83%A8%E3%83%AA%E3%83%80%E3%82%A4"
     ],
@@ -331615,6 +331888,9 @@
     ],
     "relatedIds": [
       "satsuma-age"
+    ],
+    "images": [
+      "/images/dishes/gurukun/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%AB%E3%82%B5%E3%82%B4"
@@ -331689,6 +331965,9 @@
     "relatedIds": [
       "yubiki",
       "sashimi"
+    ],
+    "images": [
+      "/images/dishes/irabucha/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%80%E3%82%A4"
@@ -331771,6 +332050,9 @@
       "qing-zheng-yu",
       "arajiru"
     ],
+    "images": [
+      "/images/dishes/akajin/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%B8%E3%82%A2%E3%83%A9"
     ],
@@ -331850,6 +332132,9 @@
       "sashimi",
       "yubiki"
     ],
+    "images": [
+      "/images/dishes/hamadai/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%9E%E3%83%80%E3%82%A4"
     ],
@@ -331923,6 +332208,9 @@
       "sashimi",
       "saute"
     ],
+    "images": [
+      "/images/dishes/hamafuefuki/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%9E%E3%83%95%E3%82%A8%E3%83%95%E3%82%AD"
     ],
@@ -331995,6 +332283,9 @@
       "utsubo-ryori-wakayama",
       "tataki"
     ],
+    "images": [
+      "/images/dishes/utsubo/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%84%E3%83%9C"
     ],
@@ -332066,6 +332357,9 @@
     "relatedIds": [
       "mutsugoro-no-kabayaki-saga"
     ],
+    "images": [
+      "/images/dishes/mutsugoro/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%A0%E3%83%84%E3%82%B4%E3%83%AD%E3%82%A6"
     ],
@@ -332136,6 +332430,9 @@
     ],
     "relatedIds": [
       "warasubo-no-misoshiru-saga"
+    ],
+    "images": [
+      "/images/dishes/warasubo/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%AF%E3%83%A9%E3%82%B9%E3%83%9C"
@@ -332310,6 +332607,9 @@
       "fish-and-chips",
       "lutfisk"
     ],
+    "images": [
+      "/images/dishes/taiseiyo-dara/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%A4%E3%82%BB%E3%82%A4%E3%83%A8%E3%82%A6%E3%83%80%E3%83%A9"
     ],
@@ -332387,6 +332687,9 @@
       "fish-and-chips",
       "smoke"
     ],
+    "images": [
+      "/images/dishes/haddock/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%B3%E3%83%84%E3%82%AD%E3%83%80%E3%83%A9"
     ],
@@ -332463,6 +332766,9 @@
     "relatedIds": [
       "pil-pil",
       "rebozado"
+    ],
+    "images": [
+      "/images/dishes/merluza/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%AB%E3%83%AB%E3%83%BC%E3%82%B5"
@@ -332710,6 +333016,9 @@
       "munieru",
       "fish-and-chips"
     ],
+    "images": [
+      "/images/dishes/plaice/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/European_plaice"
     ],
@@ -332797,6 +333106,9 @@
       "cartoccio",
       "poele"
     ],
+    "images": [
+      "/images/dishes/european-seabass/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%B7%E3%82%A6%E3%83%9F%E3%82%B9%E3%82%BA%E3%82%AD"
     ],
@@ -332882,6 +333194,9 @@
       "acqua-pazza",
       "shiogama-yaki",
       "grill"
+    ],
+    "images": [
+      "/images/dishes/gilthead-bream/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%A8%E3%83%BC%E3%83%AD%E3%83%83%E3%83%91%E3%83%98%E3%83%80%E3%82%A4"
@@ -333048,6 +333363,9 @@
       "janssons-frestelse",
       "anchovy"
     ],
+    "images": [
+      "/images/dishes/sprat/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/European_sprat"
     ],
@@ -333121,6 +333439,9 @@
       "au-bleu",
       "munieru",
       "smoke"
+    ],
+    "images": [
+      "/images/dishes/brown-trout/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%88%E3%83%A9%E3%82%A6%E3%83%88"
@@ -333208,6 +333529,9 @@
       "smoke",
       "poele"
     ],
+    "images": [
+      "/images/dishes/arctic-char/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Arctic_char"
     ],
@@ -333293,6 +333617,9 @@
       "beurre-blanc",
       "halaszle"
     ],
+    "images": [
+      "/images/dishes/zander/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Zander"
     ],
@@ -333366,6 +333693,9 @@
     ],
     "relatedIds": [
       "fry"
+    ],
+    "images": [
+      "/images/dishes/walleye/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Walleye"
@@ -333448,6 +333778,9 @@
       "sauce-nantua",
       "gefilte-fish"
     ],
+    "images": [
+      "/images/dishes/pike/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%8E%E3%83%BC%E3%82%B6%E3%83%B3%E3%83%91%E3%82%A4%E3%82%AF"
     ],
@@ -333529,6 +333862,9 @@
       "munieru",
       "meuniere-sauce"
     ],
+    "images": [
+      "/images/dishes/european-perch/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/European_perch"
     ],
@@ -333609,6 +333945,9 @@
       "caviar",
       "smoke",
       "shashlik"
+    ],
+    "images": [
+      "/images/dishes/sturgeon/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A7%E3%82%A6%E3%82%B6%E3%83%A1%E7%A7%91"
@@ -333696,6 +334035,9 @@
       "pla-nueng-manao",
       "fry"
     ],
+    "images": [
+      "/images/dishes/tilapia/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%A3%E3%83%A9%E3%83%94%E3%82%A2"
     ],
@@ -333774,6 +334116,9 @@
     ],
     "relatedIds": [
       "fry"
+    ],
+    "images": [
+      "/images/dishes/nile-perch/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%82%A4%E3%83%AB%E3%83%91%E3%83%BC%E3%83%81"
@@ -333936,6 +334281,9 @@
       "grill",
       "bakar"
     ],
+    "images": [
+      "/images/dishes/barramundi/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%A9%E3%83%9E%E3%83%B3%E3%83%87%E3%82%A3"
     ],
@@ -334017,6 +334365,9 @@
       "ceviche",
       "blackening"
     ],
+    "images": [
+      "/images/dishes/red-snapper/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Northern_red_snapper"
     ],
@@ -334090,6 +334441,9 @@
       "blackening",
       "jambalaya"
     ],
+    "images": [
+      "/images/dishes/red-drum/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Red_drum"
     ],
@@ -334162,6 +334516,9 @@
     "relatedIds": [
       "clam-chowder",
       "grill"
+    ],
+    "images": [
+      "/images/dishes/striped-bass/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Striped_bass"
@@ -334238,6 +334595,9 @@
       "smoke",
       "grill"
     ],
+    "images": [
+      "/images/dishes/bluefish/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Bluefish"
     ],
@@ -334309,6 +334669,9 @@
     ],
     "relatedIds": [
       "plank-cooking"
+    ],
+    "images": [
+      "/images/dishes/american-shad/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/American_shad"
@@ -334385,6 +334748,9 @@
     "relatedIds": [
       "mustard-oil"
     ],
+    "images": [
+      "/images/dishes/hilsa/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Ilish"
     ],
@@ -334460,6 +334826,9 @@
       "song-shu-gui-yu",
       "qing-zheng-yu"
     ],
+    "images": [
+      "/images/dishes/gui-yu/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%83%84%E3%82%AE%E3%83%A7"
     ],
@@ -334533,6 +334902,9 @@
     "relatedIds": [
       "qing-zheng-yu",
       "yu-wan"
+    ],
+    "images": [
+      "/images/dishes/da-huang-yu/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Larimichthys_crocea"
@@ -334609,6 +334981,9 @@
     "relatedIds": [
       "qing-zheng-yu",
       "fry"
+    ],
+    "images": [
+      "/images/dishes/largemouth-bass/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%AA%E3%82%AF%E3%83%81%E3%83%90%E3%82%B9"
@@ -334760,6 +335135,9 @@
       "grill",
       "saute"
     ],
+    "images": [
+      "/images/dishes/kingklip/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Kingklip"
     ],
@@ -334833,6 +335211,9 @@
     "relatedIds": [
       "saute",
       "poele"
+    ],
+    "images": [
+      "/images/dishes/orange-roughy/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8%E3%83%A9%E3%83%95%E3%82%A3%E3%83%BC"
@@ -334911,6 +335292,9 @@
       "sashimi",
       "grill"
     ],
+    "images": [
+      "/images/dishes/cobia/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%AE_(%E9%AD%9A)"
     ],
@@ -334983,6 +335367,9 @@
       "aji",
       "fry",
       "nanbanzuke"
+    ],
+    "images": [
+      "/images/dishes/aji-fry/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B8%E3%83%95%E3%83%A9%E3%82%A4"
@@ -335420,6 +335807,9 @@
       "urume-iwashi",
       "katakuchi-iwashi"
     ],
+    "images": [
+      "/images/dishes/mezashi/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E7%9B%AE%E5%88%BA"
     ],
@@ -335491,6 +335881,9 @@
       "buri",
       "teriyaki",
       "teriyaki-sauce"
+    ],
+    "images": [
+      "/images/dishes/buri-no-teriyaki/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E7%85%A7%E3%82%8A%E7%84%BC%E3%81%8D",
@@ -335645,6 +336038,9 @@
       "unagi",
       "kabayaki"
     ],
+    "images": [
+      "/images/dishes/unaju/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E9%B0%BB%E4%B8%BC",
       "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%8A%E3%82%AE"
@@ -335720,6 +336116,9 @@
       "34-24-tokyo",
       "chazuke"
     ],
+    "images": [
+      "/images/dishes/hitsumabushi/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%81%B2%E3%81%A4%E3%81%BE%E3%81%B6%E3%81%97"
     ],
@@ -335791,6 +336190,9 @@
     "relatedIds": [
       "unagi",
       "yanagawa-nabe-fukuoka"
+    ],
+    "images": [
+      "/images/dishes/unagi-no-seiro/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E9%B0%BB%E3%81%AE%E3%81%9B%E3%81%84%E3%82%8D%E8%92%B8%E3%81%97"
@@ -336008,6 +336410,9 @@
     "relatedIds": [
       "unagi",
       "unaju"
+    ],
+    "images": [
+      "/images/dishes/kimosui/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E8%82%9D%E5%90%B8%E3%81%84"
@@ -336303,6 +336708,9 @@
     "relatedIds": [
       "shirozake",
       "sakenochanchanyaki-hokkaido"
+    ],
+    "images": [
+      "/images/dishes/sake-no-foil-yaki/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%82%A4%E3%83%AB%E7%84%BC%E3%81%8D"
@@ -336735,6 +337143,9 @@
     "relatedIds": [
       "kaisendon"
     ],
+    "images": [
+      "/images/dishes/funamori/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E8%88%9F%E7%9B%9B%E3%82%8A"
     ],
@@ -336814,6 +337225,9 @@
       "suketodara",
       "pangasius"
     ],
+    "images": [
+      "/images/dishes/shiromi-fry/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E7%99%BD%E8%BA%AB%E9%AD%9A%E3%81%AE%E3%83%95%E3%83%A9%E3%82%A4"
     ],
@@ -336888,6 +337302,9 @@
       "shitabirame",
       "meuniere-sauce"
     ],
+    "images": [
+      "/images/dishes/sole-meuniere/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Sole_meuni%C3%A8re"
     ],
@@ -336960,6 +337377,9 @@
       "bacalhau",
       "taiseiyo-dara"
     ],
+    "images": [
+      "/images/dishes/brandade/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Brandade"
     ],
@@ -337030,6 +337450,9 @@
     "relatedIds": [
       "anko",
       "aioli"
+    ],
+    "images": [
+      "/images/dishes/bourride/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Bourride"
@@ -337104,6 +337527,9 @@
       "unagi",
       "pike",
       "zander"
+    ],
+    "images": [
+      "/images/dishes/matelote/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Matelote"
@@ -337259,6 +337685,9 @@
       "salmon",
       "sturgeon"
     ],
+    "images": [
+      "/images/dishes/coulibiac/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Coulibiac"
     ],
@@ -337338,6 +337767,9 @@
     "relatedIds": [
       "maiwashi"
     ],
+    "images": [
+      "/images/dishes/sarde-in-saor/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Sarde_in_saor"
     ],
@@ -337413,6 +337845,9 @@
       "maiwashi",
       "bagna-cauda"
     ],
+    "images": [
+      "/images/dishes/pasta-con-le-sarde/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Pasta_con_le_sarde"
     ],
@@ -337485,6 +337920,9 @@
       "taiseiyo-dara",
       "bacalhau"
     ],
+    "images": [
+      "/images/dishes/baccala-mantecato/1.webp"
+    ],
     "source": [
       "https://it.wikipedia.org/wiki/Baccal%C3%A0_mantecato"
     ],
@@ -337553,6 +337991,9 @@
     "relatedIds": [
       "taiseiyo-dara",
       "anchovy"
+    ],
+    "images": [
+      "/images/dishes/baccala-vicentina/1.webp"
     ],
     "source": [
       "https://it.wikipedia.org/wiki/Baccal%C3%A0_alla_vicentina"
@@ -337697,6 +338138,9 @@
       "anko",
       "zuppa-di-pesce"
     ],
+    "images": [
+      "/images/dishes/buridda/1.webp"
+    ],
     "source": [
       "https://it.wikipedia.org/wiki/Buridda"
     ],
@@ -337768,6 +338212,9 @@
       "bacalhau",
       "taiseiyo-dara"
     ],
+    "images": [
+      "/images/dishes/bacalhau-a-bras/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Bacalhau_%C3%A0_Br%C3%A1s"
     ],
@@ -337836,6 +338283,9 @@
     ],
     "relatedIds": [
       "bacalhau"
+    ],
+    "images": [
+      "/images/dishes/bacalhau-com-natas/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Bacalhau_com_natas"
@@ -337909,6 +338359,9 @@
     "relatedIds": [
       "bacalhau"
     ],
+    "images": [
+      "/images/dishes/bacalhau-gomes-de-sa/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Bacalhau_%C3%A0_Gomes_de_S%C3%A1"
     ],
@@ -337981,6 +338434,9 @@
     "relatedIds": [
       "bacalhau",
       "fritter"
+    ],
+    "images": [
+      "/images/dishes/pasteis-de-bacalhau/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Bolinhos_de_bacalhau"
@@ -338202,6 +338658,9 @@
     "relatedIds": [
       "bacalhau"
     ],
+    "images": [
+      "/images/dishes/esqueixada/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Esqueixada"
     ],
@@ -338279,6 +338738,9 @@
     "relatedIds": [
       "fry"
     ],
+    "images": [
+      "/images/dishes/pescaito-frito/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Pescado_frito"
     ],
@@ -338354,6 +338816,9 @@
       "gilthead-bream",
       "european-seabass"
     ],
+    "images": [
+      "/images/dishes/pescado-a-la-sal/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Salt_crust"
     ],
@@ -338425,6 +338890,9 @@
     "relatedIds": [
       "anko",
       "romesco"
+    ],
+    "images": [
+      "/images/dishes/suquet/1.webp"
     ],
     "source": [
       "https://es.wikipedia.org/wiki/Suquet"
@@ -338504,6 +338972,9 @@
       "taiseiyo-dara",
       "cullen-skink"
     ],
+    "images": [
+      "/images/dishes/fish-pie/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A5%E3%83%91%E3%82%A4"
     ],
@@ -338573,6 +339044,9 @@
     ],
     "relatedIds": [
       "maiwashi"
+    ],
+    "images": [
+      "/images/dishes/stargazy-pie/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%B2%E3%82%A4%E3%82%B8%E3%83%BC%E3%83%BB%E3%83%91%E3%82%A4"
@@ -338647,6 +339121,9 @@
     "relatedIds": [
       "haddock"
     ],
+    "images": [
+      "/images/dishes/kedgeree/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%82%B8%E3%83%A3%E3%83%AA%E3%83%BC"
     ],
@@ -338719,6 +339196,9 @@
       "unagi",
       "aspic"
     ],
+    "images": [
+      "/images/dishes/jellied-eels/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%8A%E3%82%AE%E3%81%AE%E3%82%BC%E3%83%AA%E3%83%BC%E5%AF%84%E3%81%9B"
     ],
@@ -338789,6 +339269,9 @@
     "relatedIds": [
       "haddock",
       "smoke"
+    ],
+    "images": [
+      "/images/dishes/arbroath-smokie/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Arbroath_smokie"
@@ -338865,6 +339348,9 @@
       "taiseiyo-dara",
       "haddock"
     ],
+    "images": [
+      "/images/dishes/fish-finger/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Fish_finger"
     ],
@@ -338938,6 +339424,9 @@
     "relatedIds": [
       "masaba",
       "grill"
+    ],
+    "images": [
+      "/images/dishes/balik-ekmek/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Bal%C4%B1k_ekmek"
@@ -339086,6 +339575,9 @@
     "relatedIds": [
       "katsuo",
       "curing"
+    ],
+    "images": [
+      "/images/dishes/lakerda/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Lakerda"
@@ -339384,6 +339876,9 @@
     "relatedIds": [
       "carp"
     ],
+    "images": [
+      "/images/dishes/masgouf/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B9%E3%82%B0%E3%83%BC%E3%83%95"
     ],
@@ -339463,6 +339958,9 @@
     "relatedIds": [
       "european-seabass",
       "sabzi-polo"
+    ],
+    "images": [
+      "/images/dishes/sayadieh/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Sayadieh"
@@ -339614,6 +340112,9 @@
       "carp",
       "mustard-oil"
     ],
+    "images": [
+      "/images/dishes/machher-jhol/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Machher_jhol"
     ],
@@ -339693,6 +340194,9 @@
       "mustard-oil",
       "mustard-seed"
     ],
+    "images": [
+      "/images/dishes/shorshe-ilish/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Shorshe_ilish"
     ],
@@ -339769,6 +340273,9 @@
       "managatsuo",
       "moqueca"
     ],
+    "images": [
+      "/images/dishes/meen-moilee/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Fish_moolie"
     ],
@@ -339843,6 +340350,9 @@
     ],
     "relatedIds": [
       "maiwashi"
+    ],
+    "images": [
+      "/images/dishes/malabar-matthi-curry/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Malabar_matthi_curry"
@@ -339995,6 +340505,9 @@
       "red-snapper",
       "curry-leaf"
     ],
+    "images": [
+      "/images/dishes/fish-head-curry/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Fish_head_curry"
     ],
@@ -340074,6 +340587,9 @@
       "barramundi",
       "managatsuo",
       "terasi"
+    ],
+    "images": [
+      "/images/dishes/ikan-bakar/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Ikan_bakar"
@@ -340155,6 +340671,9 @@
     "relatedIds": [
       "masaba"
     ],
+    "images": [
+      "/images/dishes/asam-pedas/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Asam_pedas"
     ],
@@ -340229,6 +340748,9 @@
     "relatedIds": [
       "pangasius",
       "catfish"
+    ],
+    "images": [
+      "/images/dishes/pindang/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Pindang"
@@ -340380,6 +340902,9 @@
       "catfish",
       "ca-kho-to"
     ],
+    "images": [
+      "/images/dishes/canh-chua/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%A4%E3%83%B3%E3%83%81%E3%83%A5%E3%82%A2"
     ],
@@ -340454,6 +340979,9 @@
       "milkfish",
       "patis"
     ],
+    "images": [
+      "/images/dishes/sinigang/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%8B%E3%82%AC%E3%83%B3"
     ],
@@ -340527,6 +341055,9 @@
       "kihada",
       "shiira",
       "coconut-milk"
+    ],
+    "images": [
+      "/images/dishes/kokoda/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/'Ota_'ika"
@@ -340610,6 +341141,9 @@
       "kihada",
       "kaisendon"
     ],
+    "images": [
+      "/images/dishes/poke/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%82%B1"
     ],
@@ -340682,6 +341216,9 @@
     "relatedIds": [
       "shirozake",
       "masunosuke"
+    ],
+    "images": [
+      "/images/dishes/lomi-salmon/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%9F%E3%83%AD%E3%83%9F%E3%82%B5%E3%83%BC%E3%83%A2%E3%83%B3"
@@ -340758,6 +341295,9 @@
     "relatedIds": [
       "zuppa-di-pesce",
       "ohyo"
+    ],
+    "images": [
+      "/images/dishes/cioppino/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A7%E3%83%83%E3%83%94%E3%83%BC%E3%83%8E"
@@ -341129,6 +341669,9 @@
     "relatedIds": [
       "bacalhau"
     ],
+    "images": [
+      "/images/dishes/ackee-and-saltfish/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Ackee_and_saltfish"
     ],
@@ -341347,6 +341890,9 @@
     "relatedIds": [
       "red-snapper"
     ],
+    "images": [
+      "/images/dishes/pescado-veracruzana/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Huachinango_a_la_Veracruzana"
     ],
@@ -341422,6 +341968,9 @@
       "shiira",
       "coconut-milk"
     ],
+    "images": [
+      "/images/dishes/encocado/1.webp"
+    ],
     "source": [
       "https://es.wikipedia.org/wiki/Encocado"
     ],
@@ -341493,6 +342042,9 @@
     "relatedIds": [
       "binnaga",
       "kihada"
+    ],
+    "images": [
+      "/images/dishes/encebollado/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Encebollado"
@@ -341567,6 +342119,9 @@
     "relatedIds": [
       "kingklip"
     ],
+    "images": [
+      "/images/dishes/caldillo-de-congrio/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Caldillo_de_congrio"
     ],
@@ -341636,6 +342191,9 @@
     ],
     "relatedIds": [
       "ceviche"
+    ],
+    "images": [
+      "/images/dishes/parihuela/1.webp"
     ],
     "source": [
       "https://es.wikipedia.org/wiki/Parihuela_(sopa)"
@@ -341941,6 +342499,9 @@
       "salmon",
       "dill"
     ],
+    "images": [
+      "/images/dishes/lohikeitto/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%92%E3%82%B1%E3%82%A4%E3%83%83%E3%83%88"
     ],
@@ -342011,6 +342572,9 @@
     ],
     "relatedIds": [
       "european-perch"
+    ],
+    "images": [
+      "/images/dishes/kalakukko/1.webp"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%A9%E3%82%AF%E3%83%83%E3%82%B3"
@@ -342161,6 +342725,9 @@
       "rollmops",
       "remoulade"
     ],
+    "images": [
+      "/images/dishes/fischbrotchen/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Fischbr%C3%B6tchen"
     ],
@@ -342305,6 +342872,9 @@
       "taiseiyo-dara",
       "remoulade"
     ],
+    "images": [
+      "/images/dishes/kibbeling/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Kibbeling"
     ],
@@ -342378,6 +342948,9 @@
     "relatedIds": [
       "unagi"
     ],
+    "images": [
+      "/images/dishes/paling-in-t-groen/1.webp"
+    ],
     "source": [
       "https://en.wikipedia.org/wiki/Paling_in_'t_groen"
     ],
@@ -342447,6 +343020,9 @@
     ],
     "relatedIds": [
       "sturgeon"
+    ],
+    "images": [
+      "/images/dishes/stroganina/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Stroganina"
@@ -342592,6 +343168,9 @@
     ],
     "relatedIds": [
       "grass-carp"
+    ],
+    "images": [
+      "/images/dishes/xi-hu-cu-yu/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/West_Lake_Fish_in_Vinegar_Gravy"
@@ -342742,6 +343321,9 @@
     ],
     "relatedIds": [
       "snakehead-fish"
+    ],
+    "images": [
+      "/images/dishes/fish-soup-bee-hoon/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Fish_soup_bee_hoon"
@@ -342894,6 +343476,9 @@
     "relatedIds": [
       "kurosoi",
       "hoe"
+    ],
+    "images": [
+      "/images/dishes/maeun-tang/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Maeun-tang"
@@ -343192,6 +343777,9 @@
     "relatedIds": [
       "loach"
     ],
+    "images": [
+      "/images/dishes/chueo-tang/1.webp"
+    ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A5%E3%82%AA%E3%82%BF%E3%83%B3"
     ],
@@ -343271,6 +343859,9 @@
     "relatedIds": [
       "hoe",
       "hirame"
+    ],
+    "images": [
+      "/images/dishes/hoedeopbap/1.webp"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Hoe-deopbap"
