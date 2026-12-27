@@ -343964,7 +343964,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/kuruma-ebi/1.webp"
+    ]
   },
   {
     "id": "black-tiger",
@@ -344122,7 +344125,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/vannamei-ebi/1.webp"
+    ]
   },
   {
     "id": "shiba-ebi",
@@ -344269,7 +344275,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/amaebi/1.webp"
+    ]
   },
   {
     "id": "botan-ebi",
@@ -344345,7 +344354,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/botan-ebi/1.webp"
+    ]
   },
   {
     "id": "hokkai-shima-ebi",
@@ -344418,7 +344430,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/hokkai-shima-ebi/1.webp"
+    ]
   },
   {
     "id": "sakura-ebi",
@@ -344494,7 +344509,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/sakura-ebi/1.webp"
+    ]
   },
   {
     "id": "shiro-ebi",
