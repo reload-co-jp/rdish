@@ -344661,7 +344661,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/argentine-red-shrimp/1.webp"
+    ]
   },
   {
     "id": "taisho-ebi",
@@ -347082,7 +347085,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/zuwaigani/1.webp"
+    ]
   },
   {
     "id": "beni-zuwaigani",
@@ -347451,7 +347457,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/kegani/1.webp"
+    ]
   },
   {
     "id": "kurigani",
