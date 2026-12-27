@@ -26612,7 +26612,15 @@
     "relatedIds": [
       "roast",
       "braise",
-      "demiglace"
+      "demiglace",
+      "venison",
+      "wild-boar-meat",
+      "bear-meat",
+      "hare-meat",
+      "pheasant-meat",
+      "mallard-meat",
+      "civet-de-lievre",
+      "sauce-grand-veneur"
     ],
     "tags": [
       "ジビエ",
@@ -29180,7 +29188,9 @@
       "ragu",
       "bolognese",
       "gibier",
-      "gnocchi"
+      "gnocchi",
+      "pappardelle-al-cinghiale",
+      "pappardelle-alla-lepre"
     ],
     "tags": [
       "イタリア料理",
@@ -149275,7 +149285,10 @@
     ],
     "orderAdvice": "イノシシ肉は栄養価も高く、イノシシが獲れる冬の時季の貴重なタンパク源として食されてきた。 郷土の味を試したい人向け。",
     "similarItems": [],
-    "relatedIds": [],
+    "relatedIds": [
+      "wild-boar-meat",
+      "sohei-nabe"
+    ],
     "source": [
       "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/41_17_okayama.html"
     ],
@@ -149449,7 +149462,11 @@
         "difference": "ぼたん鍋は猪肉を合わせ味噌で煮る丹波篠山の料理。いのぶた鍋は猪と豚を掛け合わせた肉を使う山梨の料理"
       }
     ],
-    "relatedIds": [],
+    "relatedIds": [
+      "wild-boar-meat",
+      "momiji-nabe",
+      "kuma-nabe"
+    ],
     "source": [
       "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/40_3_hyogo.html"
     ],
@@ -212922,7 +212939,8 @@
     "relatedIds": [
       "dolma",
       "duck",
-      "fatta"
+      "fatta",
+      "squab"
     ],
     "source": [
       "https://note.com/study_arabic0303/n/n87577590c4be",
@@ -219552,7 +219570,8 @@
       }
     ],
     "relatedIds": [
-      "hamam-mahshi"
+      "hamam-mahshi",
+      "squab"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Hamam_mahshi",
@@ -259783,7 +259802,9 @@
     "relatedIds": [
       "roti",
       "duck",
-      "cocotte"
+      "cocotte",
+      "salmis-de-palombe",
+      "wood-pigeon-meat"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Salmis"
@@ -260300,7 +260321,9 @@
     "relatedIds": [
       "beef-bourguignon",
       "cocotte",
-      "braise"
+      "braise",
+      "civet-de-lievre",
+      "hare-meat"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Jugging"
@@ -269900,7 +269923,9 @@
       "kamo-nanban",
       "sukiyaki",
       "yosenabe",
-      "jiang-mu-ya"
+      "jiang-mu-ya",
+      "mallard-meat",
+      "kiji-nabe"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/%E9%B4%A8%E9%8D%8B"
@@ -299306,7 +299331,9 @@
       }
     ],
     "relatedIds": [
-      "lamb"
+      "lamb",
+      "reindeer-meat",
+      "suovas"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Saut%C3%A9ed_reindeer"
@@ -314303,5 +314330,8850 @@
     "images": [
       "/images/dishes/processed-cheese/1.webp"
     ]
+  },
+  {
+    "id": "venison",
+    "name": "鹿肉",
+    "kana": "しかにく",
+    "aliases": [
+      "もみじ肉",
+      "ヴェニソン",
+      "シカ肉"
+    ],
+    "englishName": "Venison",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "日本"
+      },
+      {
+        "area": "ヨーロッパ"
+      }
+    ],
+    "summary": "鹿の肉。高たんぱくで脂肪が少なく、鉄分を多く含むため赤黒く見える。日本では「もみじ」とも呼ばれ、猪と並ぶ代表的なジビエ。",
+    "menuDescription": "ロースやもも肉はローストやステーキ、すねや肩は赤ワイン煮込みやカレー、ひき肉はソーセージやハンバーグになることが多い。",
+    "whatComesOut": [
+      "薄切りにした赤身のロースト",
+      "赤ワインやベリーのソース",
+      "きのこや根菜の付け合わせ"
+    ],
+    "tasteAndTexture": [
+      "脂の少ないすっきりした赤身",
+      "鉄分を感じる濃いうまみ",
+      "火を入れすぎるとぱさつく"
+    ],
+    "orderAdvice": "ジビエを初めて食べる人に向く。血抜きと処理がよいものは臭みが少なく柔らかい。脂の甘みを求めるなら猪のほうが合う。",
+    "caution": "野生の鹿は生や加熱不足だとE型肝炎や寄生虫の危険がある。中心まで火を通したものを選ぶ。",
+    "similarItems": [
+      {
+        "id": "wild-boar-meat",
+        "name": "いのしし肉",
+        "difference": "猪は脂の甘みが強く、鹿は脂の少ない赤身が持ち味"
+      },
+      {
+        "id": "lamb",
+        "name": "ラム",
+        "difference": "ラムは脂に独特の香りがあり、鹿はより淡泊"
+      },
+      {
+        "id": "gibier",
+        "name": "ジビエ",
+        "difference": "ジビエは野生鳥獣の肉の総称"
+      }
+    ],
+    "relatedIds": [
+      "ezoshika-meat",
+      "roe-deer-meat",
+      "momiji-nabe"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E9%B9%BF%E8%82%89",
+      "https://en.wikipedia.org/wiki/Venison",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/01_00021.html"
+    ],
+    "tags": [
+      "ジビエ",
+      "日本料理",
+      "ロースト",
+      "煮込み",
+      "燻製",
+      "あっさり",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "霜降り牛肉",
+      "脂の甘み",
+      "鶏のささみ"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/venison/1.webp"
+    ]
+  },
+  {
+    "id": "wild-boar-meat",
+    "name": "いのしし肉",
+    "kana": "いのししにく",
+    "aliases": [
+      "猪肉",
+      "ししにく",
+      "ぼたん肉",
+      "山鯨"
+    ],
+    "englishName": "Wild boar meat",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "日本"
+      },
+      {
+        "area": "ヨーロッパ"
+      }
+    ],
+    "summary": "イノシシの肉。「ぼたん」のほか、獣肉食を避けた時代の名残で「山鯨」とも呼ばれる。肉質は豚に近いが色はより赤い。",
+    "menuDescription": "日本では味噌仕立ての鍋、ヨーロッパでは赤ワインで漬けてから煮込む料理やローストで出る。若い個体ほど柔らかい。",
+    "whatComesOut": [
+      "赤身と厚い白い脂の薄切り",
+      "味噌仕立てのだしや赤ワインソース",
+      "ねぎ、きのこ、根菜"
+    ],
+    "tasteAndTexture": [
+      "甘みのある歯切れのよい脂",
+      "豚より濃い赤身の味",
+      "煮込むほど柔らかくなる"
+    ],
+    "orderAdvice": "豚肉が好きなら入りやすいジビエ。冬は脂がのるので鍋が狙い目。",
+    "caution": "生や加熱不足だとE型肝炎や寄生虫の危険がある。必ず中心まで加熱したものを食べる。",
+    "similarItems": [
+      {
+        "id": "venison",
+        "name": "鹿肉",
+        "difference": "鹿は脂の少ない赤身、猪は脂の甘みが主役"
+      },
+      {
+        "id": "pork",
+        "name": "豚肉",
+        "difference": "豚肉は猪を家畜化した動物の肉で、色も味も穏やか"
+      },
+      {
+        "id": "botannabe-hyogo",
+        "name": "ぼたん鍋",
+        "difference": "ぼたん鍋は猪肉を使った鍋料理"
+      }
+    ],
+    "relatedIds": [
+      "shishinabe-okayama",
+      "civet-de-sanglier",
+      "pappardelle-al-cinghiale"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E7%8C%AA%E8%82%89",
+      "https://de.wikipedia.org/wiki/Wildschweinfleisch",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/01_00021.html"
+    ],
+    "tags": [
+      "ジビエ",
+      "日本料理",
+      "煮込み",
+      "ロースト",
+      "こってり",
+      "甘み",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "脂の少ない赤身",
+      "白身魚",
+      "さっぱりした鶏肉"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手",
+      "豚肉不可"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/wild-boar-meat/1.webp",
+      "/images/dishes/wild-boar-meat/2.webp"
+    ]
+  },
+  {
+    "id": "bear-meat",
+    "name": "熊肉",
+    "kana": "くまにく",
+    "aliases": [
+      "くま肉"
+    ],
+    "englishName": "Bear meat",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "日本",
+        "locality": "東北"
+      },
+      {
+        "area": "北アメリカ"
+      }
+    ],
+    "summary": "狩猟でしか得られない野生の熊の肉。東北の猟師であるマタギの食文化と結びつき、融点の低い脂のうまみで知られる。",
+    "menuDescription": "多くは味噌や醤油の鍋で出る。クマは全身を食用にでき、肉が少量でも汁にうまみが強く出る。",
+    "whatComesOut": [
+      "脂の厚い薄切り肉",
+      "味噌仕立ての汁",
+      "山菜やきのこ"
+    ],
+    "tasteAndTexture": [
+      "口の中で溶ける甘い脂",
+      "少量でも強いうまみ",
+      "赤身は締まっていて噛みごたえがある"
+    ],
+    "orderAdvice": "出回る量が少なく、見つけたら珍しい機会。食べていた餌で風味が変わるので、香りが心配なら味噌仕立てを選ぶ。",
+    "caution": "旋毛虫（トリヒナ）に感染する危険があるため、生や半生は避け、十分に加熱したものだけを食べる。",
+    "similarItems": [
+      {
+        "id": "wild-boar-meat",
+        "name": "いのしし肉",
+        "difference": "猪の脂は歯切れがよく、熊の脂はより溶けやすい"
+      },
+      {
+        "id": "venison",
+        "name": "鹿肉",
+        "difference": "鹿は脂が少なく淡泊"
+      }
+    ],
+    "relatedIds": [
+      "kuma-nabe",
+      "baerenschinken"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E7%86%8A%E8%82%89",
+      "https://de.wikipedia.org/wiki/B%C3%A4renfleisch",
+      "https://en.wikipedia.org/wiki/Bear_hunting"
+    ],
+    "tags": [
+      "ジビエ",
+      "日本料理",
+      "煮込み",
+      "こってり",
+      "甘み",
+      "伝統料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "鶏むね肉",
+      "淡泊な白身魚",
+      "あっさりしたサラダ"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bear-meat/1.webp"
+    ]
+  },
+  {
+    "id": "hare-meat",
+    "name": "野うさぎ肉",
+    "kana": "のうさぎにく",
+    "aliases": [
+      "リエーヴル",
+      "ノウサギ"
+    ],
+    "englishName": "Hare",
+    "originalName": "Lièvre",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "フランス"
+      },
+      {
+        "country": "イギリス"
+      },
+      {
+        "country": "イタリア"
+      }
+    ],
+    "summary": "野生のノウサギの肉。家畜のうさぎが白身に近いのに対し、こちらは赤黒く、血や鉄を思わせる強い香りがある。",
+    "menuDescription": "背肉はロースト、もも肉や前肉は赤ワインでの煮込みに向く。血や内臓でソースを仕上げる古典料理の主役。",
+    "whatComesOut": [
+      "赤黒い背肉のロースト、または煮込み",
+      "赤ワインと血を使った濃いソース",
+      "根菜やきのこ、パスタ"
+    ],
+    "tasteAndTexture": [
+      "鉄分の強い野性的な香り",
+      "締まった濃い赤身",
+      "煮込むとほろりとほどける"
+    ],
+    "orderAdvice": "ジビエに慣れた人向けの上級素材。初めてなら煮込みかパスタソースから試すとよい。",
+    "caution": "血や内臓を使うソースが多い。苦手なら注文前に確認する。",
+    "similarItems": [
+      {
+        "id": "rabbit-meat",
+        "name": "うさぎ肉",
+        "difference": "飼育されたうさぎは白くて淡泊、野うさぎは赤黒く香りが強い"
+      },
+      {
+        "id": "venison",
+        "name": "鹿肉",
+        "difference": "鹿のほうが香りは穏やか"
+      }
+    ],
+    "relatedIds": [
+      "civet-de-lievre",
+      "lievre-a-la-royale",
+      "hasenpfeffer"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Hare",
+      "https://fr.wikipedia.org/wiki/Civet_de_li%C3%A8vre"
+    ],
+    "tags": [
+      "ジビエ",
+      "フランス料理",
+      "煮込み",
+      "ロースト",
+      "こってり",
+      "季節料理",
+      "コース料理"
+    ],
+    "reverseKeywords": [
+      "鶏むね肉",
+      "白身魚",
+      "淡泊な肉"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hare-meat/1.webp"
+    ]
+  },
+  {
+    "id": "rabbit-meat",
+    "name": "うさぎ肉",
+    "kana": "うさぎにく",
+    "aliases": [
+      "ラパン",
+      "アナウサギ",
+      "兎肉"
+    ],
+    "englishName": "Rabbit meat",
+    "originalName": "Lapin",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "フランス"
+      },
+      {
+        "country": "イタリア"
+      },
+      {
+        "country": "スペイン"
+      },
+      {
+        "country": "中国",
+        "locality": "四川省"
+      }
+    ],
+    "summary": "飼いうさぎとその原種であるアナウサギの肉。白く柔らかく、ヨーロッパや四川で日常的に食べられている。",
+    "menuDescription": "マスタード煮、白ワイン煮、トマト煮などの煮込みが中心。流通の多くは飼育されたもので、野生のものはより風味が強い。",
+    "whatComesOut": [
+      "骨付きのぶつ切り肉",
+      "白ワイン、マスタード、トマトなどのソース",
+      "じゃがいもやパスタ"
+    ],
+    "tasteAndTexture": [
+      "鶏肉に似た淡泊な味",
+      "きめ細かく柔らかい身",
+      "脂はごく少ない"
+    ],
+    "orderAdvice": "鶏肉が好きなら違和感なく食べられる。くせが不安な人は、野うさぎ（リエーヴル）ではなくうさぎ（ラパン）を選ぶ。",
+    "caution": "小骨が残りやすい。煮込みは骨に注意して食べる。",
+    "similarItems": [
+      {
+        "id": "hare-meat",
+        "name": "野うさぎ肉",
+        "difference": "野うさぎは赤身で香りが強く、別物と考えてよい"
+      },
+      {
+        "id": "tori-mune",
+        "name": "鶏むね肉",
+        "difference": "鶏むね肉のほうがさらに淡泊で、うさぎは骨付きの煮込み向き"
+      }
+    ],
+    "relatedIds": [
+      "lapin-a-la-moutarde",
+      "coniglio-alla-ligure",
+      "lengchi-tu",
+      "stuffat-tal-fenek"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%B5%E3%82%AE%E8%82%89",
+      "https://en.wikipedia.org/wiki/Rabbit",
+      "https://de.wikipedia.org/wiki/Kaninchenfleisch"
+    ],
+    "tags": [
+      "ジビエ",
+      "フランス料理",
+      "イタリア料理",
+      "煮込み",
+      "ロースト",
+      "あっさり",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "脂の濃い肉",
+      "霜降り牛肉",
+      "羊肉"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/rabbit-meat/1.webp",
+      "/images/dishes/rabbit-meat/2.webp"
+    ]
+  },
+  {
+    "id": "pheasant-meat",
+    "name": "きじ肉",
+    "kana": "きじにく",
+    "aliases": [
+      "雉肉",
+      "フザン",
+      "フェザント"
+    ],
+    "englishName": "Pheasant",
+    "originalName": "Faisan",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "日本"
+      },
+      {
+        "country": "イギリス"
+      },
+      {
+        "country": "フランス"
+      }
+    ],
+    "summary": "キジの肉。世界各地で主要な狩猟鳥とされ、日本でも古くから鍋や汁に使われてきた。愛媛や高知の山間では飼育もされている。",
+    "menuDescription": "日本ではガラでだしをとる鍋や汁、ヨーロッパではローストや蒸し煮で出る。脂が少ないため、しっとり仕上げる調理が多い。",
+    "whatComesOut": [
+      "薄切りや骨付きのきじ肉",
+      "澄んだだし、またはクリームやりんごのソース",
+      "冬野菜やきのこ"
+    ],
+    "tasteAndTexture": [
+      "地鶏を濃くしたようなうまみ",
+      "脂の少ない締まった身",
+      "だしがよく出る"
+    ],
+    "orderAdvice": "鶏肉好きに向く穏やかなジビエ。日本なら鍋、フランス料理ならロースト用の若い鳥がよい。",
+    "caution": "野生のものは散弾が残っていることがある。噛むときに注意する。",
+    "similarItems": [
+      {
+        "id": "guineafowl-meat",
+        "name": "ほろほろ鳥",
+        "difference": "ほろほろ鳥は主に飼育され、きじより柔らかく香りも穏やか"
+      },
+      {
+        "id": "yamadori-meat",
+        "name": "ヤマドリ肉",
+        "difference": "ヤマドリは日本固有の近縁の野鳥"
+      }
+    ],
+    "relatedIds": [
+      "kiji-nabe",
+      "faisan-a-la-normande",
+      "saengchi-mandu"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%82%B8",
+      "https://en.wikipedia.org/wiki/Common_pheasant",
+      "https://dancyu.com/user/collection/286"
+    ],
+    "tags": [
+      "ジビエ",
+      "日本料理",
+      "フランス料理",
+      "ロースト",
+      "煮込み",
+      "あっさり",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "脂の濃い肉",
+      "霜降り牛肉",
+      "豚の角煮"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pheasant-meat/1.webp"
+    ]
+  },
+  {
+    "id": "squab",
+    "name": "仔鳩（ピジョノー）",
+    "kana": "こばと",
+    "aliases": [
+      "ピジョン",
+      "スクワブ",
+      "鳩肉",
+      "乳鴿"
+    ],
+    "englishName": "Squab",
+    "originalName": "Pigeonneau",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "フランス"
+      },
+      {
+        "country": "中国",
+        "locality": "広東省"
+      },
+      {
+        "country": "エジプト"
+      }
+    ],
+    "summary": "生後4週間ほどの若い家鳩の肉。飛び始める前なので柔らかく、鶏より味の濃い赤い身を持つ。",
+    "menuDescription": "フランス料理ではロゼに焼いた胸肉、広東料理では丸ごと揚げたものが定番。1羽から取れる肉は少なく、胸に集まっている。",
+    "whatComesOut": [
+      "赤みを残して焼いた胸肉",
+      "骨付きのもも肉",
+      "内臓やガラからとった濃いソース"
+    ],
+    "tasteAndTexture": [
+      "しっとり柔らかい赤身",
+      "レバーを思わせる深いうまみ",
+      "皮は薄く香ばしい"
+    ],
+    "orderAdvice": "鴨が好きなら試す価値がある。飼育された鳩が中心なので、野生の森鳩より香りは穏やか。",
+    "similarItems": [
+      {
+        "id": "wood-pigeon-meat",
+        "name": "森鳩（パロンブ）",
+        "difference": "森鳩は野生の鳩で、身が締まり香りが強い"
+      },
+      {
+        "id": "duck",
+        "name": "ダック",
+        "difference": "鴨は脂が厚く、鳩は脂が少ない"
+      }
+    ],
+    "relatedIds": [
+      "hamam-mahshi",
+      "hong-shao-ru-ge"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E9%B3%A9%E8%82%89",
+      "https://en.wikipedia.org/wiki/Squab"
+    ],
+    "tags": [
+      "ジビエ",
+      "フランス料理",
+      "広東料理",
+      "ロースト",
+      "揚げ物",
+      "ジューシー",
+      "コース料理"
+    ],
+    "reverseKeywords": [
+      "淡泊な白身肉",
+      "白身魚",
+      "野菜中心の料理"
+    ],
+    "avoidedBy": [
+      "見た目が苦手",
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/squab/1.webp",
+      "/images/dishes/squab/2.webp"
+    ]
+  },
+  {
+    "id": "quail-meat",
+    "name": "うずら肉",
+    "kana": "うずらにく",
+    "aliases": [
+      "カイユ",
+      "うずら"
+    ],
+    "englishName": "Quail",
+    "originalName": "Caille",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "フランス"
+      },
+      {
+        "country": "日本"
+      },
+      {
+        "country": "中国"
+      }
+    ],
+    "summary": "小さなキジ科の鳥の肉。かつては野生のものがフランス料理で好まれたが、現在食卓にのぼるのは多くが家禽化された日本のウズラ。",
+    "menuDescription": "1人1〜2羽を丸ごと焼くか、フォワグラや米を詰めてローストする。骨が細く、骨ごと食べる料理もある。",
+    "whatComesOut": [
+      "丸ごと焼いた小さな鳥",
+      "ぶどうや詰め物、軽いソース",
+      "葉野菜や豆の付け合わせ"
+    ],
+    "tasteAndTexture": [
+      "鶏より少し濃い上品な味",
+      "柔らかく繊細な身",
+      "焼いた皮の香ばしさ"
+    ],
+    "orderAdvice": "くせが少なく、ジビエの入口に向く。量は控えめなので前菜にもよい。",
+    "caution": "細い骨が多い。骨ごと出る料理は噛む前に確かめる。",
+    "similarItems": [
+      {
+        "id": "squab",
+        "name": "仔鳩（ピジョノー）",
+        "difference": "仔鳩は身が赤く味が濃い、うずらは白身で軽い"
+      },
+      {
+        "id": "uzura-no-tamago",
+        "name": "うずらの卵",
+        "difference": "同じ鳥の卵"
+      }
+    ],
+    "relatedIds": [
+      "suzume-yaki",
+      "perdreau"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Quail_as_food",
+      "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%BA%E3%83%A9"
+    ],
+    "tags": [
+      "ジビエ",
+      "フランス料理",
+      "ロースト",
+      "グリル",
+      "あっさり",
+      "香ばしい"
+    ],
+    "reverseKeywords": [
+      "食べごたえのある厚切り肉",
+      "脂の濃い肉",
+      "牛肉"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/quail-meat/1.webp",
+      "/images/dishes/quail-meat/2.webp"
+    ]
+  },
+  {
+    "id": "perdreau",
+    "name": "ペルドロー",
+    "kana": "ぺるどろー",
+    "aliases": [
+      "山うずら",
+      "ヤマウズラ",
+      "ペルドリ",
+      "パートリッジ"
+    ],
+    "englishName": "Partridge",
+    "originalName": "Perdreau",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "フランス"
+      },
+      {
+        "country": "スペイン"
+      },
+      {
+        "country": "イギリス"
+      }
+    ],
+    "summary": "ヤマウズラの若鳥。狩猟シーズンの野鳥として珍重され、灰色のペルドロー・グリと赤脚のペルドロー・ルージュがある。",
+    "menuDescription": "若い鳥は丸ごとロースト、成長した鳥（ペルドリ）はキャベツとの煮込みやエスカベチェに回される。",
+    "whatComesOut": [
+      "丸ごと、または半身の小さな鳥",
+      "ガラからとった軽いソース",
+      "キャベツやきのこ、ベーコン"
+    ],
+    "tasteAndTexture": [
+      "鶏と鳩の中間のような味",
+      "きめ細かい白っぽい身",
+      "ほのかな野鳥の香り"
+    ],
+    "orderAdvice": "野鳥らしい香りがありながら強すぎず、フランスのジビエを知るのによい。若鳥かどうかで柔らかさが変わる。",
+    "caution": "野生のものは散弾が残っていることがある。",
+    "similarItems": [
+      {
+        "id": "pheasant-meat",
+        "name": "きじ肉",
+        "difference": "きじはより大きく、味わいは鶏に近い"
+      },
+      {
+        "id": "red-grouse",
+        "name": "グルーズ",
+        "difference": "グルーズは赤身で苦みと香りが強い"
+      }
+    ],
+    "relatedIds": [
+      "perdrix-au-chou",
+      "perdiz-escabechada",
+      "quail-meat"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Red-legged_partridge",
+      "https://en.wikipedia.org/wiki/Grey_partridge",
+      "https://es.wikipedia.org/wiki/Perdiz_escabechada"
+    ],
+    "tags": [
+      "ジビエ",
+      "フランス料理",
+      "スペイン料理",
+      "ロースト",
+      "煮込み",
+      "季節料理",
+      "コース料理"
+    ],
+    "reverseKeywords": [
+      "脂の濃い肉",
+      "霜降り牛肉",
+      "豚バラ"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/perdreau/1.webp",
+      "/images/dishes/perdreau/2.webp"
+    ]
+  },
+  {
+    "id": "red-grouse",
+    "name": "グルーズ",
+    "kana": "ぐるーず",
+    "aliases": [
+      "雷鳥",
+      "スコットランドライチョウ",
+      "グラウス"
+    ],
+    "englishName": "Red grouse",
+    "originalName": "Lagopus scotica",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "イギリス",
+        "locality": "スコットランド"
+      }
+    ],
+    "summary": "イギリスの荒野にすむライチョウの仲間。毎年8月12日の解禁日「グロリアス・トゥエルフス」が秋の狩猟シーズンの始まりとされる。",
+    "menuDescription": "撃った後に数日つるして熟成させ、丸ごとローストするのが基本。赤みを残して焼き、胸肉を中心に食べる。",
+    "whatComesOut": [
+      "1羽丸ごと、または胸肉のロースト",
+      "濃い肉汁のソース",
+      "ブレッドソースと薄切りポテト"
+    ],
+    "tasteAndTexture": [
+      "レバーのような濃い赤身",
+      "ほろ苦さと独特の強い香り",
+      "脂は少ない"
+    ],
+    "orderAdvice": "ジビエの香りを楽しみたい人向け。初めてならきじやペルドローを先に試すとよい。",
+    "caution": "野生のみなので散弾が残っていることがある。",
+    "similarItems": [
+      {
+        "id": "ptarmigan-meat",
+        "name": "リューパ（雷鳥）",
+        "difference": "北欧で食べる近縁の鳥で、冬に白くなる"
+      },
+      {
+        "id": "perdreau",
+        "name": "ペルドロー",
+        "difference": "ペルドローは白っぽい身で穏やか"
+      }
+    ],
+    "relatedIds": [
+      "roast-grouse",
+      "bread-sauce"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Red_grouse",
+      "https://greatbritishchefs.com/features/best-grouse-recipes"
+    ],
+    "tags": [
+      "ジビエ",
+      "イギリス料理",
+      "ロースト",
+      "香ばしい",
+      "季節料理",
+      "コース料理"
+    ],
+    "reverseKeywords": [
+      "淡泊な白身肉",
+      "甘い料理",
+      "くせのない鶏肉"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/red-grouse/1.webp"
+    ]
+  },
+  {
+    "id": "woodcock-meat",
+    "name": "ベカス",
+    "kana": "べかす",
+    "aliases": [
+      "ヤマシギ",
+      "山しぎ"
+    ],
+    "englishName": "Eurasian woodcock",
+    "originalName": "Bécasse",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "フランス"
+      },
+      {
+        "country": "イギリス"
+      }
+    ],
+    "summary": "くちばしの長い渡り鳥、ヤマシギのこと。「ジビエの女王」とも呼ばれ、内臓ごと味わう料理で知られる。",
+    "menuDescription": "つるして熟成させてから丸ごと焼き、内臓はパンに塗ったりソースに溶かしたりする。10月から12月が食べ頃とされる。",
+    "whatComesOut": [
+      "丸ごとローストした小さな鳥",
+      "内臓を塗ったトースト",
+      "濃厚なソース"
+    ],
+    "tasteAndTexture": [
+      "濃く深い赤身のうまみ",
+      "内臓のほろ苦さとこく",
+      "長く残る香り"
+    ],
+    "orderAdvice": "野鳥料理の到達点とされる一皿。鳩やグルーズを食べ慣れてから選ぶと良さがわかりやすい。",
+    "caution": "フランスでは野生のヤマシギの売買が禁じられており、店で見かけることはまれ。",
+    "similarItems": [
+      {
+        "id": "red-grouse",
+        "name": "グルーズ",
+        "difference": "グルーズは荒野の植物に由来する香りが特徴"
+      },
+      {
+        "id": "squab",
+        "name": "仔鳩（ピジョノー）",
+        "difference": "仔鳩は飼育され、香りがずっと穏やか"
+      }
+    ],
+    "relatedIds": [
+      "salmis",
+      "perdreau"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Eurasian_woodcock",
+      "https://fr.wikipedia.org/wiki/B%C3%A9casse_des_bois"
+    ],
+    "tags": [
+      "ジビエ",
+      "フランス料理",
+      "ロースト",
+      "こってり",
+      "季節料理",
+      "コース料理"
+    ],
+    "reverseKeywords": [
+      "くせのない鶏肉",
+      "あっさりした魚料理",
+      "甘い料理"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手",
+      "内臓が苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/woodcock-meat/1.webp"
+    ]
+  },
+  {
+    "id": "mallard-meat",
+    "name": "真鴨",
+    "kana": "まがも",
+    "aliases": [
+      "青首鴨",
+      "コルヴェール"
+    ],
+    "englishName": "Mallard",
+    "originalName": "Colvert",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "日本"
+      },
+      {
+        "country": "フランス"
+      }
+    ],
+    "summary": "冬に渡ってくる野生の鴨。雄の首が緑色に光ることから青首とも呼ばれ、アヒルや合鴨の原種にあたる。",
+    "menuDescription": "日本では鍋や汁、そば、フランス料理ではロゼに焼いた胸肉とサルミソースで出る。食べるのは主に胸ともも。",
+    "whatComesOut": [
+      "赤身の濃い鴨肉",
+      "ねぎやせり、または根菜の付け合わせ",
+      "だし、または赤ワインのソース"
+    ],
+    "tasteAndTexture": [
+      "合鴨より締まった赤身",
+      "鉄分のある力強い味",
+      "薄めでも香りのよい脂"
+    ],
+    "orderAdvice": "合鴨に物足りなさを感じる人に向く。冬の猟期に「天然」「青首」と書かれていたら狙い目。",
+    "caution": "野生のものは散弾が残っていることがある。",
+    "similarItems": [
+      {
+        "id": "duck",
+        "name": "ダック",
+        "difference": "ダックは家禽を含む鴨肉全般"
+      },
+      {
+        "id": "kamo-nabe",
+        "name": "鴨鍋",
+        "difference": "鴨鍋は鴨肉とねぎを煮る鍋料理"
+      }
+    ],
+    "relatedIds": [
+      "kamo-nanban",
+      "jibuni",
+      "salmis"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AC%E3%83%A2",
+      "https://en.wikipedia.org/wiki/Mallard",
+      "https://fr.wikipedia.org/wiki/Salmis"
+    ],
+    "tags": [
+      "ジビエ",
+      "日本料理",
+      "フランス料理",
+      "鍋料理",
+      "ロースト",
+      "こってり",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "鶏むね肉",
+      "白身魚",
+      "脂の少ない肉"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mallard-meat/1.webp"
+    ]
+  },
+  {
+    "id": "wood-pigeon-meat",
+    "name": "森鳩（パロンブ）",
+    "kana": "もりばと",
+    "aliases": [
+      "モリバト",
+      "ピジョン・ラミエ",
+      "パロンブ"
+    ],
+    "englishName": "Wood pigeon",
+    "originalName": "Palombe",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "フランス"
+      },
+      {
+        "country": "イタリア"
+      },
+      {
+        "country": "イギリス"
+      }
+    ],
+    "summary": "ヨーロッパで最も大きく、数も多い野生の鳩。フランス南西部では秋の渡りを待って網や銃で獲る猟が続いている。",
+    "menuDescription": "胸肉はロゼに焼き、残りはサルミなどの煮込みにする。飼育された仔鳩より色が濃く、味も強い。",
+    "whatComesOut": [
+      "赤黒い胸肉のロースト",
+      "ガラと赤ワインのソース",
+      "きのこや豆"
+    ],
+    "tasteAndTexture": [
+      "鉄分の強い濃い赤身",
+      "締まった歯ごたえ",
+      "レバーに近い後味"
+    ],
+    "orderAdvice": "鳩の野性的な味を求める人向け。柔らかさを優先するなら仔鳩を選ぶ。",
+    "caution": "野生のものは散弾が残っていることがある。",
+    "similarItems": [
+      {
+        "id": "squab",
+        "name": "仔鳩（ピジョノー）",
+        "difference": "仔鳩は飼育された若鳥で柔らかい"
+      },
+      {
+        "id": "mallard-meat",
+        "name": "真鴨",
+        "difference": "真鴨は脂があり、森鳩は脂が少ない"
+      }
+    ],
+    "relatedIds": [
+      "salmis-de-palombe",
+      "pigeon-pie"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Common_wood_pigeon",
+      "https://fr.wikipedia.org/wiki/Salmis_de_palombe"
+    ],
+    "tags": [
+      "ジビエ",
+      "フランス料理",
+      "ロースト",
+      "煮込み",
+      "こってり",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "淡泊な白身肉",
+      "くせのない鶏肉",
+      "白身魚"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/wood-pigeon-meat/1.webp"
+    ]
+  },
+  {
+    "id": "guineafowl-meat",
+    "name": "ほろほろ鳥",
+    "kana": "ほろほろちょう",
+    "aliases": [
+      "パンタード",
+      "ホロホロチョウ"
+    ],
+    "englishName": "Guineafowl",
+    "originalName": "Pintade",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "フランス"
+      },
+      {
+        "country": "イタリア"
+      },
+      {
+        "area": "西アフリカ"
+      }
+    ],
+    "summary": "アフリカ原産のキジの仲間。フランスやイタリアでは家禽として広く食べられ、流通するものはほとんどが飼育された鳥。",
+    "menuDescription": "丸ごとのローストや蒸し煮、もも肉の煮込みで出る。鶏より脂が少なく身が締まり、かすかに野鳥の風味がある。",
+    "whatComesOut": [
+      "骨付きのもも肉や胸肉",
+      "きのこやクリームのソース",
+      "じゃがいもや季節の野菜"
+    ],
+    "tasteAndTexture": [
+      "鶏より濃く上品なうまみ",
+      "しっとり締まった身",
+      "ごく軽い野鳥の香り"
+    ],
+    "orderAdvice": "鶏肉から一歩進みたい人に最適。野生の鳥ではないので、強い香りを期待すると物足りない。",
+    "similarItems": [
+      {
+        "id": "pheasant-meat",
+        "name": "きじ肉",
+        "difference": "きじは狩猟鳥として知られ、身がより締まる"
+      },
+      {
+        "id": "tori-momo",
+        "name": "鶏もも肉",
+        "difference": "鶏もも肉は脂が多く、ほろほろ鳥は淡泊"
+      }
+    ],
+    "relatedIds": [
+      "perdreau",
+      "roast"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Guinea_fowl",
+      "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%AD%E3%83%9B%E3%83%AD%E3%83%81%E3%83%A7%E3%82%A6"
+    ],
+    "tags": [
+      "ジビエ",
+      "フランス料理",
+      "イタリア料理",
+      "ロースト",
+      "煮込み",
+      "あっさり",
+      "コース料理"
+    ],
+    "reverseKeywords": [
+      "脂の濃い肉",
+      "牛肉",
+      "辛い料理"
+    ],
+    "avoidedBy": [
+      "鳥肉が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/guineafowl-meat/2.webp",
+      "/images/dishes/guineafowl-meat/1.webp"
+    ]
+  },
+  {
+    "id": "reindeer-meat",
+    "name": "トナカイ肉",
+    "kana": "となかいにく",
+    "aliases": [
+      "レンデア",
+      "カリブー"
+    ],
+    "englishName": "Reindeer meat",
+    "originalName": "Renkött",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "フィンランド"
+      },
+      {
+        "country": "スウェーデン"
+      },
+      {
+        "country": "ノルウェー"
+      }
+    ],
+    "summary": "トナカイの肉。北欧とロシア北部で暮らすサーミの人々の食を支えてきた赤身で、多くは放牧されたトナカイからとる。",
+    "menuDescription": "薄切りの炒め煮、燻製、スープが定番。こけもものジャムとマッシュポテトを添えることが多い。",
+    "whatComesOut": [
+      "薄切り、または燻製の肉",
+      "マッシュポテト",
+      "こけもも"
+    ],
+    "tasteAndTexture": [
+      "脂の少ない柔らかな赤身",
+      "鹿に似た穏やかな野性味",
+      "燻製は塩気と木の香り"
+    ],
+    "orderAdvice": "北欧で最も出会いやすい肉。鹿が好きなら間違いなく楽しめる。",
+    "similarItems": [
+      {
+        "id": "venison",
+        "name": "鹿肉",
+        "difference": "鹿肉より甘みがあり、香りは穏やか"
+      },
+      {
+        "id": "moose-meat",
+        "name": "ヘラジカ肉",
+        "difference": "ヘラジカは繊維が粗く、牛肉に近い"
+      }
+    ],
+    "relatedIds": [
+      "poronkaristys",
+      "suovas",
+      "bidos",
+      "lingonberry-jam"
+    ],
+    "source": [
+      "https://sv.wikipedia.org/wiki/Renk%C3%B6tt",
+      "https://en.wikipedia.org/wiki/Reindeer"
+    ],
+    "tags": [
+      "ジビエ",
+      "北欧料理",
+      "炒め物",
+      "燻製",
+      "煮込み",
+      "あっさり",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "脂の濃い肉",
+      "霜降り牛肉",
+      "鶏肉"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/reindeer-meat/1.webp"
+    ]
+  },
+  {
+    "id": "moose-meat",
+    "name": "ヘラジカ肉",
+    "kana": "へらじかにく",
+    "aliases": [
+      "エルク肉",
+      "ムース肉"
+    ],
+    "englishName": "Moose meat",
+    "originalName": "Älgkött",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "スウェーデン"
+      },
+      {
+        "country": "フィンランド"
+      },
+      {
+        "country": "カナダ"
+      }
+    ],
+    "summary": "世界最大の鹿、ヘラジカの肉。秋の狩猟が盛んなスウェーデンやフィンランドでは家庭の冷凍庫に入る身近な肉でもある。",
+    "menuDescription": "ひき肉は肉団子、塊肉はシチューや低温のローストになる。脂が少なく、牛肉の料理に置き換えやすい。",
+    "whatComesOut": [
+      "濃い赤色の塊肉や肉団子",
+      "クリームソースや肉汁のソース",
+      "じゃがいもとこけもも"
+    ],
+    "tasteAndTexture": [
+      "牛肉をやや濃くした味",
+      "粗い繊維としっかりした歯ごたえ",
+      "野性味は控えめ"
+    ],
+    "orderAdvice": "牛の赤身が好きなら食べやすい。北欧の献立の「エルク」は多くがこの肉を指す。",
+    "similarItems": [
+      {
+        "id": "elk-meat",
+        "name": "ワピチ肉（エルク）",
+        "difference": "北米でエルクと呼ぶのはワピチという別の鹿"
+      },
+      {
+        "id": "reindeer-meat",
+        "name": "トナカイ肉",
+        "difference": "トナカイは繊維が細かく柔らかい"
+      }
+    ],
+    "relatedIds": [
+      "tjalknol",
+      "pemmican",
+      "lingonberry-jam"
+    ],
+    "source": [
+      "https://sv.wikipedia.org/wiki/%C3%84lgk%C3%B6tt",
+      "https://fi.wikipedia.org/wiki/Hirvenliha",
+      "https://en.wikipedia.org/wiki/Moose"
+    ],
+    "tags": [
+      "ジビエ",
+      "北欧料理",
+      "煮込み",
+      "ロースト",
+      "低温調理",
+      "あっさり",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "脂の濃い肉",
+      "魚料理",
+      "鶏肉"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/moose-meat/2.webp",
+      "/images/dishes/moose-meat/1.webp"
+    ]
+  },
+  {
+    "id": "roe-deer-meat",
+    "name": "のろ鹿（シュヴルイユ）",
+    "kana": "のろじか",
+    "aliases": [
+      "シュヴルイユ",
+      "レー",
+      "ノロジカ"
+    ],
+    "englishName": "Roe deer",
+    "originalName": "Chevreuil",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "フランス"
+      },
+      {
+        "country": "ドイツ"
+      },
+      {
+        "country": "オーストリア"
+      }
+    ],
+    "summary": "ヨーロッパの小型の鹿。フランス語でシュヴルイユ、ドイツ語でレーと呼ばれ、鹿の中でも特にきめが細かく高級とされる。",
+    "menuDescription": "背肉は骨付きのままロースト、肩や首は赤ワインで漬けて煮込む。胡椒の効いたソースやベリーのソースと合わせる。",
+    "whatComesOut": [
+      "ロゼに焼いた背肉",
+      "ポワヴラードやグラン・ヴヌールのソース",
+      "栗、洋梨、赤キャベツ"
+    ],
+    "tasteAndTexture": [
+      "絹のようになめらかな赤身",
+      "上品で軽い鹿の香り",
+      "脂はほとんどない"
+    ],
+    "orderAdvice": "フランス料理店で鹿を選ぶならまずこれ。火入れはロゼを勧められることが多い。",
+    "similarItems": [
+      {
+        "id": "venison",
+        "name": "鹿肉",
+        "difference": "鹿肉は鹿類の肉の総称"
+      },
+      {
+        "id": "ezoshika-meat",
+        "name": "エゾシカ肉",
+        "difference": "エゾシカは大型で、味わいが力強い"
+      }
+    ],
+    "relatedIds": [
+      "rehruecken",
+      "civet-de-chevreuil",
+      "sauce-grand-veneur"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Roe_deer",
+      "https://fr.wikipedia.org/wiki/Civet_de_chevreuil",
+      "https://de.wikipedia.org/wiki/Rehpfeffer"
+    ],
+    "tags": [
+      "ジビエ",
+      "フランス料理",
+      "ドイツ料理",
+      "ロースト",
+      "煮込み",
+      "季節料理",
+      "コース料理"
+    ],
+    "reverseKeywords": [
+      "脂の濃い肉",
+      "鶏肉",
+      "魚介料理"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/roe-deer-meat/1.webp"
+    ]
+  },
+  {
+    "id": "ezoshika-meat",
+    "name": "エゾシカ肉",
+    "kana": "えぞしかにく",
+    "aliases": [
+      "えぞ鹿",
+      "蝦夷鹿"
+    ],
+    "englishName": "Ezo deer",
+    "originalName": "蝦夷鹿",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "日本",
+        "prefecture": "北海道"
+      }
+    ],
+    "summary": "北海道にすむ大型のニホンジカの肉。増えすぎによる農林業被害を抑えるため捕獲が進み、食用としての活用も広がった。",
+    "menuDescription": "ジンギスカン風の焼肉、ロースト、カレー、ハンバーグなどで出る。1頭から取れる肉は20kgほどで、淡泊なため味付けを選ばない。",
+    "whatComesOut": [
+      "赤身の焼肉やロースト",
+      "ベリーや味噌のソース",
+      "北海道の野菜"
+    ],
+    "tasteAndTexture": [
+      "くせの少ない淡泊な赤身",
+      "鉄分を含む濃い色",
+      "火を入れすぎなければ柔らかい"
+    ],
+    "orderAdvice": "日本でジビエを始めるならこれ。処理施設を通した肉は臭みが少なく、食べやすい。",
+    "caution": "生や加熱不足は食中毒の危険がある。中心まで火を通したものを選ぶ。",
+    "similarItems": [
+      {
+        "id": "venison",
+        "name": "鹿肉",
+        "difference": "鹿肉は鹿類の肉の総称"
+      },
+      {
+        "id": "roe-deer-meat",
+        "name": "のろ鹿（シュヴルイユ）",
+        "difference": "のろ鹿はヨーロッパの小型の鹿で、きめが細かい"
+      }
+    ],
+    "relatedIds": [
+      "momiji-nabe",
+      "lamb"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%BE%E3%82%B7%E3%82%AB",
+      "https://ja.wikipedia.org/wiki/%E9%B9%BF%E8%82%89",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/01_00021.html"
+    ],
+    "tags": [
+      "ジビエ",
+      "日本料理",
+      "北海道",
+      "焼き物",
+      "煮込み",
+      "あっさり",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "脂の濃い肉",
+      "霜降り牛肉",
+      "豚バラ"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ezoshika-meat/1.webp"
+    ]
+  },
+  {
+    "id": "kyon-meat",
+    "name": "キョン肉",
+    "kana": "きょんにく",
+    "aliases": [
+      "マントジャック"
+    ],
+    "englishName": "Reeves's muntjac",
+    "originalName": "山羌",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "台湾"
+      },
+      {
+        "country": "中国"
+      },
+      {
+        "country": "日本",
+        "prefecture": "千葉県"
+      }
+    ],
+    "summary": "中国南部と台湾に分布する小型の鹿の肉。千葉県の房総半島では外来種として増え、捕獲した肉の活用が進んでいる。",
+    "menuDescription": "中国や台湾では薄切りや細切りにして炒めることが多い。日本ではローストや煮込み、ソーセージに使われる。",
+    "whatComesOut": [
+      "薄切りの赤身の炒め物",
+      "しょうが、ねぎ、唐辛子などの薬味",
+      "野菜"
+    ],
+    "tasteAndTexture": [
+      "牛の赤身に近い味",
+      "脂の少ない細かな肉質",
+      "香りは穏やか"
+    ],
+    "orderAdvice": "鹿肉がすでに好きな人の次の一皿に。房総のジビエ料理店で見かけることがある。",
+    "caution": "生や加熱不足は避け、十分に加熱したものを食べる。",
+    "similarItems": [
+      {
+        "id": "ezoshika-meat",
+        "name": "エゾシカ肉",
+        "difference": "エゾシカは大型の鹿で、肉の味も力強い"
+      },
+      {
+        "id": "venison",
+        "name": "鹿肉",
+        "difference": "鹿肉は鹿類の肉の総称"
+      }
+    ],
+    "relatedIds": [
+      "hakubishin-meat"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A7%E3%83%B3",
+      "https://en.wikipedia.org/wiki/Reeves%27s_muntjac"
+    ],
+    "tags": [
+      "ジビエ",
+      "中国料理",
+      "台湾料理",
+      "炒め物",
+      "あっさり",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "脂の濃い肉",
+      "豚バラ",
+      "クリーム煮"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kyon-meat/1.webp"
+    ]
+  },
+  {
+    "id": "badger-meat",
+    "name": "アナグマ肉",
+    "kana": "あなぐまにく",
+    "aliases": [
+      "穴熊",
+      "むじな"
+    ],
+    "englishName": "Badger meat",
+    "originalName": "穴熊",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "日本",
+        "locality": "九州"
+      }
+    ],
+    "summary": "イタチの仲間であるアナグマの肉。冬に備えてたくわえる厚い脂が珍重され、猟師の間で評判が高い。",
+    "menuDescription": "すき焼きや味噌仕立ての鍋で出ることが多い。昔話のたぬき汁に使われたのは、実はアナグマだったという説もある。",
+    "whatComesOut": [
+      "白い脂の厚い薄切り肉",
+      "甘辛い割り下や味噌のだし",
+      "ねぎやごぼう"
+    ],
+    "tasteAndTexture": [
+      "さらりと溶ける甘い脂",
+      "豚に似た柔らかい赤身",
+      "あと味は意外に軽い"
+    ],
+    "orderAdvice": "脂の甘みを楽しむ肉なので、冬のすき焼きが向く。流通は少なく、専門店で出会える程度。",
+    "caution": "野生動物なので、中心まで十分に加熱する。",
+    "similarItems": [
+      {
+        "id": "wild-boar-meat",
+        "name": "いのしし肉",
+        "difference": "猪の脂は歯切れがよく、アナグマの脂はより溶けやすい"
+      },
+      {
+        "id": "bear-meat",
+        "name": "熊肉",
+        "difference": "熊は赤身の味がさらに濃い"
+      }
+    ],
+    "relatedIds": [
+      "tanuki-jiru",
+      "kuma-nabe"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%8A%E3%82%B0%E3%83%9E",
+      "https://en.wikipedia.org/wiki/European_badger",
+      "https://ja.wikipedia.org/wiki/%E3%81%9F%E3%81%AC%E3%81%8D%E6%B1%81"
+    ],
+    "tags": [
+      "ジビエ",
+      "日本料理",
+      "煮込み",
+      "鍋料理",
+      "甘み",
+      "こってり",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "脂の少ない赤身",
+      "鶏むね肉",
+      "白身魚"
+    ],
+    "avoidedBy": [
+      "見た目が苦手",
+      "脂っこいものが苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/badger-meat/1.webp"
+    ]
+  },
+  {
+    "id": "hakubishin-meat",
+    "name": "ハクビシン肉",
+    "kana": "はくびしんにく",
+    "aliases": [
+      "果子狸",
+      "白鼻芯"
+    ],
+    "englishName": "Masked palm civet",
+    "originalName": "果子狸",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "中国"
+      },
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "果物を好んで食べるジャコウネコの仲間の肉。中国南部では煮込みの素材とされ、日本でも猟師の間で美味と伝えられる。",
+    "menuDescription": "中国では醤油味の煮込みや果物と煮た料理に使われてきた。日本では有害駆除された個体が、まれに鍋や煮込みになる。",
+    "whatComesOut": [
+      "骨付きの煮込み",
+      "醤油や香辛料の濃い煮汁",
+      "しょうがや陳皮"
+    ],
+    "tasteAndTexture": [
+      "甘みのある脂",
+      "柔らかくきめの細かい身",
+      "香りは穏やか"
+    ],
+    "orderAdvice": "日本ではごく一部のジビエ店に限られる。珍しい肉を試したい人向け。",
+    "caution": "SARSの流行時に関連が疑われ、中国では野生動物の食用取引が禁じられた。食べるなら処理施設を通し、十分に加熱したものに限る。",
+    "similarItems": [
+      {
+        "id": "badger-meat",
+        "name": "アナグマ肉",
+        "difference": "アナグマは脂の厚さが持ち味"
+      },
+      {
+        "id": "kyon-meat",
+        "name": "キョン肉",
+        "difference": "キョンは脂の少ない鹿の肉"
+      }
+    ],
+    "relatedIds": [
+      "nutria-meat",
+      "tanuki-jiru"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%AF%E3%83%93%E3%82%B7%E3%83%B3",
+      "https://zh.wikipedia.org/wiki/%E6%9E%9C%E5%AD%90%E7%8B%B8"
+    ],
+    "tags": [
+      "ジビエ",
+      "中国料理",
+      "広東料理",
+      "煮込み",
+      "甘み",
+      "こってり",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "くせのない鶏肉",
+      "白身魚",
+      "野菜中心の料理"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hakubishin-meat/1.webp"
+    ]
+  },
+  {
+    "id": "kangaroo-meat",
+    "name": "カンガルー肉",
+    "kana": "かんがるーにく",
+    "aliases": [
+      "ルーミート",
+      "カンガルーステーキ"
+    ],
+    "englishName": "Kangaroo meat",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "オーストラリア"
+      }
+    ],
+    "summary": "野生のカンガルーを捕獲してとる赤身肉。先住民の時代からの食材で、脂肪が少なくオーストラリアのスーパーでも売られている。",
+    "menuDescription": "ステーキは強火で短時間、しっぽはスープや煮込みで長時間というのが基本。ソーセージやミンチもある。",
+    "whatComesOut": [
+      "赤みを残したステーキ",
+      "ベリーや赤ワインのソース",
+      "焼き野菜"
+    ],
+    "tasteAndTexture": [
+      "牛や羊より強い野性味",
+      "脂の少ない濃い赤身",
+      "焼きすぎると硬くなる"
+    ],
+    "orderAdvice": "赤身のステーキが好きな人向け。ミディアムレア前後で出す店が多いので、よく焼きを望む人は煮込みを選ぶ。",
+    "similarItems": [
+      {
+        "id": "venison",
+        "name": "鹿肉",
+        "difference": "鹿肉も低脂肪の赤身で、香りはやや穏やか"
+      },
+      {
+        "id": "emu-meat",
+        "name": "エミュー肉",
+        "difference": "エミューは鳥だが、見た目は赤身肉に近い"
+      }
+    ],
+    "relatedIds": [
+      "kangaroo-tail-soup",
+      "ostrich-meat"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Kangaroo_meat",
+      "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%B3%E3%82%AC%E3%83%AB%E3%83%BC%E8%82%89"
+    ],
+    "tags": [
+      "ジビエ",
+      "オセアニア料理",
+      "グリル",
+      "炒め物",
+      "煮込み",
+      "あっさり"
+    ],
+    "reverseKeywords": [
+      "脂の濃い肉",
+      "鶏肉",
+      "魚介料理"
+    ],
+    "avoidedBy": [
+      "見た目が苦手",
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kangaroo-meat/1.webp"
+    ]
+  },
+  {
+    "id": "crocodile-meat",
+    "name": "ワニ肉",
+    "kana": "わににく",
+    "aliases": [
+      "アリゲーター",
+      "クロコダイル"
+    ],
+    "englishName": "Crocodile and alligator meat",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "アメリカ"
+      },
+      {
+        "country": "オーストラリア"
+      },
+      {
+        "country": "タイ"
+      }
+    ],
+    "summary": "アリゲーターやクロコダイルの肉。アメリカ南部やオーストラリアで食べられ、低脂肪で高たんぱくな白身として知られる。",
+    "menuDescription": "アメリカ南部では尾の肉をひと口大に揚げるのが定番。ガンボなどの煮込みやソーセージにも使う。",
+    "whatComesOut": [
+      "ひと口大のフライ",
+      "スパイスの効いた衣やディップソース",
+      "レモン"
+    ],
+    "tasteAndTexture": [
+      "鶏と白身魚の中間のような味",
+      "弾力のある締まった身",
+      "くせは少ない"
+    ],
+    "orderAdvice": "見た目の印象に反して淡泊。まずは揚げ物を分け合うのがよい。",
+    "caution": "日本の山陰・中国山地で「ワニ」と呼ぶのはサメのことで、別の食材。",
+    "similarItems": [
+      {
+        "id": "waninosashimi-hiroshima",
+        "name": "ワニの刺身",
+        "difference": "広島のワニの刺身はサメの刺身で、爬虫類のワニではない"
+      },
+      {
+        "id": "iguana-meat",
+        "name": "イグアナ肉",
+        "difference": "イグアナは煮込みが中心"
+      }
+    ],
+    "relatedIds": [
+      "cajun-seasoning"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Alligator_meat",
+      "https://en.wikipedia.org/wiki/Crocodile"
+    ],
+    "tags": [
+      "ジビエ",
+      "アメリカ料理",
+      "オセアニア料理",
+      "揚げ物",
+      "グリル",
+      "煮込み",
+      "あっさり"
+    ],
+    "reverseKeywords": [
+      "脂の濃い肉",
+      "牛肉",
+      "羊肉"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 5,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/crocodile-meat/1.webp"
+    ]
+  },
+  {
+    "id": "ostrich-meat",
+    "name": "ダチョウ肉",
+    "kana": "だちょうにく",
+    "aliases": [
+      "オーストリッチ"
+    ],
+    "englishName": "Ostrich meat",
+    "originalName": "Volstruisvleis",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "南アフリカ"
+      },
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "世界最大の鳥、ダチョウの肉。鳥でありながら牛の赤身のように赤く、脂肪とコレステロールが少ない。流通品は飼育されたもの。",
+    "menuDescription": "ステーキやたたき風、ハンバーグ、干し肉になる。南アフリカではシチューやビルトンにも使う。",
+    "whatComesOut": [
+      "赤身のステーキ",
+      "赤ワインや果実のソース",
+      "焼き野菜"
+    ],
+    "tasteAndTexture": [
+      "牛ヒレに似た柔らかい赤身",
+      "あっさりした後味",
+      "野性味は弱い"
+    ],
+    "orderAdvice": "赤身のステーキを軽く食べたいときに向く。火を通しすぎると硬くなる。",
+    "similarItems": [
+      {
+        "id": "emu-meat",
+        "name": "エミュー肉",
+        "difference": "エミューも大型の飛べない鳥で、鉄分の風味がやや強い"
+      },
+      {
+        "id": "kangaroo-meat",
+        "name": "カンガルー肉",
+        "difference": "カンガルーは野生由来で香りが強い"
+      }
+    ],
+    "relatedIds": [
+      "biltong",
+      "springbok-meat"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Ostrich_meat",
+      "https://en.wikipedia.org/wiki/Common_ostrich",
+      "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%81%E3%83%A7%E3%82%A6"
+    ],
+    "tags": [
+      "ジビエ",
+      "アフリカ料理",
+      "グリル",
+      "煮込み",
+      "あっさり"
+    ],
+    "reverseKeywords": [
+      "脂の濃い肉",
+      "霜降り牛肉",
+      "魚介料理"
+    ],
+    "avoidedBy": [
+      "鳥肉が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ostrich-meat/1.webp"
+    ]
+  },
+  {
+    "id": "emu-meat",
+    "name": "エミュー肉",
+    "kana": "えみゅーにく",
+    "aliases": [
+      "エミュー"
+    ],
+    "englishName": "Emu meat",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "オーストラリア"
+      }
+    ],
+    "summary": "オーストラリアに分布する大型の飛べない鳥の肉。先住民の大切な食料で、現在は各地で飼育もされている。",
+    "menuDescription": "赤身のステーキ、串焼き、燻製、ソーセージなどになる。先住民アレンテの人々は、羽を焼いてから地面のかまどで蒸し焼きにしてきた。",
+    "whatComesOut": [
+      "赤身のステーキや燻製の薄切り",
+      "果実や香草のソース",
+      "葉野菜"
+    ],
+    "tasteAndTexture": [
+      "牛の赤身に近い味",
+      "脂の少ないきめ細かな身",
+      "ほのかな鉄分の風味"
+    ],
+    "orderAdvice": "オーストラリアの食材を集めた盛り合わせで見かけることが多い。まずは燻製から試すとよい。",
+    "similarItems": [
+      {
+        "id": "ostrich-meat",
+        "name": "ダチョウ肉",
+        "difference": "ダチョウのほうが流通が多く、味は穏やか"
+      },
+      {
+        "id": "kangaroo-meat",
+        "name": "カンガルー肉",
+        "difference": "カンガルーは獣肉で野性味が強い"
+      }
+    ],
+    "relatedIds": [
+      "kangaroo-tail-soup"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Emu"
+    ],
+    "tags": [
+      "ジビエ",
+      "オセアニア料理",
+      "グリル",
+      "燻製",
+      "あっさり",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "脂の濃い肉",
+      "鶏の唐揚げ",
+      "魚介料理"
+    ],
+    "avoidedBy": [
+      "鳥肉が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/emu-meat/1.webp"
+    ]
+  },
+  {
+    "id": "bison-meat",
+    "name": "バイソン肉",
+    "kana": "ばいそんにく",
+    "aliases": [
+      "バッファロー肉",
+      "アメリカバイソン"
+    ],
+    "englishName": "Bison meat",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "アメリカ"
+      },
+      {
+        "country": "カナダ"
+      }
+    ],
+    "summary": "北米の草原にすむアメリカバイソンの肉。先住民の暮らしの柱だった動物で、現在は牧場で育てたものが流通する。",
+    "menuDescription": "ハンバーガー、ステーキ、チリ、干し肉などになる。牛肉に近い味で、脂肪とコレステロールは少ない。",
+    "whatComesOut": [
+      "バーガーのパティやステーキ",
+      "チーズや玉ねぎ",
+      "フライドポテト"
+    ],
+    "tasteAndTexture": [
+      "牛の赤身に近い味に軽い甘み",
+      "脂が少なくすっきり",
+      "焼きすぎると硬い"
+    ],
+    "orderAdvice": "牛肉から入りやすく、初めてでも失敗しにくい。バーガーならミディアムまでが柔らかい。",
+    "similarItems": [
+      {
+        "id": "elk-meat",
+        "name": "ワピチ肉（エルク）",
+        "difference": "エルクは鹿の仲間で、バイソンより脂が少ない"
+      },
+      {
+        "id": "brisket",
+        "name": "ブリスケット",
+        "difference": "ブリスケットは牛の部位で、脂とゼラチンが多い"
+      }
+    ],
+    "relatedIds": [
+      "pemmican",
+      "chili-con-carne"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Bison",
+      "https://en.wikipedia.org/wiki/American_bison"
+    ],
+    "tags": [
+      "ジビエ",
+      "アメリカ料理",
+      "グリル",
+      "煮込み",
+      "ジューシー",
+      "あっさり"
+    ],
+    "reverseKeywords": [
+      "鶏肉",
+      "魚介料理",
+      "脂の濃い肉"
+    ],
+    "avoidedBy": [
+      "牛肉を食べない"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bison-meat/1.webp"
+    ]
+  },
+  {
+    "id": "elk-meat",
+    "name": "ワピチ肉（エルク）",
+    "kana": "わぴちにく",
+    "aliases": [
+      "ワピチ",
+      "アメリカアカシカ"
+    ],
+    "englishName": "Elk meat",
+    "originalName": "Wapiti",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "アメリカ"
+      },
+      {
+        "country": "カナダ"
+      }
+    ],
+    "summary": "北アメリカの大型の鹿、ワピチの肉。英語のエルクは北米ではこの鹿、ヨーロッパではヘラジカを指すので注意がいる。",
+    "menuDescription": "ステーキ、バーガー、ソーセージとして専門店や一部のスーパーに並ぶ。牛や豚、鶏より脂肪が少ない。",
+    "whatComesOut": [
+      "赤身のステーキやバーガー",
+      "ベリーや胡椒のソース",
+      "じゃがいも"
+    ],
+    "tasteAndTexture": [
+      "ほのかに甘い赤身",
+      "鹿の中では穏やかな香り",
+      "しっとり柔らかい"
+    ],
+    "orderAdvice": "鹿の香りが心配な人でも食べやすい。焼き加減はミディアムレアが目安。",
+    "caution": "シカの慢性消耗病が見つかっている地域がある。検査や処理の確かな店を選ぶ。",
+    "similarItems": [
+      {
+        "id": "moose-meat",
+        "name": "ヘラジカ肉",
+        "difference": "ヘラジカは欧州でエルクと呼ばれる別の動物"
+      },
+      {
+        "id": "venison",
+        "name": "鹿肉",
+        "difference": "鹿肉は鹿類の肉の総称"
+      }
+    ],
+    "relatedIds": [
+      "bison-meat",
+      "beef-jerky"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Elk"
+    ],
+    "tags": [
+      "ジビエ",
+      "アメリカ料理",
+      "グリル",
+      "ロースト",
+      "あっさり"
+    ],
+    "reverseKeywords": [
+      "脂の濃い肉",
+      "鶏肉",
+      "魚介料理"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/elk-meat/1.webp"
+    ]
+  },
+  {
+    "id": "raccoon-meat",
+    "name": "アライグマ肉",
+    "kana": "あらいぐまにく",
+    "aliases": [
+      "ラクーン"
+    ],
+    "englishName": "Raccoon meat",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "アメリカ"
+      }
+    ],
+    "summary": "北アメリカ原産のアライグマの肉。開拓時代から南部を中心に食べられてきたが、現在はごく一部の愛好家の料理にとどまる。",
+    "menuDescription": "余分な脂を除いて下ゆでし、香辛料やさつまいもとともにじっくり焼くか煮る。",
+    "whatComesOut": [
+      "ほぐれるまで焼いた骨付き肉",
+      "さつまいも",
+      "スパイスやバーベキューソース"
+    ],
+    "tasteAndTexture": [
+      "鶏と子豚を合わせたような味",
+      "脂が多くこくがある",
+      "筋肉質な食感とラム程度の香り"
+    ],
+    "orderAdvice": "珍味として試す肉。脂の香りが気になる人は、にんにくや香辛料の強いものを選ぶ。",
+    "caution": "寄生虫の危険があるため、生や半生は厳禁。",
+    "similarItems": [
+      {
+        "id": "squirrel-meat",
+        "name": "リス肉",
+        "difference": "リスは脂が少なく淡泊"
+      },
+      {
+        "id": "badger-meat",
+        "name": "アナグマ肉",
+        "difference": "アナグマの脂は甘く軽い"
+      }
+    ],
+    "relatedIds": [
+      "burgoo",
+      "brunswick-stew"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A9%E3%82%A4%E3%82%B0%E3%83%9E",
+      "https://en.wikipedia.org/wiki/Raccoon"
+    ],
+    "tags": [
+      "ジビエ",
+      "アメリカ料理",
+      "煮込み",
+      "ロースト",
+      "こってり",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "くせのない鶏肉",
+      "白身魚",
+      "野菜中心の料理"
+    ],
+    "avoidedBy": [
+      "見た目が苦手",
+      "脂っこいものが苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/raccoon-meat/1.webp"
+    ]
+  },
+  {
+    "id": "nutria-meat",
+    "name": "ヌートリア肉",
+    "kana": "ぬーとりあにく",
+    "aliases": [
+      "コイプー",
+      "海狸鼠",
+      "海龍"
+    ],
+    "englishName": "Nutria meat",
+    "originalName": "Ragondin",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "アメリカ",
+        "locality": "ルイジアナ州"
+      },
+      {
+        "country": "フランス"
+      },
+      {
+        "country": "中国"
+      }
+    ],
+    "summary": "南米原産の大型の水辺のネズミの肉。各地で外来種として増え、ルイジアナ州では駆除を兼ねて食用が呼びかけられた。",
+    "menuDescription": "煮込みやガンボ、パテに使う。草食で、うさぎに似た赤身のため、見た目ほどくせはない。",
+    "whatComesOut": [
+      "ほぐした煮込み肉",
+      "トマトや香辛料のソース",
+      "米や豆"
+    ],
+    "tasteAndTexture": [
+      "うさぎや七面鳥のもも肉に近い",
+      "脂が少なく締まった身",
+      "くせは控えめ"
+    ],
+    "orderAdvice": "名前に抵抗がなければ味は食べやすい。レストランで見かけることはまれ。",
+    "caution": "寄生虫の危険があるため、十分に加熱したものだけを食べる。",
+    "similarItems": [
+      {
+        "id": "rabbit-meat",
+        "name": "うさぎ肉",
+        "difference": "うさぎ肉に似るが、ヌートリアは色が濃い"
+      },
+      {
+        "id": "muskrat-meat",
+        "name": "マスクラット肉",
+        "difference": "マスクラットは香りが強い"
+      }
+    ],
+    "relatedIds": [
+      "capybara-meat"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Nutria",
+      "https://ja.wikipedia.org/wiki/%E3%83%8C%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2"
+    ],
+    "tags": [
+      "ジビエ",
+      "アメリカ料理",
+      "中国料理",
+      "煮込み",
+      "あっさり"
+    ],
+    "reverseKeywords": [
+      "脂の濃い肉",
+      "牛肉",
+      "羊肉"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/nutria-meat/1.webp"
+    ]
+  },
+  {
+    "id": "beaver-meat",
+    "name": "ビーバー肉",
+    "kana": "びーばーにく",
+    "aliases": [
+      "カストール"
+    ],
+    "englishName": "Beaver meat",
+    "originalName": "Castor",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "カナダ"
+      },
+      {
+        "country": "アメリカ"
+      }
+    ],
+    "summary": "北アメリカの先住民や毛皮猟師が食べてきたビーバーの肉。脂の詰まった平たい尾は、特にごちそうとされた。",
+    "menuDescription": "肉は煮込みやローストにする。尾は串に刺して直火であぶり、皮をはいで中の脂を味わう。",
+    "whatComesOut": [
+      "濃い赤身の煮込み",
+      "根菜",
+      "あぶった尾の脂"
+    ],
+    "tasteAndTexture": [
+      "牛や鹿の赤身に似た味",
+      "尾は濃厚でゼラチン質",
+      "締まった肉質"
+    ],
+    "orderAdvice": "歴史を味わう肉で、一般の店ではほぼ出ない。先住民の食文化を紹介する催しで出会える程度。",
+    "caution": "臭腺が肉に触れると強いにおいがつくため、処理の経験がいる。",
+    "similarItems": [
+      {
+        "id": "muskrat-meat",
+        "name": "マスクラット肉",
+        "difference": "マスクラットは小型の水辺のげっ歯類"
+      },
+      {
+        "id": "moose-meat",
+        "name": "ヘラジカ肉",
+        "difference": "ヘラジカは脂がほとんどない"
+      }
+    ],
+    "relatedIds": [
+      "pemmican",
+      "bison-meat"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/North_American_beaver"
+    ],
+    "tags": [
+      "ジビエ",
+      "アメリカ料理",
+      "煮込み",
+      "ロースト",
+      "こってり",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "くせのない鶏肉",
+      "白身魚",
+      "軽いサラダ"
+    ],
+    "avoidedBy": [
+      "見た目が苦手",
+      "脂っこいものが苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/beaver-meat/1.webp"
+    ]
+  },
+  {
+    "id": "squirrel-meat",
+    "name": "リス肉",
+    "kana": "りすにく",
+    "aliases": [
+      "灰色リス",
+      "グレイスクイレル"
+    ],
+    "englishName": "Squirrel meat",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "アメリカ"
+      },
+      {
+        "country": "イギリス"
+      }
+    ],
+    "summary": "主にハイイロリスの肉。アメリカ南部の猟師料理の素材で、イギリスでは増えすぎた外来種を食べる動きもある。",
+    "menuDescription": "小麦粉をまぶして揚げ、グレービーで煮るか、野菜とともにシチューにする。",
+    "whatComesOut": [
+      "骨付きの小さな肉",
+      "グレービーやトマトの煮汁",
+      "とうもろこしや豆"
+    ],
+    "tasteAndTexture": [
+      "うさぎに似た淡泊な味",
+      "木の実を思わせる軽い甘み",
+      "年をとった個体は硬い"
+    ],
+    "orderAdvice": "うさぎが好きなら受け入れやすい。骨が多いので、ほぐしたシチューやパイが食べやすい。",
+    "caution": "病気の危険が指摘されているため、脳は食べない。",
+    "similarItems": [
+      {
+        "id": "rabbit-meat",
+        "name": "うさぎ肉",
+        "difference": "うさぎはより大きく柔らかい"
+      },
+      {
+        "id": "raccoon-meat",
+        "name": "アライグマ肉",
+        "difference": "アライグマは脂が多く香りが強い"
+      }
+    ],
+    "relatedIds": [
+      "brunswick-stew",
+      "burgoo"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Eastern_gray_squirrel",
+      "https://en.wikipedia.org/wiki/Brunswick_stew"
+    ],
+    "tags": [
+      "ジビエ",
+      "アメリカ料理",
+      "イギリス料理",
+      "煮込み",
+      "揚げ物",
+      "あっさり",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "脂の濃い肉",
+      "牛肉",
+      "羊肉"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/squirrel-meat/1.webp"
+    ]
+  },
+  {
+    "id": "muskrat-meat",
+    "name": "マスクラット肉",
+    "kana": "ますくらっとにく",
+    "aliases": [
+      "ニオイネズミ"
+    ],
+    "englishName": "Muskrat meat",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "アメリカ",
+        "locality": "ミシガン州"
+      }
+    ],
+    "summary": "湿地にすむ大型のネズミの肉。ミシガン州南東部では、四旬節に肉を断つカトリックの人々が例外として食べてきた。",
+    "menuDescription": "じゃ香腺を取り除き、玉ねぎやにんにくと長く下ゆでしてから揚げ焼きにする。",
+    "whatComesOut": [
+      "下ゆでして揚げた骨付き肉",
+      "玉ねぎ",
+      "コールスローやじゃがいも"
+    ],
+    "tasteAndTexture": [
+      "濃い色の赤身",
+      "水鳥に似た強めの香り",
+      "下ゆでで柔らかい"
+    ],
+    "orderAdvice": "地域の行事食として知る価値がある一品。香りに敏感な人には向かない。",
+    "similarItems": [
+      {
+        "id": "nutria-meat",
+        "name": "ヌートリア肉",
+        "difference": "ヌートリアはより大型で、くせが少ない"
+      },
+      {
+        "id": "capybara-meat",
+        "name": "カピバラ肉",
+        "difference": "カピバラも四旬節に食べる習慣がある"
+      }
+    ],
+    "relatedIds": [
+      "beaver-meat"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Muskrat"
+    ],
+    "tags": [
+      "ジビエ",
+      "アメリカ料理",
+      "揚げ物",
+      "煮込み",
+      "こってり",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "くせのない鶏肉",
+      "白身魚",
+      "甘い料理"
+    ],
+    "avoidedBy": [
+      "見た目が苦手",
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/muskrat-meat/1.webp"
+    ]
+  },
+  {
+    "id": "seal-meat",
+    "name": "アザラシ肉",
+    "kana": "あざらしにく",
+    "aliases": [
+      "海豹肉"
+    ],
+    "englishName": "Seal meat",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "カナダ",
+        "locality": "ニューファンドランド"
+      },
+      {
+        "country": "ノルウェー"
+      },
+      {
+        "country": "グリーンランド"
+      }
+    ],
+    "summary": "アザラシの肉。北極圏の先住民をはじめ、寒い海辺の暮らしを支えてきた食料で、鉄分が多く黒に近い赤色をしている。",
+    "menuDescription": "干す、ゆでる、煮込む、パイにするなど食べ方はさまざま。ノルウェーやカナダ東部でも食べる習慣が残る。",
+    "whatComesOut": [
+      "黒っぽい赤身の煮込みや干し肉",
+      "玉ねぎや根菜",
+      "じゃがいも"
+    ],
+    "tasteAndTexture": [
+      "レバーを思わせる鉄分の強さ",
+      "脂を除いた身はごく低脂肪",
+      "海の香り"
+    ],
+    "orderAdvice": "食べ慣れた人の郷土の味という性格が強い。初めてなら煮込みかパイを選ぶ。",
+    "caution": "アザラシ製品の売買は、EUやアメリカなどで制限されている。",
+    "similarItems": [
+      {
+        "id": "flipper-pie",
+        "name": "フリッパーパイ",
+        "difference": "フリッパーパイはアザラシのひれを使ったパイ"
+      },
+      {
+        "id": "muktuk",
+        "name": "マクタック",
+        "difference": "マクタックは鯨の皮と脂"
+      }
+    ],
+    "relatedIds": [
+      "kiviak"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Seal_meat",
+      "https://en.wikipedia.org/wiki/Flipper_pie"
+    ],
+    "tags": [
+      "ジビエ",
+      "北欧料理",
+      "煮込み",
+      "ロースト",
+      "発酵",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "淡泊な白身肉",
+      "くせのない鶏肉",
+      "甘い料理"
+    ],
+    "avoidedBy": [
+      "見た目が苦手",
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/seal-meat/1.webp"
+    ]
+  },
+  {
+    "id": "iguana-meat",
+    "name": "イグアナ肉",
+    "kana": "いぐあなにく",
+    "aliases": [
+      "ガロボ",
+      "木の鶏"
+    ],
+    "englishName": "Iguana meat",
+    "originalName": "Garrobo",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "メキシコ"
+      },
+      {
+        "country": "エルサルバドル"
+      },
+      {
+        "country": "ニカラグア"
+      }
+    ],
+    "summary": "メキシコ西部から中央アメリカで古くから食べられてきたイグアナの肉。16世紀の記録にも食材として登場する。",
+    "menuDescription": "シチューやスープ、ポソレ、ビリアにするほか、焼いてタコスの具にする。",
+    "whatComesOut": [
+      "骨付きのぶつ切り肉",
+      "唐辛子やトマトの煮汁",
+      "トルティーヤ"
+    ],
+    "tasteAndTexture": [
+      "鶏肉に似た淡泊な味",
+      "締まった白身",
+      "くせは弱い"
+    ],
+    "orderAdvice": "見た目を気にしなければ食べやすい。骨が細かいので、ほぐしてあるタコスが楽。",
+    "caution": "国際取引が規制されている。現地でも捕獲や販売の許可を得たものに限る。",
+    "similarItems": [
+      {
+        "id": "crocodile-meat",
+        "name": "ワニ肉",
+        "difference": "ワニ肉は弾力が強く、揚げ物が多い"
+      },
+      {
+        "id": "armadillo-meat",
+        "name": "アルマジロ肉",
+        "difference": "アルマジロは豚に似た味"
+      }
+    ],
+    "relatedIds": [
+      "mixiote"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Iguana_meat"
+    ],
+    "tags": [
+      "ジビエ",
+      "メキシコ料理",
+      "南米料理",
+      "煮込み",
+      "グリル",
+      "あっさり",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "脂の濃い肉",
+      "牛肉",
+      "豚肉"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/iguana-meat/1.webp"
+    ]
+  },
+  {
+    "id": "capybara-meat",
+    "name": "カピバラ肉",
+    "kana": "かぴばらにく",
+    "aliases": [
+      "チグイレ",
+      "カルピンチョ"
+    ],
+    "englishName": "Capybara meat",
+    "originalName": "Chigüire",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "ベネズエラ"
+      },
+      {
+        "country": "コロンビア"
+      }
+    ],
+    "summary": "世界最大のげっ歯類、カピバラの肉。ベネズエラでは、教会が四旬節に食べることを認めたという言い伝えがあり、復活祭前の行事食になっている。",
+    "menuDescription": "塩漬けにして干した肉を戻し、細かくほぐして玉ねぎやトマト、香辛料と炒め煮にすることが多い。",
+    "whatComesOut": [
+      "ほぐした塩漬け肉の炒め煮",
+      "米やバナナの揚げ物",
+      "豆"
+    ],
+    "tasteAndTexture": [
+      "豚に似た食感",
+      "干し肉のうまみと塩気",
+      "かすかに魚を思わせる風味"
+    ],
+    "orderAdvice": "塩抜きの加減で味が変わる郷土料理。現地の聖週間の時期に探すとよい。",
+    "caution": "野生個体の捕獲は規制されている国がある。",
+    "similarItems": [
+      {
+        "id": "nutria-meat",
+        "name": "ヌートリア肉",
+        "difference": "ヌートリアは小型で味が淡い"
+      },
+      {
+        "id": "cuy",
+        "name": "クイ",
+        "difference": "クイはアンデスで食べるテンジクネズミ"
+      }
+    ],
+    "relatedIds": [
+      "muskrat-meat"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Capybara",
+      "https://es.wikipedia.org/wiki/Hydrochoerus_hydrochaeris"
+    ],
+    "tags": [
+      "ジビエ",
+      "南米料理",
+      "煮込み",
+      "燻製",
+      "祝祭料理",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "くせのない鶏肉",
+      "白身魚",
+      "甘い料理"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/capybara-meat/1.webp"
+    ]
+  },
+  {
+    "id": "cane-rat-meat",
+    "name": "グラスカッター肉",
+    "kana": "ぐらすかったーにく",
+    "aliases": [
+      "ケーンラット",
+      "アフリカタケネズミ"
+    ],
+    "englishName": "Greater cane rat",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "ガーナ"
+      },
+      {
+        "country": "ナイジェリア"
+      },
+      {
+        "country": "ベナン"
+      }
+    ],
+    "summary": "西アフリカの草地にすむ大型のげっ歯類の肉。草を食べて育つためくせが少なく、珍味として人気があり、飼育もされている。",
+    "menuDescription": "燻製にしてから、トマトやナッツのスープで煮込むことが多い。フフなどの主食と一緒に食べる。",
+    "whatComesOut": [
+      "燻製した骨付き肉",
+      "唐辛子の効いたスープ",
+      "フフなどの主食"
+    ],
+    "tasteAndTexture": [
+      "うさぎや子豚に近い味",
+      "締まった身",
+      "燻製の香り"
+    ],
+    "orderAdvice": "西アフリカ料理店で「グラスカッター」とあればこの肉。スープの辛さは確認しておくとよい。",
+    "caution": "野生動物の肉は感染症の危険がある。十分に加熱し、違法に持ち込まれたものは避ける。",
+    "similarItems": [
+      {
+        "id": "bushmeat",
+        "name": "ブッシュミート",
+        "difference": "ブッシュミートはアフリカの野生動物の肉の総称"
+      },
+      {
+        "id": "nutria-meat",
+        "name": "ヌートリア肉",
+        "difference": "ヌートリアは水辺にすむ別の動物"
+      }
+    ],
+    "relatedIds": [
+      "bushmeat"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Greater_cane_rat",
+      "https://en.wikipedia.org/wiki/Bushmeat"
+    ],
+    "tags": [
+      "ジビエ",
+      "アフリカ料理",
+      "煮込み",
+      "燻製",
+      "香ばしい",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "くせのない鶏肉",
+      "魚介料理",
+      "甘い料理"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cane-rat-meat/1.webp"
+    ]
+  },
+  {
+    "id": "bushmeat",
+    "name": "ブッシュミート",
+    "kana": "ぶっしゅみーと",
+    "aliases": [
+      "野生獣肉",
+      "ワイルドミート"
+    ],
+    "englishName": "Bushmeat",
+    "originalName": "Viande de brousse",
+    "category": "肉",
+    "regions": [
+      {
+        "area": "西アフリカ"
+      },
+      {
+        "area": "中央アフリカ"
+      }
+    ],
+    "summary": "アフリカの熱帯地域などで、食用に狩られる野生動物の肉の総称。レイヨウやげっ歯類など多くの種を含む。",
+    "menuDescription": "日持ちさせるため燻製や干し肉にし、唐辛子やナッツの入ったスープで煮る。農村では大切なたんぱく源になっている。",
+    "whatComesOut": [
+      "燻製した肉の煮込み",
+      "辛いスープ",
+      "キャッサバやヤムの主食"
+    ],
+    "tasteAndTexture": [
+      "燻製の強い香り",
+      "締まった噛みごたえ",
+      "動物により味は大きく異なる"
+    ],
+    "orderAdvice": "料理名というより食文化の言葉。現地で出会ったら、何の肉かと合法に獲られたものかを確かめる。",
+    "caution": "絶滅の恐れがある種の取引や、エボラ出血熱などの感染症が問題になっている。日本への持ち込みは禁止。",
+    "similarItems": [
+      {
+        "id": "gibier",
+        "name": "ジビエ",
+        "difference": "ジビエはフランス語で狩猟肉を指し、管理された猟の肉が中心"
+      },
+      {
+        "id": "cane-rat-meat",
+        "name": "グラスカッター肉",
+        "difference": "グラスカッターはその代表的な1種"
+      }
+    ],
+    "relatedIds": [
+      "springbok-meat"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Bushmeat"
+    ],
+    "tags": [
+      "ジビエ",
+      "アフリカ料理",
+      "煮込み",
+      "燻製",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "くせのない鶏肉",
+      "野菜中心の料理",
+      "魚介料理"
+    ],
+    "avoidedBy": [
+      "見た目が苦手",
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bushmeat/1.webp"
+    ]
+  },
+  {
+    "id": "springbok-meat",
+    "name": "スプリングボック肉",
+    "kana": "すぷりんぐぼっくにく",
+    "aliases": [
+      "スプリングボク"
+    ],
+    "englishName": "Springbok",
+    "originalName": "Springbok",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "南アフリカ"
+      },
+      {
+        "country": "ナミビア"
+      }
+    ],
+    "summary": "南部アフリカにすむ小型のレイヨウの肉。ナミビアの農場産狩猟肉の柱で、ヨーロッパなどへ輸出もされている。",
+    "menuDescription": "背肉のロースト、薄切りのカルパッチョ、干し肉のビルトン、サラミなどになる。",
+    "whatComesOut": [
+      "赤みを残した背肉",
+      "ベリーや赤ワインのソース",
+      "かぼちゃや根菜"
+    ],
+    "tasteAndTexture": [
+      "きめの細かい柔らかな赤身",
+      "鹿に似た穏やかな香り",
+      "脂はごく少ない"
+    ],
+    "orderAdvice": "南アフリカのゲームミートで最初に選ぶならこれ。カルパッチョやローストが向く。",
+    "similarItems": [
+      {
+        "id": "venison",
+        "name": "鹿肉",
+        "difference": "鹿肉と味は近いが、スプリングボックはウシ科の動物"
+      },
+      {
+        "id": "ostrich-meat",
+        "name": "ダチョウ肉",
+        "difference": "ダチョウは鳥で、香りがさらに弱い"
+      }
+    ],
+    "relatedIds": [
+      "biltong",
+      "potjiekos"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Springbok"
+    ],
+    "tags": [
+      "ジビエ",
+      "アフリカ料理",
+      "グリル",
+      "ロースト",
+      "煮込み",
+      "あっさり",
+      "コース料理"
+    ],
+    "reverseKeywords": [
+      "脂の濃い肉",
+      "鶏肉",
+      "魚介料理"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/springbok-meat/1.webp"
+    ]
+  },
+  {
+    "id": "ptarmigan-meat",
+    "name": "リューパ（雷鳥）",
+    "kana": "りゅーぱ",
+    "aliases": [
+      "ライチョウ",
+      "ラゴペード",
+      "リーペ"
+    ],
+    "englishName": "Rock ptarmigan",
+    "originalName": "Rjúpa",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "アイスランド"
+      },
+      {
+        "country": "ノルウェー"
+      }
+    ],
+    "summary": "北極圏から高山にすむライチョウの肉。アイスランドではクリスマスの晩餐の伝統的な主役とされる。",
+    "menuDescription": "胸肉を焼きつけ、ガラとクリームでソースを作る。苔や木の芽を食べるため、香りに独特のほろ苦さがある。",
+    "whatComesOut": [
+      "濃い赤色の胸肉",
+      "クリームと肉汁のソース",
+      "赤キャベツや甘いじゃがいも"
+    ],
+    "tasteAndTexture": [
+      "野うさぎに例えられる濃い味",
+      "ほろ苦い草木の香り",
+      "締まった身"
+    ],
+    "orderAdvice": "冬の北欧で出会える季節の味。グルーズが好きなら共通する香りを楽しめる。",
+    "caution": "日本のライチョウは特別天然記念物で、食用にはできない。アイスランドでも猟期と販売が厳しく制限されている。",
+    "similarItems": [
+      {
+        "id": "red-grouse",
+        "name": "グルーズ",
+        "difference": "グルーズは英国の近縁の鳥で、冬も白くならない"
+      },
+      {
+        "id": "pheasant-meat",
+        "name": "きじ肉",
+        "difference": "きじは白身で穏やか"
+      }
+    ],
+    "relatedIds": [
+      "reindeer-meat",
+      "rotkohl"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Rock_ptarmigan",
+      "https://is.wikipedia.org/wiki/Rj%C3%BApa",
+      "https://no.wikipedia.org/wiki/Ryper"
+    ],
+    "tags": [
+      "ジビエ",
+      "北欧料理",
+      "ロースト",
+      "煮込み",
+      "季節料理",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "くせのない鶏肉",
+      "甘い料理",
+      "白身魚"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ptarmigan-meat/1.webp"
+    ]
+  },
+  {
+    "id": "puffin-meat",
+    "name": "パフィン肉",
+    "kana": "ぱふぃんにく",
+    "aliases": [
+      "ニシツノメドリ",
+      "ルンディ"
+    ],
+    "englishName": "Atlantic puffin",
+    "originalName": "Lundi",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "アイスランド"
+      }
+    ],
+    "summary": "くちばしの鮮やかな海鳥、ニシツノメドリの肉。アイスランドなどで、かつて生や塩漬け、燻製で食べられてきた。",
+    "menuDescription": "燻製の薄切りを前菜にするか、胸肉を牛乳やビールで煮る料理が知られる。",
+    "whatComesOut": [
+      "燻製した胸肉の薄切り",
+      "ベリーやマスタードのソース",
+      "パンやバター"
+    ],
+    "tasteAndTexture": [
+      "レバーと燻製魚を合わせたような味",
+      "濃い赤色の締まった身",
+      "海鳥らしい香り"
+    ],
+    "orderAdvice": "好みがはっきり分かれる味。少量の前菜で試すのがよい。",
+    "caution": "数が減っており、国際的に絶滅が心配されている。現地でも食べることに慎重な声がある。",
+    "similarItems": [
+      {
+        "id": "ptarmigan-meat",
+        "name": "リューパ（雷鳥）",
+        "difference": "リューパは陸の鳥で、草木の香りがある"
+      },
+      {
+        "id": "seal-meat",
+        "name": "アザラシ肉",
+        "difference": "アザラシも海の香りと鉄分が強い"
+      }
+    ],
+    "relatedIds": [
+      "kiviak"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Atlantic_puffin",
+      "https://is.wikipedia.org/wiki/Lundi"
+    ],
+    "tags": [
+      "ジビエ",
+      "北欧料理",
+      "燻製",
+      "煮込み",
+      "こってり",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "くせのない鶏肉",
+      "野菜中心の料理",
+      "甘い料理"
+    ],
+    "avoidedBy": [
+      "見た目が苦手",
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/puffin-meat/1.webp"
+    ]
+  },
+  {
+    "id": "ortolan",
+    "name": "オルトラン",
+    "kana": "おるとらん",
+    "aliases": [
+      "ズアオホオジロ"
+    ],
+    "englishName": "Ortolan bunting",
+    "originalName": "Ortolan",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "フランス",
+        "locality": "ランド県"
+      }
+    ],
+    "summary": "ホオジロ科の小鳥ズアオホオジロを太らせて丸ごと焼いた、フランス南西部の伝説的な料理。現在は保護鳥で、捕獲も販売も禁じられている。",
+    "menuDescription": "かつては太らせた鳥をアルマニャックに漬け、自らの脂で焼いて骨ごと食べた。客が頭からナプキンをかぶる作法でも知られる。",
+    "whatComesOut": [
+      "小さな陶器に入った丸焼きの小鳥",
+      "溶け出した脂（いずれも過去の記録）"
+    ],
+    "tasteAndTexture": [
+      "木の実に例えられる濃い脂",
+      "細い骨の歯ざわり",
+      "内臓のほろ苦さ"
+    ],
+    "orderAdvice": "今は注文できない料理。小説や映画、美食の歴史に出てくる名前として知っておくとよい。",
+    "caution": "フランスを含むEUで保護されており、捕獲、販売、提供は違法。",
+    "similarItems": [
+      {
+        "id": "ambelopoulia",
+        "name": "アンベロプリア",
+        "difference": "アンベロプリアはキプロスの小鳥料理で、こちらも違法"
+      },
+      {
+        "id": "quail-meat",
+        "name": "うずら肉",
+        "difference": "うずらは合法に飼育された小さな鳥"
+      }
+    ],
+    "relatedIds": [
+      "polenta-e-osei"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Ortolan_bunting",
+      "https://fr.wikipedia.org/wiki/Bruant_ortolan"
+    ],
+    "tags": [
+      "ジビエ",
+      "フランス料理",
+      "ロースト",
+      "こってり",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "野菜中心の料理",
+      "くせのない鶏肉",
+      "軽い料理"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ortolan/1.webp"
+    ]
+  },
+  {
+    "id": "armadillo-meat",
+    "name": "アルマジロ肉",
+    "kana": "あるまじろにく",
+    "aliases": [
+      "タトゥー"
+    ],
+    "englishName": "Armadillo meat",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "メキシコ",
+        "locality": "オアハカ州"
+      },
+      {
+        "country": "ブラジル"
+      }
+    ],
+    "summary": "中南米の一部で食べられてきたアルマジロの肉。メキシコのオアハカ州ではよく知られた食材とされる。",
+    "menuDescription": "唐辛子や香草で味をつけ、甲羅ごと焼くか煮込みにする。",
+    "whatComesOut": [
+      "ほぐした肉の煮込み",
+      "唐辛子のソース",
+      "トルティーヤ"
+    ],
+    "tasteAndTexture": [
+      "豚肉に似た味",
+      "柔らかく脂のある身",
+      "くせは香辛料で和らぐ"
+    ],
+    "orderAdvice": "現地の農村の料理で、旅行者が食べる機会は少ない。衛生面から積極的には勧めない。",
+    "caution": "ハンセン病の菌を持つ個体がいて、扱いや食事で感染する危険がある。保護されている種もある。",
+    "similarItems": [
+      {
+        "id": "iguana-meat",
+        "name": "イグアナ肉",
+        "difference": "イグアナは鶏に似た淡泊な味"
+      },
+      {
+        "id": "pork",
+        "name": "豚肉",
+        "difference": "豚肉は家畜で、香りがない"
+      }
+    ],
+    "relatedIds": [
+      "capybara-meat"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Armadillo",
+      "https://en.wikipedia.org/wiki/Nine-banded_armadillo"
+    ],
+    "tags": [
+      "ジビエ",
+      "メキシコ料理",
+      "南米料理",
+      "煮込み",
+      "ロースト",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "くせのない鶏肉",
+      "魚介料理",
+      "野菜中心の料理"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/armadillo-meat/1.webp"
+    ]
+  },
+  {
+    "id": "yamadori-meat",
+    "name": "ヤマドリ肉",
+    "kana": "やまどりにく",
+    "aliases": [
+      "山鳥"
+    ],
+    "englishName": "Copper pheasant",
+    "originalName": "山鳥",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "日本",
+        "locality": "東北"
+      }
+    ],
+    "summary": "日本固有のキジの仲間、ヤマドリの肉。だしのよさで知られ、東北の山里では汁物やそばに使われてきた。",
+    "menuDescription": "骨付きのまま醤油味の汁に仕立てることが多い。秋田の鍋料理でも、鶏肉が広まる前はヤマドリやキジを使っていた。",
+    "whatComesOut": [
+      "骨付きのぶつ切り肉",
+      "醤油味の澄んだ汁",
+      "ごぼう、ねぎ、きのこ"
+    ],
+    "tasteAndTexture": [
+      "地鶏より濃いだし",
+      "締まった赤みのある身",
+      "脂の甘い香り"
+    ],
+    "orderAdvice": "肉そのものよりだしを味わう鳥。猟期に山里の宿やそば店で見つけたら試したい。",
+    "caution": "野生のものは散弾が残っていることがある。",
+    "similarItems": [
+      {
+        "id": "pheasant-meat",
+        "name": "きじ肉",
+        "difference": "きじは近縁で、飼育もされ出会いやすい"
+      },
+      {
+        "id": "mallard-meat",
+        "name": "真鴨",
+        "difference": "真鴨は脂が多い"
+      }
+    ],
+    "relatedIds": [
+      "kiji-nabe"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E3%83%A4%E3%83%9E%E3%83%89%E3%83%AA",
+      "https://www.pref.akita.lg.jp/uploads/public/archive_0000080881_00/04第３章特色ある郷土食.pdf"
+    ],
+    "tags": [
+      "ジビエ",
+      "日本料理",
+      "東北",
+      "煮込み",
+      "麺料理",
+      "あっさり",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "脂の濃い肉",
+      "豚バラ",
+      "牛肉"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/yamadori-meat/1.webp"
+    ]
+  },
+  {
+    "id": "hiyodori-meat",
+    "name": "ヒヨドリ肉",
+    "kana": "ひよどりにく",
+    "aliases": [
+      "鵯"
+    ],
+    "englishName": "Brown-eared bulbul",
+    "originalName": "鵯",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "日本",
+        "locality": "九州"
+      }
+    ],
+    "summary": "果物や木の実を食べる身近な野鳥、ヒヨドリの肉。昭和のころまでは各地で食べられ、鹿児島や岡山、千葉に料理の記録が残る。",
+    "menuDescription": "骨ごとたたいて団子にし、汁に入れるのが小鳥らしい食べ方。鹿児島の大隅半島には、そばと煮る「そばきいずし」があった。",
+    "whatComesOut": [
+      "骨ごとたたいた肉団子、または丸焼き",
+      "醤油味の汁",
+      "根菜やそば"
+    ],
+    "tasteAndTexture": [
+      "果実を思わせる軽い甘み",
+      "小さく締まった赤身",
+      "細かい骨の歯ざわり"
+    ],
+    "orderAdvice": "今は一部のジビエ料理店が冬に出す程度。みかんを食べた時期の個体が好まれる。",
+    "caution": "細かい骨に注意する。野生のものは散弾が残っていることがある。",
+    "similarItems": [
+      {
+        "id": "suzume-yaki",
+        "name": "すずめ焼き",
+        "difference": "すずめ焼きはさらに小さなすずめの丸焼き"
+      },
+      {
+        "id": "quail-meat",
+        "name": "うずら肉",
+        "difference": "うずらは飼育され、くせがない"
+      }
+    ],
+    "relatedIds": [
+      "yamadori-meat"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%A8%E3%83%89%E3%83%AA"
+    ],
+    "tags": [
+      "ジビエ",
+      "日本料理",
+      "九州",
+      "煮込み",
+      "焼き物",
+      "甘み",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "脂の濃い肉",
+      "牛肉",
+      "豚肉"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hiyodori-meat/1.webp"
+    ]
+  },
+  {
+    "id": "hazel-grouse-meat",
+    "name": "エゾライチョウ（飛龍）",
+    "kana": "えぞらいちょう",
+    "aliases": [
+      "飛龍",
+      "リャープチク",
+      "フェイロン"
+    ],
+    "englishName": "Hazel grouse",
+    "originalName": "Рябчик",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "ロシア"
+      },
+      {
+        "country": "中国",
+        "locality": "東北部"
+      }
+    ],
+    "summary": "ユーラシア北部の森にすむ小型のライチョウの仲間。ロシアでは美味な狩猟鳥とされ、中国東北部では満洲語の名に由来する「飛龍」と呼ばれる。",
+    "menuDescription": "ロシアでは丸ごと焼いてサワークリームで煮る料理が知られる。中国では澄んだスープにして宴席に出された。",
+    "whatComesOut": [
+      "丸ごとの小さな鳥",
+      "サワークリームのソース、または澄んだスープ",
+      "こけもも"
+    ],
+    "tasteAndTexture": [
+      "白く柔らかい身",
+      "松や木の芽を思わせる淡い香り",
+      "脂は少ない"
+    ],
+    "orderAdvice": "帝政ロシアの食卓を描いた文学にも出てくる鳥。飼育が難しく、店で見かけることはまれ。",
+    "caution": "中国では野生個体が国の保護対象で、捕獲も食用も禁じられている。",
+    "similarItems": [
+      {
+        "id": "red-grouse",
+        "name": "グルーズ",
+        "difference": "グルーズは赤身で香りが強い"
+      },
+      {
+        "id": "perdreau",
+        "name": "ペルドロー",
+        "difference": "ペルドローは近い大きさの野鳥で、流通が多い"
+      }
+    ],
+    "relatedIds": [
+      "pheasant-meat"
+    ],
+    "source": [
+      "https://ru.wikipedia.org/wiki/%D0%A0%D1%8F%D0%B1%D1%87%D0%B8%D0%BA",
+      "https://zh.wikipedia.org/wiki/%E8%8A%B1%E5%B0%BE%E6%A6%9B%E9%9B%9E"
+    ],
+    "tags": [
+      "ジビエ",
+      "ロシア料理",
+      "中国料理",
+      "ロースト",
+      "スープ",
+      "あっさり",
+      "宮廷料理"
+    ],
+    "reverseKeywords": [
+      "脂の濃い肉",
+      "牛肉",
+      "辛い料理"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hazel-grouse-meat/1.webp"
+    ]
+  },
+  {
+    "id": "rattlesnake-meat",
+    "name": "ガラガラヘビ肉",
+    "kana": "がらがらへびにく",
+    "aliases": [
+      "ラトルスネーク"
+    ],
+    "englishName": "Rattlesnake meat",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "アメリカ",
+        "locality": "テキサス州"
+      }
+    ],
+    "summary": "アメリカ南西部で食べられるガラガラヘビの肉。鶏に似た味とよく言われ、祭りやステーキ店の珍味として出る。",
+    "menuDescription": "ぶつ切りに衣をつけて揚げるのが代表的。バーベキューやソーセージ、チリにも使う。",
+    "whatComesOut": [
+      "衣をつけて揚げた骨付き肉",
+      "レモンやディップソース",
+      "フライドポテト"
+    ],
+    "tasteAndTexture": [
+      "鶏より硬く淡泊な白身",
+      "カエルやうさぎに例えられる味",
+      "細かい骨が多い"
+    ],
+    "orderAdvice": "話の種に少量を分け合うのがよい。身は少ないので、主菜の量は期待しない。",
+    "caution": "細い骨が多い。",
+    "similarItems": [
+      {
+        "id": "she-tang",
+        "name": "蛇湯",
+        "difference": "蛇湯は中国のヘビのスープ"
+      },
+      {
+        "id": "crocodile-meat",
+        "name": "ワニ肉",
+        "difference": "ワニ肉は骨がなく食べやすい"
+      }
+    ],
+    "relatedIds": [
+      "iguana-meat"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Rattlesnake"
+    ],
+    "tags": [
+      "ジビエ",
+      "アメリカ料理",
+      "揚げ物",
+      "グリル",
+      "あっさり"
+    ],
+    "reverseKeywords": [
+      "脂の濃い肉",
+      "牛肉",
+      "クリーム煮"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/rattlesnake-meat/1.webp"
+    ]
+  },
+  {
+    "id": "civet-de-lievre",
+    "name": "シヴェ・ド・リエーヴル",
+    "kana": "しゔぇ・ど・りえーゔる",
+    "aliases": [
+      "野うさぎの赤ワイン煮込み",
+      "シヴェ"
+    ],
+    "englishName": "Hare civet",
+    "originalName": "Civet de lièvre",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "フランス"
+      }
+    ],
+    "summary": "野うさぎを赤ワイン、ベーコン、玉ねぎ、香草と煮込み、血でソースにとろみをつけるフランスの代表的なジビエ料理。",
+    "menuDescription": "ぶつ切りの野うさぎを赤ワインで煮たもの。仕上げに血を加えるため、ソースは黒に近くつやがある。血を使わないものはジブロットと呼ぶ。",
+    "whatComesOut": [
+      "骨付きの野うさぎ肉",
+      "黒みがかった赤ワインソース",
+      "ベーコンと小玉ねぎ",
+      "じゃがいもや生パスタ"
+    ],
+    "tasteAndTexture": [
+      "血と赤ワインの深いこく",
+      "ほろりとほどける赤身",
+      "野性的な香りが長く残る"
+    ],
+    "orderAdvice": "濃い赤ワインと合わせて食べたい冬の一皿。香りが強いので、ジビエに慣れてからのほうが楽しめる。",
+    "caution": "血を使う。苦手な人は注文前に確認する。",
+    "similarItems": [
+      {
+        "id": "lievre-a-la-royale",
+        "name": "リエーヴル・ア・ラ・ロワイヤル",
+        "difference": "ロワイヤルは内臓やフォワグラも使い、さらに濃厚"
+      },
+      {
+        "id": "hasenpfeffer",
+        "name": "ハーゼンプフェファー",
+        "difference": "ハーゼンプフェファーはドイツ版で、酢の酸味が立つ"
+      }
+    ],
+    "relatedIds": [
+      "hare-meat",
+      "jugging",
+      "civet-de-sanglier"
+    ],
+    "source": [
+      "https://fr.wikipedia.org/wiki/Civet_de_li%C3%A8vre",
+      "https://fr.wikipedia.org/wiki/Civet"
+    ],
+    "tags": [
+      "フランス料理",
+      "主菜",
+      "ジビエ",
+      "煮込み",
+      "こってり",
+      "伝統料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "軽いサラダ",
+      "白身魚の蒸し物",
+      "さっぱりした料理"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手",
+      "血を使った料理が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 4,
+    "heavinessScore": 5,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/civet-de-lievre/1.webp"
+    ]
+  },
+  {
+    "id": "lievre-a-la-royale",
+    "name": "リエーヴル・ア・ラ・ロワイヤル",
+    "kana": "りえーゔる・あ・ら・ろわいやる",
+    "aliases": [
+      "野うさぎの王家風",
+      "野兎のロワイヤル"
+    ],
+    "englishName": "Hare à la royale",
+    "originalName": "Lièvre à la royale",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "フランス"
+      }
+    ],
+    "summary": "野うさぎを赤ワインで長時間煮込み、心臓や肝臓、血でソースを仕上げるフランス古典料理の最高峰。",
+    "menuDescription": "作り方には2つの流れがある。にんにくとエシャロットを多く使い、ほぐれるまで煮るものと、骨を抜いてフォワグラなどを詰め、筒状に巻くもの。",
+    "whatComesOut": [
+      "筒状に巻いた野うさぎ、またはほぐした煮込み",
+      "チョコレートのように黒いソース",
+      "フォワグラやトリュフ",
+      "根菜のピュレ"
+    ],
+    "tasteAndTexture": [
+      "血と内臓と赤ワインが重なる濃密な味",
+      "スプーンで切れる柔らかさ",
+      "長い余韻"
+    ],
+    "orderAdvice": "秋から冬に数日かけて仕込む店の看板料理。量が少なくても重いので、前菜は軽くするとよい。",
+    "caution": "血と内臓を使う。予約が必要な店も多い。",
+    "similarItems": [
+      {
+        "id": "civet-de-lievre",
+        "name": "シヴェ・ド・リエーヴル",
+        "difference": "シヴェは詰め物をしない、より素朴な煮込み"
+      },
+      {
+        "id": "salmis",
+        "name": "サルミ",
+        "difference": "サルミは主に野鳥を使う"
+      }
+    ],
+    "relatedIds": [
+      "hare-meat"
+    ],
+    "source": [
+      "https://fr.wikipedia.org/wiki/Li%C3%A8vre_%C3%A0_la_royale",
+      "https://en.wikipedia.org/wiki/Hare_%C3%A0_la_royale"
+    ],
+    "tags": [
+      "フランス料理",
+      "主菜",
+      "ジビエ",
+      "煮込み",
+      "こってり",
+      "宮廷料理",
+      "コース料理"
+    ],
+    "reverseKeywords": [
+      "軽いサラダ",
+      "あっさりした和食",
+      "白身魚"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手",
+      "血を使った料理が苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 5,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/lievre-a-la-royale/1.webp"
+    ]
+  },
+  {
+    "id": "civet-de-sanglier",
+    "name": "シヴェ・ド・サングリエ",
+    "kana": "しゔぇ・ど・さんぐりえ",
+    "aliases": [
+      "猪の赤ワイン煮込み"
+    ],
+    "englishName": "Wild boar civet",
+    "originalName": "Civet de sanglier",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "フランス"
+      }
+    ],
+    "summary": "猪を赤ワインに漬け込み、そのまま柔らかく煮込むフランスの冬のごちそう。",
+    "menuDescription": "締まって脂の少ない猪肉を、香味野菜と赤ワインで漬けてから煮る。年をとった猪ほど色も味も濃い。",
+    "whatComesOut": [
+      "大ぶりの猪肉",
+      "濃い赤ワインソース",
+      "ベーコン、玉ねぎ、きのこ",
+      "じゃがいもやポレンタ"
+    ],
+    "tasteAndTexture": [
+      "凝縮した赤身のうまみ",
+      "赤ワインの酸味と渋み",
+      "長く煮た繊維のほぐれる食感"
+    ],
+    "orderAdvice": "牛肉の赤ワイン煮が好きなら入りやすい。野うさぎのシヴェより香りは穏やか。",
+    "caution": "豚血などでとろみをつけることがある。",
+    "similarItems": [
+      {
+        "id": "civet-de-lievre",
+        "name": "シヴェ・ド・リエーヴル",
+        "difference": "野うさぎのほうが香りが強い"
+      },
+      {
+        "id": "coq-au-vin",
+        "name": "コック・オ・ヴァン",
+        "difference": "コック・オー・ヴァンは鶏の赤ワイン煮"
+      }
+    ],
+    "relatedIds": [
+      "wild-boar-meat",
+      "pappardelle-al-cinghiale"
+    ],
+    "source": [
+      "https://fr.wikipedia.org/wiki/Civet_de_sanglier",
+      "https://fr.wikipedia.org/wiki/Civet"
+    ],
+    "tags": [
+      "フランス料理",
+      "主菜",
+      "ジビエ",
+      "煮込み",
+      "こってり",
+      "郷土料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "軽いサラダ",
+      "魚の蒸し物",
+      "あっさりした料理"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/civet-de-sanglier/1.webp",
+      "/images/dishes/civet-de-sanglier/2.webp"
+    ]
+  },
+  {
+    "id": "civet-de-chevreuil",
+    "name": "シヴェ・ド・シュヴルイユ",
+    "kana": "しゔぇ・ど・しゅゔるいゆ",
+    "aliases": [
+      "のろ鹿の赤ワイン煮込み",
+      "鹿のシヴェ"
+    ],
+    "englishName": "Roe deer civet",
+    "originalName": "Civet de chevreuil",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "フランス"
+      }
+    ],
+    "summary": "のろ鹿の肩や首の肉を赤ワインで漬け、香味野菜とともに煮込むフランス料理。",
+    "menuDescription": "ローストに向かない部位をおいしく食べるための煮込み。仕上げに血や少量のチョコレート、ベリーのジャムを加える店もある。",
+    "whatComesOut": [
+      "角切りの鹿肉",
+      "つやのある赤ワインソース",
+      "きのこ、栗、小玉ねぎ"
+    ],
+    "tasteAndTexture": [
+      "きめ細かい赤身がほぐれる",
+      "赤ワインと胡椒の香り",
+      "鹿らしい軽い野性味"
+    ],
+    "orderAdvice": "シヴェの中では上品で、初めての人にも勧めやすい。",
+    "caution": "血でとろみをつけることがある。",
+    "similarItems": [
+      {
+        "id": "rehpfeffer",
+        "name": "レープフェファー",
+        "difference": "レープフェファーはドイツ語圏の同種の料理で、クリームを加えることがある"
+      },
+      {
+        "id": "civet-de-sanglier",
+        "name": "シヴェ・ド・サングリエ",
+        "difference": "猪は肉質が締まり、味が力強い"
+      }
+    ],
+    "relatedIds": [
+      "roe-deer-meat",
+      "sauce-poivrade"
+    ],
+    "source": [
+      "https://fr.wikipedia.org/wiki/Civet_de_chevreuil",
+      "https://de.wikipedia.org/wiki/Rehpfeffer"
+    ],
+    "tags": [
+      "フランス料理",
+      "主菜",
+      "ジビエ",
+      "煮込み",
+      "こってり",
+      "伝統料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "軽いサラダ",
+      "魚の蒸し物",
+      "あっさりした料理"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "salmis-de-palombe",
+    "name": "サルミ・ド・パロンブ",
+    "kana": "さるみ・ど・ぱろんぶ",
+    "aliases": [
+      "森鳩のサルミ"
+    ],
+    "englishName": "Wood pigeon salmis",
+    "originalName": "Salmis de palombe",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "フランス"
+      }
+    ],
+    "summary": "渡りの季節に獲った森鳩を軽く焼き、切り分けて赤ワインのソースで煮るフランス南西部の郷土料理。",
+    "menuDescription": "先に焼いて香ばしさを出し、ガラや内臓を使ったソースで煮上げる。同じ手法はきじや鴨にも使われる。",
+    "whatComesOut": [
+      "切り分けた森鳩",
+      "赤ワインと内臓のソース",
+      "生ハムや玉ねぎ",
+      "揚げたパン"
+    ],
+    "tasteAndTexture": [
+      "鉄分の強い赤身",
+      "内臓のこくがあるソース",
+      "胡椒と香草の香り"
+    ],
+    "orderAdvice": "森鳩猟の本場らしい秋の味。鳩を食べ慣れた人に向く。",
+    "caution": "野生の鳥なので散弾が残っていることがある。",
+    "similarItems": [
+      {
+        "id": "salmis",
+        "name": "サルミ",
+        "difference": "サルミは調理法の名で、野鳥全般に使う"
+      },
+      {
+        "id": "pigeon-pie",
+        "name": "ピジョンパイ",
+        "difference": "ピジョンパイは鳩をパイで包むイギリスの料理"
+      }
+    ],
+    "relatedIds": [
+      "wood-pigeon-meat"
+    ],
+    "source": [
+      "https://fr.wikipedia.org/wiki/Salmis_de_palombe",
+      "https://fr.wikipedia.org/wiki/Salmis"
+    ],
+    "tags": [
+      "フランス料理",
+      "主菜",
+      "ジビエ",
+      "ロースト",
+      "煮込み",
+      "こってり",
+      "郷土料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "軽いサラダ",
+      "くせのない鶏肉",
+      "魚料理"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "lapin-a-la-moutarde",
+    "name": "ラパン・ア・ラ・ムタルド",
+    "kana": "らぱん・あ・ら・むたるど",
+    "aliases": [
+      "うさぎのマスタード煮"
+    ],
+    "englishName": "Rabbit with mustard sauce",
+    "originalName": "Lapin à la moutarde",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "フランス"
+      }
+    ],
+    "summary": "うさぎをマスタードと白ワインで煮るブルゴーニュ生まれの家庭料理。ビストロの定番でもある。",
+    "menuDescription": "表面を焼いたうさぎを、ベーコン、玉ねぎ、きのこと一緒に煮て、マスタードとクリームでソースにまとめる。",
+    "whatComesOut": [
+      "骨付きのうさぎ肉",
+      "黄色みのあるマスタードソース",
+      "きのことベーコン",
+      "じゃがいもやパスタ"
+    ],
+    "tasteAndTexture": [
+      "マスタードのやわらかな酸味",
+      "クリームのこく",
+      "鶏に似た淡泊で柔らかい身"
+    ],
+    "orderAdvice": "うさぎを初めて食べる人に最も勧めやすい。辛みは加熱で飛び、ほとんど残らない。",
+    "caution": "使うのは多くが飼育されたうさぎ。小骨に注意する。",
+    "similarItems": [
+      {
+        "id": "gibelotte",
+        "name": "ジブロット",
+        "difference": "ジブロットはワインで煮る、クリームを使わない料理"
+      },
+      {
+        "id": "fricassee",
+        "name": "フリカッセ",
+        "difference": "フリカッセは白いソースの煮込みで、マスタードは主役にならない"
+      }
+    ],
+    "relatedIds": [
+      "rabbit-meat",
+      "lapin-a-la-tournaisienne"
+    ],
+    "source": [
+      "https://fr.wikipedia.org/wiki/Lapin_%C3%A0_la_moutarde"
+    ],
+    "tags": [
+      "フランス料理",
+      "主菜",
+      "ジビエ",
+      "煮込み",
+      "クリーミー",
+      "酸味",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "トマト味の料理",
+      "脂の濃い肉",
+      "辛い料理"
+    ],
+    "avoidedBy": [
+      "見た目が苦手",
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/lapin-a-la-moutarde/1.webp"
+    ]
+  },
+  {
+    "id": "gibelotte",
+    "name": "ジブロット",
+    "kana": "じぶろっと",
+    "aliases": [
+      "ラパン・アン・ジブロット",
+      "うさぎの白ワイン煮"
+    ],
+    "englishName": "Gibelotte",
+    "originalName": "Gibelotte de lapin",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "フランス"
+      }
+    ],
+    "summary": "うさぎをワインで煮るフランスの昔ながらの煮込み。19世紀のパリ郊外の食堂の名物としても知られる。",
+    "menuDescription": "うさぎをベーコンや玉ねぎと炒め、白または赤のワインときのこで煮る。シヴェと違い、血でとろみをつけない。",
+    "whatComesOut": [
+      "ぶつ切りのうさぎ肉",
+      "ワインの軽いソース",
+      "きのこ、ベーコン、小玉ねぎ"
+    ],
+    "tasteAndTexture": [
+      "ワインの軽い酸味",
+      "淡泊で柔らかい身",
+      "きのこのうまみ"
+    ],
+    "orderAdvice": "重くない煮込みを求めるときによい。店の献立ではうさぎの白ワイン煮と書かれることが多い。",
+    "caution": "カナダのケベック州では、同じ名前が魚と野菜の煮込みを指す。",
+    "similarItems": [
+      {
+        "id": "lapin-a-la-moutarde",
+        "name": "ラパン・ア・ラ・ムタルド",
+        "difference": "ムタルドはマスタードとクリームのソース"
+      },
+      {
+        "id": "cacciatore",
+        "name": "カチャトーラ",
+        "difference": "カチャトーラはトマトを使うことが多いイタリアの煮込み"
+      }
+    ],
+    "relatedIds": [
+      "rabbit-meat"
+    ],
+    "source": [
+      "https://fr.wikipedia.org/wiki/Gibelotte",
+      "https://fr.wikipedia.org/wiki/Civet_de_li%C3%A8vre"
+    ],
+    "tags": [
+      "フランス料理",
+      "主菜",
+      "ジビエ",
+      "きのこ",
+      "煮込み",
+      "あっさり",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "クリーム煮",
+      "脂の濃い肉",
+      "辛い料理"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gibelotte/1.webp"
+    ]
+  },
+  {
+    "id": "lapin-a-la-tournaisienne",
+    "name": "うさぎのトゥルネー風",
+    "kana": "うさぎのとぅるねーふう",
+    "aliases": [
+      "うさぎのプルーン煮",
+      "コネイン・メット・プライメン"
+    ],
+    "englishName": "Rabbit Tournai style",
+    "originalName": "Lapin à la tournaisienne",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ベルギー"
+      }
+    ],
+    "summary": "うさぎを玉ねぎとプルーンで甘く煮るベルギーの料理。トゥルネーでは1月の祝日「失われた月曜日」に食べる。",
+    "menuDescription": "トゥルネー風は水で煮るのが本来の形。フランデレン地方では、同じ組み合わせをビールで煮たものが冬の定番になっている。",
+    "whatComesOut": [
+      "骨付きのうさぎ肉",
+      "玉ねぎとプルーンの褐色のソース",
+      "じゃがいもやクロケット"
+    ],
+    "tasteAndTexture": [
+      "プルーンの深い甘み",
+      "玉ねぎのうまみ",
+      "柔らかい白身"
+    ],
+    "orderAdvice": "甘い肉料理が好きな人向け。ベルギービールを合わせると、甘みとよくなじむ。",
+    "caution": "ビールで煮たものは小麦や大麦を含む。",
+    "similarItems": [
+      {
+        "id": "lapin-a-la-moutarde",
+        "name": "ラパン・ア・ラ・ムタルド",
+        "difference": "ムタルドは酸味とクリーム、こちらはプルーンの甘み"
+      },
+      {
+        "id": "hazenpeper",
+        "name": "ハーゼンペーパー",
+        "difference": "ハーゼンペーパーは野うさぎを使い、香辛料が強い"
+      }
+    ],
+    "relatedIds": [
+      "rabbit-meat"
+    ],
+    "source": [
+      "https://fr.wikipedia.org/wiki/Lapin_%C3%A0_la_tournaisienne",
+      "https://nl.wikipedia.org/wiki/Konijn_met_pruimen"
+    ],
+    "tags": [
+      "ベルギー料理",
+      "主菜",
+      "ジビエ",
+      "果物",
+      "煮込み",
+      "甘み",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "酸味の強い料理",
+      "辛い料理",
+      "生の魚"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "perdrix-au-chou",
+    "name": "ペルドリ・オ・シュー",
+    "kana": "ぺるどり・お・しゅー",
+    "aliases": [
+      "山うずらとキャベツの煮込み",
+      "ペルドリ・オ・シュ"
+    ],
+    "englishName": "Partridge with cabbage",
+    "originalName": "Perdrix au chou",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "フランス"
+      }
+    ],
+    "summary": "山うずらをキャベツ、ベーコン、ソーセージと鍋で蒸し煮にするフランスの冬の田舎料理。",
+    "menuDescription": "ローストには硬い成鳥をおいしく食べる知恵から生まれた。鳥のだしと豚の脂を吸ったキャベツが、もう一つの主役になる。",
+    "whatComesOut": [
+      "丸ごと、または半身の山うずら",
+      "柔らかく煮たちりめんキャベツ",
+      "ベーコンとソーセージ",
+      "にんじん"
+    ],
+    "tasteAndTexture": [
+      "キャベツの甘み",
+      "燻製肉の塩気",
+      "ほろりとした野鳥の身"
+    ],
+    "orderAdvice": "野鳥の香りがキャベツでやわらぎ、見た目より食べやすい。寒い日の主菜に向く。",
+    "caution": "豚肉加工品を使う。野生の鳥は散弾が残っていることがある。",
+    "similarItems": [
+      {
+        "id": "choucroute-garnie",
+        "name": "シュークルート・ガルニ",
+        "difference": "シュークルートは発酵キャベツと豚肉の料理"
+      },
+      {
+        "id": "faisan-a-la-normande",
+        "name": "フザン・ア・ラ・ノルマンド",
+        "difference": "フザン・ア・ラ・ノルマンドはりんごとクリームで煮る"
+      }
+    ],
+    "relatedIds": [
+      "perdreau"
+    ],
+    "source": [
+      "https://dubocalalassiette.fr/blog/perdrix-au-chou-en-cocotte/",
+      "https://en.wikipedia.org/wiki/Grey_partridge"
+    ],
+    "tags": [
+      "フランス料理",
+      "主菜",
+      "ジビエ",
+      "野菜",
+      "煮込み",
+      "こってり",
+      "伝統料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "生の魚",
+      "辛い料理",
+      "軽いサラダ"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手",
+      "豚肉不可"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "faisan-a-la-normande",
+    "name": "フザン・ア・ラ・ノルマンド",
+    "kana": "ふざん・あ・ら・のるまんど",
+    "aliases": [
+      "きじのノルマンディー風",
+      "きじとりんごのクリーム煮"
+    ],
+    "englishName": "Pheasant Normandy style",
+    "originalName": "Faisan à la normande",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "フランス"
+      }
+    ],
+    "summary": "焼き色をつけたきじを、りんごとクリームとともに蒸し焼きにするノルマンディー風の料理。",
+    "menuDescription": "エスコフィエの料理書にも載る古典。バターで炒めたりんごを敷いた器にきじを入れ、クリームを加えて火を通す。りんごの蒸留酒で香りをつけることも多い。",
+    "whatComesOut": [
+      "切り分けたきじ肉",
+      "バターで炒めたりんご",
+      "クリームソース"
+    ],
+    "tasteAndTexture": [
+      "りんごの甘酸っぱさ",
+      "クリームとバターのこく",
+      "しっとりした淡泊な身"
+    ],
+    "orderAdvice": "きじのぱさつきを補う組み合わせで、初めてのジビエにも向く。",
+    "caution": "乳製品とアルコールを使う。",
+    "similarItems": [
+      {
+        "id": "perdrix-au-chou",
+        "name": "ペルドリ・オ・シュー",
+        "difference": "ペルドリ・オ・シューは山うずらをキャベツと煮る"
+      },
+      {
+        "id": "duck-a-lorange",
+        "name": "鴨のオレンジソース",
+        "difference": "鴨のオレンジソースは柑橘の酸味が主役"
+      }
+    ],
+    "relatedIds": [
+      "pheasant-meat"
+    ],
+    "source": [
+      "https://app.ckbk.com/recipe/esco04831c09s003ss002r016/faisan-a-la-normande",
+      "https://en.wikipedia.org/wiki/Common_pheasant"
+    ],
+    "tags": [
+      "フランス料理",
+      "主菜",
+      "ジビエ",
+      "果物",
+      "ロースト",
+      "クリーミー",
+      "甘み",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "辛い料理",
+      "酸味の強い料理",
+      "あっさりした和食"
+    ],
+    "avoidedBy": [
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "sauce-grand-veneur",
+    "name": "ソース・グラン・ヴヌール",
+    "kana": "そーす・ぐらん・ゔぬーる",
+    "aliases": [
+      "グランヴヌールソース",
+      "狩猟長風ソース"
+    ],
+    "englishName": "Grand Veneur sauce",
+    "originalName": "Sauce grand veneur",
+    "category": "ソース",
+    "regions": [
+      {
+        "country": "フランス"
+      }
+    ],
+    "summary": "赤ワインを煮詰め、赤すぐりのジュレで甘酸っぱく仕上げる、鹿などのジビエのためのソース。名前は「王家の狩猟長」の意味。",
+    "menuDescription": "赤ワイン、エシャロット、香草、酢、だしを煮詰め、最後にジュレとバターを加える。鹿のローストに添えられることが多い。",
+    "whatComesOut": [
+      "つやのある赤褐色のソース",
+      "鹿や猪のロースト",
+      "根菜やベリーの付け合わせ"
+    ],
+    "tasteAndTexture": [
+      "赤ワインの深い酸味",
+      "赤すぐりの甘み",
+      "胡椒とバターのこく"
+    ],
+    "orderAdvice": "「グラン・ヴヌール風」とあれば、甘酸っぱいソースの鹿料理と考えてよい。",
+    "caution": "バターと小麦粉を使うことが多い。",
+    "similarItems": [
+      {
+        "id": "sauce-poivrade",
+        "name": "ソース・ポワヴラード",
+        "difference": "ポワヴラードは胡椒が主役で、ジュレを入れない"
+      },
+      {
+        "id": "cumberland-sauce",
+        "name": "カンバーランドソース",
+        "difference": "カンバーランドソースは冷たいまま添えるイギリスのソース"
+      }
+    ],
+    "relatedIds": [
+      "roe-deer-meat",
+      "rehruecken"
+    ],
+    "source": [
+      "https://fr.wikipedia.org/wiki/Sauce_grand_veneur"
+    ],
+    "tags": [
+      "フランス料理",
+      "ソース",
+      "ジビエ",
+      "果物",
+      "煮込み",
+      "こってり",
+      "甘み",
+      "酸味"
+    ],
+    "reverseKeywords": [
+      "さっぱりした塩味",
+      "醤油味",
+      "辛いソース"
+    ],
+    "avoidedBy": [
+      "アルコール不可"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sauce-grand-veneur/1.webp"
+    ]
+  },
+  {
+    "id": "sauce-poivrade",
+    "name": "ソース・ポワヴラード",
+    "kana": "そーす・ぽわゔらーど",
+    "aliases": [
+      "ポワヴラードソース",
+      "胡椒ソース"
+    ],
+    "englishName": "Poivrade sauce",
+    "originalName": "Sauce poivrade",
+    "category": "ソース",
+    "regions": [
+      {
+        "country": "フランス"
+      }
+    ],
+    "summary": "砕いた胡椒を効かせ、香味野菜とワイン、酢を煮詰めたフランスの古典ソース。中世の胡椒ソースに起源がある。",
+    "menuDescription": "鹿や猪などの赤身に合わせる。グラン・ヴヌールなど、ほかのジビエ用ソースの土台にもなる。",
+    "whatComesOut": [
+      "濃い褐色のソース",
+      "粗く砕いた胡椒",
+      "鹿や牛のロースト"
+    ],
+    "tasteAndTexture": [
+      "胡椒の香りと軽い刺激",
+      "酢とワインの酸味",
+      "だしの深いうまみ"
+    ],
+    "orderAdvice": "甘いソースが苦手な人が鹿料理を選ぶなら、こちらのソースがよい。",
+    "caution": "小麦粉やバターを使うことが多い。",
+    "similarItems": [
+      {
+        "id": "sauce-grand-veneur",
+        "name": "ソース・グラン・ヴヌール",
+        "difference": "グラン・ヴヌールは赤すぐりのジュレで甘みを加える"
+      },
+      {
+        "id": "demiglace",
+        "name": "デミグラス",
+        "difference": "ドミグラスは胡椒や酸味が目立たない"
+      }
+    ],
+    "relatedIds": [
+      "civet-de-chevreuil",
+      "venison"
+    ],
+    "source": [
+      "https://fr.wikipedia.org/wiki/Sauce_poivrade"
+    ],
+    "tags": [
+      "フランス料理",
+      "ソース",
+      "スパイス",
+      "煮込み",
+      "こってり",
+      "酸味",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "甘いソース",
+      "クリームソース",
+      "醤油味"
+    ],
+    "avoidedBy": [
+      "アルコール不可"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/sauce-poivrade/1.webp"
+    ]
+  },
+  {
+    "id": "game-pie",
+    "name": "ゲームパイ",
+    "kana": "げーむぱい",
+    "aliases": [
+      "ジビエパイ",
+      "狩猟肉のパイ"
+    ],
+    "englishName": "Game pie",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "イギリス"
+      }
+    ],
+    "summary": "きじ、鹿、うさぎなど狩猟肉を合わせてパイ生地で包み焼くイギリスの料理。ヴィクトリア朝には凝った型と飾りで豪華さを競った。",
+    "menuDescription": "冷やして切り分ける固い生地のものと、シチュー状の具に生地をかぶせて焼く温かいものがある。",
+    "whatComesOut": [
+      "切り分けたパイ",
+      "数種類の狩猟肉",
+      "肉汁のゼリーやグレービー",
+      "ピクルスやチャツネ"
+    ],
+    "tasteAndTexture": [
+      "混ざり合った肉の濃いうまみ",
+      "香ばしい生地",
+      "香草と胡椒の香り"
+    ],
+    "orderAdvice": "一度に数種類のジビエを試せる。冷製は前菜やピクニック、温製は主菜に向く。",
+    "caution": "豚の脂やベーコンを加えることが多い。",
+    "similarItems": [
+      {
+        "id": "rabbit-pie",
+        "name": "ラビットパイ",
+        "difference": "ラビットパイはうさぎだけを使う家庭的なパイ"
+      },
+      {
+        "id": "meat-pie",
+        "name": "ミートパイ",
+        "difference": "ミートパイは牛や羊のひき肉が中心"
+      }
+    ],
+    "relatedIds": [
+      "pheasant-meat",
+      "venison",
+      "pigeon-pie"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Game_pie"
+    ],
+    "tags": [
+      "イギリス料理",
+      "主菜",
+      "ジビエ",
+      "小麦",
+      "焼き物",
+      "こってり",
+      "サクサク",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "あっさりした料理",
+      "魚介料理",
+      "生野菜"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "rabbit-pie",
+    "name": "ラビットパイ",
+    "kana": "らびっとぱい",
+    "aliases": [
+      "うさぎのパイ"
+    ],
+    "englishName": "Rabbit pie",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "イギリス"
+      },
+      {
+        "country": "アメリカ"
+      }
+    ],
+    "summary": "うさぎの肉を玉ねぎ、セロリ、にんじんとグレービーで煮て、パイ生地で包み焼くイギリスとアメリカの家庭料理。",
+    "menuDescription": "手に入りやすい野生のうさぎを使う料理で、アメリカ開拓時代の日々の食事でもあった。",
+    "whatComesOut": [
+      "深皿で焼いたパイ",
+      "うさぎと野菜のグレービー",
+      "マッシュポテトや青豆"
+    ],
+    "tasteAndTexture": [
+      "淡泊なうさぎのうまみ",
+      "とろみのあるやさしいソース",
+      "さっくりした生地"
+    ],
+    "orderAdvice": "チキンポットパイが好きなら違和感なく食べられる。",
+    "caution": "小骨が残ることがある。",
+    "similarItems": [
+      {
+        "id": "game-pie",
+        "name": "ゲームパイ",
+        "difference": "ゲームパイは複数の狩猟肉を使う"
+      },
+      {
+        "id": "pot-pie",
+        "name": "ポットパイ",
+        "difference": "ポットパイは鶏肉が定番"
+      }
+    ],
+    "relatedIds": [
+      "rabbit-meat"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Rabbit_pie"
+    ],
+    "tags": [
+      "イギリス料理",
+      "アメリカ料理",
+      "主菜",
+      "ジビエ",
+      "小麦",
+      "焼き物",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "あっさりした料理",
+      "魚介料理",
+      "生野菜"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/rabbit-pie/1.webp"
+    ]
+  },
+  {
+    "id": "pigeon-pie",
+    "name": "ピジョンパイ",
+    "kana": "ぴじょんぱい",
+    "aliases": [
+      "鳩のパイ"
+    ],
+    "englishName": "Pigeon pie",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "イギリス"
+      },
+      {
+        "country": "フランス"
+      }
+    ],
+    "summary": "鳩の肉をベーコンや玉ねぎと合わせてパイ生地で焼いた料理。17世紀の料理書にも記録がある。",
+    "menuDescription": "胸肉をグレービーで煮てから生地をかぶせて焼く。森鳩を使うと赤身の濃い味になる。",
+    "whatComesOut": [
+      "焼きたてのパイ",
+      "赤身の鳩肉",
+      "ベーコンときのこのグレービー"
+    ],
+    "tasteAndTexture": [
+      "鉄分のある濃い赤身",
+      "ベーコンの塩気",
+      "香ばしい生地"
+    ],
+    "orderAdvice": "鳩をまるごと出されるのが苦手な人には、パイのほうが食べやすい。",
+    "caution": "野生の鳥は散弾や小骨が残っていることがある。",
+    "similarItems": [
+      {
+        "id": "game-pie",
+        "name": "ゲームパイ",
+        "difference": "ゲームパイはきじや鹿など複数の狩猟肉を合わせる"
+      },
+      {
+        "id": "rook-pie",
+        "name": "ルークパイ",
+        "difference": "ルークパイはミヤマガラスのひなを使う"
+      }
+    ],
+    "relatedIds": [
+      "wood-pigeon-meat",
+      "game-pie"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Pigeon_pie"
+    ],
+    "tags": [
+      "イギリス料理",
+      "フランス料理",
+      "主菜",
+      "ジビエ",
+      "小麦",
+      "焼き物",
+      "こってり",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "あっさりした料理",
+      "魚介料理",
+      "生野菜"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pigeon-pie/1.webp"
+    ]
+  },
+  {
+    "id": "rook-pie",
+    "name": "ルークパイ",
+    "kana": "るーくぱい",
+    "aliases": [
+      "カラスのパイ",
+      "ミヤマガラスのパイ"
+    ],
+    "englishName": "Rook pie",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "イギリス"
+      }
+    ],
+    "summary": "ミヤマガラスの若鳥を使うイングランドの古いパイ。16世紀には記録があり、今も北部の一部でまれに食べられる。",
+    "menuDescription": "使うのはほぼ胸肉だけ。ほかの部位は硬く苦いとされる。ゆで卵を一緒に包むこともある。",
+    "whatComesOut": [
+      "胸肉を詰めたパイ",
+      "ゆで卵",
+      "あっさりしたグレービー"
+    ],
+    "tasteAndTexture": [
+      "鳩に似た赤身",
+      "やや野性的な香り",
+      "卵のやさしい味"
+    ],
+    "orderAdvice": "店で見かけることはほぼない歴史的な料理。第二次大戦の配給時代に一時見直された。",
+    "similarItems": [
+      {
+        "id": "pigeon-pie",
+        "name": "ピジョンパイ",
+        "difference": "ピジョンパイは鳩を使い、今も食べられている"
+      },
+      {
+        "id": "game-pie",
+        "name": "ゲームパイ",
+        "difference": "ゲームパイはきじや鹿が中心"
+      }
+    ],
+    "relatedIds": [
+      "wood-pigeon-meat"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Rook_pie"
+    ],
+    "tags": [
+      "イギリス料理",
+      "主菜",
+      "ジビエ",
+      "小麦",
+      "焼き物",
+      "郷土料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "あっさりした料理",
+      "魚介料理",
+      "生野菜"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "roast-grouse",
+    "name": "ローストグルーズ",
+    "kana": "ろーすとぐるーず",
+    "aliases": [
+      "雷鳥のロースト"
+    ],
+    "englishName": "Roast grouse",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "イギリス",
+        "locality": "スコットランド"
+      }
+    ],
+    "summary": "8月12日の解禁とともに食べ始める、赤身のライチョウの丸焼き。イギリスのジビエの季節を告げる料理。",
+    "menuDescription": "腹にタイムやジュニパーを入れ、赤みを残して焼く。ブレッドソースと薄切りの揚げポテト（ゲームチップス）を添えるのが伝統。",
+    "whatComesOut": [
+      "1羽丸ごとのロースト",
+      "ブレッドソース",
+      "ゲームチップス",
+      "クレソンと肉汁のソース"
+    ],
+    "tasteAndTexture": [
+      "濃い赤身のうまみとほろ苦さ",
+      "皮の香ばしさ",
+      "ブレッドソースのやさしい味"
+    ],
+    "orderAdvice": "1人1羽が目安。香りの強さは熟成の長さで変わるので、控えめがよければ解禁直後のものを頼む。",
+    "caution": "散弾が残っていることがある。",
+    "similarItems": [
+      {
+        "id": "red-grouse",
+        "name": "グルーズ",
+        "difference": "グルーズは鳥そのものの名前"
+      },
+      {
+        "id": "perdreau",
+        "name": "ペルドロー",
+        "difference": "ペルドローのローストは香りが穏やか"
+      }
+    ],
+    "relatedIds": [
+      "bread-sauce"
+    ],
+    "source": [
+      "https://www.greatbritishchefs.com/recipes/roast-grouse-with-game-chips-recipe",
+      "https://greatbritishchefs.com/features/best-grouse-recipes",
+      "https://en.wikipedia.org/wiki/Red_grouse"
+    ],
+    "tags": [
+      "イギリス料理",
+      "主菜",
+      "ジビエ",
+      "ロースト",
+      "香ばしい",
+      "季節料理",
+      "伝統料理",
+      "コース料理"
+    ],
+    "reverseKeywords": [
+      "くせのない鶏肉",
+      "甘い料理",
+      "魚料理"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "umble-pie",
+    "name": "アンブルパイ",
+    "kana": "あんぶるぱい",
+    "aliases": [
+      "ハンブルパイ",
+      "鹿の内臓パイ"
+    ],
+    "englishName": "Umble pie",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "イギリス"
+      }
+    ],
+    "summary": "鹿などの内臓を刻んで包んだ中世イングランドのパイ。「屈辱に甘んじる」を意味する英語 eat humble pie の語源になった。",
+    "menuDescription": "心臓、肝臓などを牛脂や干し果物、香辛料と混ぜて焼く。現在は内臓の代わりにひき肉を使う再現料理もある。",
+    "whatComesOut": [
+      "深皿のパイ",
+      "刻んだ内臓の具",
+      "干しぶどうや香辛料"
+    ],
+    "tasteAndTexture": [
+      "レバーのこく",
+      "香辛料と果物の甘い香り",
+      "重めの生地"
+    ],
+    "orderAdvice": "歴史料理の催しなどで出会う一品。ハギスが好きなら楽しめる。",
+    "caution": "内臓を使う。",
+    "similarItems": [
+      {
+        "id": "haggis",
+        "name": "ハギス",
+        "difference": "ハギスは羊の内臓を胃袋に詰めてゆでる"
+      },
+      {
+        "id": "steak-and-kidney-pie",
+        "name": "ステーキ・アンド・キドニー・パイ",
+        "difference": "ステーキ・アンド・キドニー・パイは牛肉と腎臓を使う"
+      }
+    ],
+    "relatedIds": [
+      "venison"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Humble_pie",
+      "https://en.wikipedia.org/wiki/Game_pie"
+    ],
+    "tags": [
+      "イギリス料理",
+      "主菜",
+      "ジビエ",
+      "小麦",
+      "焼き物",
+      "こってり",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "あっさりした料理",
+      "魚介料理",
+      "生野菜"
+    ],
+    "avoidedBy": [
+      "内臓が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "hasenpfeffer",
+    "name": "ハーゼンプフェファー",
+    "kana": "はーぜんぷふぇふぁー",
+    "aliases": [
+      "野うさぎの胡椒煮込み"
+    ],
+    "englishName": "Hasenpfeffer",
+    "originalName": "Hasenpfeffer",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ドイツ"
+      }
+    ],
+    "summary": "野うさぎの前足や胸、内臓などを胡椒と香辛料で煮るドイツの煮込み。ローストに向かない部位を使い切る料理。",
+    "menuDescription": "酢やワインで漬けた肉を煮込み、本来は血でとろみをつける。飼育されたうさぎで作ることも多い。",
+    "whatComesOut": [
+      "骨付きの野うさぎ肉",
+      "濃い褐色の酸味あるソース",
+      "団子やシュペッツレ",
+      "赤キャベツ"
+    ],
+    "tasteAndTexture": [
+      "酢とワインの酸味",
+      "胡椒とクローブの香り",
+      "ほぐれる赤身"
+    ],
+    "orderAdvice": "ザワーブラーテンの酸味が好きなら合う。付け合わせは団子を選ぶとソースを楽しめる。",
+    "caution": "血や内臓を使うことがある。",
+    "similarItems": [
+      {
+        "id": "civet-de-lievre",
+        "name": "シヴェ・ド・リエーヴル",
+        "difference": "シヴェは酸味より赤ワインのこくが前に出る"
+      },
+      {
+        "id": "dippehas",
+        "name": "ディッペハス",
+        "difference": "ディッペハスは鍋ごとオーブンで蒸し焼きにする"
+      }
+    ],
+    "relatedIds": [
+      "hare-meat",
+      "hazenpeper"
+    ],
+    "source": [
+      "https://de.wikipedia.org/wiki/Hasenpfeffer",
+      "https://de.wikipedia.org/wiki/Pfeffer_%28Gericht%29"
+    ],
+    "tags": [
+      "ドイツ料理",
+      "主菜",
+      "ジビエ",
+      "スパイス",
+      "煮込み",
+      "こってり",
+      "酸味",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "軽いサラダ",
+      "白身魚",
+      "甘い料理"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 1
+  },
+  {
+    "id": "dippehas",
+    "name": "ディッペハス",
+    "kana": "でぃっぺはす",
+    "aliases": [
+      "ディッベハス",
+      "野うさぎの壺焼き"
+    ],
+    "englishName": "Dippehas",
+    "originalName": "Dibbehas",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ドイツ",
+        "locality": "ヘッセン州"
+      }
+    ],
+    "summary": "漬け込んだ若い野うさぎを、陶器の壺に入れてオーブンで蒸し煮にするヘッセンとラインヘッセンの郷土料理。",
+    "menuDescription": "名前は方言で「壺の野うさぎ」。豚バラ肉や黒パンを重ね、赤ワインとともにふたをして長く火を入れる。",
+    "whatComesOut": [
+      "陶器の壺で煮た野うさぎ",
+      "黒パンでとろみのついたソース",
+      "じゃがいもの団子"
+    ],
+    "tasteAndTexture": [
+      "黒パンの香ばしい甘み",
+      "赤ワインの深み",
+      "柔らかくほどける赤身"
+    ],
+    "orderAdvice": "ワインの産地らしい冬の料理。フランクフルト周辺の秋冬の献立で探すとよい。",
+    "caution": "豚肉と小麦を使うことが多い。",
+    "similarItems": [
+      {
+        "id": "hasenpfeffer",
+        "name": "ハーゼンプフェファー",
+        "difference": "ハーゼンプフェファーは胡椒と酸味が強い"
+      },
+      {
+        "id": "jugging",
+        "name": "ジャギング／シヴェ",
+        "difference": "ジャギングはイギリスの壺煮"
+      }
+    ],
+    "relatedIds": [
+      "hare-meat"
+    ],
+    "source": [
+      "https://de.wikipedia.org/wiki/Dibbehas"
+    ],
+    "tags": [
+      "ドイツ料理",
+      "主菜",
+      "ジビエ",
+      "煮込み",
+      "こってり",
+      "郷土料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "軽いサラダ",
+      "白身魚",
+      "あっさりした料理"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手",
+      "豚肉不可"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "rehpfeffer",
+    "name": "レープフェファー",
+    "kana": "れーぷふぇふぁー",
+    "aliases": [
+      "のろ鹿の胡椒煮込み"
+    ],
+    "englishName": "Roe deer pepper stew",
+    "originalName": "Rehpfeffer",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ドイツ"
+      },
+      {
+        "country": "スイス"
+      }
+    ],
+    "summary": "のろ鹿の肩、首、胸の肉を漬け込み、胡椒を効かせて煮るドイツ語圏の秋の料理。",
+    "menuDescription": "赤ワインの漬け汁で煮て、血でとろみをつけ、クリームでまろやかにする。スイスでは秋のジビエの季節の定番。",
+    "whatComesOut": [
+      "角切りの鹿肉",
+      "褐色のクリーム入りソース",
+      "シュペッツレ",
+      "赤キャベツと栗"
+    ],
+    "tasteAndTexture": [
+      "胡椒と赤ワインの香り",
+      "クリームのまろやかさ",
+      "きめ細かい赤身"
+    ],
+    "orderAdvice": "秋のスイスやドイツ南部で見つけたら試したい。血が気になる人は使っているか聞くとよい。",
+    "caution": "豚血と乳製品を使うことがある。",
+    "similarItems": [
+      {
+        "id": "civet-de-chevreuil",
+        "name": "シヴェ・ド・シュヴルイユ",
+        "difference": "シヴェはフランス版で、クリームを入れないことが多い"
+      },
+      {
+        "id": "hasenpfeffer",
+        "name": "ハーゼンプフェファー",
+        "difference": "ハーゼンプフェファーは野うさぎを使う"
+      }
+    ],
+    "relatedIds": [
+      "roe-deer-meat",
+      "rotkohl"
+    ],
+    "source": [
+      "https://de.wikipedia.org/wiki/Rehpfeffer",
+      "https://de.wikipedia.org/wiki/Pfeffer_%28Gericht%29"
+    ],
+    "tags": [
+      "ドイツ料理",
+      "スイス料理",
+      "主菜",
+      "ジビエ",
+      "煮込み",
+      "こってり",
+      "クリーミー",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "軽いサラダ",
+      "魚料理",
+      "あっさりした料理"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 1
+  },
+  {
+    "id": "wildschweinbraten",
+    "name": "ヴィルトシュヴァインブラーテン",
+    "kana": "ゔぃるとしゅゔぁいんぶらーてん",
+    "aliases": [
+      "猪のロースト"
+    ],
+    "englishName": "Roast wild boar",
+    "originalName": "Wildschweinbraten",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ドイツ"
+      },
+      {
+        "country": "オーストリア"
+      }
+    ],
+    "summary": "香草やジュニパーで味をつけた猪の塊肉を、赤ワインと野菜とともにじっくり焼くドイツの秋冬の料理。",
+    "menuDescription": "若い猪の肩やももが好まれる。焼き汁を煮詰めてソースにし、こけももの甘煮を添える。",
+    "whatComesOut": [
+      "厚切りの猪肉",
+      "赤ワインの焼き汁ソース",
+      "団子やシュペッツレ",
+      "赤キャベツとこけもも"
+    ],
+    "tasteAndTexture": [
+      "豚より濃い赤身の味",
+      "ジュニパーの森を思わせる香り",
+      "こけももの甘酸っぱさ"
+    ],
+    "orderAdvice": "シュヴァイネブラーテンが好きなら次に試したい一皿。クリスマスの食卓にも並ぶ。",
+    "caution": "野生の猪は中心まで火を通したものを食べる。",
+    "similarItems": [
+      {
+        "id": "schweinebraten",
+        "name": "シュヴァイネブラーテン",
+        "difference": "シュヴァイネブラーテンは豚肉を使い、ビールのソースも多い"
+      },
+      {
+        "id": "hirschgulasch",
+        "name": "ヒルシュグーラシュ",
+        "difference": "ヒルシュグーラシュは鹿の煮込み"
+      }
+    ],
+    "relatedIds": [
+      "wild-boar-meat",
+      "rotkohl",
+      "juniper-berry"
+    ],
+    "source": [
+      "https://de.wikipedia.org/wiki/Wildschweinfleisch",
+      "https://de.wikipedia.org/wiki/Wildbret"
+    ],
+    "tags": [
+      "ドイツ料理",
+      "オーストリア料理",
+      "主菜",
+      "ジビエ",
+      "ロースト",
+      "こってり",
+      "ジューシー",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "軽いサラダ",
+      "魚料理",
+      "生もの"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "hirschgulasch",
+    "name": "ヒルシュグーラシュ",
+    "kana": "ひるしゅぐーらしゅ",
+    "aliases": [
+      "鹿のグーラッシュ",
+      "鹿肉の煮込み"
+    ],
+    "englishName": "Venison goulash",
+    "originalName": "Hirschgulasch",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ドイツ"
+      },
+      {
+        "country": "オーストリア"
+      }
+    ],
+    "summary": "鹿の角切り肉を玉ねぎと赤ワインで煮込む、ドイツやオーストリアの山の料理。",
+    "menuDescription": "牛のグーラッシュを鹿に置き換えたもので、パプリカを控えめにし、ジュニパーやこけももで風味をつけることが多い。",
+    "whatComesOut": [
+      "角切りの鹿肉",
+      "濃い赤ワインソース",
+      "パンの団子やシュペッツレ",
+      "赤キャベツ"
+    ],
+    "tasteAndTexture": [
+      "牛の煮込みに近い親しみやすさ",
+      "鹿の深いうまみ",
+      "こけももの甘酸っぱさ"
+    ],
+    "orderAdvice": "煮込みで香りが和らぐため、鹿が初めての人に向く。山小屋や郷土料理店の定番。",
+    "caution": "小麦粉でとろみをつけることが多い。",
+    "similarItems": [
+      {
+        "id": "goulash",
+        "name": "グーラッシュ",
+        "difference": "グーラッシュはハンガリー発祥で、牛肉とパプリカが主役"
+      },
+      {
+        "id": "rehpfeffer",
+        "name": "レープフェファー",
+        "difference": "レープフェファーは胡椒と血を使う古風な煮込み"
+      }
+    ],
+    "relatedIds": [
+      "venison",
+      "rotkohl"
+    ],
+    "source": [
+      "https://de.wikipedia.org/wiki/Gulasch",
+      "https://de.wikipedia.org/wiki/Wildbret"
+    ],
+    "tags": [
+      "ドイツ料理",
+      "オーストリア料理",
+      "主菜",
+      "ジビエ",
+      "煮込み",
+      "こってり",
+      "家庭料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "軽いサラダ",
+      "魚料理",
+      "生もの"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 4,
+    "spicinessScore": 1
+  },
+  {
+    "id": "rehruecken",
+    "name": "レーリュッケン",
+    "kana": "れーりゅっけん",
+    "aliases": [
+      "のろ鹿の背肉のロースト",
+      "鹿の鞍下肉"
+    ],
+    "englishName": "Saddle of venison",
+    "originalName": "Rehrücken",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ドイツ"
+      },
+      {
+        "country": "オーストリア"
+      }
+    ],
+    "summary": "のろ鹿の背肉を骨付きのまま焼く、ドイツ語圏の宴席料理。洋梨にこけももを詰めて添える「バーデン・バーデン風」が有名。",
+    "menuDescription": "最も柔らかい部位を使い、中心を赤く残して焼く。スウェーデンにも同じ部位のローストがある。",
+    "whatComesOut": [
+      "骨に沿って切り分けた背肉",
+      "赤ワインとこけもものソース",
+      "洋梨のこけもも詰め",
+      "シュペッツレやきのこ"
+    ],
+    "tasteAndTexture": [
+      "絹のように柔らかい赤身",
+      "軽い野性味",
+      "果実の甘酸っぱさ"
+    ],
+    "orderAdvice": "鹿料理で一番柔らかいものを食べたいときに。2人前から受ける店が多い。",
+    "caution": "同じ名前のチョコレートケーキがあり、菓子店の「レーリュッケン」はそちらを指す。",
+    "similarItems": [
+      {
+        "id": "roe-deer-meat",
+        "name": "のろ鹿（シュヴルイユ）",
+        "difference": "のろ鹿は肉そのものの名前"
+      },
+      {
+        "id": "hirschgulasch",
+        "name": "ヒルシュグーラシュ",
+        "difference": "ヒルシュグーラシュは角切りの煮込み"
+      }
+    ],
+    "relatedIds": [
+      "sauce-grand-veneur",
+      "lingonberry-jam"
+    ],
+    "source": [
+      "https://www.kuechengoetter.de/rezepte/download/Rehruecken-mit-Preiselbeer-Sauce-22054.pdf",
+      "https://de.wikipedia.org/wiki/Rehr%C3%BCcken",
+      "https://sv.wikipedia.org/wiki/R%C3%A5djurssadel"
+    ],
+    "tags": [
+      "ドイツ料理",
+      "オーストリア料理",
+      "主菜",
+      "ジビエ",
+      "ロースト",
+      "ジューシー",
+      "季節料理",
+      "コース料理"
+    ],
+    "reverseKeywords": [
+      "煮込み料理",
+      "魚料理",
+      "脂の濃い肉"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "baerenschinken",
+    "name": "ベーレンシンケン",
+    "kana": "べーれんしんけん",
+    "aliases": [
+      "熊のハム"
+    ],
+    "englishName": "Bear ham",
+    "originalName": "Bärenschinken",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      },
+      {
+        "area": "東ヨーロッパ"
+      }
+    ],
+    "summary": "熊のもも肉を豚のハムと同じように塩漬けにし、燻製や乾燥で仕上げたもの。",
+    "menuDescription": "薄く切って前菜にする。ロシアや東ヨーロッパの一部、北米で作られ、ゆでて食べるものもある。",
+    "whatComesOut": [
+      "薄切りの濃い赤色のハム",
+      "ピクルスやマスタード",
+      "ライ麦パン"
+    ],
+    "tasteAndTexture": [
+      "燻製の強い香り",
+      "塩気と濃い赤身のうまみ",
+      "締まった噛みごたえ"
+    ],
+    "orderAdvice": "珍しい前菜として少量を分け合うのがよい。",
+    "caution": "旋毛虫は燻製や塩漬け、乾燥では死なないことがある。加熱していないものは避ける。",
+    "similarItems": [
+      {
+        "id": "bear-meat",
+        "name": "熊肉",
+        "difference": "熊肉は日本では鍋にすることが多い"
+      },
+      {
+        "id": "schwarzwalder-schinken",
+        "name": "シュヴァルツヴェルダー・シンケン",
+        "difference": "シュヴァルツヴェルダー・シンケンは豚もも肉の燻製ハム"
+      }
+    ],
+    "relatedIds": [
+      "mocetta"
+    ],
+    "source": [
+      "https://de.wikipedia.org/wiki/B%C3%A4renschinken",
+      "https://de.wikipedia.org/wiki/B%C3%A4renfleisch"
+    ],
+    "tags": [
+      "ロシア料理",
+      "前菜",
+      "ジビエ",
+      "燻製",
+      "発酵",
+      "こってり",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "あっさりした料理",
+      "鶏肉",
+      "魚料理"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "hazenpeper",
+    "name": "ハーゼンペーパー",
+    "kana": "はーぜんぺーぱー",
+    "aliases": [
+      "オランダ風野うさぎの煮込み"
+    ],
+    "englishName": "Dutch hare stew",
+    "originalName": "Hazenpeper",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "オランダ"
+      }
+    ],
+    "summary": "赤ワインに漬けた野うさぎのもも肉を、ベーコン、玉ねぎ、香草とともに煮込むオランダの冬の料理。",
+    "menuDescription": "ローリエやタイム、ジュニパーで香りをつける。オランダでは名前のとおり胡椒を効かせ、クリスマスにも食べる。",
+    "whatComesOut": [
+      "ほぐれた野うさぎ肉",
+      "濃い赤ワインソース",
+      "赤キャベツとりんご",
+      "じゃがいものピュレ"
+    ],
+    "tasteAndTexture": [
+      "野うさぎの濃いうまみ",
+      "胡椒とジュニパーの香り",
+      "ベーコンの塩気"
+    ],
+    "orderAdvice": "ほぐした肉で出ることが多く、骨付きより食べやすい。",
+    "caution": "豚肉加工品を使う。",
+    "similarItems": [
+      {
+        "id": "hasenpfeffer",
+        "name": "ハーゼンプフェファー",
+        "difference": "ハーゼンプフェファーはドイツ版で酸味が強い"
+      },
+      {
+        "id": "lapin-a-la-tournaisienne",
+        "name": "うさぎのトゥルネー風",
+        "difference": "トゥルネー風は飼いうさぎとプルーンの甘い煮込み"
+      }
+    ],
+    "relatedIds": [
+      "hare-meat",
+      "rotkohl"
+    ],
+    "source": [
+      "https://nl.wikipedia.org/wiki/Hazenpeper"
+    ],
+    "tags": [
+      "オランダ料理",
+      "主菜",
+      "ジビエ",
+      "スパイス",
+      "煮込み",
+      "こってり",
+      "伝統料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "軽いサラダ",
+      "魚料理",
+      "甘い料理"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 1
+  },
+  {
+    "id": "coniglio-all-ischitana",
+    "name": "コニーリョ・アッリスキターナ",
+    "kana": "こにーりょ・ありすきたーな",
+    "aliases": [
+      "うさぎのイスキア風"
+    ],
+    "englishName": "Ischian-style rabbit",
+    "originalName": "Coniglio all'ischitana",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "イタリア",
+        "locality": "カンパーニャ州"
+      }
+    ],
+    "summary": "うさぎをにんにく、ミニトマト、白ワインと土鍋で煮るイスキア島の名物料理。",
+    "menuDescription": "島で育てたうさぎを焼きつけ、地元の白ワインと香草で煮る。残ったソースはブカティーニにからめて先に出す。",
+    "whatComesOut": [
+      "骨付きのうさぎ肉",
+      "ミニトマトの軽いソース",
+      "ソースをからめたブカティーニ"
+    ],
+    "tasteAndTexture": [
+      "にんにくと香草の香り",
+      "トマトの甘酸っぱさ",
+      "香ばしく柔らかい身"
+    ],
+    "orderAdvice": "島を訪れたら、日曜の昼食の定番として予約して食べたい。パスタと合わせて2皿楽しめる。",
+    "caution": "唐辛子を少し使う。飼育されたうさぎが中心。",
+    "similarItems": [
+      {
+        "id": "coniglio-alla-ligure",
+        "name": "コニーリョ・アッラ・リーグレ",
+        "difference": "リグーリア風はオリーブと松の実を使う"
+      },
+      {
+        "id": "cacciatore",
+        "name": "カチャトーラ",
+        "difference": "カチャトーラは鶏が多く、トマトが濃い"
+      }
+    ],
+    "relatedIds": [
+      "rabbit-meat"
+    ],
+    "source": [
+      "https://it.wikipedia.org/wiki/Coniglio_all%27ischitana"
+    ],
+    "tags": [
+      "イタリア料理",
+      "主菜",
+      "ジビエ",
+      "野菜",
+      "煮込み",
+      "香ばしい",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "クリーム煮",
+      "脂の濃い肉",
+      "生の魚"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 1
+  },
+  {
+    "id": "coniglio-alla-ligure",
+    "name": "コニーリョ・アッラ・リーグレ",
+    "kana": "こにーりょ・あっら・りーぐれ",
+    "aliases": [
+      "うさぎのリグーリア風",
+      "うさぎとオリーブの煮込み"
+    ],
+    "englishName": "Ligurian-style rabbit",
+    "originalName": "Coniglio alla ligure",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "イタリア",
+        "locality": "リグーリア州"
+      }
+    ],
+    "summary": "うさぎをワイン、オリーブ、松の実、香草で煮るリグーリア州の伝統料理。",
+    "menuDescription": "小粒のオリーブと松の実を加え、ローズマリーやタイムで香りをつける。本来はすりつぶしたレバーでソースにこくを出す。",
+    "whatComesOut": [
+      "骨付きのうさぎ肉",
+      "小粒の黒オリーブと松の実",
+      "ワインと香草のソース"
+    ],
+    "tasteAndTexture": [
+      "オリーブの塩気",
+      "松の実のこく",
+      "香草が香る淡泊な身"
+    ],
+    "orderAdvice": "トマトを使わない軽い煮込み。同じ州のロッセーゼやヴェルメンティーノとよく合う。",
+    "caution": "松の実を使う。オリーブに種が残ることがある。",
+    "similarItems": [
+      {
+        "id": "coniglio-all-ischitana",
+        "name": "コニーリョ・アッリスキターナ",
+        "difference": "イスキア風はミニトマトとにんにくが主役"
+      },
+      {
+        "id": "gibelotte",
+        "name": "ジブロット",
+        "difference": "ジブロットはきのことベーコンで煮る"
+      }
+    ],
+    "relatedIds": [
+      "rabbit-meat"
+    ],
+    "source": [
+      "https://it.wikipedia.org/wiki/Coniglio_alla_ligure"
+    ],
+    "tags": [
+      "イタリア料理",
+      "主菜",
+      "ジビエ",
+      "ナッツ",
+      "ハーブ",
+      "煮込み",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "トマト味の料理",
+      "クリーム煮",
+      "辛い料理"
+    ],
+    "avoidedBy": [
+      "見た目が苦手",
+      "ナッツアレルギー"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/coniglio-alla-ligure/1.webp"
+    ]
+  },
+  {
+    "id": "pappardelle-al-cinghiale",
+    "name": "猪のパッパルデッレ",
+    "kana": "いのししのぱっぱるでっれ",
+    "aliases": [
+      "パッパルデッレ・アル・チンギアーレ",
+      "猪のラグーパスタ"
+    ],
+    "englishName": "Pappardelle with wild boar ragù",
+    "originalName": "Pappardelle al cinghiale",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "イタリア",
+        "locality": "トスカーナ州"
+      }
+    ],
+    "summary": "赤ワインで煮込んだ猪のラグーを、幅広の卵麺パッパルデッレにからめるマレンマ地方の料理。",
+    "menuDescription": "猪肉を赤ワインと香味野菜に半日ほど漬けてから、トマトとともにじっくり煮る。幅の広い麺が重いソースをしっかり受け止める。",
+    "whatComesOut": [
+      "幅広の卵入りパスタ",
+      "粗く刻んだ猪のラグー",
+      "ローズマリーやローリエの香り"
+    ],
+    "tasteAndTexture": [
+      "猪の濃いうまみ",
+      "赤ワインとトマトの酸味",
+      "もっちりした麺"
+    ],
+    "orderAdvice": "イタリアのジビエの入門に最適。トスカーナの食堂ならほぼ間違いなくある。",
+    "caution": "小麦と卵を使う。",
+    "similarItems": [
+      {
+        "id": "pappardelle-alla-lepre",
+        "name": "野うさぎのパッパルデッレ",
+        "difference": "野うさぎのパッパルデッレは香りがより強い"
+      },
+      {
+        "id": "ragu",
+        "name": "ラグー",
+        "difference": "ラグーは肉の煮込みソース全般を指す"
+      }
+    ],
+    "relatedIds": [
+      "wild-boar-meat",
+      "pappardelle"
+    ],
+    "source": [
+      "https://it.wikipedia.org/wiki/Pappardelle_al_cinghiale"
+    ],
+    "tags": [
+      "イタリア料理",
+      "パスタ",
+      "ジビエ",
+      "小麦",
+      "煮込み",
+      "こってり",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "クリームパスタ",
+      "魚介のパスタ",
+      "冷たい麺"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pappardelle-al-cinghiale/1.webp"
+    ]
+  },
+  {
+    "id": "pappardelle-alla-lepre",
+    "name": "野うさぎのパッパルデッレ",
+    "kana": "のうさぎのぱっぱるでっれ",
+    "aliases": [
+      "パッパルデッレ・アッラ・レープレ"
+    ],
+    "englishName": "Pappardelle with hare sauce",
+    "originalName": "Pappardelle alla lepre",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "イタリア",
+        "locality": "トスカーナ州"
+      }
+    ],
+    "summary": "野うさぎを赤ワインと香味野菜で煮てほぐし、幅広のパスタにからめるトスカーナの古典的な一皿。",
+    "menuDescription": "昔は血でソースを仕上げたが、今はトマトを使い、血を入れない作り方も多い。",
+    "whatComesOut": [
+      "幅広の卵入りパスタ",
+      "ほぐした野うさぎの濃いソース",
+      "香草"
+    ],
+    "tasteAndTexture": [
+      "野うさぎの鉄分ある深い味",
+      "赤ワインのこく",
+      "つるりとした幅広の麺"
+    ],
+    "orderAdvice": "野うさぎを試すなら、煮込みより穏やかなパスタから入るとよい。",
+    "caution": "小麦と卵を使う。内臓や血を加える店もある。",
+    "similarItems": [
+      {
+        "id": "pappardelle-al-cinghiale",
+        "name": "猪のパッパルデッレ",
+        "difference": "猪は脂があり、香りは野うさぎより穏やか"
+      },
+      {
+        "id": "civet-de-lievre",
+        "name": "シヴェ・ド・リエーヴル",
+        "difference": "シヴェは野うさぎを主菜として食べる煮込み"
+      }
+    ],
+    "relatedIds": [
+      "hare-meat",
+      "pappardelle"
+    ],
+    "source": [
+      "https://www.visittuscany.com/en/recipes/the-recipe-for-pappardelle-alla-lepre-with-hare/",
+      "https://en.wikipedia.org/wiki/Hare"
+    ],
+    "tags": [
+      "イタリア料理",
+      "パスタ",
+      "ジビエ",
+      "小麦",
+      "煮込み",
+      "こってり",
+      "伝統料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "クリームパスタ",
+      "魚介のパスタ",
+      "冷たい麺"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "cinghiale-in-dolceforte",
+    "name": "猪のドルチェフォルテ",
+    "kana": "いのししのどるちぇふぉるて",
+    "aliases": [
+      "チンギアーレ・イン・ドルチェフォルテ",
+      "猪のチョコレートソース煮"
+    ],
+    "englishName": "Wild boar in dolceforte sauce",
+    "originalName": "Cinghiale in dolceforte",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "イタリア",
+        "locality": "トスカーナ州"
+      }
+    ],
+    "summary": "猪の煮込みに、チョコレート、酢、松の実、干しぶどう、果物の砂糖漬けのソースを合わせるトスカーナの古い料理。",
+    "menuDescription": "ルネサンス期のフィレンツェの甘酸っぱい味つけを伝える。カカオの苦みでソースに深みが出る。",
+    "whatComesOut": [
+      "柔らかく煮た猪肉",
+      "黒くつやのある甘酸っぱいソース",
+      "松の実と干しぶどう",
+      "ポレンタ"
+    ],
+    "tasteAndTexture": [
+      "甘みと酢の酸味の対比",
+      "カカオのほろ苦さ",
+      "木の実の食感"
+    ],
+    "orderAdvice": "デザートのような甘さではなく、隠し味に近い。珍しい味を求める人向け。",
+    "caution": "松の実を使う。",
+    "similarItems": [
+      {
+        "id": "conejo-al-chocolate",
+        "name": "うさぎのチョコレート煮",
+        "difference": "うさぎのチョコレート煮はカタルーニャの料理"
+      },
+      {
+        "id": "mole",
+        "name": "モーレ",
+        "difference": "モレはメキシコの唐辛子とカカオのソース"
+      }
+    ],
+    "relatedIds": [
+      "wild-boar-meat",
+      "agrodolce"
+    ],
+    "source": [
+      "https://www.visittuscany.com/it/ricette/la-ricetta-del-cinghiale-in-dolceforte/"
+    ],
+    "tags": [
+      "イタリア料理",
+      "主菜",
+      "ジビエ",
+      "ナッツ",
+      "煮込み",
+      "甘み",
+      "酸味",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "塩味だけの焼き肉",
+      "軽いサラダ",
+      "魚料理"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手",
+      "ナッツアレルギー"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "polenta-e-osei",
+    "name": "ポレンタ・エ・オゼイ",
+    "kana": "ぽれんた・え・おぜい",
+    "aliases": [
+      "小鳥とポレンタ"
+    ],
+    "englishName": "Polenta with small birds",
+    "originalName": "Polenta e osei",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "イタリア",
+        "locality": "ヴェネト州"
+      },
+      {
+        "country": "イタリア",
+        "locality": "ロンバルディア州"
+      }
+    ],
+    "summary": "串焼きにした小鳥を、とうもろこし粉のポレンタにのせる北イタリアの猟師料理。",
+    "menuDescription": "小鳥を豚の背脂やセージと交互に串に刺し、暖炉の火や鍋で焼く。落ちた脂と焼き汁をポレンタにかける。",
+    "whatComesOut": [
+      "丸ごと焼いた小鳥",
+      "黄色いポレンタ",
+      "背脂とセージ",
+      "焼き汁"
+    ],
+    "tasteAndTexture": [
+      "脂とセージの香ばしさ",
+      "小鳥の濃い赤身",
+      "ポレンタの素朴な甘み"
+    ],
+    "orderAdvice": "現在はうずらや小ぶりの肉で作る店が多い。食べる前に鳥の種類を確かめるとよい。",
+    "caution": "ベルガモの菓子店にある同名のものは、小鳥の飾りをのせた甘いケーキ。",
+    "similarItems": [
+      {
+        "id": "spiedo-bresciano",
+        "name": "スピエド・ブレシャーノ",
+        "difference": "スピエド・ブレシャーノは大きな串で何時間も焼く"
+      },
+      {
+        "id": "suzume-yaki",
+        "name": "すずめ焼き",
+        "difference": "すずめ焼きは醤油だれで焼く日本の小鳥料理"
+      }
+    ],
+    "relatedIds": [
+      "polenta",
+      "quail-meat"
+    ],
+    "source": [
+      "https://it.wikipedia.org/wiki/Polenta_e_osei"
+    ],
+    "tags": [
+      "イタリア料理",
+      "主菜",
+      "ジビエ",
+      "グリル",
+      "香ばしい",
+      "郷土料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "軽いサラダ",
+      "魚料理",
+      "くせのない料理"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "lepre-in-salmi",
+    "name": "レープレ・イン・サルミ",
+    "kana": "れーぷれ・いん・さるみ",
+    "aliases": [
+      "野うさぎのサルミ"
+    ],
+    "englishName": "Hare in salmì",
+    "originalName": "Lepre in salmì",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "イタリア",
+        "locality": "北部"
+      }
+    ],
+    "summary": "野うさぎを赤ワインと香辛料に長く漬け、その漬け汁で煮込む北イタリアの料理。",
+    "menuDescription": "サルミは野性的な香りを和らげるための調理法で、鹿やカモシカにも使う。野菜ごと裏ごししたソースがなめらか。",
+    "whatComesOut": [
+      "柔らかく煮た野うさぎ",
+      "なめらかな赤ワインソース",
+      "ポレンタ"
+    ],
+    "tasteAndTexture": [
+      "クローブやシナモンの香り",
+      "赤ワインの深いこく",
+      "ほぐれる赤身"
+    ],
+    "orderAdvice": "ポレンタと食べるのが基本。寒い時期の山の食堂で探したい。",
+    "caution": "内臓を加えることがある。",
+    "similarItems": [
+      {
+        "id": "salmis",
+        "name": "サルミ",
+        "difference": "フランスのサルミは焼いた野鳥をソースで煮る"
+      },
+      {
+        "id": "civet-de-lievre",
+        "name": "シヴェ・ド・リエーヴル",
+        "difference": "シヴェは血でとろみをつける"
+      }
+    ],
+    "relatedIds": [
+      "hare-meat",
+      "polenta"
+    ],
+    "source": [
+      "https://it.wikipedia.org/wiki/Salm%C3%AC",
+      "https://en.wikipedia.org/wiki/Hare"
+    ],
+    "tags": [
+      "イタリア料理",
+      "主菜",
+      "ジビエ",
+      "スパイス",
+      "煮込み",
+      "マリネ",
+      "こってり",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "軽いサラダ",
+      "魚料理",
+      "くせのない鶏肉"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 4,
+    "heavinessScore": 5,
+    "spicinessScore": 0
+  },
+  {
+    "id": "mocetta",
+    "name": "モチェッタ",
+    "kana": "もちぇった",
+    "aliases": [
+      "モツェッタ",
+      "カモシカの生ハム"
+    ],
+    "englishName": "Mocetta",
+    "originalName": "Motsetta",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "イタリア",
+        "locality": "ヴァッレ・ダオスタ州"
+      }
+    ],
+    "summary": "赤身の肉をにんにくや山の香草とともに塩漬けし、乾燥させたヴァッレ・ダオスタ州の生ハム。",
+    "menuDescription": "かつてはアイベックスやカモシカのもも肉で作った。現在は牛肉が多いが、カモシカや鹿のものは特に好まれる。",
+    "whatComesOut": [
+      "薄切りの濃い赤色の肉",
+      "黒パンとバター",
+      "はちみつや栗"
+    ],
+    "tasteAndTexture": [
+      "山の香草の香り",
+      "締まった赤身のうまみ",
+      "脂が少なくすっきり"
+    ],
+    "orderAdvice": "盛り合わせの1品として頼みやすい。カモシカ（camoscio）と書かれていれば珍しいほう。",
+    "caution": "加熱していない肉製品なので、妊娠中は避ける。",
+    "similarItems": [
+      {
+        "id": "bresaola",
+        "name": "ブレザオラ",
+        "difference": "ブレザオラは牛の赤身で、香草の香りは控えめ"
+      },
+      {
+        "id": "speck-alto-adige",
+        "name": "スペック・アルト・アディジェ",
+        "difference": "スペックは豚もも肉の軽い燻製"
+      }
+    ],
+    "relatedIds": [
+      "baerenschinken"
+    ],
+    "source": [
+      "https://it.wikipedia.org/wiki/Motsetta"
+    ],
+    "tags": [
+      "イタリア料理",
+      "前菜",
+      "ジビエ",
+      "牛肉",
+      "ハーブ",
+      "あっさり",
+      "伝統料理",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "温かい煮込み",
+      "脂の多いサラミ",
+      "甘い料理"
+    ],
+    "avoidedBy": [
+      "生肉が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mocetta/1.webp"
+    ]
+  },
+  {
+    "id": "spiedo-bresciano",
+    "name": "スピエド・ブレシャーノ",
+    "kana": "すぴえど・ぶれしゃーの",
+    "aliases": [
+      "ブレシア風串焼き"
+    ],
+    "englishName": "Brescian spit roast",
+    "originalName": "Spiedo bresciano",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "イタリア",
+        "locality": "ロンバルディア州"
+      }
+    ],
+    "summary": "豚肉、鶏やうさぎ、小鳥などを大きな串に刺し、バターをかけながら何時間も焼くブレシアの日曜のごちそう。",
+    "menuDescription": "猟の獲物を焼く料理が始まり。薄切りのじゃがいもとセージを肉の間にはさみ、ゆっくり回して焼く。",
+    "whatComesOut": [
+      "串から外した数種類の肉",
+      "焼いたじゃがいもとセージ",
+      "ポレンタ",
+      "溶けたバター"
+    ],
+    "tasteAndTexture": [
+      "バターとセージの香ばしさ",
+      "外は香ばしく中は柔らかい",
+      "肉ごとの味の違い"
+    ],
+    "orderAdvice": "仕込みに時間がかかり、予約制の店が多い。数人で囲むのに向く。",
+    "caution": "野鳥の提供には規制があり、入れない店が多い。",
+    "similarItems": [
+      {
+        "id": "polenta-e-osei",
+        "name": "ポレンタ・エ・オゼイ",
+        "difference": "ポレンタ・エ・オゼイは小鳥だけの料理"
+      },
+      {
+        "id": "porchetta",
+        "name": "ポルケッタ",
+        "difference": "ポルケッタは子豚の丸焼き"
+      }
+    ],
+    "relatedIds": [
+      "polenta",
+      "rabbit-meat"
+    ],
+    "source": [
+      "https://it.wikipedia.org/wiki/Spiedo_bresciano"
+    ],
+    "tags": [
+      "イタリア料理",
+      "主菜",
+      "ジビエ",
+      "豚肉",
+      "炭火焼き",
+      "香ばしい",
+      "ジューシー",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "軽いサラダ",
+      "魚料理",
+      "あっさりした煮物"
+    ],
+    "avoidedBy": [
+      "豚肉不可"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/spiedo-bresciano/1.webp"
+    ]
+  },
+  {
+    "id": "tonno-di-coniglio",
+    "name": "トンノ・ディ・コニーリョ",
+    "kana": "とんの・でぃ・こにーりょ",
+    "aliases": [
+      "うさぎのツナ風",
+      "うさぎのオイル漬け"
+    ],
+    "englishName": "Rabbit \"tuna\"",
+    "originalName": "Tonno di coniglio",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "イタリア",
+        "locality": "ピエモンテ州"
+      }
+    ],
+    "summary": "ゆでたうさぎをほぐし、オリーブオイルとセージに漬けたピエモンテ州の前菜。魚は入らないが、ツナに似ることからこの名がある。",
+    "menuDescription": "保存食として生まれ、瓶詰めで数か月もつ。冷たいまま葉野菜やパンにのせて食べる。",
+    "whatComesOut": [
+      "ほぐしたうさぎの油漬け",
+      "セージとにんにく",
+      "葉野菜や薄切りパン"
+    ],
+    "tasteAndTexture": [
+      "しっとりした淡泊な身",
+      "オリーブオイルのまろやかさ",
+      "セージの香り"
+    ],
+    "orderAdvice": "うさぎの姿が見えず、味も軽いので抵抗のある人に勧めやすい。",
+    "similarItems": [
+      {
+        "id": "confit",
+        "name": "コンフィ",
+        "difference": "コンフィは脂の中で加熱する調理法"
+      },
+      {
+        "id": "lapin-a-la-moutarde",
+        "name": "ラパン・ア・ラ・ムタルド",
+        "difference": "ムタルドは温かい煮込み"
+      }
+    ],
+    "relatedIds": [
+      "rabbit-meat"
+    ],
+    "source": [
+      "https://it.wikipedia.org/wiki/Tonno_di_coniglio"
+    ],
+    "tags": [
+      "イタリア料理",
+      "前菜",
+      "ジビエ",
+      "ハーブ",
+      "マリネ",
+      "あっさり",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "温かい煮込み",
+      "クリーム料理",
+      "脂の濃い肉"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tonno-di-coniglio/1.webp"
+    ]
+  },
+  {
+    "id": "conejo-al-chocolate",
+    "name": "うさぎのチョコレート煮",
+    "kana": "うさぎのちょこれーとに",
+    "aliases": [
+      "コニーユ・アム・ショコラータ",
+      "コネホ・アル・チョコラテ"
+    ],
+    "englishName": "Rabbit with chocolate",
+    "originalName": "Conill amb xocolata",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "スペイン",
+        "locality": "カタルーニャ"
+      }
+    ],
+    "summary": "うさぎをワインで煮て、アーモンドや揚げパン、うさぎのレバーとチョコレートをすりつぶしたペーストで仕上げるカタルーニャの煮込み。",
+    "menuDescription": "すりつぶした「ピカーダ」でとろみとこくを出すのがカタルーニャ流。チョコレートは甘さ控えめのものを使う。",
+    "whatComesOut": [
+      "骨付きのうさぎ肉",
+      "褐色のとろみあるソース",
+      "砕いたアーモンド"
+    ],
+    "tasteAndTexture": [
+      "カカオのほろ苦さとこく",
+      "ワインとサフランの香り",
+      "柔らかく淡泊な身"
+    ],
+    "orderAdvice": "甘い料理ではない。モレやドルチェフォルテに興味があるなら試したい。",
+    "caution": "アーモンドと小麦を使う。",
+    "similarItems": [
+      {
+        "id": "cinghiale-in-dolceforte",
+        "name": "猪のドルチェフォルテ",
+        "difference": "ドルチェフォルテは酢の酸味と甘みが強い"
+      },
+      {
+        "id": "mole",
+        "name": "モーレ",
+        "difference": "モレは唐辛子の辛みがある"
+      }
+    ],
+    "relatedIds": [
+      "rabbit-meat"
+    ],
+    "source": [
+      "https://es.wikipedia.org/wiki/Conejo_al_chocolate",
+      "https://ca.wikipedia.org/wiki/Conill_amb_xocolata"
+    ],
+    "tags": [
+      "スペイン料理",
+      "主菜",
+      "ジビエ",
+      "ナッツ",
+      "煮込み",
+      "こってり",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "軽いサラダ",
+      "魚介料理",
+      "トマト味の料理"
+    ],
+    "avoidedBy": [
+      "見た目が苦手",
+      "ナッツアレルギー"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/conejo-al-chocolate/1.webp"
+    ]
+  },
+  {
+    "id": "gazpacho-manchego",
+    "name": "ガスパチョ・マンチェゴ",
+    "kana": "がすぱちょ・まんちぇご",
+    "aliases": [
+      "ガリアーノス",
+      "ラ・マンチャ風ガスパチョ"
+    ],
+    "englishName": "Gazpacho manchego",
+    "originalName": "Gazpachos manchegos",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "スペイン",
+        "locality": "カスティーリャ＝ラ・マンチャ"
+      }
+    ],
+    "summary": "うさぎや山うずらを煮た汁で、薄い無発酵パンを煮込むラ・マンチャの羊飼いの料理。冷たいトマトスープのガスパチョとは別物。",
+    "menuDescription": "ちぎった平たいパンが肉のだしを吸い、幅広の麺のようになる。きのこやかたつむりを加える地域もある。",
+    "whatComesOut": [
+      "うさぎや鳥のほぐし身",
+      "だしを吸った平たいパン",
+      "きのことトマト、香草"
+    ],
+    "tasteAndTexture": [
+      "獲物のだしの濃いうまみ",
+      "もちっとした生地",
+      "タイムの香り"
+    ],
+    "orderAdvice": "温かく腹にたまる冬向けの料理。暑い日に冷たいスープを期待して頼まないよう注意。",
+    "caution": "小麦を使う。",
+    "similarItems": [
+      {
+        "id": "gazpacho",
+        "name": "ガスパチョ",
+        "difference": "ガスパチョは冷たいトマトのスープ"
+      },
+      {
+        "id": "arroz-con-liebre",
+        "name": "アロス・コン・リエブレ",
+        "difference": "アロス・コン・リエブレは米で煮る"
+      }
+    ],
+    "relatedIds": [
+      "rabbit-meat",
+      "perdreau"
+    ],
+    "source": [
+      "https://es.wikipedia.org/wiki/Gazpachos_manchegos",
+      "https://en.wikipedia.org/wiki/Torta_de_gazpacho"
+    ],
+    "tags": [
+      "スペイン料理",
+      "主菜",
+      "ジビエ",
+      "小麦",
+      "煮込み",
+      "もちもち",
+      "伝統料理",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "冷たいスープ",
+      "魚介料理",
+      "生野菜"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gazpacho-manchego/1.webp"
+    ]
+  },
+  {
+    "id": "perdiz-escabechada",
+    "name": "ペルディス・エスカベチャーダ",
+    "kana": "ぺるでぃす・えすかべちゃーだ",
+    "aliases": [
+      "山うずらのエスカベチェ",
+      "ペルディス・エン・エスカベチェ"
+    ],
+    "englishName": "Pickled partridge",
+    "originalName": "Perdiz escabechada",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "スペイン"
+      }
+    ],
+    "summary": "山うずらを油、酢、ワイン、香草で煮て、そのまま漬けて味をなじませるカスティーリャの料理。",
+    "menuDescription": "保存のための調理法で、温かくても冷たくても食べられる。缶詰や瓶詰めも広く売られている。",
+    "whatComesOut": [
+      "酢の効いた煮汁に浸した山うずら",
+      "玉ねぎとにんじん",
+      "ローリエと粒胡椒"
+    ],
+    "tasteAndTexture": [
+      "まろやかな酢の酸味",
+      "しっとりした淡泊な身",
+      "香草の香り"
+    ],
+    "orderAdvice": "酸味で野鳥の香りが和らぐため、初めてでも食べやすい。冷製の前菜やサラダで選ぶとよい。",
+    "caution": "野生の鳥は散弾や小骨が残っていることがある。",
+    "similarItems": [
+      {
+        "id": "escabeche",
+        "name": "エスカベッシュ",
+        "difference": "エスカベッシュは魚を使うことも多い調理法"
+      },
+      {
+        "id": "perdrix-au-chou",
+        "name": "ペルドリ・オ・シュー",
+        "difference": "ペルドリ・オ・シューは温かいキャベツの煮込み"
+      }
+    ],
+    "relatedIds": [
+      "perdreau"
+    ],
+    "source": [
+      "https://es.wikipedia.org/wiki/Perdiz_escabechada",
+      "https://es.wikipedia.org/wiki/Escabeche"
+    ],
+    "tags": [
+      "スペイン料理",
+      "前菜",
+      "ジビエ",
+      "野菜",
+      "マリネ",
+      "酸味",
+      "あっさり",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "温かいクリーム煮",
+      "脂の濃い肉",
+      "甘い料理"
+    ],
+    "avoidedBy": [
+      "酸味が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "conejo-en-salmorejo",
+    "name": "コネホ・エン・サルモレホ",
+    "kana": "こねほ・えん・さるもれほ",
+    "aliases": [
+      "うさぎのサルモレホ漬け"
+    ],
+    "englishName": "Canarian rabbit in salmorejo",
+    "originalName": "Conejo en salmorejo",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "スペイン",
+        "locality": "カナリア諸島"
+      }
+    ],
+    "summary": "にんにく、パプリカ、酢などのたれに漬けたうさぎを揚げ焼きし、漬けだれで軽く煮るカナリア諸島の名物。",
+    "menuDescription": "ここでのサルモレホは肉を漬けるたれのことで、アンダルシアの冷たいトマトスープとは無関係。",
+    "whatComesOut": [
+      "香ばしく焼いた骨付きうさぎ",
+      "赤いにんにくだれ",
+      "皺の寄った塩ゆでじゃがいも"
+    ],
+    "tasteAndTexture": [
+      "パプリカとにんにくの香り",
+      "酢のほどよい酸味",
+      "表面は香ばしく中は柔らかい"
+    ],
+    "orderAdvice": "カナリア諸島ならじゃがいもの料理と一緒に頼みたい。味つけがはっきりしていて食べやすい。",
+    "similarItems": [
+      {
+        "id": "salmorejo",
+        "name": "サルモレホ",
+        "difference": "サルモレホはコルドバの冷たいトマトスープ"
+      },
+      {
+        "id": "perdiz-escabechada",
+        "name": "ペルディス・エスカベチャーダ",
+        "difference": "エスカベチェは酢の漬け汁に浸したまま食べる"
+      }
+    ],
+    "relatedIds": [
+      "rabbit-meat"
+    ],
+    "source": [
+      "https://es.wikipedia.org/wiki/Conejo_en_salmorejo"
+    ],
+    "tags": [
+      "スペイン料理",
+      "主菜",
+      "ジビエ",
+      "スパイス",
+      "マリネ",
+      "揚げ物",
+      "香ばしい",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "クリーム煮",
+      "甘い料理",
+      "生の魚"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/conejo-en-salmorejo/1.webp"
+    ]
+  },
+  {
+    "id": "arroz-con-liebre",
+    "name": "アロス・コン・リエブレ",
+    "kana": "あろす・こん・りえぶれ",
+    "aliases": [
+      "野うさぎの炊き込みご飯",
+      "アロス・コン・コネホ"
+    ],
+    "englishName": "Rice with hare",
+    "originalName": "Arroz con liebre",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "スペイン",
+        "locality": "カスティーリャ＝ラ・マンチャ"
+      }
+    ],
+    "summary": "野うさぎのだしで米を炊く、カスティーリャの伝統的な米料理。ムルシアやアリカンテではうさぎとかたつむりで作る。",
+    "menuDescription": "赤ピーマン、トマト、にんにく、白ワインと一緒に煮た肉の汁で米を炊く。汁気を残す仕上げもある。",
+    "whatComesOut": [
+      "野うさぎの骨付き肉",
+      "だしを吸った米",
+      "赤ピーマンとトマト"
+    ],
+    "tasteAndTexture": [
+      "野うさぎの濃いだし",
+      "トマトの甘酸っぱさ",
+      "芯の残る米の食感"
+    ],
+    "orderAdvice": "パエリアが好きで肉の濃い味を求める人に向く。注文から時間がかかることが多い。",
+    "similarItems": [
+      {
+        "id": "paella",
+        "name": "パエリア",
+        "difference": "パエリアの元祖もうさぎと鶏を使うが、米は汁気がなくなるまで炊く"
+      },
+      {
+        "id": "gazpacho-manchego",
+        "name": "ガスパチョ・マンチェゴ",
+        "difference": "ガスパチョ・マンチェゴは米でなく平たいパンを使う"
+      }
+    ],
+    "relatedIds": [
+      "hare-meat",
+      "rabbit-meat"
+    ],
+    "source": [
+      "https://es.wikipedia.org/wiki/Arroz_con_liebre",
+      "https://en.wikipedia.org/wiki/Hare"
+    ],
+    "tags": [
+      "スペイン料理",
+      "ご飯もの",
+      "ジビエ",
+      "米",
+      "野菜",
+      "煮込み",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "魚介のパエリア",
+      "冷たい料理",
+      "クリームリゾット"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/arroz-con-liebre/1.webp"
+    ]
+  },
+  {
+    "id": "coelho-a-cacador",
+    "name": "コエーリョ・ア・カサドール",
+    "kana": "こえーりょ・あ・かさどーる",
+    "aliases": [
+      "うさぎの猟師風",
+      "ポルトガル風うさぎの煮込み"
+    ],
+    "englishName": "Hunter-style rabbit",
+    "originalName": "Coelho à caçador",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ポルトガル"
+      }
+    ],
+    "summary": "うさぎを赤ワイン、玉ねぎ、トマト、生ハムと煮るポルトガルの猟師風の煮込み。",
+    "menuDescription": "にんにくやローリエを入れたワインに漬けてから煮る。血を加えてソースを濃くする作り方もある。",
+    "whatComesOut": [
+      "骨付きのうさぎ肉",
+      "赤ワインとトマトのソース",
+      "じゃがいもや米、揚げたパン"
+    ],
+    "tasteAndTexture": [
+      "ワインとトマトの酸味",
+      "生ハムの塩気とうまみ",
+      "柔らかく煮えた身"
+    ],
+    "orderAdvice": "カチャトーラが好きなら気に入るはず。ポルトガルの赤ワインと合わせたい。",
+    "caution": "血を使う店もある。",
+    "similarItems": [
+      {
+        "id": "cacciatore",
+        "name": "カチャトーラ",
+        "difference": "カチャトーラは同じ猟師風の意味を持つイタリア料理"
+      },
+      {
+        "id": "stuffat-tal-fenek",
+        "name": "ストゥファット・タル・フェネク",
+        "difference": "マルタの煮込みは国民食とされる"
+      }
+    ],
+    "relatedIds": [
+      "rabbit-meat"
+    ],
+    "source": [
+      "https://www.e-konomista.pt/coelho-a-cacador/",
+      "https://en.wikipedia.org/wiki/Rabbit"
+    ],
+    "tags": [
+      "ポルトガル料理",
+      "主菜",
+      "ジビエ",
+      "野菜",
+      "煮込み",
+      "こってり",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "クリーム煮",
+      "魚介料理",
+      "冷たい料理"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "stuffat-tal-fenek",
+    "name": "ストゥファット・タル・フェネク",
+    "kana": "すとぅふぁっと・たる・ふぇねく",
+    "aliases": [
+      "マルタ風うさぎの煮込み",
+      "フェンカータ"
+    ],
+    "englishName": "Maltese rabbit stew",
+    "originalName": "Stuffat tal-Fenek",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "マルタ"
+      }
+    ],
+    "summary": "うさぎをワイン、トマト、にんにく、ローリエで煮込むマルタの国民的料理。",
+    "menuDescription": "騎士団の時代の狩猟制限への抵抗から広まったという話が伝わる。ソースを先にパスタにかけ、続けて肉と野菜を食べることも多い。",
+    "whatComesOut": [
+      "骨付きのうさぎ肉",
+      "赤ワインとトマトのソース",
+      "ソースをからめたスパゲッティ",
+      "じゃがいも"
+    ],
+    "tasteAndTexture": [
+      "トマトと赤ワインの深い味",
+      "クローブのほのかな香り",
+      "柔らかな身"
+    ],
+    "orderAdvice": "マルタへ行ったら一度は食べたい料理。大皿を囲むうさぎの宴「フェンカータ」で頼むと雰囲気もよい。",
+    "similarItems": [
+      {
+        "id": "kouneli-stifado",
+        "name": "クネリ・スティファド",
+        "difference": "スティファドは小玉ねぎとシナモンの甘い香り"
+      },
+      {
+        "id": "coniglio-all-ischitana",
+        "name": "コニーリョ・アッリスキターナ",
+        "difference": "イスキア風もソースをパスタに使う"
+      }
+    ],
+    "relatedIds": [
+      "rabbit-meat"
+    ],
+    "source": [
+      "https://mt.wikipedia.org/wiki/Stuffat_tal-Fenek",
+      "https://en.wikipedia.org/wiki/Rabbit"
+    ],
+    "tags": [
+      "地中海料理",
+      "主菜",
+      "ジビエ",
+      "野菜",
+      "煮込み",
+      "こってり",
+      "伝統料理",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "クリーム煮",
+      "魚介料理",
+      "冷たい料理"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/stuffat-tal-fenek/1.webp"
+    ]
+  },
+  {
+    "id": "kouneli-stifado",
+    "name": "クネリ・スティファド",
+    "kana": "くねり・すてぃふぁど",
+    "aliases": [
+      "うさぎのスティファド",
+      "ギリシャ風うさぎの煮込み"
+    ],
+    "englishName": "Rabbit stifado",
+    "originalName": "Κουνέλι στιφάδο",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ギリシャ"
+      },
+      {
+        "country": "キプロス"
+      }
+    ],
+    "summary": "うさぎをたくさんの小玉ねぎ、ワイン、酢、シナモンで煮るギリシャの煮込み。",
+    "menuDescription": "小玉ねぎは切らずに丸ごと入れる。トマトを使うかどうかは地域や家庭で分かれ、野うさぎや牛肉でも作る。",
+    "whatComesOut": [
+      "骨付きのうさぎ肉",
+      "丸ごとの小玉ねぎ",
+      "赤いソース",
+      "パンやじゃがいも"
+    ],
+    "tasteAndTexture": [
+      "玉ねぎのとろける甘み",
+      "シナモンとオールスパイスの香り",
+      "酢の軽い酸味"
+    ],
+    "orderAdvice": "ムサカの次に試したい家庭の味。甘い香りの煮込みが苦手なら避けたほうがよい。",
+    "similarItems": [
+      {
+        "id": "stuffat-tal-fenek",
+        "name": "ストゥファット・タル・フェネク",
+        "difference": "マルタの煮込みは香辛料が控えめ"
+      },
+      {
+        "id": "moussaka",
+        "name": "ムサカ",
+        "difference": "ムサカはなすとひき肉の重ね焼き"
+      }
+    ],
+    "relatedIds": [
+      "rabbit-meat"
+    ],
+    "source": [
+      "https://honest-food.net/greek-rabbit-stew",
+      "https://en.wikipedia.org/wiki/Rabbit"
+    ],
+    "tags": [
+      "ギリシャ料理",
+      "主菜",
+      "ジビエ",
+      "スパイス",
+      "煮込み",
+      "甘み",
+      "酸味",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "クリーム煮",
+      "魚介料理",
+      "冷たい料理"
+    ],
+    "avoidedBy": [
+      "玉ねぎが苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "ambelopoulia",
+    "name": "アンベロプリア",
+    "kana": "あんべろぷりあ",
+    "aliases": [
+      "キプロスの小鳥料理"
+    ],
+    "englishName": "Ambelopoulia",
+    "originalName": "Αμπελοπούλια",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "キプロス"
+      }
+    ],
+    "summary": "渡り途中の小鳥を焼く、揚げる、酢漬けにするなどして食べるキプロスの古い料理。野鳥保護のため、現在は違法。",
+    "menuDescription": "ズグロムシクイなどを丸ごと使う。禁止後も密猟が続き、環境問題としてたびたび報じられている。",
+    "whatComesOut": [
+      "丸ごと調理した小鳥",
+      "酢漬けやゆでたもの（いずれも過去の姿、または違法な提供）"
+    ],
+    "tasteAndTexture": [
+      "脂の濃い小さな身",
+      "細い骨の歯ざわり"
+    ],
+    "orderAdvice": "注文してはいけない料理。名前を知っておき、勧められても断る。",
+    "caution": "捕獲も提供もキプロスの法律で禁じられている。保護種を含む鳥が年に百万羽単位で犠牲になっているとされる。",
+    "similarItems": [
+      {
+        "id": "ortolan",
+        "name": "オルトラン",
+        "difference": "オルトランもフランスで禁止された小鳥料理"
+      },
+      {
+        "id": "polenta-e-osei",
+        "name": "ポレンタ・エ・オゼイ",
+        "difference": "ポレンタ・エ・オゼイは今はうずらなどで作られる"
+      }
+    ],
+    "relatedIds": [
+      "quail-meat"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Ambelopoulia"
+    ],
+    "tags": [
+      "地中海料理",
+      "前菜",
+      "ジビエ",
+      "グリル",
+      "揚げ物",
+      "マリネ",
+      "こってり",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "野菜中心の料理",
+      "魚介料理",
+      "くせのない鶏肉"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ambelopoulia/1.webp"
+    ]
+  },
+  {
+    "id": "suovas",
+    "name": "スオヴァス",
+    "kana": "すおゔぁす",
+    "aliases": [
+      "トナカイの燻製",
+      "スオバス"
+    ],
+    "englishName": "Suovas",
+    "originalName": "Suovas",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "スウェーデン"
+      },
+      {
+        "country": "ノルウェー"
+      }
+    ],
+    "summary": "塩漬けにして軽く燻したトナカイ肉。薄く切り、食べる直前に強火でさっと焼くサーミの料理。",
+    "menuDescription": "名前は北サーミ語で「燻した」の意味。祭りの屋台では平たいパンにはさんで売られる。",
+    "whatComesOut": [
+      "薄切りの燻製トナカイ肉",
+      "マッシュポテト、または平たいパン",
+      "こけもものジャム"
+    ],
+    "tasteAndTexture": [
+      "やわらかな燻製香",
+      "塩気の効いた赤身のうまみ",
+      "こけももの甘酸っぱさ"
+    ],
+    "orderAdvice": "トナカイを手軽に試すならこれ。パンにはさんだものは立ち食いにも向く。",
+    "similarItems": [
+      {
+        "id": "poronkaristys",
+        "name": "ポロンカリスティス",
+        "difference": "ポロンカリスティスは燻さずに炒め煮にする"
+      },
+      {
+        "id": "biltong",
+        "name": "ビルトン",
+        "difference": "ビルトンは干し肉で、焼かずに食べる"
+      }
+    ],
+    "relatedIds": [
+      "reindeer-meat",
+      "lingonberry-jam"
+    ],
+    "source": [
+      "https://sv.wikipedia.org/wiki/Suovas",
+      "https://en.wikipedia.org/wiki/S%C3%A1mi_cuisine"
+    ],
+    "tags": [
+      "北欧料理",
+      "主菜",
+      "ジビエ",
+      "燻製",
+      "焼き物",
+      "香ばしい",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "甘い料理",
+      "煮込み料理",
+      "魚介料理"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "bidos",
+    "name": "ビドス",
+    "kana": "びどす",
+    "aliases": [
+      "トナカイのスープ",
+      "ビッドス"
+    ],
+    "englishName": "Bidos",
+    "originalName": "Biđos",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ノルウェー"
+      },
+      {
+        "country": "スウェーデン"
+      }
+    ],
+    "summary": "トナカイの肉をじゃがいも、にんじん、玉ねぎと煮るサーミの伝統的なスープ。婚礼や2月6日のサーミの日に食べる。",
+    "menuDescription": "骨付き肉からだしをとり、味つけは塩が中心。澄んだまま出すものと、小麦粉でとろみをつけるものがある。",
+    "whatComesOut": [
+      "トナカイ肉",
+      "じゃがいもとにんじん",
+      "澄んだ、または軽くとろみのある汁",
+      "平たいパン"
+    ],
+    "tasteAndTexture": [
+      "トナカイの穏やかなうまみ",
+      "根菜の甘み",
+      "素朴な塩味"
+    ],
+    "orderAdvice": "肉じゃがのような親しみやすさがある。北極圏の旅で体を温めたいときによい。",
+    "caution": "とろみに小麦粉を使うことがある。",
+    "similarItems": [
+      {
+        "id": "suovas",
+        "name": "スオヴァス",
+        "difference": "スオヴァスは燻製肉を焼く"
+      },
+      {
+        "id": "poronkaristys",
+        "name": "ポロンカリスティス",
+        "difference": "ポロンカリスティスは薄切り肉の炒め煮"
+      }
+    ],
+    "relatedIds": [
+      "reindeer-meat"
+    ],
+    "source": [
+      "https://no.wikipedia.org/wiki/Bidos",
+      "https://en.wikipedia.org/wiki/S%C3%A1mi_cuisine"
+    ],
+    "tags": [
+      "北欧料理",
+      "スープ",
+      "ジビエ",
+      "野菜",
+      "煮込み",
+      "あっさり",
+      "伝統料理",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "濃いクリームスープ",
+      "辛いスープ",
+      "魚介のスープ"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bidos/1.webp"
+    ]
+  },
+  {
+    "id": "tjalknol",
+    "name": "シェールクヌール",
+    "kana": "しぇーるくぬーる",
+    "aliases": [
+      "チェルクヌル",
+      "ヘラジカの低温ロースト"
+    ],
+    "englishName": "Tjälknöl",
+    "originalName": "Tjälknöl",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "スウェーデン",
+        "locality": "ノールランド"
+      }
+    ],
+    "summary": "凍ったままのヘラジカの塊肉を約75℃のオーブンで十数時間焼き、香辛料入りの塩水に漬けるスウェーデン北部の料理。",
+    "menuDescription": "オーブンに入れたまま忘れた肉から生まれたといわれる。冷まして薄切りにし、じゃがいものグラタンなどと食べる。",
+    "whatComesOut": [
+      "薄切りの冷たい赤身肉",
+      "じゃがいものグラタン",
+      "こけもも"
+    ],
+    "tasteAndTexture": [
+      "しっとりした赤身",
+      "ローリエやにんにくの塩味",
+      "ローストビーフに似た食感"
+    ],
+    "orderAdvice": "ローストビーフ好きに勧めやすい。クリスマスの食卓に並ぶこともある。",
+    "similarItems": [
+      {
+        "id": "poronkaristys",
+        "name": "ポロンカリスティス",
+        "difference": "ポロンカリスティスは薄切りを炒め煮にする"
+      },
+      {
+        "id": "suovas",
+        "name": "スオヴァス",
+        "difference": "スオヴァスは塩漬けのあと燻す"
+      }
+    ],
+    "relatedIds": [
+      "moose-meat",
+      "lingonberry-jam"
+    ],
+    "source": [
+      "https://sv.wikipedia.org/wiki/Tj%C3%A4lkn%C3%B6l",
+      "https://sv.wikipedia.org/wiki/%C3%84lgk%C3%B6tt"
+    ],
+    "tags": [
+      "北欧料理",
+      "主菜",
+      "ジビエ",
+      "低温調理",
+      "マリネ",
+      "あっさり",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "温かい煮込み",
+      "クリーム煮",
+      "脂の濃い肉"
+    ],
+    "avoidedBy": [
+      "冷たい肉料理が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tjalknol/1.webp"
+    ]
+  },
+  {
+    "id": "kanci-se-sipkovou",
+    "name": "猪のローズヒップソース",
+    "kana": "いのししのろーずひっぷそーす",
+    "aliases": [
+      "カンチー・セ・シープコヴォウ"
+    ],
+    "englishName": "Wild boar in rosehip sauce",
+    "originalName": "Kančí se šípkovou omáčkou",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "チェコ"
+      }
+    ],
+    "summary": "猪の煮込みに、野ばらの実と赤ワイン、根菜で作る甘酸っぱいソースをかけるチェコの料理。",
+    "menuDescription": "ソースは根菜を裏ごししてとろみをつける。蒸しパンのような団子クネドリーキを添えるのが定番。",
+    "whatComesOut": [
+      "薄切り、または塊の猪肉",
+      "赤褐色のローズヒップソース",
+      "クネドリーキ",
+      "ベリー"
+    ],
+    "tasteAndTexture": [
+      "果実の甘酸っぱさ",
+      "根菜のまろやかな甘み",
+      "しっかりした赤身"
+    ],
+    "orderAdvice": "スヴィチコヴァーのような甘めの肉料理が好きなら合う。秋の狩猟の季節に多い。",
+    "caution": "小麦を使う。乳製品を加えることもある。",
+    "similarItems": [
+      {
+        "id": "wildschweinbraten",
+        "name": "ヴィルトシュヴァインブラーテン",
+        "difference": "ドイツの猪のローストは肉汁のソースで食べる"
+      },
+      {
+        "id": "cinghiale-in-dolceforte",
+        "name": "猪のドルチェフォルテ",
+        "difference": "ドルチェフォルテはチョコレートと酢の甘酸っぱさ"
+      }
+    ],
+    "relatedIds": [
+      "wild-boar-meat"
+    ],
+    "source": [
+      "https://cs.wikipedia.org/wiki/%C5%A0%C3%ADpkov%C3%A1_om%C3%A1%C4%8Dka"
+    ],
+    "tags": [
+      "チェコ料理",
+      "主菜",
+      "ジビエ",
+      "果物",
+      "煮込み",
+      "甘み",
+      "酸味",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "塩味だけの焼き肉",
+      "辛い料理",
+      "魚料理"
+    ],
+    "avoidedBy": [
+      "甘い肉料理が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "slavonski-cobanac",
+    "name": "スラヴォンスキ・チョバナツ",
+    "kana": "すらゔぉんすき・ちょばなつ",
+    "aliases": [
+      "チョバナツ",
+      "羊飼いのシチュー"
+    ],
+    "englishName": "Slavonian shepherd's stew",
+    "originalName": "Slavonski čobanac",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "クロアチア"
+      }
+    ],
+    "summary": "数種類の肉を玉ねぎと大量のパプリカで煮る、クロアチア東部スラヴォニア地方の羊飼いのシチュー。",
+    "menuDescription": "牛や豚に鹿や猪などの狩猟肉を加え、大きな釜を火にかけて長く煮る。料理の腕を競う催しも開かれる。",
+    "whatComesOut": [
+      "数種類の角切り肉",
+      "赤いパプリカの汁",
+      "小さな団子",
+      "パン"
+    ],
+    "tasteAndTexture": [
+      "パプリカの香りと辛み",
+      "肉が混ざり合う深いうまみ",
+      "とろけた玉ねぎの甘み"
+    ],
+    "orderAdvice": "大勢で囲む屋外の料理。鹿や猪が苦手な人は、入っているか確認するとよい。",
+    "caution": "辛さは店によって大きく違う。",
+    "similarItems": [
+      {
+        "id": "goulash",
+        "name": "グーラッシュ",
+        "difference": "グーラッシュは牛肉だけで作ることが多い"
+      },
+      {
+        "id": "hirschgulasch",
+        "name": "ヒルシュグーラシュ",
+        "difference": "ヒルシュグーラシュは鹿だけで、辛みは弱い"
+      }
+    ],
+    "relatedIds": [
+      "wild-boar-meat",
+      "venison"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Slavonian_%C4%8Dobanac"
+    ],
+    "tags": [
+      "東欧料理",
+      "主菜",
+      "ジビエ",
+      "牛肉",
+      "豚肉",
+      "煮込み",
+      "ピリ辛",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "クリーム煮",
+      "魚料理",
+      "甘い料理"
+    ],
+    "avoidedBy": [
+      "辛いものが苦手",
+      "豚肉不可"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 3
+  },
+  {
+    "id": "brunswick-stew",
+    "name": "ブランズウィックシチュー",
+    "kana": "ぶらんずうぃっくしちゅー",
+    "aliases": [
+      "リスのシチュー"
+    ],
+    "englishName": "Brunswick stew",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "アメリカ",
+        "locality": "バージニア州"
+      },
+      {
+        "country": "アメリカ",
+        "locality": "ジョージア州"
+      }
+    ],
+    "summary": "トマト味のスープで豆、とうもろこし、肉を煮るアメリカ南部のシチュー。もとはリスやうさぎなど小さな獲物の料理だった。",
+    "menuDescription": "発祥はバージニア州とジョージア州が互いに主張している。今は鶏肉や豚肉が多く、バーベキュー店の副菜としても出る。",
+    "whatComesOut": [
+      "とろみのある赤いシチュー",
+      "ライマ豆ととうもろこし",
+      "ほぐした肉",
+      "コーンブレッド"
+    ],
+    "tasteAndTexture": [
+      "トマトの甘酸っぱさ",
+      "豆ととうもろこしの甘み",
+      "ほぐれた肉のうまみ"
+    ],
+    "orderAdvice": "今の店ではジビエの癖はほとんどない。猟師風の味を求めるなら、狩猟期の地元の催しを探す。",
+    "similarItems": [
+      {
+        "id": "burgoo",
+        "name": "バーグー",
+        "difference": "バーグーはケンタッキー州の似た煮込みで、数種類の肉を使う"
+      },
+      {
+        "id": "chili-con-carne",
+        "name": "チリコンカン",
+        "difference": "チリコンカンは唐辛子を効かせた牛肉の煮込み"
+      }
+    ],
+    "relatedIds": [
+      "squirrel-meat",
+      "rabbit-meat"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Brunswick_stew"
+    ],
+    "tags": [
+      "アメリカ料理",
+      "主菜",
+      "ジビエ",
+      "野菜",
+      "豆類",
+      "煮込み",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "クリームシチュー",
+      "魚介料理",
+      "冷たい料理"
+    ],
+    "avoidedBy": [
+      "豆が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/brunswick-stew/1.webp"
+    ]
+  },
+  {
+    "id": "burgoo",
+    "name": "バーグー",
+    "kana": "ばーぐー",
+    "aliases": [
+      "ケンタッキーバーグー"
+    ],
+    "englishName": "Burgoo",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "アメリカ",
+        "locality": "ケンタッキー州"
+      }
+    ],
+    "summary": "何種類もの肉と野菜を大鍋で煮るケンタッキー州の煮込み。人が集まる催しや寄付集めの場で振る舞われる。",
+    "menuDescription": "かつてはリスや鹿など、手に入った獲物を入れた。現在は羊、牛、豚、鶏が中心。",
+    "whatComesOut": [
+      "濃い煮込み",
+      "数種類の肉",
+      "とうもろこし、豆、じゃがいも",
+      "コーンブレッド"
+    ],
+    "tasteAndTexture": [
+      "混ざり合った肉のこく",
+      "とろとろに溶けた野菜",
+      "ソースや酢の軽い酸味"
+    ],
+    "orderAdvice": "ケンタッキーのバーベキュー店で副菜として頼める。中身は店ごとに違う。",
+    "similarItems": [
+      {
+        "id": "brunswick-stew",
+        "name": "ブランズウィックシチュー",
+        "difference": "ブランズウィックシチューはトマト味がはっきりしている"
+      },
+      {
+        "id": "slavonski-cobanac",
+        "name": "スラヴォンスキ・チョバナツ",
+        "difference": "チョバナツはパプリカが主役"
+      }
+    ],
+    "relatedIds": [
+      "squirrel-meat",
+      "venison"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Burgoo"
+    ],
+    "tags": [
+      "アメリカ料理",
+      "主菜",
+      "ジビエ",
+      "野菜",
+      "煮込み",
+      "こってり",
+      "郷土料理",
+      "大衆料理"
+    ],
+    "reverseKeywords": [
+      "クリームシチュー",
+      "魚介料理",
+      "冷たい料理"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/burgoo/1.webp"
+    ]
+  },
+  {
+    "id": "pemmican",
+    "name": "ペミカン",
+    "kana": "ぺみかん",
+    "aliases": [
+      "ペミカン（保存食）"
+    ],
+    "englishName": "Pemmican",
+    "originalName": "Pimîhkân",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "カナダ"
+      },
+      {
+        "country": "アメリカ"
+      }
+    ],
+    "summary": "干した肉を砕き、溶かした脂と、ときにベリーを混ぜて固めた北米先住民の保存食。",
+    "menuDescription": "バイソン、鹿、ヘラジカなどを使う。少量で多くの熱量がとれるため、毛皮交易や極地探検の食料にもなった。",
+    "whatComesOut": [
+      "固めた肉と脂のかたまり",
+      "干したベリー",
+      "煮込みに溶かしたものもある"
+    ],
+    "tasteAndTexture": [
+      "脂の濃いこく",
+      "干し肉の凝縮したうまみ",
+      "ベリーの酸味"
+    ],
+    "orderAdvice": "そのままかじるほか、湯で煮てスープにする。先住民の食文化を伝える店や催しで試せる。",
+    "caution": "日本の登山で使う「ペミカン」は、肉と野菜を炒めて脂で固めたもので、作り方が異なる。",
+    "similarItems": [
+      {
+        "id": "beef-jerky",
+        "name": "ビーフジャーキー",
+        "difference": "ビーフジャーキーは脂を加えない干し肉"
+      },
+      {
+        "id": "biltong",
+        "name": "ビルトン",
+        "difference": "ビルトンは酢と香辛料で味をつけた干し肉"
+      }
+    ],
+    "relatedIds": [
+      "bison-meat",
+      "moose-meat"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Pemmican"
+    ],
+    "tags": [
+      "アメリカ料理",
+      "軽食",
+      "ジビエ",
+      "果物",
+      "こってり",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "温かい煮込み",
+      "生野菜",
+      "あっさりした料理"
+    ],
+    "avoidedBy": [
+      "脂っこいものが苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pemmican/1.webp"
+    ]
+  },
+  {
+    "id": "flipper-pie",
+    "name": "フリッパーパイ",
+    "kana": "ふりっぱーぱい",
+    "aliases": [
+      "アザラシのひれのパイ"
+    ],
+    "englishName": "Flipper pie",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "カナダ",
+        "locality": "ニューファンドランド"
+      }
+    ],
+    "summary": "タテゴトアザラシのひれを野菜と煮て、パイ生地をかぶせて焼くニューファンドランドの郷土料理。",
+    "menuDescription": "アザラシ猟のある4月から5月に食べる。毛皮をとった残りを生かす料理として受け継がれてきた。",
+    "whatComesOut": [
+      "深皿のパイ",
+      "アザラシのひれの肉",
+      "根菜と濃いソース"
+    ],
+    "tasteAndTexture": [
+      "うさぎや鶏のもも肉に例えられる濃い赤身",
+      "海の香り",
+      "素朴な生地"
+    ],
+    "orderAdvice": "子どものころから食べてきた地元の人の味。旅行者は春に、少量を分けてもらうくらいがよい。",
+    "caution": "アザラシ製品の持ち出しや輸入は、多くの国で制限されている。",
+    "similarItems": [
+      {
+        "id": "seal-meat",
+        "name": "アザラシ肉",
+        "difference": "アザラシ肉は素材そのものの名前"
+      },
+      {
+        "id": "game-pie",
+        "name": "ゲームパイ",
+        "difference": "ゲームパイは陸の狩猟肉を使う"
+      }
+    ],
+    "relatedIds": [
+      "tourtiere"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Flipper_pie",
+      "https://en.wikipedia.org/wiki/Seal_meat"
+    ],
+    "tags": [
+      "アメリカ料理",
+      "主菜",
+      "ジビエ",
+      "小麦",
+      "焼き物",
+      "こってり",
+      "郷土料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "あっさりした料理",
+      "生野菜",
+      "くせのない鶏肉"
+    ],
+    "avoidedBy": [
+      "見た目が苦手",
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/flipper-pie/1.webp"
+    ]
+  },
+  {
+    "id": "tzic-de-venado",
+    "name": "ツィク・デ・ベナード",
+    "kana": "つぃく・で・べなーど",
+    "aliases": [
+      "ジク・デ・ベナード",
+      "鹿肉のサルピコン"
+    ],
+    "englishName": "Yucatecan shredded venison",
+    "originalName": "Dzik de venado",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "メキシコ",
+        "locality": "ユカタン州"
+      }
+    ],
+    "summary": "柔らかく煮てほぐした鹿肉を、酸味の強いオレンジの汁、ラディッシュ、紫玉ねぎ、香菜で和えるユカタンの料理。",
+    "menuDescription": "常温で食べる肉のあえもの。ハバネロは好みで加え、トルティーヤやトスターダにのせる。鹿の代わりに牛肉で作る店も多い。",
+    "whatComesOut": [
+      "細かくほぐした鹿肉",
+      "刻んだラディッシュと玉ねぎ",
+      "トルティーヤ",
+      "ハバネロのサルサ"
+    ],
+    "tasteAndTexture": [
+      "柑橘のさわやかな酸味",
+      "ラディッシュの歯ざわり",
+      "脂のないすっきりした肉"
+    ],
+    "orderAdvice": "鹿の香りが柑橘で和らぎ、暑い土地でも食べやすい。前菜やビールのつまみに向く。",
+    "caution": "ハバネロは非常に辛いので、少しずつ加える。",
+    "similarItems": [
+      {
+        "id": "ceviche",
+        "name": "セビーチェ",
+        "difference": "セビチェは魚介を柑橘で締める"
+      },
+      {
+        "id": "pibil",
+        "name": "ピビル",
+        "difference": "ピビルは同じユカタンの調理法で、葉に包んで蒸し焼きにする"
+      }
+    ],
+    "relatedIds": [
+      "venison"
+    ],
+    "source": [
+      "https://honest-food.net/dzik-venison-yucatan-recipe",
+      "https://es.wikipedia.org/wiki/Carne_de_venado"
+    ],
+    "tags": [
+      "メキシコ料理",
+      "サラダ",
+      "ジビエ",
+      "野菜",
+      "マリネ",
+      "酸味",
+      "あっさり",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "温かい煮込み",
+      "クリーム料理",
+      "脂の濃い肉"
+    ],
+    "avoidedBy": [
+      "パクチーが苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 2,
+    "spicinessScore": 2
+  },
+  {
+    "id": "kangaroo-tail-soup",
+    "name": "カンガルーテールスープ",
+    "kana": "かんがるーてーるすーぷ",
+    "aliases": [
+      "カンガルーのしっぽスープ"
+    ],
+    "englishName": "Kangaroo tail soup",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "オーストラリア"
+      }
+    ],
+    "summary": "牛のテールの代わりにカンガルーのしっぽを使う、オーストラリア植民地時代のスープ。",
+    "menuDescription": "開拓者のごちそうとして広まり、19世紀後半にはイギリスの料理書にも載った。20世紀半ばには缶詰で輸出もされた。",
+    "whatComesOut": [
+      "骨付きのしっぽの輪切り",
+      "根菜",
+      "褐色の濃いスープ"
+    ],
+    "tasteAndTexture": [
+      "骨から出るゼラチンのとろみ",
+      "濃い赤身のうまみ",
+      "胡椒と香草の香り"
+    ],
+    "orderAdvice": "オックステールスープが好きなら味の想像がつく。今は先住民の食材を扱う店などで出会える。",
+    "similarItems": [
+      {
+        "id": "kangaroo-meat",
+        "name": "カンガルー肉",
+        "difference": "ステーキ用のカンガルーは短時間で焼く"
+      },
+      {
+        "id": "ostrich-meat",
+        "name": "ダチョウ肉",
+        "difference": "ダチョウは鳥の赤身で、ステーキが中心"
+      }
+    ],
+    "relatedIds": [
+      "emu-meat"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Kangaroo_tail_soup"
+    ],
+    "tags": [
+      "オセアニア料理",
+      "スープ",
+      "ジビエ",
+      "野菜",
+      "煮込み",
+      "こってり",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "冷たいスープ",
+      "魚介のスープ",
+      "クリームスープ"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "laal-maas",
+    "name": "ラール・マース",
+    "kana": "らーる・まーす",
+    "aliases": [
+      "ラル・マス",
+      "赤い肉のカレー"
+    ],
+    "englishName": "Laal maans",
+    "originalName": "लाल मांस",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "インド",
+        "locality": "ラージャスターン州"
+      }
+    ],
+    "summary": "赤唐辛子とヨーグルト、にんにくで肉を煮るラージャスターン州の激辛カレー。王族の狩りの料理が起源。",
+    "menuDescription": "もとは鹿や猪などの獲物を使い、強い唐辛子で香りを抑えた。現在は山羊や羊の肉で作るのが普通。",
+    "whatComesOut": [
+      "骨付きの山羊や羊の肉",
+      "真っ赤なソース",
+      "チャパティや雑穀のパン"
+    ],
+    "tasteAndTexture": [
+      "唐辛子のはっきりした辛さ",
+      "にんにくとクローブの香り",
+      "ヨーグルトの軽い酸味"
+    ],
+    "orderAdvice": "インド料理の中でも辛い部類。辛さに自信がなければローガンジョシュを選ぶ。",
+    "caution": "辛さの調整ができないことが多い。乳製品を使う。",
+    "similarItems": [
+      {
+        "id": "rogan-josh",
+        "name": "ローガンジョシュ",
+        "difference": "ローガンジョシュは香り中心で、辛さは穏やか"
+      },
+      {
+        "id": "vindaloo",
+        "name": "ヴィンダルー",
+        "difference": "ビンダルーは酢の酸味がある"
+      }
+    ],
+    "relatedIds": [
+      "venison",
+      "wild-boar-meat"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Laal_maas"
+    ],
+    "tags": [
+      "インド料理",
+      "主菜",
+      "羊肉",
+      "ジビエ",
+      "スパイス",
+      "煮込み",
+      "ピリ辛",
+      "宮廷料理"
+    ],
+    "reverseKeywords": [
+      "クリーミーなカレー",
+      "あっさりした料理",
+      "魚料理"
+    ],
+    "avoidedBy": [
+      "辛いものが苦手",
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 4,
+    "images": [
+      "/images/dishes/laal-maas/1.webp"
+    ]
+  },
+  {
+    "id": "lengchi-tu",
+    "name": "冷吃兎",
+    "kana": "れんちーとぅー",
+    "aliases": [
+      "冷吃兔",
+      "自貢冷吃兎"
+    ],
+    "englishName": "Zigong cold-eaten rabbit",
+    "originalName": "冷吃兔",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "中国",
+        "locality": "四川省"
+      }
+    ],
+    "summary": "角切りのうさぎを唐辛子と花椒、たっぷりの油で水気がなくなるまで炒め、冷まして食べる四川省自貢の名物。",
+    "menuDescription": "作りたてより、一晩置いて油と香りがなじんでからがおいしいとされる。真空パックの土産物も多い。",
+    "whatComesOut": [
+      "小さな角切りのうさぎ肉",
+      "大量の赤唐辛子と花椒",
+      "赤い香味油"
+    ],
+    "tasteAndTexture": [
+      "しびれる辛さと香ばしさ",
+      "噛むほど出るうまみ",
+      "弾力のある身"
+    ],
+    "orderAdvice": "酒のつまみに最適。唐辛子は香りづけなので食べずによける。",
+    "caution": "小骨が残っていることがある。",
+    "similarItems": [
+      {
+        "id": "lazi-ji",
+        "name": "辣子鶏",
+        "difference": "辣子鶏は鶏で作る温かい料理"
+      },
+      {
+        "id": "mala-tutou",
+        "name": "麻辣兎頭",
+        "difference": "麻辣兎頭はうさぎの頭を煮込む"
+      }
+    ],
+    "relatedIds": [
+      "rabbit-meat"
+    ],
+    "source": [
+      "https://cbgc.scol.com.cn/news/2037200",
+      "https://www.maigoo.com/top/442874.html",
+      "https://zh.wikipedia.org/wiki/%E5%85%94%E8%82%89"
+    ],
+    "tags": [
+      "中国料理",
+      "四川料理",
+      "前菜",
+      "ジビエ",
+      "スパイス",
+      "炒め物",
+      "ピリ辛",
+      "香ばしい"
+    ],
+    "reverseKeywords": [
+      "あっさりした料理",
+      "温かいスープ",
+      "甘い料理"
+    ],
+    "avoidedBy": [
+      "辛いものが苦手",
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 2,
+    "spicinessScore": 4
+  },
+  {
+    "id": "mala-tutou",
+    "name": "麻辣兎頭",
+    "kana": "まーらーとぅーとう",
+    "aliases": [
+      "麻辣兔頭",
+      "うさぎの頭の麻辣煮"
+    ],
+    "englishName": "Spicy rabbit head",
+    "originalName": "麻辣兔头",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "中国",
+        "locality": "四川省"
+      }
+    ],
+    "summary": "うさぎの頭を唐辛子、花椒、香辛料の効いた汁で煮込んだ四川省成都の名物。",
+    "menuDescription": "手袋をして手で割り、ほほや舌など小さな身をしゃぶって食べる。辛くない五香味を選べる店も多い。",
+    "whatComesOut": [
+      "丸ごと煮込んだうさぎの頭",
+      "唐辛子と花椒のたれ",
+      "使い捨ての手袋"
+    ],
+    "tasteAndTexture": [
+      "しびれる辛さ",
+      "ほほ肉の柔らかさ",
+      "香辛料の染みた濃い味"
+    ],
+    "orderAdvice": "見た目に抵抗がなければ、夜食や酒のつまみに楽しい。1人1〜2個が目安。",
+    "caution": "骨が細く尖っているので、口を傷つけないよう注意する。",
+    "similarItems": [
+      {
+        "id": "lengchi-tu",
+        "name": "冷吃兎",
+        "difference": "冷吃兎は角切り肉で、骨が少なく食べやすい"
+      },
+      {
+        "id": "pao-ya-zhua",
+        "name": "泡鴨爪",
+        "difference": "泡鴨爪は鴨の足を酸味と辛みの漬け汁に漬けたもの"
+      }
+    ],
+    "relatedIds": [
+      "rabbit-meat"
+    ],
+    "source": [
+      "https://www.maigoo.com/top/442874.html",
+      "https://zh.wikipedia.org/wiki/%E5%85%94%E8%82%89",
+      "https://en.wikipedia.org/wiki/Rabbit"
+    ],
+    "tags": [
+      "中国料理",
+      "四川料理",
+      "軽食",
+      "ジビエ",
+      "スパイス",
+      "煮込み",
+      "ピリ辛",
+      "屋台料理"
+    ],
+    "reverseKeywords": [
+      "あっさりした料理",
+      "骨のない料理",
+      "甘い料理"
+    ],
+    "avoidedBy": [
+      "辛いものが苦手",
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 2,
+    "spicinessScore": 4
+  },
+  {
+    "id": "hong-shao-ru-ge",
+    "name": "紅焼乳鴿",
+    "kana": "ほんしゃおるーごー",
+    "aliases": [
+      "紅燒乳鴿",
+      "仔鳩の丸揚げ",
+      "脆皮乳鴿"
+    ],
+    "englishName": "Cantonese crispy squab",
+    "originalName": "紅燒乳鴿",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "中国",
+        "locality": "広東省"
+      },
+      {
+        "country": "香港"
+      }
+    ],
+    "summary": "香辛料の効いたたれで煮た若い鳩を風で乾かし、高温の油で皮をぱりっと揚げる広東料理。",
+    "menuDescription": "名前に焼の字があるが、炉で焼くのではなく揚げて仕上げる。中山の石岐で育った鳩が特に有名。",
+    "whatComesOut": [
+      "1羽を切り分けた鳩（頭付きのこともある）",
+      "山椒塩",
+      "レモンやソース"
+    ],
+    "tasteAndTexture": [
+      "薄くぱりぱりの皮",
+      "肉汁の多い赤身",
+      "香辛料と醤油の香り"
+    ],
+    "orderAdvice": "熱いうちに手で食べるのが一番。1人半羽から1羽が目安。",
+    "caution": "頭や足が付いて出ることがある。気になる場合は外してもらう。",
+    "similarItems": [
+      {
+        "id": "peking-duck",
+        "name": "北京ダック",
+        "difference": "北京ダックは炉で焼き、皮を餅で包む"
+      },
+      {
+        "id": "hamam-mashwi",
+        "name": "ハマーム・マシュウィー",
+        "difference": "ハマーム・マシュウィーはエジプトの鳩のグリル"
+      }
+    ],
+    "relatedIds": [
+      "squab"
+    ],
+    "source": [
+      "https://zh.wikipedia.org/wiki/%E7%B4%85%E7%87%92%E4%B9%B3%E9%B4%BF",
+      "https://zh.wikipedia.org/wiki/%E7%9F%B3%E5%B2%90%E4%B9%B3%E9%B4%BF",
+      "https://en.wikipedia.org/wiki/Squab"
+    ],
+    "tags": [
+      "中国料理",
+      "広東料理",
+      "主菜",
+      "ジビエ",
+      "揚げ物",
+      "サクサク",
+      "ジューシー"
+    ],
+    "reverseKeywords": [
+      "あっさりした蒸し物",
+      "野菜炒め",
+      "辛い料理"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hong-shao-ru-ge/1.webp"
+    ]
+  },
+  {
+    "id": "taishi-she-geng",
+    "name": "太史蛇羹",
+    "kana": "たいししゃーがん",
+    "aliases": [
+      "太史五蛇羹",
+      "蛇のとろみスープ"
+    ],
+    "englishName": "Taishi snake soup",
+    "originalName": "太史五蛇羹",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "中国",
+        "locality": "広東省"
+      },
+      {
+        "country": "香港"
+      }
+    ],
+    "summary": "細く裂いた数種類の蛇肉を、鶏肉、しいたけ、しょうがと煮てとろみをつけた広東の高級スープ。",
+    "menuDescription": "清末の広州の名士、江孔殷の邸宅の名物が広まったもの。菊の花びら、レモンの葉、揚げた薄い生地を好みで加える。",
+    "whatComesOut": [
+      "細切りの蛇肉と鶏肉",
+      "とろみのあるスープ",
+      "菊の花びらとレモンの葉",
+      "揚げた生地"
+    ],
+    "tasteAndTexture": [
+      "鶏に似た淡泊な蛇肉",
+      "だしの深いうまみ",
+      "菊と柑橘の葉の香り"
+    ],
+    "orderAdvice": "香港では秋冬の体を温める料理とされる。姿は見えず、味も穏やかで想像より食べやすい。",
+    "similarItems": [
+      {
+        "id": "she-tang",
+        "name": "蛇湯",
+        "difference": "蛇湯は骨付きの蛇を煮たとろみのないスープ"
+      },
+      {
+        "id": "suan-la-tang",
+        "name": "酸辣湯",
+        "difference": "酸辣湯は酸味と辛みが立つスープ"
+      }
+    ],
+    "relatedIds": [
+      "rattlesnake-meat"
+    ],
+    "source": [
+      "https://zh.wikipedia.org/wiki/%E5%A4%AA%E5%8F%B2%E4%BA%94%E8%9B%87%E7%BE%B9",
+      "https://zh.wikipedia.org/wiki/%E8%9B%87%E7%BE%B9",
+      "https://en.wikipedia.org/wiki/Snake_soup"
+    ],
+    "tags": [
+      "中国料理",
+      "広東料理",
+      "スープ",
+      "ジビエ",
+      "鶏肉",
+      "きのこ",
+      "伝統料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "辛いスープ",
+      "冷たいスープ",
+      "クリームスープ"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/taishi-she-geng/1.webp",
+      "/images/dishes/taishi-she-geng/2.webp"
+    ]
+  },
+  {
+    "id": "saengchi-mandu",
+    "name": "センチマンドゥ",
+    "kana": "せんちまんどぅ",
+    "aliases": [
+      "クォンマンドゥ",
+      "きじの餃子"
+    ],
+    "englishName": "Pheasant dumplings",
+    "originalName": "생치만두",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "韓国"
+      }
+    ],
+    "summary": "きじの肉を包んだ韓国の餃子。朝鮮時代の宮廷やソウルで冬の珍味として食べられた。",
+    "menuDescription": "1670年ごろの料理書にも、そば粉の皮できじと大根を包む作り方が載る。肉は小骨ごと細かくたたき、豆腐やもやしと混ぜる。",
+    "whatComesOut": [
+      "きじ肉の餃子",
+      "澄んだだし",
+      "ねぎや錦糸卵"
+    ],
+    "tasteAndTexture": [
+      "脂の少ないすっきりした具",
+      "きじのだしの深み",
+      "そば粉や小麦粉の素朴な皮"
+    ],
+    "orderAdvice": "辛くないので、辛いものが苦手な人の韓国料理にもよい。忠州の水安堡温泉はきじ料理の町として知られる。",
+    "caution": "小麦、そば、大豆を使うことがある。",
+    "similarItems": [
+      {
+        "id": "mandu",
+        "name": "マンドゥ",
+        "difference": "マンドゥは豚肉やキムチを包むことが多い"
+      },
+      {
+        "id": "kkwong-memil-kalguksu",
+        "name": "クォンメミルカルグクス",
+        "difference": "クォンメミルカルグクスはきじだしのそば"
+      }
+    ],
+    "relatedIds": [
+      "pheasant-meat"
+    ],
+    "source": [
+      "https://ko.wikipedia.org/wiki/%EC%83%9D%EC%B9%98%EB%A7%8C%EB%91%90"
+    ],
+    "tags": [
+      "韓国料理",
+      "点心",
+      "ジビエ",
+      "豆類",
+      "小麦",
+      "あっさり",
+      "宮廷料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "辛い鍋",
+      "揚げ物",
+      "脂の濃い肉"
+    ],
+    "avoidedBy": [
+      "豆腐が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "kkwong-yeot",
+    "name": "クォンヨッ",
+    "kana": "くぉんよっ",
+    "aliases": [
+      "きじ飴"
+    ],
+    "englishName": "Pheasant taffy",
+    "originalName": "꿩엿",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "韓国",
+        "locality": "済州島"
+      }
+    ],
+    "summary": "穀物を麦芽で糖化した飴に、裂いたきじ肉を煮込んだ済州島の伝統食。",
+    "menuDescription": "きじの多い中山間地で、農閑期の滋養の品として作られてきた。水あめ状で、さじですくってなめる。",
+    "whatComesOut": [
+      "とろりとした褐色の飴",
+      "細く裂いたきじ肉"
+    ],
+    "tasteAndTexture": [
+      "麦芽のやさしい甘み",
+      "肉のかすかな塩気とうまみ",
+      "ねっとりした口当たり"
+    ],
+    "orderAdvice": "瓶詰めの土産物として買える。見た目より肉の香りは弱く、体が疲れたときの甘味に向く。",
+    "similarItems": [
+      {
+        "id": "saengchi-mandu",
+        "name": "センチマンドゥ",
+        "difference": "センチマンドゥは同じきじを使う塩味の餃子"
+      },
+      {
+        "id": "mizuame",
+        "name": "水飴",
+        "difference": "水飴は肉を入れない、でんぷんや穀物の甘味"
+      }
+    ],
+    "relatedIds": [
+      "pheasant-meat"
+    ],
+    "source": [
+      "https://ko.wikipedia.org/wiki/%EA%BF%A9%EC%97%BF"
+    ],
+    "tags": [
+      "韓国料理",
+      "菓子",
+      "ジビエ",
+      "米",
+      "煮込み",
+      "甘み",
+      "郷土料理",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "塩辛い料理",
+      "辛い料理",
+      "さっぱりした果物"
+    ],
+    "avoidedBy": [
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "kkwong-memil-kalguksu",
+    "name": "クォンメミルカルグクス",
+    "kana": "くぉんめみるかるぐくす",
+    "aliases": [
+      "きじのそば切り",
+      "キジそば"
+    ],
+    "englishName": "Pheasant buckwheat noodles",
+    "originalName": "꿩메밀칼국수",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "韓国",
+        "locality": "済州島"
+      }
+    ],
+    "summary": "きじを煮ただしに、幅広に切ったそば粉の麺と大根を入れて煮る済州島の冬の麺料理。",
+    "menuDescription": "つなぎの少ない麺は短く切れやすく、箸よりさじですくって食べる。汁には麺から溶けたとろみがつく。",
+    "whatComesOut": [
+      "太く短いそば粉の麺",
+      "きじ肉と大根",
+      "とろみのある白っぽい汁"
+    ],
+    "tasteAndTexture": [
+      "きじの澄んだうまみ",
+      "そばの香ばしい風味",
+      "ほろりと切れる麺"
+    ],
+    "orderAdvice": "済州島の市場の食堂で出会える素朴な一杯。辛みがなく、体が温まる。",
+    "caution": "そばを使う。",
+    "similarItems": [
+      {
+        "id": "saengchi-mandu",
+        "name": "センチマンドゥ",
+        "difference": "センチマンドゥはきじの餃子"
+      },
+      {
+        "id": "kamo-nanban",
+        "name": "鴨南蛮",
+        "difference": "鴨南蛮は鴨とねぎの日本のそば"
+      }
+    ],
+    "relatedIds": [
+      "pheasant-meat"
+    ],
+    "source": [
+      "https://m.seoul.co.kr/news/2013/01/17/20130117018003",
+      "https://ko.wikipedia.org/wiki/%EA%BF%A9"
+    ],
+    "tags": [
+      "韓国料理",
+      "麺料理",
+      "ジビエ",
+      "野菜",
+      "煮込み",
+      "あっさり",
+      "郷土料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "辛い麺",
+      "冷たい麺",
+      "脂の濃いスープ"
+    ],
+    "avoidedBy": [
+      "そばアレルギー"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "momiji-nabe",
+    "name": "もみじ鍋",
+    "kana": "もみじなべ",
+    "aliases": [
+      "紅葉鍋",
+      "鹿鍋"
+    ],
+    "englishName": "Venison hot pot",
+    "originalName": "紅葉鍋",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "鹿肉をねぎや豆腐、きのこなどと煮る鍋料理。「もみじ」は鹿肉の呼び名で、花札の絵柄に由来するといわれる。",
+    "menuDescription": "味噌仕立てのほか、醤油味やすき焼き風もある。脂が少ないため、薄切りにして煮すぎないのがこつ。",
+    "whatComesOut": [
+      "薄切りの鹿肉",
+      "ねぎ、ごぼう、きのこ、豆腐",
+      "味噌や醤油のだし"
+    ],
+    "tasteAndTexture": [
+      "すっきりした赤身のうまみ",
+      "味噌のこく",
+      "野菜の甘み"
+    ],
+    "orderAdvice": "脂が重い鍋が苦手な人に向く。ぼたん鍋と食べ比べると、鹿と猪の違いがよくわかる。",
+    "caution": "鹿肉は色が変わるだけでなく、中心まで火が通ってから食べる。",
+    "similarItems": [
+      {
+        "id": "botannabe-hyogo",
+        "name": "ぼたん鍋",
+        "difference": "ぼたん鍋は猪の脂の甘みが主役"
+      },
+      {
+        "id": "sakura-nabe",
+        "name": "桜鍋",
+        "difference": "桜鍋は馬肉を使う"
+      }
+    ],
+    "relatedIds": [
+      "venison",
+      "ezoshika-meat"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E9%B9%BF%E8%82%89",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/01_00021.html"
+    ],
+    "tags": [
+      "日本料理",
+      "鍋料理",
+      "主菜",
+      "ジビエ",
+      "野菜",
+      "煮込み",
+      "あっさり",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "冷たい料理",
+      "脂の濃い肉",
+      "洋風の煮込み"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "kuma-nabe",
+    "name": "熊鍋",
+    "kana": "くまなべ",
+    "aliases": [
+      "熊汁",
+      "熊かやき",
+      "クマ鍋"
+    ],
+    "englishName": "Bear hot pot",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "日本",
+        "prefecture": "秋田県"
+      }
+    ],
+    "summary": "熊肉を山菜やきのこと煮る、猟師マタギの里に伝わる鍋。秋田県の阿仁や鳥海などで食べられてきた。",
+    "menuDescription": "肉を軽く炒めて臭みを抜いてから煮る。「山のものを入れる」という言い伝えがあり、あざみやみずなどの山菜を使う。味つけは味噌のほか、地域により醤油や塩もある。",
+    "whatComesOut": [
+      "脂の付いた熊肉",
+      "山菜ときのこ",
+      "豆腐",
+      "味噌などの汁"
+    ],
+    "tasteAndTexture": [
+      "甘く溶ける脂",
+      "汁に出た濃いうまみ",
+      "山菜のほろ苦さ"
+    ],
+    "orderAdvice": "数が限られ、宿や店への予約が必要なことが多い。汁まで飲むと良さがわかる。",
+    "caution": "旋毛虫の危険があるため、よく煮たものだけを食べる。",
+    "similarItems": [
+      {
+        "id": "botannabe-hyogo",
+        "name": "ぼたん鍋",
+        "difference": "ぼたん鍋は猪肉で、脂の食感がしっかりしている"
+      },
+      {
+        "id": "momiji-nabe",
+        "name": "もみじ鍋",
+        "difference": "もみじ鍋は脂が少なくあっさり"
+      }
+    ],
+    "relatedIds": [
+      "bear-meat"
+    ],
+    "source": [
+      "https://www.bepal.net/archives/20408",
+      "https://www.pref.akita.lg.jp/uploads/public/archive_0000080881_00/04第３章特色ある郷土食.pdf",
+      "https://ja.wikipedia.org/wiki/%E7%86%8A%E8%82%89"
+    ],
+    "tags": [
+      "日本料理",
+      "東北",
+      "鍋料理",
+      "ジビエ",
+      "野菜",
+      "煮込み",
+      "こってり",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "あっさりした鍋",
+      "冷たい料理",
+      "魚介の鍋"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手",
+      "脂っこいものが苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "kiji-nabe",
+    "name": "きじ鍋",
+    "kana": "きじなべ",
+    "aliases": [
+      "雉鍋",
+      "キジ鍋"
+    ],
+    "englishName": "Pheasant hot pot",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "日本",
+        "prefecture": "高知県"
+      }
+    ],
+    "summary": "きじのガラでとっただしで、きじ肉と冬野菜を煮る鍋。高知県梼原町など、きじを育てる山里の名物。",
+    "menuDescription": "脂が少ない肉だが、寒い時期には上質な脂がのる。塩味の鍋をポン酢で食べるほか、味噌や甘辛い醤油味もある。",
+    "whatComesOut": [
+      "薄切りのきじ肉",
+      "白菜、ねぎ、きのこ",
+      "澄んだだし",
+      "締めの雑炊やうどん"
+    ],
+    "tasteAndTexture": [
+      "地鶏より澄んだ深いだし",
+      "締まった淡泊な身",
+      "野菜の甘み"
+    ],
+    "orderAdvice": "鶏の水炊きが好きなら間違いない。だしがおいしいので、締めの雑炊まで食べたい。",
+    "similarItems": [
+      {
+        "id": "kamo-nabe",
+        "name": "鴨鍋",
+        "difference": "鴨鍋は脂の甘みが強い"
+      },
+      {
+        "id": "jibuni",
+        "name": "治部煮",
+        "difference": "治部煮は粉をまぶした鴨のとろみある煮物"
+      }
+    ],
+    "relatedIds": [
+      "pheasant-meat"
+    ],
+    "source": [
+      "https://dancyu.com/user/collection/286",
+      "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%82%B8"
+    ],
+    "tags": [
+      "日本料理",
+      "四国",
+      "鍋料理",
+      "ジビエ",
+      "野菜",
+      "煮込み",
+      "あっさり",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "脂の濃い鍋",
+      "辛い鍋",
+      "冷たい料理"
+    ],
+    "avoidedBy": [
+      "鳥肉が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "tanuki-jiru",
+    "name": "たぬき汁",
+    "kana": "たぬきじる",
+    "aliases": [
+      "狸汁"
+    ],
+    "englishName": "Tanuki soup",
+    "originalName": "狸汁",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "たぬきの肉を入れた味噌汁、またはその味をまねて、ちぎったこんにゃくを炒めて入れた精進料理の味噌汁。",
+    "menuDescription": "今、食堂や寺で出るのはほとんどが後者。肉を食べられない僧が工夫したとされ、ごま油で炒めたこんにゃくが肉のような歯ごたえを出す。",
+    "whatComesOut": [
+      "炒めたこんにゃく",
+      "ごぼう、大根、豆腐",
+      "味噌仕立ての汁"
+    ],
+    "tasteAndTexture": [
+      "味噌とごま油の香ばしさ",
+      "こんにゃくの弾力",
+      "根菜の甘み"
+    ],
+    "orderAdvice": "名前に驚いても、肉なしの汁であることが多い。気になるなら中身を確認する。",
+    "caution": "本物のたぬき肉は臭みが強いとされる。昔話の「たぬき」はアナグマだったという説もある。",
+    "similarItems": [
+      {
+        "id": "badger-meat",
+        "name": "アナグマ肉",
+        "difference": "アナグマは脂の甘い別の動物"
+      },
+      {
+        "id": "kenchin-jiru-kanagawa",
+        "name": "けんちん汁",
+        "difference": "けんちん汁も精進の汁で、醤油味が多い"
+      }
+    ],
+    "relatedIds": [
+      "hakubishin-meat"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E3%81%9F%E3%81%AC%E3%81%8D%E6%B1%81"
+    ],
+    "tags": [
+      "日本料理",
+      "スープ",
+      "ジビエ",
+      "野菜",
+      "豆類",
+      "煮込み",
+      "精進料理",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "脂の濃い肉料理",
+      "洋風スープ",
+      "冷たい汁"
+    ],
+    "avoidedBy": [
+      "こんにゃくが苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "usagi-jiru",
+    "name": "うさぎ汁",
+    "kana": "うさぎじる",
+    "aliases": [
+      "兎汁",
+      "山うさぎの汁"
+    ],
+    "englishName": "Hare soup",
+    "originalName": "兎汁",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "日本",
+        "prefecture": "秋田県"
+      }
+    ],
+    "summary": "山うさぎを骨ごとぶつ切りにし、大根やごぼうと味噌で煮る雪国の汁。秋田県由利本荘市の鳥海などに伝わる。",
+    "menuDescription": "肉が少ないため野菜を多く入れ、煮上がった肉は人数分に等しく分けた。骨をたたいて大豆と混ぜ、団子にする食べ方もある。",
+    "whatComesOut": [
+      "骨付きの山うさぎ",
+      "大根、ごぼう、豆腐、ねぎ",
+      "濃いめの味噌の汁"
+    ],
+    "tasteAndTexture": [
+      "骨から出る濃いだし",
+      "味噌の強い塩気",
+      "締まった赤身"
+    ],
+    "orderAdvice": "かつての冬の猟の暮らしを伝える味。今は出す店がほとんどなく、地元の催しなどで探す。",
+    "caution": "骨を細かく切ってあるので、かけらに注意する。",
+    "similarItems": [
+      {
+        "id": "kuma-nabe",
+        "name": "熊鍋",
+        "difference": "熊鍋は脂が多く、山菜と煮る"
+      },
+      {
+        "id": "civet-de-lievre",
+        "name": "シヴェ・ド・リエーヴル",
+        "difference": "シヴェは野うさぎを赤ワインで煮るフランス料理"
+      }
+    ],
+    "relatedIds": [
+      "hare-meat"
+    ],
+    "source": [
+      "https://www.pref.akita.lg.jp/uploads/public/archive_0000080881_00/04第３章特色ある郷土食.pdf",
+      "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%B5%E3%82%AE"
+    ],
+    "tags": [
+      "日本料理",
+      "東北",
+      "スープ",
+      "ジビエ",
+      "野菜",
+      "煮込み",
+      "郷土料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "洋風スープ",
+      "冷たい汁",
+      "魚介の汁"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "sohei-nabe",
+    "name": "僧兵鍋",
+    "kana": "そうへいなべ",
+    "aliases": [
+      "湯の山温泉の僧兵鍋"
+    ],
+    "englishName": "Sohei hot pot",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "日本",
+        "prefecture": "三重県"
+      }
+    ],
+    "summary": "猪や鹿の肉を山の野菜とともに、にんにくの効いた味噌で煮る三重県湯の山温泉の鍋。",
+    "menuDescription": "戦国時代、三嶽寺の僧兵が力をつけるために食べた料理にちなむ。旅館や店で具材と「僧兵味噌」をそろえ、温泉の名物にしている。",
+    "whatComesOut": [
+      "猪や鹿の肉",
+      "根菜、きのこ、豆腐",
+      "濃い味噌仕立ての汁"
+    ],
+    "tasteAndTexture": [
+      "味噌とにんにくの力強い味",
+      "猪の脂の甘み",
+      "たっぷりの野菜"
+    ],
+    "orderAdvice": "冬の温泉旅行で食べたい鍋。旅館では予約が必要なことが多い。",
+    "similarItems": [
+      {
+        "id": "botannabe-hyogo",
+        "name": "ぼたん鍋",
+        "difference": "ぼたん鍋は猪肉だけで、にんにくを使わないことが多い"
+      },
+      {
+        "id": "momiji-nabe",
+        "name": "もみじ鍋",
+        "difference": "もみじ鍋は鹿だけの鍋"
+      }
+    ],
+    "relatedIds": [
+      "wild-boar-meat",
+      "venison"
+    ],
+    "source": [
+      "https://www.kankomie.or.jp/report/1898"
+    ],
+    "tags": [
+      "日本料理",
+      "中部",
+      "鍋料理",
+      "ジビエ",
+      "野菜",
+      "煮込み",
+      "こってり",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "あっさりした鍋",
+      "冷たい料理",
+      "魚介の鍋"
+    ],
+    "avoidedBy": [
+      "くせのある肉が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "suzume-yaki",
+    "name": "すずめ焼き",
+    "kana": "すずめやき",
+    "aliases": [
+      "雀の焼き鳥",
+      "すずめの丸焼き"
+    ],
+    "englishName": "Grilled sparrow",
+    "originalName": "雀焼き",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "日本",
+        "prefecture": "京都府"
+      }
+    ],
+    "summary": "すずめを開いて甘辛いたれで焼いた、京都の伏見稲荷大社の参道の名物。",
+    "menuDescription": "五穀豊穣の神社にちなみ、稲を食べるすずめを退治する意味があるといわれる。頭も骨もそのまま食べ、山椒をふる。",
+    "whatComesOut": [
+      "1羽丸ごとの串焼き",
+      "甘辛い醤油だれ",
+      "粉山椒"
+    ],
+    "tasteAndTexture": [
+      "骨のぱりぱりした歯ざわり",
+      "内臓のほろ苦さ",
+      "たれの香ばしさ"
+    ],
+    "orderAdvice": "頭が付いたまま出てくるので、苦手なら骨の食べやすいうずらを選ぶ。冬の寒すずめが好まれる。",
+    "caution": "猟が減り、時期によっては品切れになる。骨が細かいのでよく噛む。",
+    "similarItems": [
+      {
+        "id": "quail-meat",
+        "name": "うずら肉",
+        "difference": "うずらの丸焼きは身が多く、くせが少ない"
+      },
+      {
+        "id": "hiyodori-meat",
+        "name": "ヒヨドリ肉",
+        "difference": "ヒヨドリはひと回り大きい野鳥"
+      }
+    ],
+    "relatedIds": [
+      "polenta-e-osei"
+    ],
+    "source": [
+      "https://www.excite.co.jp/news/article/Kyotopi_56/",
+      "https://www.gltjp.com/ja/directory/item/14674/",
+      "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%BA%E3%83%A1"
+    ],
+    "tags": [
+      "日本料理",
+      "関西",
+      "軽食",
+      "ジビエ",
+      "炭火焼き",
+      "香ばしい",
+      "大衆料理"
+    ],
+    "reverseKeywords": [
+      "くせのない鶏肉",
+      "野菜中心の料理",
+      "甘い菓子"
+    ],
+    "avoidedBy": [
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 2,
+    "spicinessScore": 0
   }
 ]
