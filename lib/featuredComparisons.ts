@@ -1,3 +1,8 @@
+import themesData from "../data/comparison-themes.json"
+import type {
+  ComparisonThemeData,
+  ComparisonThemePair,
+} from "../types/comparison"
 import {
   allComparisons,
   Comparison,
@@ -5,140 +10,80 @@ import {
   comparisonSlug,
 } from "./comparisons"
 
-// 比較一覧の冒頭に出す、検索・注文時に迷いやすい定番の組み合わせ。
-// 表示順は記載順。ペアは dishes.json の id で指定する。
-const themes: { title: string; pairs: [string, string][] }[] = [
-  {
-    title: "麺・パスタ",
-    pairs: [
-      ["34-20-tokyo", "udon"],
-      ["udon", "kishimen"],
-      ["ramen-hokkaido", "46-8-nagasaki"],
-      ["pho", "ramen-hokkaido"],
-      ["pho", "bun-bo-hue"],
-      ["rice-vermicelli", "harusame"],
-      ["carbonara", "cacio-e-pepe"],
-      ["amatriciana", "penne-arrabbiata"],
-    ],
-  },
-  {
-    title: "ご飯もの・カレー",
-    pairs: [
-      ["paella", "pilaf"],
-      ["pilaf", "chahan"],
-      ["pilaf", "risotto"],
-      ["nasi-goreng", "gapao"],
-      ["bibimbap", "gukbap"],
-      ["hayashi-rice", "japanese-curry"],
-      ["biryani", "japanese-curry"],
-      ["butter-chicken-curry", "green-curry"],
-    ],
-  },
-  {
-    title: "鍋・スープ・煮込み",
-    pairs: [
-      ["sukiyaki", "shabu-shabu"],
-      ["oden", "pot-au-feu"],
-      ["pot-au-feu", "bouillabaisse"],
-      ["borscht", "minestrone"],
-      ["beef-stew", "beef-stroganoff"],
-      ["buta-jiru-kagoshima", "kenchin-jiru-kanagawa"],
-      ["sundubu-jjigae", "kimchi-jjigae"],
-      ["tom-yum-goong", "tom-kha-gai"],
-    ],
-  },
-  {
-    title: "肉料理・揚げ物",
-    pairs: [
-      ["karaage", "zangi-hokkaido"],
-      ["tempura", "karaage"],
-      ["tonkatsu", "cutlet"],
-      ["cutlet", "schnitzel"],
-      ["hui-guo-rou", "qing-jiao-rou-si"],
-      ["shawarma", "gyros"],
-      ["tartare", "yukhoe"],
-      ["carpaccio", "sashimi"],
-    ],
-  },
-  {
-    title: "粉もの・点心・軽食",
-    pairs: [
-      ["okonomiyaki", "monjayaki"],
-      ["buchimgae", "okonomiyaki"],
-      ["xiaolongbao", "35-22-kanagawa"],
-      ["xiaolongbao", "baozi"],
-      ["spring-roll", "goi-cuon"],
-      ["tacos", "burrito"],
-      ["pizza", "focaccia"],
-      ["naan", "chapati"],
-    ],
-  },
-  {
-    title: "肉の部位・ハム",
-    pairs: [
-      ["hire", "sirloin"],
-      ["sirloin", "rib-rosu"],
-      ["karubi", "harami"],
-      ["sasami", "tori-mune"],
-      ["senmai", "hachinosu"],
-      ["prosciutto", "jamon-serrano"],
-      ["pancetta", "guanciale"],
-    ],
-  },
-  {
-    title: "チーズ・乳製品",
-    pairs: [
-      ["camembert", "brie"],
-      ["mozzarella", "burrata"],
-      ["mozzarella", "ricotta"],
-      ["parmigiano", "grana-padano"],
-      ["gorgonzola", "roquefort"],
-      ["cheddar-cheese", "gouda"],
-      ["mascarpone", "cream-cheese"],
-      ["fresh-cream", "sour-cream"],
-    ],
-  },
-  {
-    title: "調理法・ソース・スパイス",
-    pairs: [
-      ["grill", "roast"],
-      ["poele", "munieru"],
-      ["confit", "braise"],
-      ["pate", "terrine"],
-      ["doubanjiang", "gochujang"],
-      ["hua-jiao", "sansho"],
-      ["pakuchi", "parsley"],
-      ["cumin", "coriander-seed"],
-    ],
-  },
-  {
-    title: "デザート・飲み物",
-    pairs: [
-      ["gelato", "sorbet"],
-      ["creme-brulee", "crema-catalana"],
-      ["crepe", "galette"],
-      ["donut", "churros"],
-      ["yokan", "uiro"],
-      ["caffe-latte", "cappuccino"],
-      ["beer", "ale"],
-      ["nihonshu", "shochu"],
-    ],
-  },
-]
-
-export type ComparisonTheme = { title: string; comparisons: Comparison[] }
-
-// 説明文の削除などで比較ページが消えたらビルドで気づけるようにする
-function resolve([a, b]: [string, string]): Comparison {
-  const comparison = comparisonBySlug(comparisonSlug(a, b))
-  if (!comparison) {
-    throw new Error(
-      `featuredComparisons: ${a} と ${b} の比較ページが存在しません（全${allComparisons.length}組）`
-    )
-  }
-  return comparison
+// 検索・注文時に迷いやすい定番の組み合わせと、その手書き解説。
+// 本文は data/comparison-themes.json に置き、表示順は記載順。
+export type ComparisonNote = {
+  answer: string
+  // a / b は Comparison の a / b に対応する
+  points: { label: string; a: string; b: string }[]
+  faq: { question: string; answer: string }[]
 }
 
-export const comparisonThemes: ComparisonTheme[] = themes.map(
-  ({ title, pairs }) => ({ title, comparisons: pairs.map(resolve) })
-)
+export type FeaturedComparison = Comparison & { note: ComparisonNote }
+
+export type ComparisonTheme = {
+  slug: string
+  title: string
+  description: string
+  comparisons: FeaturedComparison[]
+}
+
+// 説明文の削除などで比較ページが消えたらビルドで気づけるようにする
+function resolve({ ids, answer, points, faq }: ComparisonThemePair) {
+  const comparison = comparisonBySlug(comparisonSlug(...ids))
+  if (!comparison) {
+    throw new Error(
+      `comparison-themes.json: ${ids.join(" と ")} の比較ページが存在しません（全${allComparisons.length}組）`
+    )
+  }
+  const aIndex = ids.indexOf(comparison.a.id)
+  const note: ComparisonNote = {
+    answer,
+    points: points.map(({ label, values }) => ({
+      label,
+      a: values[aIndex],
+      b: values[1 - aIndex],
+    })),
+    faq,
+  }
+  return { ...comparison, note }
+}
+
+export const comparisonThemes: ComparisonTheme[] = (
+  themesData as unknown as ComparisonThemeData[]
+).map(({ pairs, ...theme }) => ({
+  ...theme,
+  comparisons: pairs.map(resolve),
+}))
+
+const themeBySlugMap = new Map(comparisonThemes.map((t) => [t.slug, t]))
+
+const noteBySlug = new Map<string, ComparisonNote>()
+const themeByComparisonSlug = new Map<string, ComparisonTheme>()
+for (const theme of comparisonThemes) {
+  for (const { slug, note } of theme.comparisons) {
+    if (noteBySlug.has(slug)) {
+      throw new Error(`comparison-themes.json: ${slug} が重複しています`)
+    }
+    noteBySlug.set(slug, note)
+    themeByComparisonSlug.set(slug, theme)
+  }
+}
+
+export function comparisonThemePath(slug: string): string {
+  return `/compare/theme/${slug}/`
+}
+
+export function comparisonThemeBySlug(
+  slug: string
+): ComparisonTheme | undefined {
+  return themeBySlugMap.get(slug)
+}
+
+export function comparisonNote(slug: string): ComparisonNote | undefined {
+  return noteBySlug.get(slug)
+}
+
+export function themeForComparison(slug: string): ComparisonTheme | undefined {
+  return themeByComparisonSlug.get(slug)
+}

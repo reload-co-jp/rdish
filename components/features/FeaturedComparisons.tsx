@@ -1,7 +1,10 @@
 import Link from "next/link"
 import { FC } from "react"
 import { comparisonPath } from "../../lib/comparisons"
-import { comparisonThemes } from "../../lib/featuredComparisons"
+import {
+  comparisonThemePath,
+  comparisonThemes,
+} from "../../lib/featuredComparisons"
 
 export const FeaturedComparisons: FC = () => (
   <section style={{ marginBottom: "2rem" }}>
@@ -17,8 +20,8 @@ export const FeaturedComparisons: FC = () => (
         gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 18rem), 1fr))",
       }}
     >
-      {comparisonThemes.map(({ title, comparisons }) => (
-        <div key={title}>
+      {comparisonThemes.map(({ slug, title, comparisons }) => (
+        <div key={slug}>
           <h3
             style={{
               borderBottom: "1px solid var(--c-border)",
@@ -29,7 +32,12 @@ export const FeaturedComparisons: FC = () => (
               paddingBottom: "0.25rem",
             }}
           >
-            {title}
+            <Link
+              href={comparisonThemePath(slug)}
+              style={{ color: "inherit", textDecoration: "none" }}
+            >
+              {title} →
+            </Link>
           </h3>
           <ul
             style={{

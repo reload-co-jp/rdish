@@ -141,6 +141,15 @@ export function uniqueTags(self: DishItem, other: DishItem): string[] {
   return self.tags.filter((tag) => !other.tags.includes(tag))
 }
 
+/** 双方向の説明が同文なら true。画面・構造化データで二重に出さないために使う */
+export function hasSameDifference({
+  aDifference,
+  bDifference,
+}: Comparison): boolean {
+  const normalize = (text: string) => text.replace(/。$/, "")
+  return normalize(aDifference) === normalize(bDifference)
+}
+
 export const COMPARE_PAGE_SIZE = 60
 
 export function comparePageUrl(page: number): string {

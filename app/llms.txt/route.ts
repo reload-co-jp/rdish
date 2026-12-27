@@ -35,6 +35,7 @@ Content count: ${allDishes.length} glossary entries, ${categoryItems.length} cat
 - Japanese local food by area and genre: ${SITE_URL}/local-food/area/{area}/, ${SITE_URL}/local-food/genre/{genre}/, ${SITE_URL}/local-food/{prefecture}/{genre}/
 - Tags: ${SITE_URL}/tags/
 - Reverse lookup by features: ${SITE_URL}/reverse/
+- Side-by-side comparisons of similar dishes: ${SITE_URL}/compare/, ${SITE_URL}/compare/theme/{theme}/, ${SITE_URL}/compare/{id}-vs-{id}/
 - Articles: ${SITE_URL}/articles/
 - About and publishing policy: ${SITE_URL}/about/
 - Sitemap: ${SITE_URL}/sitemap.xml

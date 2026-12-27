@@ -101,6 +101,10 @@
   - `pages` に説明文を書いた組み合わせだけがページになる。5品未満だとビルド時にエラー
   - 説明文は1ページずつ手で書き、そのページに載っている料理だけを挙げる
   - ジャンル分けは料理名・タグから自動判定。誤る料理は `lib/prefectures.ts` の `GROUP_OVERRIDES` に追加
+- `data/comparison-themes.json` — 比較ページ（`/compare/<id>-vs-<id>/`）の定番の組み合わせと手書き解説（型: `types/comparison.ts`、ロジックは `lib/featuredComparisons.ts`）。テーマごとに `/compare/theme/<slug>/` の早見表ページになる
+  - `points[].values` は `ids` と同じ並び順で書く
+  - 比較ページ自体は dishes.json の `similarItems[].difference` が双方向に揃うと自動生成。説明文は両側で同じ文にせず、それぞれの料理を主語に書き分ける
+  - 比較ページが存在しない組・重複する組があるとビルド時にエラー
 - `data/country-ids.json` — `/countries/<id>/` のURLに使う地域ラベル→idの固定表。既存の番号は変更しない（未登録の地域は末尾の番号から自動採番）
 - `data/restaurants.json` — 料理が食べられる飲食店（型: `types/restaurant.ts`）。`dishes[].id` で dishes.json と紐づけ（店→料理の片方向のみ保持。料理ページ側の「食べられるお店」は `lib/restaurants.ts` が逆引き生成）
   - 存在しない料理id・重複店舗idはビルド時にエラー
