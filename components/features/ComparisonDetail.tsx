@@ -8,11 +8,18 @@ import {
   comparisonTitle,
   comparisonsForDish,
   counterpart,
+  hasSameDifference,
   uniqueTags,
 } from "../../lib/comparisons"
+import {
+  comparisonNote,
+  comparisonThemePath,
+  themeForComparison,
+} from "../../lib/featuredComparisons"
 import { regionLabel } from "../../lib/region"
 import { restaurantPath, restaurantsForDish } from "../../lib/restaurants"
 import type { DishItem } from "../../types/dish"
+import { ComparisonPointsTable } from "./ComparisonPointsTable"
 import { TagList } from "./TagList"
 import AdSense from "../elements/AdSense"
 
@@ -134,9 +141,8 @@ const DishColumnHead: FC<{ dish: DishItem }> = ({ dish }) => {
   )
 }
 
-const DifferenceBlock: FC<{ from: DishItem; to: DishItem; text: string }> = ({
-  from,
-  to,
+const DifferenceBlock: FC<{ heading: string; text: string }> = ({
+  heading,
   text,
 }) => (
   <div
@@ -156,7 +162,7 @@ const DifferenceBlock: FC<{ from: DishItem; to: DishItem; text: string }> = ({
         margin: "0 0 0.25rem",
       }}
     >
-      {from.name}から見た{to.name}との違い
+      {heading}
     </h3>
     <p
       style={{
@@ -277,6 +283,8 @@ const RelatedComparisons: FC<{ dish: DishItem; excludeSlug: string }> = ({
 export const ComparisonDetail: FC<Props> = ({ comparison }) => {
   const { a, b, aDifference, bDifference, sharedTags } = comparison
   const choices = comparisonChoices(comparison)
+  const note = comparisonNote(comparison.slug)
+  const theme = themeForComparison(comparison.slug)
   const distinctTags = [
     { dish: a, tags: uniqueTags(a, b) },
     { dish: b, tags: uniqueTags(b, a) },
@@ -313,11 +321,43 @@ export const ComparisonDetail: FC<Props> = ({ comparison }) => {
         メニューで並ぶと迷いやすい組み合わせ。両方の説明・味・注文のコツを並べて違いを確認できます。
       </p>
 
+      {note && (
+        <Section title="結論">
+          <p
+            style={{
+              color: "var(--c-text)",
+              fontSize: "1rem",
+              fontWeight: 600,
+              lineHeight: 1.8,
+              margin: "0 0 0.75rem",
+            }}
+          >
+            {note.answer}
+          </p>
+          <ComparisonPointsTable a={a} b={b} points={note.points} />
+        </Section>
+      )}
+
       <AdSense />
 
       <Section title="違い">
-        <DifferenceBlock from={a} to={b} text={aDifference} />
-        <DifferenceBlock from={b} to={a} text={bDifference} />
+        {hasSameDifference(comparison) ? (
+          <DifferenceBlock
+            heading={comparisonTitle(comparison)}
+            text={aDifference}
+          />
+        ) : (
+          <>
+            <DifferenceBlock
+              heading={`${a.name}から見た${b.name}との違い`}
+              text={aDifference}
+            />
+            <DifferenceBlock
+              heading={`${b.name}から見た${a.name}との違い`}
+              text={bDifference}
+            />
+          </>
+        )}
       </Section>
 
       {choices.length > 0 && (
@@ -342,6 +382,14 @@ export const ComparisonDetail: FC<Props> = ({ comparison }) => {
               </div>
             ))}
           </PairGrid>
+        </Section>
+      )}
+
+      {note && note.faq.length > 0 && (
+        <Section title="よくある疑問">
+          {note.faq.map(({ question, answer }) => (
+            <DifferenceBlock key={question} heading={question} text={answer} />
+          ))}
         </Section>
       )}
 
@@ -499,8 +547,18 @@ export const ComparisonDetail: FC<Props> = ({ comparison }) => {
 
       <AdSense />
 
-      {hasRelated && (
+      {(hasRelated || theme) && (
         <Section title="関連する比較">
+          {theme && (
+            <p style={{ fontSize: "0.875rem", margin: "0 0 0.75rem" }}>
+              <Link
+                href={comparisonThemePath(theme.slug)}
+                style={{ color: "var(--c-accent)" }}
+              >
+                {theme.title}の違い早見表 →
+              </Link>
+            </p>
+          )}
           <RelatedComparisons dish={a} excludeSlug={comparison.slug} />
           <RelatedComparisons dish={b} excludeSlug={comparison.slug} />
         </Section>

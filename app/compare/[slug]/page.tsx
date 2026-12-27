@@ -7,7 +7,9 @@ import {
   comparisonBySlug,
   comparisonPath,
   comparisonTitle,
+  hasSameDifference,
 } from "../../../lib/comparisons"
+import { comparisonNote } from "../../../lib/featuredComparisons"
 import {
   comparisonPageDescription,
   comparisonPageTitle,
@@ -32,7 +34,7 @@ export async function generateMetadata({
   const description = comparisonPageDescription(
     comparison.a,
     comparison.b,
-    comparison.aDifference
+    comparisonNote(comparison.slug)?.answer ?? comparison.aDifference
   )
   return {
     title,
@@ -65,6 +67,7 @@ export default async function ComparePage({
   if (!comparison) notFound()
   const { a, b, aDifference, bDifference } = comparison
   const path = comparisonPath(comparison.slug)
+  const note = comparisonNote(comparison.slug)
 
   // 「AとBの違いは？」は検索クエリそのものなので FAQPage で構造化する
   const jsonLd = {
@@ -78,11 +81,20 @@ export default async function ComparePage({
         name: `${a.name}と${b.name}の違いは？`,
         acceptedAnswer: { "@type": "Answer", text: aDifference },
       },
-      {
+      ...(hasSameDifference(comparison)
+        ? []
+        : [
+            {
+              "@type": "Question",
+              name: `${b.name}と${a.name}の違いは？`,
+              acceptedAnswer: { "@type": "Answer", text: bDifference },
+            },
+          ]),
+      ...(note?.faq ?? []).map(({ question, answer }) => ({
         "@type": "Question",
-        name: `${b.name}と${a.name}の違いは？`,
-        acceptedAnswer: { "@type": "Answer", text: bDifference },
-      },
+        name: question,
+        acceptedAnswer: { "@type": "Answer", text: answer },
+      })),
       {
         "@type": "Question",
         name: `${a.name}とは？`,

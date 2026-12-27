@@ -12,6 +12,10 @@ import {
   comparePageUrl,
   comparisonPath,
 } from "../lib/comparisons"
+import {
+  comparisonThemePath,
+  comparisonThemes,
+} from "../lib/featuredComparisons"
 import { avoidPath, avoidTopics, safePath, safeTopics } from "../lib/dietary"
 import {
   comboHref,
@@ -160,6 +164,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }))
 
+  const comparisonThemeUrls = comparisonThemes.map(({ slug }) => ({
+    url: `${SITE_URL}${comparisonThemePath(slug)}`,
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  }))
+
   const comparePaginatedUrls = Array.from(
     { length: Math.max(compareTotalPages(allComparisons.length) - 1, 0) },
     (_, i) => ({
@@ -232,6 +242,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...comboUrls,
     ...tagPairUrls,
     ...collectionUrls,
+    ...comparisonThemeUrls,
     ...comparePaginatedUrls,
     ...comparisonUrls,
     ...dietaryUrls,
