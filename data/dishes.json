@@ -363147,5 +363147,8556 @@
     "uniquenessScore": 5,
     "heavinessScore": 1,
     "spicinessScore": 2
+  },
+  {
+    "id": "okroshka",
+    "name": "オクローシカ",
+    "kana": "おくろーしか",
+    "aliases": [
+      "オクロシカ"
+    ],
+    "englishName": "Okroshka",
+    "originalName": "Окрошка",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "刻んだ野菜とゆで卵、肉やソーセージをクヴァスやケフィアで割って食べる、夏の冷たいスープ。",
+    "menuDescription": "きゅうり、ラディッシュ、じゃがいも、ゆで卵、ハムなどを細かく刻み、微炭酸のクヴァスまたは酸味のあるケフィアを注いだ冷製スープ。スメタナとディルを添える。",
+    "whatComesOut": [
+      "冷たいスープに浸った角切りの具",
+      "ゆで卵とスメタナ",
+      "たっぷりのディルや青ねぎ"
+    ],
+    "tasteAndTexture": [
+      "クヴァスの麦の香りと軽い酸味",
+      "刻んだ生野菜のしゃきしゃき感",
+      "冷たくさっぱりした後味"
+    ],
+    "orderAdvice": "暑い日に向く。クヴァス版は麦の風味、ケフィア版は飲むヨーグルトに近い味なので、どちらのベースか確認すると選びやすい。",
+    "similarItems": [
+      {
+        "id": "gazpacho",
+        "name": "ガスパチョ",
+        "difference": "オクローシカは具を刻んだまま残し、クヴァスや発酵乳を注ぐ。ガスパチョは野菜をすりつぶす"
+      },
+      {
+        "id": "borscht",
+        "name": "ボルシチ",
+        "difference": "オクローシカは煮込まない冷製で、ビーツを使わないのが基本"
+      }
+    ],
+    "relatedIds": [
+      "kvass",
+      "smetana",
+      "dill"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Russian_cuisine",
+      "https://en.wikipedia.org/wiki/List_of_Russian_dishes"
+    ],
+    "tags": [
+      "ロシア料理",
+      "スープ",
+      "野菜",
+      "卵",
+      "発酵",
+      "あっさり",
+      "酸味",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "温かいスープ",
+      "こってり",
+      "煮込み料理"
+    ],
+    "avoidedBy": [
+      "卵アレルギー",
+      "乳製品不可",
+      "発酵食品が苦手",
+      "酸味が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/okroshka/1.webp",
+      "/images/dishes/okroshka/2.webp",
+      "/images/dishes/okroshka/3.webp"
+    ]
+  },
+  {
+    "id": "svekolnik",
+    "name": "スヴェコーリニク",
+    "kana": "すゔぇこーりにく",
+    "aliases": [
+      "ホロドニク",
+      "冷製ボルシチ"
+    ],
+    "englishName": "Svekolnik",
+    "originalName": "Свекольник",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "ビーツの煮汁に発酵乳やスメタナを合わせた、ピンク色の冷製スープ。",
+    "menuDescription": "ゆでたビーツときゅうりを刻み、ケフィアやスメタナでのばした夏のスープ。冷製ボルシチとも呼ばれ、ゆで卵とディルをのせる。",
+    "whatComesOut": [
+      "鮮やかなピンク色の冷たいスープ",
+      "ビーツときゅうりの細切り",
+      "ゆで卵とディル"
+    ],
+    "tasteAndTexture": [
+      "ビーツの土っぽい甘み",
+      "発酵乳のまろやかな酸味",
+      "ひんやりした口当たり"
+    ],
+    "orderAdvice": "見た目のインパクトは強いが味は穏やか。温かいボルシチが好きなら夏の定番として試したい。",
+    "similarItems": [
+      {
+        "id": "borscht",
+        "name": "ボルシチ",
+        "difference": "スヴェコーリニクは冷やして発酵乳で割り、ピンク色になる。ボルシチは熱く煮込んだ赤いスープ"
+      },
+      {
+        "id": "gazpacho",
+        "name": "ガスパチョ",
+        "difference": "スヴェコーリニクはビーツと乳製品が土台。ガスパチョはトマトが主役"
+      }
+    ],
+    "relatedIds": [
+      "beet",
+      "smetana",
+      "dill"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Russian_cuisine",
+      "https://en.wikipedia.org/wiki/List_of_Russian_dishes"
+    ],
+    "tags": [
+      "ロシア料理",
+      "スープ",
+      "野菜",
+      "乳製品",
+      "クリーミー",
+      "酸味",
+      "家庭料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "熱いスープ",
+      "肉料理",
+      "辛い料理"
+    ],
+    "avoidedBy": [
+      "卵アレルギー",
+      "乳製品不可",
+      "発酵食品が苦手",
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "botvinya",
+    "name": "ボトヴィニヤ",
+    "kana": "ぼとゔぃにや",
+    "englishName": "Botvinya",
+    "originalName": "Ботвинья",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "根菜の葉をクヴァスでのばし、魚を添える古いロシアの冷製スープ。",
+    "menuDescription": "ビーツの葉やオゼイユなどの青菜を煮て刻み、クヴァスを注いだスープ。名前は根菜の葉「ボトヴァ」に由来し、ゆでた魚を別皿で添える贅沢な形もある。",
+    "whatComesOut": [
+      "青菜入りの冷たいスープ",
+      "ゆでた魚",
+      "パンやホースラディッシュ"
+    ],
+    "tasteAndTexture": [
+      "青菜のほろ苦さと酸味",
+      "クヴァスの麦の香り",
+      "魚の淡い旨み"
+    ],
+    "orderAdvice": "今では珍しい古典料理。伝統料理を掲げる店で見かけたら貴重な一皿。",
+    "similarItems": [
+      {
+        "id": "okroshka",
+        "name": "オクローシカ",
+        "difference": "ボトヴィニヤは煮た葉野菜が主役で魚を合わせる。オクローシカは刻んだ生野菜とゆで卵が中心"
+      },
+      {
+        "id": "ukha",
+        "name": "ウハー",
+        "difference": "ボトヴィニヤは冷たいクヴァスのスープ。ウハーは熱い魚の澄ましスープ"
+      }
+    ],
+    "relatedIds": [
+      "kvass",
+      "oseille",
+      "beet"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Russian_cuisine"
+    ],
+    "tags": [
+      "ロシア料理",
+      "スープ",
+      "野菜",
+      "魚介",
+      "発酵",
+      "酸味",
+      "あっさり",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "熱いスープ",
+      "こってり",
+      "肉料理"
+    ],
+    "avoidedBy": [
+      "魚介アレルギー",
+      "魚介が苦手",
+      "発酵食品が苦手",
+      "酸味が苦手",
+      "川魚が苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "tyurya",
+    "name": "チューリャ",
+    "kana": "ちゅーりゃ",
+    "englishName": "Tyurya",
+    "originalName": "Тюря",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "クヴァスや水にパンを浸した、ロシアで最も素朴なパン粥。",
+    "menuDescription": "砕いた黒パンや乾パンをクヴァス、牛乳、水などに浸し、玉ねぎや塩で味つけした冷たいスープ。斎戒期や貧しい時代の食事として知られる。",
+    "whatComesOut": [
+      "パンの入った冷たいスープ",
+      "刻み玉ねぎ",
+      "植物油や塩"
+    ],
+    "tasteAndTexture": [
+      "ふやけた黒パンの酸味",
+      "クヴァスの麦の香り",
+      "ごく素朴な塩味"
+    ],
+    "orderAdvice": "食文化を知るための一品。満足感を求めるならオクローシカを選びたい。",
+    "similarItems": [
+      {
+        "id": "okroshka",
+        "name": "オクローシカ",
+        "difference": "チューリャの具はパンが主役で、野菜や肉はほとんど入らない"
+      },
+      {
+        "id": "gazpacho",
+        "name": "ガスパチョ",
+        "difference": "チューリャはパンをつぶさず浸して食べる。ガスパチョはトマトと一緒になめらかにする"
+      }
+    ],
+    "relatedIds": [
+      "kvass"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Tyurya",
+      "https://en.wikipedia.org/wiki/Russian_cuisine"
+    ],
+    "tags": [
+      "ロシア料理",
+      "スープ",
+      "小麦",
+      "発酵",
+      "あっさり",
+      "伝統料理",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "濃厚なスープ",
+      "肉料理",
+      "贅沢な料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "発酵食品が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 1,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tyurya/1.webp"
+    ]
+  },
+  {
+    "id": "rassolnik",
+    "name": "ラッソーリニク",
+    "kana": "らっそーりにく",
+    "aliases": [
+      "ラッソリニク"
+    ],
+    "englishName": "Rassolnik",
+    "originalName": "Рассольник",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "きゅうりの塩漬けと漬け汁の酸味をきかせた、大麦入りの熱いスープ。",
+    "menuDescription": "塩漬けきゅうりとその漬け汁を使い、大麦、じゃがいも、牛や豚の腎臓または肉を煮込む。古いスープ「カーリヤ」の流れをくむとされる。",
+    "whatComesOut": [
+      "熱い塩味のスープ",
+      "塩漬けきゅうりと大麦",
+      "腎臓または牛肉",
+      "スメタナ"
+    ],
+    "tasteAndTexture": [
+      "漬物由来の塩気と酸味",
+      "大麦のぷちぷち感",
+      "肉だしのこく"
+    ],
+    "orderAdvice": "酸味のあるスープが好きな人向き。内臓が苦手なら肉の種類を先に確認したい。",
+    "caution": "腎臓を使う店がある。塩分は高め。",
+    "similarItems": [
+      {
+        "id": "solyanka",
+        "name": "ソリャンカ",
+        "difference": "ラッソーリニクは塩漬けきゅうりと大麦が軸。ソリャンカは数種の肉やオリーブ、レモンを入れて濃厚"
+      },
+      {
+        "id": "shchi",
+        "name": "シチー",
+        "difference": "ラッソーリニクの酸味は塩漬けきゅうりから。シチーの主役はキャベツ"
+      }
+    ],
+    "relatedIds": [
+      "pickles",
+      "smetana",
+      "solyanka"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Rassolnik",
+      "https://vkusvill.ru/media/journal/gde-shchi-tam-i-nas-ishchi-kakie-supy-eli-nashi-predki.html"
+    ],
+    "tags": [
+      "ロシア料理",
+      "スープ",
+      "牛肉",
+      "野菜",
+      "煮込み",
+      "酸味",
+      "家庭料理",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "甘い味",
+      "あっさりしたスープ",
+      "冷たい料理"
+    ],
+    "avoidedBy": [
+      "牛肉を食べない",
+      "内臓が苦手",
+      "酸味が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/rassolnik/1.webp",
+      "/images/dishes/rassolnik/2.webp"
+    ]
+  },
+  {
+    "id": "kalya",
+    "name": "カーリヤ",
+    "kana": "かーりや",
+    "englishName": "Kalya",
+    "originalName": "Калья",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "塩漬けきゅうりの漬け汁で煮た、ラッソーリニクの祖先とされる古いスープ。",
+    "menuDescription": "脂ののった魚や肉を、きゅうりの漬け汁を加えて煮た濃いめのスープ。15世紀には存在したとされ、18世紀ごろに料理書から姿を消した。",
+    "whatComesOut": [
+      "魚や肉の入った濃いスープ",
+      "塩漬けきゅうり"
+    ],
+    "tasteAndTexture": [
+      "漬け汁の鋭い塩気と酸味",
+      "魚の脂のこく"
+    ],
+    "orderAdvice": "復元料理として出会う程度の珍しい一品。普段の食事ならラッソーリニクで近い味を楽しめる。",
+    "similarItems": [
+      {
+        "id": "rassolnik",
+        "name": "ラッソーリニク",
+        "difference": "カーリヤはじゃがいもや大麦を入れない古い形。ラッソーリニクは大麦などを加えて発展した"
+      },
+      {
+        "id": "ukha",
+        "name": "ウハー",
+        "difference": "カーリヤは漬け汁で酸味をつける。ウハーは澄んだ魚のだしを味わう"
+      }
+    ],
+    "relatedIds": [
+      "pickles",
+      "sturgeon"
+    ],
+    "source": [
+      "https://vkusvill.ru/media/journal/gde-shchi-tam-i-nas-ishchi-kakie-supy-eli-nashi-predki.html"
+    ],
+    "tags": [
+      "ロシア料理",
+      "スープ",
+      "魚介",
+      "煮込み",
+      "酸味",
+      "こってり",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "甘い味",
+      "クリーミーな料理",
+      "肉の揚げ物"
+    ],
+    "avoidedBy": [
+      "魚介アレルギー",
+      "魚介が苦手",
+      "酸味が苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "gribnoy-sup",
+    "name": "グリブノイ・スープ",
+    "kana": "ぐりぶのいすーぷ",
+    "aliases": [
+      "ロシア風きのこスープ",
+      "グリブニツァ"
+    ],
+    "englishName": "Russian mushroom soup",
+    "originalName": "Грибной суп",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "乾燥きのこの濃いだしに大麦やじゃがいもを合わせた、森のスープ。",
+    "menuDescription": "ポルチーニなどの乾燥きのこを戻し、じゃがいも、にんじん、大麦または麺と煮る。肉を使わず斎戒期の献立にもなる。",
+    "whatComesOut": [
+      "琥珀色のきのこスープ",
+      "じゃがいもや大麦",
+      "スメタナとディル"
+    ],
+    "tasteAndTexture": [
+      "乾燥きのこの深い香り",
+      "大麦やじゃがいものとろみ",
+      "肉なしでも濃い旨み"
+    ],
+    "orderAdvice": "きのこ好きなら外しにくい。肉を避けたいときも候補になるが、だしの種類は確認したい。",
+    "similarItems": [
+      {
+        "id": "shchi",
+        "name": "シチー",
+        "difference": "グリブノイ・スープはきのこのだしが主役。シチーはキャベツを煮込む"
+      },
+      {
+        "id": "minestrone",
+        "name": "ミネストローネ",
+        "difference": "グリブノイ・スープはトマトを使わず、乾燥きのこの香りで食べさせる"
+      }
+    ],
+    "relatedIds": [
+      "smetana",
+      "dill"
+    ],
+    "source": [
+      "https://vkusvill.ru/media/journal/gde-shchi-tam-i-nas-ishchi-kakie-supy-eli-nashi-predki.html",
+      "https://www.advantour.com/rus/russia/food/soups.htm"
+    ],
+    "tags": [
+      "ロシア料理",
+      "スープ",
+      "きのこ",
+      "野菜",
+      "煮込み",
+      "香ばしい",
+      "あっさり",
+      "精進料理"
+    ],
+    "reverseKeywords": [
+      "魚介料理",
+      "冷たい料理",
+      "酸味の強い料理"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gribnoy-sup/1.webp"
+    ]
+  },
+  {
+    "id": "shchavelevy-sup",
+    "name": "シチャヴェーリヌイ・スープ",
+    "kana": "しちゃゔぇーりぬいすーぷ",
+    "aliases": [
+      "緑のシチー",
+      "緑のボルシチ",
+      "スイバのスープ"
+    ],
+    "englishName": "Sorrel soup",
+    "originalName": "Щавелевый суп",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "スイバの葉の酸味を生かした、春から初夏の緑色のスープ。",
+    "menuDescription": "肉だしにじゃがいもとスイバを加えて軽く煮たスープ。ゆで卵とスメタナを添える。緑のシチーとも呼ばれる。",
+    "whatComesOut": [
+      "緑色のスープ",
+      "じゃがいもとスイバ",
+      "半分に切ったゆで卵",
+      "スメタナ"
+    ],
+    "tasteAndTexture": [
+      "レモンのような青い酸味",
+      "じゃがいもの甘み",
+      "卵とスメタナのまろやかさ"
+    ],
+    "orderAdvice": "酸味はさわやかで食べやすい。春の季節メニューで見かけたら試したい。",
+    "caution": "スイバはシュウ酸を含むため、腎結石の経験がある人は控えめに。",
+    "similarItems": [
+      {
+        "id": "shchi",
+        "name": "シチー",
+        "difference": "シチャヴェーリヌイ・スープはキャベツではなくスイバで酸味を出す"
+      },
+      {
+        "id": "borscht",
+        "name": "ボルシチ",
+        "difference": "シチャヴェーリヌイ・スープはビーツを使わない緑色のスープ"
+      }
+    ],
+    "relatedIds": [
+      "oseille",
+      "smetana"
+    ],
+    "source": [
+      "https://vkusvill.ru/media/journal/gde-shchi-tam-i-nas-ishchi-kakie-supy-eli-nashi-predki.html",
+      "https://www.advantour.com/rus/russia/food/soups.htm"
+    ],
+    "tags": [
+      "ロシア料理",
+      "スープ",
+      "野菜",
+      "卵",
+      "煮込み",
+      "酸味",
+      "あっさり",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "甘い味",
+      "こってり",
+      "揚げ物"
+    ],
+    "avoidedBy": [
+      "卵アレルギー",
+      "酸味が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 3,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/shchavelevy-sup/1.webp",
+      "/images/dishes/shchavelevy-sup/2.webp"
+    ]
+  },
+  {
+    "id": "gorokhovy-sup",
+    "name": "ゴロホヴィ・スープ",
+    "kana": "ごろほゔぃすーぷ",
+    "aliases": [
+      "ロシア風えんどう豆スープ"
+    ],
+    "englishName": "Russian pea soup",
+    "originalName": "Гороховый суп",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "乾燥えんどう豆を煮崩した、燻製肉の香りのとろみスープ。",
+    "menuDescription": "割りえんどう豆を柔らかく煮て、燻製肉やスペアリブ、じゃがいもを合わせる。クルトンを添えるのが定番で、肉なしの斎戒版もある。",
+    "whatComesOut": [
+      "黄色いとろみスープ",
+      "燻製肉",
+      "カリカリのクルトン"
+    ],
+    "tasteAndTexture": [
+      "豆のやさしい甘み",
+      "燻製の香り",
+      "とろりとした口当たり"
+    ],
+    "orderAdvice": "冬の体を温める一杯。食べ応えがあるので、パンを添えれば軽い食事になる。",
+    "similarItems": [
+      {
+        "id": "snert",
+        "name": "Snert",
+        "difference": "ゴロホヴィ・スープはスプーンですくえる濃さ。スネルトはさらに濃く、ソーセージを入れるオランダの冬の料理"
+      },
+      {
+        "id": "minestrone",
+        "name": "ミネストローネ",
+        "difference": "ゴロホヴィ・スープは豆を煮崩してとろみを出す。ミネストローネは野菜の形を残す"
+      }
+    ],
+    "relatedIds": [
+      "bacon"
+    ],
+    "source": [
+      "https://vkusvill.ru/media/journal/gde-shchi-tam-i-nas-ishchi-kakie-supy-eli-nashi-predki.html",
+      "https://www.advantour.com/rus/russia/food/soups.htm"
+    ],
+    "tags": [
+      "ロシア料理",
+      "スープ",
+      "豆類",
+      "豚肉",
+      "煮込み",
+      "こってり",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "あっさりしたスープ",
+      "冷たい料理",
+      "酸味のある料理"
+    ],
+    "avoidedBy": [
+      "豚肉不可"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 2,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "kholodets",
+    "name": "ホロデーツ",
+    "kana": "ほろでーつ",
+    "aliases": [
+      "ストゥージェニ",
+      "ロシア風肉の煮こごり"
+    ],
+    "englishName": "Kholodets",
+    "originalName": "Холодец",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "豚足や牛すねを長時間煮て、自然なゼラチンで固めた肉の煮こごり。",
+    "menuDescription": "骨や皮つきの肉をじっくり煮てほぐし、にんにくをきかせただしで固めた冷菜。新年やクリスマスの食卓に欠かせず、ホースラディッシュやからしで食べる。",
+    "whatComesOut": [
+      "四角く切った肉のゼリー寄せ",
+      "ホースラディッシュかマスタード",
+      "黒パン"
+    ],
+    "tasteAndTexture": [
+      "口の中でほどけるゼリー",
+      "煮込んだ肉の濃い旨み",
+      "にんにくと薬味の刺激"
+    ],
+    "orderAdvice": "冷製のゼリー状の肉が平気ならぜひ。薬味を多めにつけると脂が重くならない。",
+    "similarItems": [
+      {
+        "id": "aspic",
+        "name": "アスピック",
+        "difference": "ホロデーツは肉の骨や皮のゼラチンだけで自然に固める。アスピックは澄ませたゼリーで具を包む"
+      },
+      {
+        "id": "nikogori",
+        "name": "煮こごり",
+        "difference": "ホロデーツは豚や牛の肉が主体で、にんにくをきかせる。日本の煮こごりは魚を使うことが多い"
+      }
+    ],
+    "relatedIds": [
+      "horseradish"
+    ],
+    "source": [
+      "https://en.m.wikipedia.org/wiki/Zakuski",
+      "https://en.wikipedia.org/wiki/Aspic"
+    ],
+    "tags": [
+      "ロシア料理",
+      "前菜",
+      "豚肉",
+      "牛肉",
+      "煮込み",
+      "こってり",
+      "祝祭料理",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "熱い料理",
+      "軽い野菜料理",
+      "揚げ物"
+    ],
+    "avoidedBy": [
+      "豚肉不可",
+      "牛肉を食べない",
+      "見た目が苦手",
+      "にんにくが苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "zalivnoye",
+    "name": "ザリヴノエ",
+    "kana": "ざりゔのえ",
+    "aliases": [
+      "ザリヴナーヤ・ルィバ"
+    ],
+    "englishName": "Zalivnoye",
+    "originalName": "Заливное",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "ゆでた魚や牛タンを澄んだゼリーで固めた、宴会の冷菜。",
+    "menuDescription": "チョウザメ、スズキの仲間、牛タンなどを薄切りにし、レモンや野菜を飾って澄ませただしを流し固める。",
+    "whatComesOut": [
+      "透明なゼリーに閉じ込めた魚や肉",
+      "飾り切りのレモンやにんじん",
+      "ホースラディッシュ"
+    ],
+    "tasteAndTexture": [
+      "冷たく淡い魚の旨み",
+      "つるりとしたゼリー",
+      "レモンの香り"
+    ],
+    "orderAdvice": "見た目は華やかで味は淡白。濃い肉の煮こごりが苦手な人でも試しやすい。",
+    "similarItems": [
+      {
+        "id": "kholodets",
+        "name": "ホロデーツ",
+        "difference": "ザリヴノエは魚や肉の切り身を澄んだゼリーに並べる。ホロデーツは煮崩した肉を濁っただしごと固める"
+      },
+      {
+        "id": "aspic",
+        "name": "アスピック",
+        "difference": "ザリヴノエは薄切りの魚を主役にする形がロシアで代表的"
+      }
+    ],
+    "relatedIds": [
+      "sturgeon",
+      "horseradish"
+    ],
+    "source": [
+      "https://lady.mail.ru/article/519341-5-retseptov-vkusnogo-zalivnogo-na-prazdnik/",
+      "https://en.m.wikipedia.org/wiki/Zakuski"
+    ],
+    "tags": [
+      "ロシア料理",
+      "前菜",
+      "魚介",
+      "低温調理",
+      "あっさり",
+      "祝祭料理",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "熱い料理",
+      "こってり",
+      "辛い料理"
+    ],
+    "avoidedBy": [
+      "魚介アレルギー",
+      "魚介が苦手",
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 4,
+    "heavinessScore": 1,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/zalivnoye/1.webp"
+    ]
+  },
+  {
+    "id": "mimosa-salad",
+    "name": "ミモザサラダ（ロシア）",
+    "kana": "みもざさらだろしあ",
+    "aliases": [
+      "サラダ・ミモザ"
+    ],
+    "englishName": "Mimosa salad",
+    "originalName": "Салат «Мимоза»",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "魚の缶詰と卵、マヨネーズを層にし、黄身を花のように散らしたソ連時代のサラダ。",
+    "menuDescription": "オイル漬けの魚、卵白、チーズ、玉ねぎなどをマヨネーズで重ね、細かくした黄身で覆う。雪の上に散ったミモザの花に似ることが名前の由来。",
+    "whatComesOut": [
+      "層になったケーキ状のサラダ",
+      "一面の黄色い卵黄",
+      "魚の缶詰とじゃがいもなどの層"
+    ],
+    "tasteAndTexture": [
+      "魚とマヨネーズの濃い旨み",
+      "ほろりとした黄身",
+      "しっとり重なる食感"
+    ],
+    "orderAdvice": "サラダでもかなり食べ応えがある。数人で取り分けるのがちょうどよい。",
+    "similarItems": [
+      {
+        "id": "olivier-salad",
+        "name": "サラダ・オリビエ",
+        "difference": "ミモザサラダは魚の缶詰を使い、具を層に重ねる。オリビエは角切りの具を混ぜ合わせる"
+      },
+      {
+        "id": "dressed-herring",
+        "name": "毛皮のコートを着たニシン",
+        "difference": "ミモザサラダは黄身で黄色く仕上げる。毛皮のコートを着たニシンはビーツで赤紫になる"
+      }
+    ],
+    "relatedIds": [
+      "smetana"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Mimosa_salad",
+      "https://en.m.wikipedia.org/wiki/Zakuski"
+    ],
+    "tags": [
+      "ロシア料理",
+      "サラダ",
+      "前菜",
+      "魚介",
+      "卵",
+      "クリーミー",
+      "こってり",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "さっぱり",
+      "生野菜サラダ",
+      "肉料理"
+    ],
+    "avoidedBy": [
+      "卵アレルギー",
+      "魚介アレルギー",
+      "魚介が苦手",
+      "乳製品不可",
+      "こってり系が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mimosa-salad/1.webp"
+    ]
+  },
+  {
+    "id": "krabovy-salat",
+    "name": "クラボヴィ・サラート",
+    "kana": "くらぼゔぃさらーと",
+    "aliases": [
+      "ロシア風カニカマサラダ"
+    ],
+    "englishName": "Crab stick salad",
+    "originalName": "Крабовый салат",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "カニカマ、コーン、卵をマヨネーズであえた、ロシアの家庭の定番サラダ。",
+    "menuDescription": "刻んだカニカマにコーン、ゆで卵、きゅうり、好みで米を加えたサラダ。ソ連でカニカマが店頭に並ぶようになってから広まった。",
+    "whatComesOut": [
+      "白と赤、黄色の刻みサラダ",
+      "カニカマとコーン",
+      "ゆで卵やきゅうり、米"
+    ],
+    "tasteAndTexture": [
+      "コーンの甘み",
+      "マヨネーズのまろやかさ",
+      "きゅうりの歯切れよさ"
+    ],
+    "orderAdvice": "日本人にもなじみやすい味。初めてのロシア料理で失敗したくないときに向く。",
+    "caution": "カニカマは魚のすり身製品で、かに由来の成分を含むものもある。",
+    "similarItems": [
+      {
+        "id": "olivier-salad",
+        "name": "サラダ・オリビエ",
+        "difference": "クラボヴィ・サラートはカニカマとコーンの甘みが主役。オリビエは肉やピクルスを使う"
+      },
+      {
+        "id": "mimosa-salad",
+        "name": "ミモザサラダ（ロシア）",
+        "difference": "クラボヴィ・サラートは具を混ぜて仕上げる。ミモザサラダは魚の缶詰を層にする"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://www.vokrugsveta.ru/articles/vsem-poprobovat-pora-by-istoriya-i-3-recepta-krabovogo-salata-id917433/",
+      "https://vkusvill.ru/media/recipes/salat-s-krabovymi-palochkami-i-risom.html"
+    ],
+    "tags": [
+      "ロシア料理",
+      "サラダ",
+      "前菜",
+      "魚介",
+      "卵",
+      "米",
+      "クリーミー",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "本物のかに",
+      "さっぱり",
+      "温かい料理"
+    ],
+    "avoidedBy": [
+      "卵アレルギー",
+      "魚介アレルギー",
+      "魚介が苦手",
+      "甲殻類アレルギー"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/krabovy-salat/1.webp"
+    ]
+  },
+  {
+    "id": "forshmak",
+    "name": "フォルシュマーク",
+    "kana": "ふぉるしゅまーく",
+    "aliases": [
+      "ニシンのペースト"
+    ],
+    "englishName": "Forshmak",
+    "originalName": "Форшмак",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "塩漬けニシンをりんごや玉ねぎとたたいた、ユダヤ料理由来の前菜。",
+    "menuDescription": "塩漬けニシンにゆで卵、りんご、玉ねぎ、バターなどを合わせてペースト状にし、黒パンに塗る。アシュケナージ系ユダヤ人の料理がソ連の食卓に定着した。",
+    "whatComesOut": [
+      "ニシンのペースト",
+      "黒パンやトースト",
+      "ゆで卵や青ねぎ"
+    ],
+    "tasteAndTexture": [
+      "ニシンの塩気と脂",
+      "りんごの甘酸っぱさ",
+      "なめらかな口当たり"
+    ],
+    "orderAdvice": "ウォッカのつまみに向く。塩漬け魚に慣れていなければ少量をパンにのせて。",
+    "similarItems": [
+      {
+        "id": "dressed-herring",
+        "name": "毛皮のコートを着たニシン",
+        "difference": "フォルシュマークはニシンをたたいたペースト。毛皮のコートを着たニシンは野菜を層に重ねるサラダ"
+      },
+      {
+        "id": "inlagd-sill",
+        "name": "インラグド・シル",
+        "difference": "フォルシュマークは刻んで塗る料理。インラグド・シルは切り身を甘酢に漬ける"
+      }
+    ],
+    "relatedIds": [
+      "vodka"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Vorschmack",
+      "https://en.m.wikipedia.org/wiki/Zakuski"
+    ],
+    "tags": [
+      "ロシア料理",
+      "前菜",
+      "魚介",
+      "卵",
+      "発酵",
+      "こってり",
+      "伝統料理",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "あっさり",
+      "甘い味",
+      "温かい料理"
+    ],
+    "avoidedBy": [
+      "魚介アレルギー",
+      "魚介が苦手",
+      "卵アレルギー",
+      "発酵食品が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 4,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/forshmak/1.webp",
+      "/images/dishes/forshmak/2.webp"
+    ]
+  },
+  {
+    "id": "baklazhannaya-ikra",
+    "name": "バクラジャンナヤ・イクラ",
+    "kana": "ばくらじゃんなやいくら",
+    "aliases": [
+      "ナスのイクラ",
+      "茄子のキャビア"
+    ],
+    "englishName": "Eggplant caviar",
+    "originalName": "Баклажанная икра",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "焼いた、または炒めたナスを細かくした「ナスのキャビア」。",
+    "menuDescription": "ナスを玉ねぎ、トマト、にんにくとともに煮詰めた野菜のペースト。ロシア語のイクラは魚卵だけでなく細かくした野菜の前菜も指す。",
+    "whatComesOut": [
+      "赤茶色のナスのペースト",
+      "黒パン",
+      "刻んだ香草"
+    ],
+    "tasteAndTexture": [
+      "とろけるナスの甘み",
+      "トマトの酸味",
+      "にんにくの香り"
+    ],
+    "orderAdvice": "魚卵は入らない。パンに塗って前菜にすると食べやすい。",
+    "similarItems": [
+      {
+        "id": "baba-ganoush",
+        "name": "ババガヌーシュ",
+        "difference": "バクラジャンナヤ・イクラはトマトや玉ねぎと煮詰める。ババガヌーシュは練りごまを加える"
+      },
+      {
+        "id": "ratatouille",
+        "name": "ラタトゥイユ",
+        "difference": "バクラジャンナヤ・イクラは野菜を細かく刻んでペースト状にする。ラタトゥイユは角切りの形を残す"
+      }
+    ],
+    "relatedIds": [
+      "ajapsandali"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Eggplant_salads_and_appetizers",
+      "https://en.wikipedia.org/wiki/List_of_Russian_dishes"
+    ],
+    "tags": [
+      "ロシア料理",
+      "前菜",
+      "野菜",
+      "煮込み",
+      "酸味",
+      "甘み",
+      "家庭料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "魚卵",
+      "肉料理",
+      "生野菜"
+    ],
+    "avoidedBy": [
+      "にんにくが苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 1,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/baklazhannaya-ikra/1.webp"
+    ]
+  },
+  {
+    "id": "kabachkovaya-ikra",
+    "name": "カバチコヴァヤ・イクラ",
+    "kana": "かばちこゔぁやいくら",
+    "aliases": [
+      "ズッキーニのイクラ"
+    ],
+    "englishName": "Squash caviar",
+    "originalName": "Кабачковая икра",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "ズッキーニを煮詰めてなめらかにした、瓶詰でもおなじみの野菜ペースト。",
+    "menuDescription": "ズッキーニに玉ねぎ、にんじん、トマトを加えて煮込み、パンに塗って食べる冷たい前菜。瓶詰の保存食としても広く親しまれている。",
+    "whatComesOut": [
+      "オレンジ色の野菜ペースト",
+      "スライスした黒パン"
+    ],
+    "tasteAndTexture": [
+      "野菜のやさしい甘み",
+      "軽いトマトの酸味",
+      "なめらかな舌ざわり"
+    ],
+    "orderAdvice": "くせがなく誰でも食べやすい。スーパーの瓶詰は土産にも向く。",
+    "similarItems": [
+      {
+        "id": "baklazhannaya-ikra",
+        "name": "バクラジャンナヤ・イクラ",
+        "difference": "カバチコヴァヤ・イクラはズッキーニを使い、味も口当たりも軽い"
+      },
+      {
+        "id": "ratatouille",
+        "name": "ラタトゥイユ",
+        "difference": "カバチコヴァヤ・イクラはなめらかなペーストにしてパンに塗る"
+      }
+    ],
+    "relatedIds": [
+      "zucchini"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/List_of_Russian_dishes"
+    ],
+    "tags": [
+      "ロシア料理",
+      "前菜",
+      "野菜",
+      "煮込み",
+      "甘み",
+      "あっさり",
+      "家庭料理",
+      "大衆料理"
+    ],
+    "reverseKeywords": [
+      "魚卵",
+      "肉料理",
+      "歯ごたえのある料理"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 1,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kabachkovaya-ikra/1.webp"
+    ]
+  },
+  {
+    "id": "salo",
+    "name": "サーロ",
+    "kana": "さーろ",
+    "aliases": [
+      "豚脂の塩漬け"
+    ],
+    "englishName": "Salo",
+    "originalName": "Сало",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ウクライナ"
+      },
+      {
+        "country": "ロシア"
+      },
+      {
+        "country": "ベラルーシ"
+      }
+    ],
+    "summary": "豚の背脂を塩とにんにくで漬けた、東スラブの保存食。",
+    "menuDescription": "皮つきの背脂を塩漬けにし、薄く切って黒パンにのせる。玉ねぎ、ホースラディッシュ、からしを添え、強い酒のつまみにする。",
+    "whatComesOut": [
+      "薄切りの白い脂身",
+      "黒パン",
+      "にんにくや玉ねぎ、からし"
+    ],
+    "tasteAndTexture": [
+      "口の温度で溶ける脂",
+      "塩とにんにくの風味",
+      "もっちりした歯ざわり"
+    ],
+    "orderAdvice": "ほぼ脂なので少量をパンと一緒に。冷えた状態の薄切りが食べやすい。",
+    "caution": "脂質と塩分が多い。",
+    "similarItems": [
+      {
+        "id": "pancetta",
+        "name": "パンチェッタ",
+        "difference": "サーロはほぼ脂身だけで、熟成香より塩とにんにくが前に出る。パンチェッタは赤身の層を含むばら肉"
+      },
+      {
+        "id": "guanciale",
+        "name": "グアンチャーレ",
+        "difference": "サーロは生のまま薄切りで食べる。グアンチャーレはパスタなどに炒めて使うことが多い"
+      }
+    ],
+    "relatedIds": [
+      "vodka",
+      "horseradish"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Ukrainian_cuisine"
+    ],
+    "tags": [
+      "ロシア料理",
+      "ウクライナ料理",
+      "前菜",
+      "豚肉",
+      "発酵",
+      "こってり",
+      "もちもち",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "さっぱり",
+      "赤身肉",
+      "野菜料理"
+    ],
+    "avoidedBy": [
+      "豚肉不可",
+      "こってり系が苦手",
+      "にんにくが苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/salo/1.webp"
+    ]
+  },
+  {
+    "id": "solenye-ogurtsy",
+    "name": "ソリョーヌィエ・アグルツィ",
+    "kana": "そりょーぬぃえあぐるつぃ",
+    "aliases": [
+      "ロシア風きゅうりの塩漬け",
+      "マロソーリヌィエ"
+    ],
+    "englishName": "Russian salted cucumbers",
+    "originalName": "Солёные огурцы",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "酢を使わず、塩水とディル、にんにくで乳酸発酵させたきゅうり漬け。",
+    "menuDescription": "小ぶりのきゅうりをディル、にんにく、ホースラディッシュの葉などと塩水に漬ける。短時間で仕上げる浅漬けはマロソーリヌィエと呼ぶ。",
+    "whatComesOut": [
+      "丸ごとの塩漬けきゅうり",
+      "ディルとにんにくの香り"
+    ],
+    "tasteAndTexture": [
+      "乳酸の丸い酸味",
+      "パリッとした歯ごたえ",
+      "ディルの香り"
+    ],
+    "orderAdvice": "前菜の盛り合わせで頼みやすい。日本の漬物に近く、脂っこい料理の口直しになる。",
+    "caution": "塩分が多い。",
+    "similarItems": [
+      {
+        "id": "cornichon",
+        "name": "コルニション",
+        "difference": "ソリョーヌィエ・アグルツィは塩水の乳酸発酵で酸味を出す。コルニションは小さなきゅうりの酢漬け"
+      },
+      {
+        "id": "pickles",
+        "name": "ピクルス",
+        "difference": "ソリョーヌィエ・アグルツィは酢を使わず、ディルとにんにくをきかせる"
+      }
+    ],
+    "relatedIds": [
+      "dill",
+      "kvashenie"
+    ],
+    "source": [
+      "https://en.m.wikipedia.org/wiki/Zakuski",
+      "https://dic.academic.ru/dic.nsf/enc_pohlebkin/1098/%D0%93%D0%BB%D0%B0%D0%B2%D0%B0"
+    ],
+    "tags": [
+      "ロシア料理",
+      "前菜",
+      "野菜",
+      "発酵",
+      "酸味",
+      "あっさり",
+      "家庭料理",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "甘い漬物",
+      "こってり",
+      "肉料理"
+    ],
+    "avoidedBy": [
+      "発酵食品が苦手",
+      "酸味が苦手",
+      "にんにくが苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 2,
+    "heavinessScore": 1,
+    "spicinessScore": 0
+  },
+  {
+    "id": "solenye-griby",
+    "name": "ソリョーヌィエ・グリブィ",
+    "kana": "そりょーぬぃえぐりぶぃ",
+    "aliases": [
+      "きのこの塩漬け"
+    ],
+    "englishName": "Russian salted mushrooms",
+    "originalName": "Солёные грибы",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "森で採ったきのこをディルやにんにくと塩漬けにした前菜。",
+    "menuDescription": "チチタケの仲間などを水にさらし、塩と香草で漬ける。玉ねぎやスメタナを添え、ウォッカとともに供される昔ながらの前菜。",
+    "whatComesOut": [
+      "つややかな塩漬けきのこ",
+      "玉ねぎの薄切り",
+      "油またはスメタナ"
+    ],
+    "tasteAndTexture": [
+      "きのこのぬめりと歯切れのよさ",
+      "塩気とディルの香り",
+      "発酵の軽い酸味"
+    ],
+    "orderAdvice": "きのこ好きと酒好きに向く。塩気が強いのでじゃがいもやパンと合わせたい。",
+    "caution": "自家採取のきのこや不十分な保存は食中毒の危険がある。",
+    "similarItems": [
+      {
+        "id": "solenye-ogurtsy",
+        "name": "ソリョーヌィエ・アグルツィ",
+        "difference": "ソリョーヌィエ・グリブィはぬめりのある食感と森の香りが特徴。きゅうり漬けはさっぱりした歯ごたえ"
+      },
+      {
+        "id": "sauerkraut",
+        "name": "ザワークラウト",
+        "difference": "ソリョーヌィエ・グリブィはきのこが主役で、酸味より塩気が立つ"
+      }
+    ],
+    "relatedIds": [
+      "vodka",
+      "smetana"
+    ],
+    "source": [
+      "https://dic.academic.ru/dic.nsf/enc_pohlebkin/1098/%D0%93%D0%BB%D0%B0%D0%B2%D0%B0",
+      "https://en.m.wikipedia.org/wiki/Zakuski"
+    ],
+    "tags": [
+      "ロシア料理",
+      "前菜",
+      "きのこ",
+      "発酵",
+      "酸味",
+      "伝統料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "加熱した料理",
+      "甘い味",
+      "肉料理"
+    ],
+    "avoidedBy": [
+      "発酵食品が苦手",
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 4,
+    "heavinessScore": 1,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/solenye-griby/1.webp",
+      "/images/dishes/solenye-griby/2.webp"
+    ]
+  },
+  {
+    "id": "mochenye-yabloki",
+    "name": "モチョーヌィエ・ヤーブロキ",
+    "kana": "もちょーぬぃえやーぶろき",
+    "aliases": [
+      "りんごの水漬け"
+    ],
+    "englishName": "Soaked apples",
+    "originalName": "Мочёные яблоки",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "丸ごとのりんごを塩と蜂蜜の水で発酵させた、甘酸っぱい漬物。",
+    "menuDescription": "秋のりんごを樽に入れ、塩、砂糖や蜂蜜、香草を加えた水に漬け込む。肉料理や鳥のローストの付け合わせにもなる。",
+    "whatComesOut": [
+      "しっとりした丸ごとのりんご",
+      "漬け汁の香草"
+    ],
+    "tasteAndTexture": [
+      "りんご酒のような香り",
+      "塩気のある甘酸っぱさ",
+      "少し炭酸を感じる果汁"
+    ],
+    "orderAdvice": "果物の漬物という珍しい味。脂ののった肉と一緒に試すとよさが分かりやすい。",
+    "similarItems": [
+      {
+        "id": "sauerkraut",
+        "name": "ザワークラウト",
+        "difference": "モチョーヌィエ・ヤーブロキは果物を丸ごと発酵させ、甘みが残る"
+      },
+      {
+        "id": "compote",
+        "name": "コンポート",
+        "difference": "モチョーヌィエ・ヤーブロキは煮ずに漬けて発酵させる。コンポートは砂糖と煮る"
+      }
+    ],
+    "relatedIds": [
+      "kvashenie",
+      "honey"
+    ],
+    "source": [
+      "https://en.m.wikipedia.org/wiki/Zakuski"
+    ],
+    "tags": [
+      "ロシア料理",
+      "前菜",
+      "果物",
+      "発酵",
+      "酸味",
+      "甘み",
+      "伝統料理",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "塩辛い漬物",
+      "温かい料理",
+      "肉料理"
+    ],
+    "avoidedBy": [
+      "発酵食品が苦手",
+      "酸味が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 1,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mochenye-yabloki/1.webp",
+      "/images/dishes/mochenye-yabloki/2.webp"
+    ]
+  },
+  {
+    "id": "buzhenina",
+    "name": "ブジェニーナ",
+    "kana": "ぶじぇにーな",
+    "aliases": [
+      "ロシア風ローストポーク"
+    ],
+    "englishName": "Buzhenina",
+    "originalName": "Буженина",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "にんにくを刺した豚の塊肉をじっくり焼き、冷まして薄切りにする宴会の前菜。",
+    "menuDescription": "豚もも肉などににんにくと香辛料をすり込み、オーブンでしっとり焼く。冷製の薄切りにからしやホースラディッシュを添える。",
+    "whatComesOut": [
+      "薄切りの冷製ローストポーク",
+      "からしやホースラディッシュ",
+      "黒パン"
+    ],
+    "tasteAndTexture": [
+      "にんにくの香り",
+      "しっとりした豚肉",
+      "薬味の辛み"
+    ],
+    "orderAdvice": "癖がなく食べやすい前菜。肉の盛り合わせにもよく入る。",
+    "similarItems": [
+      {
+        "id": "porchetta",
+        "name": "ポルケッタ",
+        "difference": "ブジェニーナは香草を巻き込まず、冷製の薄切りで食べる。ポルケッタは香草と皮の香ばしさが主役"
+      },
+      {
+        "id": "julskinka",
+        "name": "ユールフィンカ",
+        "difference": "ブジェニーナは生の豚肉をにんにくと焼く。ユールフィンカは塩漬けハムを使うクリスマス料理"
+      }
+    ],
+    "relatedIds": [
+      "horseradish"
+    ],
+    "source": [
+      "https://en.m.wikipedia.org/wiki/Zakuski"
+    ],
+    "tags": [
+      "ロシア料理",
+      "前菜",
+      "豚肉",
+      "ロースト",
+      "ジューシー",
+      "香ばしい",
+      "祝祭料理",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "魚介料理",
+      "甘い味",
+      "生野菜"
+    ],
+    "avoidedBy": [
+      "豚肉不可",
+      "にんにくが苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "morkovcha",
+    "name": "モルコフチャ",
+    "kana": "もるこふちゃ",
+    "aliases": [
+      "韓国風にんじん",
+      "マルコーフィ・パ・カレイスキ"
+    ],
+    "englishName": "Korean-style carrots",
+    "originalName": "Морковь по-корейски",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      },
+      {
+        "country": "ウズベキスタン"
+      }
+    ],
+    "summary": "旧ソ連の高麗人がキムチの代わりに生み出した、スパイシーなにんじんサラダ。",
+    "menuDescription": "細切りの生にんじんをにんにく、コリアンダー、唐辛子、酢、熱した油であえる。朝鮮半島ではなく、中央アジアなどの高麗人社会で生まれた。",
+    "whatComesOut": [
+      "細長いにんじんのあえ物",
+      "コリアンダーとにんにくの香り"
+    ],
+    "tasteAndTexture": [
+      "にんじんの甘み",
+      "酢の酸味と軽い辛み",
+      "しゃきしゃきの歯ごたえ"
+    ],
+    "orderAdvice": "肉料理の付け合わせに最適。名前は韓国風でも韓国ではあまり見かけない。",
+    "similarItems": [
+      {
+        "id": "kimchi",
+        "name": "キムチ",
+        "difference": "モルコフチャは発酵させず、にんじんを酢と熱い油であえる"
+      },
+      {
+        "id": "namul",
+        "name": "ナムル",
+        "difference": "モルコフチャは酢とコリアンダーをきかせる。ナムルはごま油と塩が基本"
+      }
+    ],
+    "relatedIds": [
+      "coriander-seed"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Morkovcha"
+    ],
+    "tags": [
+      "ロシア料理",
+      "ウズベキスタン料理",
+      "サラダ",
+      "野菜",
+      "スパイス",
+      "マリネ",
+      "ピリ辛",
+      "酸味"
+    ],
+    "reverseKeywords": [
+      "辛くない料理",
+      "煮込み料理",
+      "肉料理"
+    ],
+    "avoidedBy": [
+      "辛いものが苦手",
+      "にんにくが苦手",
+      "酸味が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 1,
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/morkovcha/1.webp",
+      "/images/dishes/morkovcha/2.webp"
+    ]
+  },
+  {
+    "id": "zhulien",
+    "name": "ジュリエン（きのこのココット）",
+    "kana": "じゅりえん",
+    "aliases": [
+      "グリブノイ・ジュリエン",
+      "ロシア風きのこグラタン"
+    ],
+    "englishName": "Mushroom julienne",
+    "originalName": "Жюльен",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "きのこをスメタナやベシャメルであえ、小鍋でチーズ焼きにした前菜。",
+    "menuDescription": "マッシュルームと玉ねぎ、ときに鶏肉をクリーム状のソースに合わせ、コキーユ用の小さな金属鍋で焼く。フランス料理の切り方とは別の料理名。",
+    "whatComesOut": [
+      "小鍋入りの焼きたてグラタン",
+      "溶けたチーズ",
+      "きのこや鶏肉"
+    ],
+    "tasteAndTexture": [
+      "濃厚なクリーム",
+      "きのこの香り",
+      "こんがりしたチーズ"
+    ],
+    "orderAdvice": "量は少なめで前菜向き。グラタン好きなら間違いなく楽しめる。",
+    "caution": "焼きたての小鍋は熱い。",
+    "similarItems": [
+      {
+        "id": "gratin",
+        "name": "グラタン",
+        "difference": "ジュリエンはきのこを刻み、一人用の小鍋で焼く。グラタンは具も器の大きさも幅広い"
+      },
+      {
+        "id": "julienne-cut",
+        "name": "ジュリエンヌ",
+        "difference": "ジュリエン（きのこのココット）はロシアの温前菜。フランス語のジュリエンヌは細切りの切り方を指す"
+      }
+    ],
+    "relatedIds": [
+      "smetana",
+      "bechamel"
+    ],
+    "source": [
+      "https://www.rbc.ru/wine/news/6900f6fa9a794785a4600cd4"
+    ],
+    "tags": [
+      "ロシア料理",
+      "前菜",
+      "きのこ",
+      "チーズ",
+      "焼き物",
+      "クリーミー",
+      "こってり",
+      "コース料理"
+    ],
+    "reverseKeywords": [
+      "さっぱり",
+      "冷たい料理",
+      "魚介料理"
+    ],
+    "avoidedBy": [
+      "乳製品不可",
+      "小麦アレルギー",
+      "こってり系が苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "kundyumy",
+    "name": "クンジュームィ",
+    "kana": "くんじゅーむぃ",
+    "aliases": [
+      "クンデュムイ"
+    ],
+    "englishName": "Kundyumy",
+    "originalName": "Кундюмы",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "きのこと穀物を包み、焼いてから煮込む、肉なしの古い餃子。",
+    "menuDescription": "乾燥きのことそばの実や米を小麦粉の生地で包み、オーブンで焼いた後にきのこのだしで蒸し煮にする。斎戒期の料理として知られる。",
+    "whatComesOut": [
+      "小さな餃子状の包み",
+      "きのこのだし",
+      "スメタナや香草"
+    ],
+    "tasteAndTexture": [
+      "きのこの濃い香り",
+      "だしを吸ったもっちり生地",
+      "穀物の素朴な食感"
+    ],
+    "orderAdvice": "ペリメニの原型を思わせる珍しい料理。きのこ好きと歴史好きに向く。",
+    "similarItems": [
+      {
+        "id": "pelmeni",
+        "name": "ペリメニ",
+        "difference": "クンジュームィは肉を使わず、焼いてからきのこのだしで煮る。ペリメニは肉を包んでゆでる"
+      },
+      {
+        "id": "varenyky",
+        "name": "ヴァレニキ",
+        "difference": "クンジュームィは先に焼くため香ばしい。ヴァレニキは包んだ生地をゆでる"
+      }
+    ],
+    "relatedIds": [
+      "kasha"
+    ],
+    "source": [
+      "https://lady.mail.ru/article/485038-gotovim-po-knigam-russkie-blyuda/",
+      "https://travelto.ru/blog/kakaya-eda-v-permi/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "主菜",
+      "きのこ",
+      "小麦",
+      "焼き物",
+      "煮込み",
+      "もちもち",
+      "精進料理"
+    ],
+    "reverseKeywords": [
+      "肉餃子",
+      "揚げ物",
+      "あっさり"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "nyanya",
+    "name": "ニャーニャ",
+    "kana": "にゃーにゃ",
+    "englishName": "Nyanya (stuffed sheep's stomach)",
+    "originalName": "Няня",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "羊の胃袋にそばの実と羊肉を詰めて蒸し焼きにした、古いロシア料理。",
+    "menuDescription": "羊の頭や足の肉、そばの実の粥、玉ねぎを胃袋に詰め、かまどで長時間加熱する。文学作品にも名が残るが、現代の食卓ではほとんど見ない。",
+    "whatComesOut": [
+      "切り分けた詰め物入りの胃袋",
+      "そばの実と羊肉"
+    ],
+    "tasteAndTexture": [
+      "羊の濃い香り",
+      "そばの実の香ばしさ",
+      "弾力のある皮"
+    ],
+    "orderAdvice": "内臓料理が好きな人向けの希少な一品。初めてなら他の羊料理から試したい。",
+    "similarItems": [
+      {
+        "id": "haggis",
+        "name": "ハギス",
+        "difference": "ニャーニャは羊肉とそばの実を詰める。ハギスは内臓とオーツ麦を使い、スパイスが強い"
+      },
+      {
+        "id": "farci",
+        "name": "ファルシ",
+        "difference": "ニャーニャは羊の胃袋を器にして蒸し焼きにする"
+      }
+    ],
+    "relatedIds": [
+      "kasha",
+      "russian-stove-cooking"
+    ],
+    "source": [
+      "https://www.mentoday.ru/food/diets/chto-takoe-nastoyashchaya-russkaya-kuhnya-osnovnye-principy-i-recepty/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "主菜",
+      "羊肉",
+      "ロースト",
+      "こってり",
+      "香ばしい",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "あっさり",
+      "魚介料理",
+      "野菜料理"
+    ],
+    "avoidedBy": [
+      "羊肉が苦手",
+      "内臓が苦手",
+      "見た目が苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 5,
+    "spicinessScore": 0
+  },
+  {
+    "id": "telnoye",
+    "name": "テリノエ",
+    "kana": "てりのえ",
+    "englishName": "Telnoye",
+    "originalName": "Тельное",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "魚のすり身にきのこなどを包み、半月形に焼いた古い魚料理。",
+    "menuDescription": "川魚の身をたたいて成形し、きのこや玉ねぎ、卵を詰めて揚げ焼きにする。もとはすり身を布で包んで加熱する料理だった。",
+    "whatComesOut": [
+      "半月形の魚のカツ",
+      "きのこの詰め物",
+      "野菜の付け合わせ"
+    ],
+    "tasteAndTexture": [
+      "ふんわりした白身",
+      "きのこの香り",
+      "香ばしい表面"
+    ],
+    "orderAdvice": "小骨の心配が少なく、魚のカツが好きなら食べやすい。",
+    "similarItems": [
+      {
+        "id": "pozharsky-cutlet",
+        "name": "ポジャルスキー・カツレツ",
+        "difference": "テリノエは魚のすり身で具を包む。ポジャルスキー・カツレツは鶏ひき肉にパンの衣をつける"
+      },
+      {
+        "id": "gefilte-fish",
+        "name": "ゲフィルテフィッシュ",
+        "difference": "テリノエは詰め物をして焼く。ゲフィルテフィッシュは甘めの味でゆでることが多い"
+      }
+    ],
+    "relatedIds": [
+      "pike"
+    ],
+    "source": [
+      "https://azbyka.ru/recept/karta-sajta/",
+      "https://agro.tatarstan.ru/file/pub/pub_45748.doc"
+    ],
+    "tags": [
+      "ロシア料理",
+      "主菜",
+      "魚介",
+      "きのこ",
+      "揚げ物",
+      "ふわふわ",
+      "香ばしい",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "肉料理",
+      "生魚",
+      "辛い料理"
+    ],
+    "avoidedBy": [
+      "魚介アレルギー",
+      "魚介が苦手",
+      "川魚が苦手",
+      "卵アレルギー",
+      "小麦アレルギー"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "draniki",
+    "name": "ドラニキ",
+    "kana": "どらにき",
+    "aliases": [
+      "デルニ",
+      "じゃがいものパンケーキ"
+    ],
+    "englishName": "Draniki",
+    "originalName": "Драники",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ベラルーシ"
+      },
+      {
+        "country": "ロシア"
+      },
+      {
+        "country": "ウクライナ"
+      }
+    ],
+    "summary": "すりおろした生じゃがいもを焼いた、ベラルーシ発の名物パンケーキ。",
+    "menuDescription": "生のじゃがいもをすりおろし、玉ねぎや卵を加えて油で焼く。スメタナをたっぷりつけて熱いうちに食べる。",
+    "whatComesOut": [
+      "焼きたての薄い円形パンケーキ",
+      "スメタナ",
+      "好みできのこや肉"
+    ],
+    "tasteAndTexture": [
+      "外はカリカリ、中はもっちり",
+      "じゃがいもの甘み",
+      "スメタナの酸味"
+    ],
+    "orderAdvice": "冷めると食感が落ちるため、焼きたてを頼みたい。ビールにも合う。",
+    "similarItems": [
+      {
+        "id": "raggmunk",
+        "name": "ラッグムンク",
+        "difference": "ドラニキは小麦粉が少なく、スメタナで食べる。ラッグムンクは小麦粉と牛乳の生地を使い、豚肉とリンゴンベリーを添える"
+      },
+      {
+        "id": "oladyi",
+        "name": "オラディ",
+        "difference": "ドラニキはすりおろしじゃがいもが主役。オラディは小麦粉と発酵乳で作る"
+      }
+    ],
+    "relatedIds": [
+      "smetana"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Potato_pancake"
+    ],
+    "tags": [
+      "ロシア料理",
+      "東欧料理",
+      "軽食",
+      "野菜",
+      "揚げ物",
+      "サクサク",
+      "香ばしい",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "甘いパンケーキ",
+      "あっさり",
+      "肉料理"
+    ],
+    "avoidedBy": [
+      "卵アレルギー",
+      "乳製品不可",
+      "揚げ物が苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/draniki/1.webp"
+    ]
+  },
+  {
+    "id": "makarony-po-flotski",
+    "name": "マカローヌィ・パ・フロツキ",
+    "kana": "まかろーぬぃぱふろつき",
+    "aliases": [
+      "海軍風マカロニ"
+    ],
+    "englishName": "Navy-style pasta",
+    "originalName": "Макароны по-флотски",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "ゆでたマカロニを炒めたひき肉と玉ねぎであえた「海軍風」の家庭料理。",
+    "menuDescription": "マカロニにゆで肉のひき肉、または缶詰肉と炒め玉ねぎを混ぜるソ連の定番。トマトソースを使わないのが基本。",
+    "whatComesOut": [
+      "ひき肉をまとったマカロニ",
+      "炒め玉ねぎ",
+      "刻みパセリやディル"
+    ],
+    "tasteAndTexture": [
+      "肉と玉ねぎの素朴な旨み",
+      "柔らかめのマカロニ",
+      "塩とこしょうの飾らない味"
+    ],
+    "orderAdvice": "手早く満腹になりたいとき向き。食堂の普段の味として楽しみたい。",
+    "similarItems": [
+      {
+        "id": "bolognese",
+        "name": "ボロネーゼ",
+        "difference": "マカローヌィ・パ・フロツキはトマトも煮込みも使わず、ひき肉を直接あえる"
+      },
+      {
+        "id": "macarona-bechamel",
+        "name": "マカロナ・ベシャメル",
+        "difference": "マカローヌィ・パ・フロツキはオーブンで焼かず、クリームソースも使わない"
+      }
+    ],
+    "relatedIds": [
+      "kasha"
+    ],
+    "source": [
+      "https://vm.ru/society/1113967-borsh-manka-i-oreshki-nezabyvaemye-blyuda-iz-sssr",
+      "https://lifehacker.ru/sovetskie-recepty/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "パスタ",
+      "主菜",
+      "牛肉",
+      "小麦",
+      "炒め物",
+      "こってり",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "トマトソース",
+      "魚介料理",
+      "繊細な料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "牛肉を食べない"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/makarony-po-flotski/1.webp",
+      "/images/dishes/makarony-po-flotski/2.webp"
+    ]
+  },
+  {
+    "id": "tvorozhnaya-zapekanka",
+    "name": "トヴォロージナヤ・ザペカンカ",
+    "kana": "とゔぉろーじなやざぺかんか",
+    "aliases": [
+      "トヴォーログの焼き菓子"
+    ],
+    "englishName": "Tvorog zapekanka",
+    "originalName": "Творожная запеканка",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "トヴォーログに卵とセモリナを混ぜて焼いた、給食でおなじみの軽いチーズケーキ。",
+    "menuDescription": "フレッシュチーズのトヴォーログに砂糖、卵、セモリナ、レーズンを加えて焼く。スメタナや練乳、ジャムを添え、朝食にもおやつにもなる。",
+    "whatComesOut": [
+      "四角く切った焼き菓子",
+      "スメタナ、練乳、ジャム"
+    ],
+    "tasteAndTexture": [
+      "ほろりと軽いチーズの食感",
+      "控えめな甘さ",
+      "発酵乳のほのかな酸味"
+    ],
+    "orderAdvice": "甘すぎないチーズケーキを探す人に。朝食メニューで見つけやすい。",
+    "similarItems": [
+      {
+        "id": "syrniki",
+        "name": "シルニキ",
+        "difference": "トヴォロージナヤ・ザペカンカは生地を型に入れてオーブンで焼く。シルニキは小さく丸めてフライパンで焼く"
+      },
+      {
+        "id": "quark",
+        "name": "クワルク",
+        "difference": "トヴォロージナヤ・ザペカンカは焼いた菓子。クワルクは材料にもなるフレッシュチーズ"
+      }
+    ],
+    "relatedIds": [
+      "tvorog",
+      "smetana",
+      "semolina"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Zapekanka",
+      "https://en.wikipedia.org/wiki/Russian_cuisine"
+    ],
+    "tags": [
+      "ロシア料理",
+      "デザート",
+      "チーズ",
+      "卵",
+      "焼き物",
+      "ふわふわ",
+      "甘み",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "濃厚なチーズケーキ",
+      "塩味の料理",
+      "冷たいデザート"
+    ],
+    "avoidedBy": [
+      "卵アレルギー",
+      "乳製品不可",
+      "小麦アレルギー"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 3,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tvorozhnaya-zapekanka/1.webp"
+    ]
+  },
+  {
+    "id": "guryevskaya-kasha",
+    "name": "グリエフスカヤ・カーシャ",
+    "kana": "ぐりえふすかやかーしゃ",
+    "aliases": [
+      "グリエフ粥"
+    ],
+    "englishName": "Guryev porridge",
+    "originalName": "Гурьевская каша",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "セモリナ粥に牛乳の膜とナッツ、果物を重ねて焼いた、贅沢なデザート。",
+    "menuDescription": "牛乳で煮たセモリナに、焼いた牛乳の膜、ナッツ、蜂蜜、果物の砂糖煮を層にする。19世紀の財務大臣グリエフ伯爵の名を持つが、考案者には諸説ある。",
+    "whatComesOut": [
+      "小鍋入りの甘い粥",
+      "キャラメル状の表面",
+      "ナッツと果物"
+    ],
+    "tasteAndTexture": [
+      "牛乳のこくと蜂蜜の甘み",
+      "ナッツの歯ごたえ",
+      "とろりとしたセモリナ"
+    ],
+    "orderAdvice": "クラシックなロシア料理店のデザートに。甘く重いので分け合うのもよい。",
+    "similarItems": [
+      {
+        "id": "rice-pudding",
+        "name": "ライスプディング",
+        "difference": "グリエフスカヤ・カーシャは米ではなくセモリナを使い、焼いた牛乳の膜を挟む"
+      },
+      {
+        "id": "kasha",
+        "name": "カシャ",
+        "difference": "グリエフスカヤ・カーシャは祝宴向けの甘いデザート。カーシャは穀物粥全般を指し塩味も多い"
+      }
+    ],
+    "relatedIds": [
+      "semolina",
+      "honey"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Guryev_porridge"
+    ],
+    "tags": [
+      "ロシア料理",
+      "デザート",
+      "小麦",
+      "ナッツ",
+      "焼き物",
+      "クリーミー",
+      "甘み",
+      "宮廷料理"
+    ],
+    "reverseKeywords": [
+      "塩味の料理",
+      "軽いデザート",
+      "冷たいデザート"
+    ],
+    "avoidedBy": [
+      "乳製品不可",
+      "小麦アレルギー",
+      "ナッツアレルギー",
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "mannaya-kasha",
+    "name": "マンナヤ・カーシャ",
+    "kana": "まんなやかーしゃ",
+    "aliases": [
+      "マンカ",
+      "セモリナ粥"
+    ],
+    "englishName": "Semolina porridge",
+    "originalName": "Манная каша",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "細かなセモリナを牛乳で煮た、ロシアの子どもの朝ごはん。",
+    "menuDescription": "牛乳にセモリナを少しずつ振り入れ、とろりと煮る。バターやジャムをのせる、幼稚園の給食の代表格。",
+    "whatComesOut": [
+      "白いとろとろの粥",
+      "溶けたバター",
+      "ジャムや果物"
+    ],
+    "tasteAndTexture": [
+      "牛乳のやさしい甘み",
+      "なめらかな口当たり",
+      "バターのこく"
+    ],
+    "orderAdvice": "胃にやさしい朝食向き。だまの少ない熱々がおいしい。",
+    "similarItems": [
+      {
+        "id": "kasha",
+        "name": "カシャ",
+        "difference": "マンナヤ・カーシャは細かなセモリナでなめらかに仕上げる。カーシャはそばの実など粒の残る穀物も含む"
+      },
+      {
+        "id": "guryevskaya-kasha",
+        "name": "グリエフスカヤ・カーシャ",
+        "difference": "マンナヤ・カーシャは普段の朝食。グリエフスカヤ・カーシャはナッツや果物を重ねて焼くデザート"
+      }
+    ],
+    "relatedIds": [
+      "semolina"
+    ],
+    "source": [
+      "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BA%D0%B0%D1%88%D0%B0"
+    ],
+    "tags": [
+      "ロシア料理",
+      "軽食",
+      "小麦",
+      "乳製品",
+      "煮込み",
+      "クリーミー",
+      "甘み",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "塩味の料理",
+      "歯ごたえのある料理",
+      "肉料理"
+    ],
+    "avoidedBy": [
+      "乳製品不可",
+      "小麦アレルギー"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 2,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mannaya-kasha/1.webp",
+      "/images/dishes/mannaya-kasha/2.webp"
+    ]
+  },
+  {
+    "id": "myaso-po-frantsuzski",
+    "name": "ミャーサ・パ・フランツースキ",
+    "kana": "みゃーさぱふらんつーすき",
+    "aliases": [
+      "ロシアの「フランス風肉」",
+      "カピタン風肉"
+    ],
+    "englishName": "French-style meat",
+    "originalName": "Мясо по-французски",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "肉に玉ねぎとマヨネーズ、チーズをのせて焼く、名前だけフランス風のロシア料理。",
+    "menuDescription": "薄くたたいた豚肉や牛肉に玉ねぎ、じゃがいも、マヨネーズ、チーズを重ねてオーブンで焼く。オルロフ風子牛を簡略化した料理とされる。",
+    "whatComesOut": [
+      "チーズをかぶせて焼いた肉",
+      "玉ねぎやじゃがいも、トマトの層"
+    ],
+    "tasteAndTexture": [
+      "香ばしいチーズとマヨネーズ",
+      "玉ねぎの甘み",
+      "肉の素直な旨み"
+    ],
+    "orderAdvice": "フランス料理と思って頼むと別物。濃い味の家庭料理が好きなら満足しやすい。",
+    "similarItems": [
+      {
+        "id": "veal-orlov",
+        "name": "オルロフ風子牛",
+        "difference": "ミャーサ・パ・フランツースキは安価な肉とマヨネーズを使う簡略形。オルロフ風はモルネーソースを使う"
+      },
+      {
+        "id": "cordon-bleu",
+        "name": "コルドン・ブルー",
+        "difference": "ミャーサ・パ・フランツースキは衣をつけず、上にチーズをのせて焼く"
+      }
+    ],
+    "relatedIds": [
+      "mornay-sauce"
+    ],
+    "source": [
+      "https://ru.wikipedia.org/wiki/%D0%9C%D1%8F%D1%81%D0%BE_%D0%BF%D0%BE-%D1%84%D1%80%D0%B0%D0%BD%D1%86%D1%83%D0%B7%D1%81%D0%BA%D0%B8",
+      "https://en.wikipedia.org/wiki/Veal_Orloff"
+    ],
+    "tags": [
+      "ロシア料理",
+      "主菜",
+      "豚肉",
+      "チーズ",
+      "焼き物",
+      "こってり",
+      "ジューシー",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "あっさり",
+      "本格フランス料理",
+      "魚介料理"
+    ],
+    "avoidedBy": [
+      "豚肉不可",
+      "乳製品不可",
+      "卵アレルギー",
+      "こってり系が苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/myaso-po-frantsuzski/1.webp"
+    ]
+  },
+  {
+    "id": "veal-orlov",
+    "name": "オルロフ風子牛",
+    "kana": "おるろふふうこうし",
+    "aliases": [
+      "ヴォー・オルロフ"
+    ],
+    "englishName": "Veal Orloff",
+    "originalName": "Телятина по-орловски",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "フランス"
+      },
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "薄切りの子牛にきのこと玉ねぎのソースを挟み、チーズソースで焼いた宮廷風の一皿。",
+    "menuDescription": "ロシア大使オルロフに仕えたフランス人料理人ユルバン・デュボワが考案。蒸し煮にした子牛の間にデュクセルとスービーズを挟み、モルネーソースをかけて焼き色をつける。",
+    "whatComesOut": [
+      "層にした子牛肉",
+      "きのこと玉ねぎのペースト",
+      "焦げ目のついたチーズソース"
+    ],
+    "tasteAndTexture": [
+      "しっとりした子牛",
+      "きのこの深い香り",
+      "濃厚なソース"
+    ],
+    "orderAdvice": "手間のかかる古典料理。記念日のコースで見かけたら選ぶ価値がある。",
+    "similarItems": [
+      {
+        "id": "beef-stroganoff",
+        "name": "ビーフストロガノフ",
+        "difference": "オルロフ風子牛は塊肉にソースを挟んでオーブンで焼く。ビーフストロガノフは細切り肉をスメタナで煮る"
+      },
+      {
+        "id": "cordon-bleu",
+        "name": "コルドン・ブルー",
+        "difference": "オルロフ風子牛は衣をつけず、きのこのペーストとモルネーソースで仕上げる"
+      }
+    ],
+    "relatedIds": [
+      "duxelles",
+      "mornay-sauce"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Veal_Orloff",
+      "https://ru.wikipedia.org/wiki/%D0%9C%D1%8F%D1%81%D0%BE_%D0%BF%D0%BE-%D1%84%D1%80%D0%B0%D0%BD%D1%86%D1%83%D0%B7%D1%81%D0%BA%D0%B8"
+    ],
+    "tags": [
+      "ロシア料理",
+      "フランス料理",
+      "主菜",
+      "きのこ",
+      "チーズ",
+      "ロースト",
+      "クリーミー",
+      "宮廷料理"
+    ],
+    "reverseKeywords": [
+      "あっさり",
+      "家庭料理",
+      "魚介料理"
+    ],
+    "avoidedBy": [
+      "牛肉を食べない",
+      "乳製品不可",
+      "小麦アレルギー",
+      "こってり系が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 5,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/veal-orlov/1.webp"
+    ]
+  },
+  {
+    "id": "kotlety",
+    "name": "コトレータ",
+    "kana": "ことれーた",
+    "aliases": [
+      "ロシア風メンチカツ",
+      "カトレーティ"
+    ],
+    "englishName": "Kotlety",
+    "originalName": "Котлеты",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "パンを混ぜたひき肉をふっくら焼く、ロシアの食卓の主役。",
+    "menuDescription": "牛と豚などのひき肉に牛乳で湿らせたパン、玉ねぎを混ぜて楕円形に焼く。名前はカツレツに似るが、現代ロシアではひき肉料理を指すことが多い。",
+    "whatComesOut": [
+      "楕円形の焼いたひき肉",
+      "マッシュポテトやそばの実",
+      "ピクルス"
+    ],
+    "tasteAndTexture": [
+      "ふわりと柔らかな肉",
+      "玉ねぎの甘み",
+      "香ばしい焼き目"
+    ],
+    "orderAdvice": "ハンバーグ感覚で食べられる。迷ったらマッシュポテト添えを。",
+    "similarItems": [
+      {
+        "id": "hamburg-steak",
+        "name": "ハンバーグ",
+        "difference": "コトレータは小ぶりで、薄いパン粉をつけることも多く、濃いソースをかけない"
+      },
+      {
+        "id": "cutlet",
+        "name": "カツレツ",
+        "difference": "コトレータはひき肉をまとめて焼く。カツレツは肉の切り身に衣をつける"
+      }
+    ],
+    "relatedIds": [
+      "kasha",
+      "pozharsky-cutlet"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Comfort_food",
+      "https://en.wikipedia.org/wiki/List_of_Russian_dishes"
+    ],
+    "tags": [
+      "ロシア料理",
+      "主菜",
+      "牛肉",
+      "豚肉",
+      "焼き物",
+      "ジューシー",
+      "ふわふわ",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "魚介料理",
+      "あっさり",
+      "生の料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "豚肉不可",
+      "牛肉を食べない"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 1,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "tefteli",
+    "name": "テフテリ",
+    "kana": "てふてり",
+    "aliases": [
+      "ロシア風肉団子"
+    ],
+    "englishName": "Tefteli",
+    "originalName": "Тефтели",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "米入りの肉団子をトマトやスメタナのソースで煮込んだ家庭料理。",
+    "menuDescription": "ひき肉に米と玉ねぎを混ぜて丸め、トマトとスメタナのソースで柔らかく煮る。飛び出した米からハリネズミと呼ぶものもある。",
+    "whatComesOut": [
+      "ソースに浸った肉団子",
+      "マッシュポテトやそばの実"
+    ],
+    "tasteAndTexture": [
+      "ほろりとした肉と米",
+      "トマトの甘酸っぱさ",
+      "スメタナのまろやかさ"
+    ],
+    "orderAdvice": "子どもから大人まで食べやすい。ソースを付け合わせに絡めて。",
+    "similarItems": [
+      {
+        "id": "kottbullar",
+        "name": "ショットブッラル",
+        "difference": "テフテリは米を混ぜ、ソースで煮込む。ショットブッラルは焼いてクリームソースとジャムを添える"
+      },
+      {
+        "id": "kotlety",
+        "name": "コトレータ",
+        "difference": "テフテリは丸めてソースで煮る。コトレータは楕円形に焼き、ソースなしで出すことが多い"
+      }
+    ],
+    "relatedIds": [
+      "smetana",
+      "golubtsy"
+    ],
+    "source": [
+      "https://bookclub.ua/ru/images/db/books/pdf/500_blud_iz_farsaKotletyTefteli_SelestO.pdf"
+    ],
+    "tags": [
+      "ロシア料理",
+      "主菜",
+      "牛肉",
+      "豚肉",
+      "米",
+      "煮込み",
+      "ジューシー",
+      "酸味"
+    ],
+    "reverseKeywords": [
+      "揚げ物",
+      "魚介料理",
+      "あっさり"
+    ],
+    "avoidedBy": [
+      "豚肉不可",
+      "牛肉を食べない"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tefteli/1.webp",
+      "/images/dishes/tefteli/2.webp"
+    ]
+  },
+  {
+    "id": "lenivye-golubtsy",
+    "name": "レニーヴィエ・ゴルブツィ",
+    "kana": "れにーゔぃえごるぶつぃ",
+    "aliases": [
+      "怠け者のロールキャベツ"
+    ],
+    "englishName": "Lazy cabbage rolls",
+    "originalName": "Ленивые голубцы",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "巻く手間を省き、刻みキャベツと肉、米を混ぜて煮た「怠け者のロールキャベツ」。",
+    "menuDescription": "ロールキャベツの材料を刻んでまとめ、トマトソースをかけてオーブンや鍋で煮る。包まないだけで味わいは本家に近い。",
+    "whatComesOut": [
+      "俵形の肉とキャベツ",
+      "トマトソース",
+      "スメタナ"
+    ],
+    "tasteAndTexture": [
+      "キャベツの甘み",
+      "肉汁を吸った米",
+      "トマトの酸味"
+    ],
+    "orderAdvice": "ロールキャベツ好きなら安心。食べやすく、普段の昼食に向く。",
+    "similarItems": [
+      {
+        "id": "golubtsy",
+        "name": "ゴルブツィ",
+        "difference": "レニーヴィエ・ゴルブツィはキャベツを刻んで混ぜる。ゴルブツィは葉で具を包む"
+      },
+      {
+        "id": "tefteli",
+        "name": "テフテリ",
+        "difference": "レニーヴィエ・ゴルブツィはキャベツがたっぷり入る。テフテリは肉と米が中心"
+      }
+    ],
+    "relatedIds": [
+      "smetana"
+    ],
+    "source": [
+      "https://lady.mail.ru/article/589772-lenivye-retsepty-kotorye-ehkonomyat-vremya/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "主菜",
+      "豚肉",
+      "米",
+      "野菜",
+      "煮込み",
+      "ジューシー",
+      "酸味"
+    ],
+    "reverseKeywords": [
+      "揚げ物",
+      "魚介料理",
+      "辛い料理"
+    ],
+    "avoidedBy": [
+      "豚肉不可",
+      "牛肉を食べない"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "rybnye-kotlety",
+    "name": "ルィブヌィエ・コトレーティ",
+    "kana": "るぃぶぬぃえことれーてぃ",
+    "aliases": [
+      "ロシア風魚のカツ",
+      "カワカマスのコトレータ"
+    ],
+    "englishName": "Russian fish cutlets",
+    "originalName": "Рыбные котлеты",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "カワカマスやタラの身をひいて焼く、ふっくらした魚のコトレータ。",
+    "menuDescription": "魚のすり身にパンと玉ねぎを混ぜ、楕円形に焼く。ヴォルガ下流のアストラハンではカワカマスを使ったものが知られる。",
+    "whatComesOut": [
+      "焼き目のついた魚のすり身焼き",
+      "じゃがいもの付け合わせ",
+      "レモンやソース"
+    ],
+    "tasteAndTexture": [
+      "ふんわりした白身",
+      "玉ねぎの甘み",
+      "香ばしい表面"
+    ],
+    "orderAdvice": "骨が気になる人にも食べやすい。軽めの主菜が欲しいときに。",
+    "caution": "小骨が残ることがある。",
+    "similarItems": [
+      {
+        "id": "kotlety",
+        "name": "コトレータ",
+        "difference": "ルィブヌィエ・コトレーティは魚を使い、肉のコトレータより軽い"
+      },
+      {
+        "id": "telnoye",
+        "name": "テリノエ",
+        "difference": "ルィブヌィエ・コトレーティは具を詰めずに成形する。テリノエはきのこなどを包む"
+      }
+    ],
+    "relatedIds": [
+      "pike"
+    ],
+    "source": [
+      "https://bookclub.ua/ru/images/db/books/pdf/500_blud_iz_farsaKotletyTefteli_SelestO.pdf",
+      "https://travelto.ru/blog/kakaya-eda-v-astrakhani/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "主菜",
+      "魚介",
+      "焼き物",
+      "ふわふわ",
+      "あっさり",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "肉料理",
+      "生魚",
+      "こってり"
+    ],
+    "avoidedBy": [
+      "魚介アレルギー",
+      "魚介が苦手",
+      "小麦アレルギー",
+      "卵アレルギー",
+      "川魚が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 2,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "kurnik",
+    "name": "クールニク",
+    "kana": "くーるにく",
+    "aliases": [
+      "婚礼のパイ",
+      "皇帝のパイ"
+    ],
+    "englishName": "Kurnik",
+    "originalName": "Курник",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "鶏肉、卵、米を層に詰めた、婚礼に欠かせないドーム形のパイ。",
+    "menuDescription": "鶏肉、ゆで卵、きのこ、米やそばの実を重ね、丸く高い生地で包んで焼く。皇帝のパイとも呼ばれる祝いの料理。",
+    "whatComesOut": [
+      "生地飾りのあるドーム形パイ",
+      "鶏肉と卵、穀物の層"
+    ],
+    "tasteAndTexture": [
+      "鶏のだしを含んだ具",
+      "バター香る生地",
+      "層ごとに変わる食感"
+    ],
+    "orderAdvice": "大きいので数人で分けたい。祝いの席らしい料理を選ぶならこれ。",
+    "similarItems": [
+      {
+        "id": "coulibiac",
+        "name": "クリビヤック",
+        "difference": "クールニクは鶏肉が主役でドーム形。クリビヤックは魚を使う細長い形が代表的"
+      },
+      {
+        "id": "piroshki",
+        "name": "ピロシキ",
+        "difference": "クールニクは大人数で切り分ける大型のパイ。ピロシキは一人用の小さな包みパン"
+      }
+    ],
+    "relatedIds": [
+      "kasha",
+      "blini"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Pirog",
+      "https://en.wikipedia.org/wiki/List_of_Russian_dishes"
+    ],
+    "tags": [
+      "ロシア料理",
+      "主菜",
+      "鶏肉",
+      "卵",
+      "小麦",
+      "焼き物",
+      "サクサク",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "魚介料理",
+      "軽い料理",
+      "甘いパイ"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "卵アレルギー",
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kurnik/1.webp",
+      "/images/dishes/kurnik/2.webp"
+    ]
+  },
+  {
+    "id": "rasstegai",
+    "name": "ラステガイ",
+    "kana": "らすてがい",
+    "aliases": [
+      "ラステガーイ"
+    ],
+    "englishName": "Rasstegai",
+    "originalName": "Расстегай",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "中央を開けたまま焼く、魚入りの小舟形パイ。",
+    "menuDescription": "発酵生地に魚、きのこ、米などを詰め、上部を閉じずに焼く。開いた口から熱い魚のだしを注ぎ、ウハーに添えて食べる。",
+    "whatComesOut": [
+      "中央が開いた細長いパイ",
+      "魚や米の具",
+      "熱いだし"
+    ],
+    "tasteAndTexture": [
+      "ふかふかの生地",
+      "魚の旨み",
+      "だしを注いだときのしっとり感"
+    ],
+    "orderAdvice": "ウハーを頼むなら一緒に。具は店で違うので魚か肉かを確認したい。",
+    "similarItems": [
+      {
+        "id": "piroshki",
+        "name": "ピロシキ",
+        "difference": "ラステガイは上が開いた形で、だしを注いで食べる。ピロシキは具を完全に包む"
+      },
+      {
+        "id": "coulibiac",
+        "name": "クリビヤック",
+        "difference": "ラステガイは一人用の小さなパイ。クリビヤックは切り分ける大きな包みパイ"
+      }
+    ],
+    "relatedIds": [
+      "ukha"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Pirog",
+      "https://en.wikipedia.org/wiki/List_of_Russian_dishes"
+    ],
+    "tags": [
+      "ロシア料理",
+      "軽食",
+      "パン",
+      "魚介",
+      "小麦",
+      "焼き物",
+      "ふわふわ",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "甘いパン",
+      "肉料理",
+      "揚げ物"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "魚介アレルギー",
+      "魚介が苦手",
+      "卵アレルギー"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/rasstegai/1.webp",
+      "/images/dishes/rasstegai/2.webp"
+    ]
+  },
+  {
+    "id": "vatrushka",
+    "name": "ヴァトルーシカ",
+    "kana": "ゔぁとるーしか",
+    "englishName": "Vatrushka",
+    "originalName": "Ватрушка",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "中央のくぼみにトヴォーログを詰めた、丸い甘いパン。",
+    "menuDescription": "発酵生地を輪のように成形し、甘く味つけしたフレッシュチーズをのせて焼く。ジャム入りもあり、お茶の時間に親しまれている。",
+    "whatComesOut": [
+      "チーズののった丸いパン",
+      "焼き色のついた生地"
+    ],
+    "tasteAndTexture": [
+      "軽い酸味のあるチーズ",
+      "ほんのり甘い生地",
+      "しっとりふかふか"
+    ],
+    "orderAdvice": "朝食やおやつに向く。温かい紅茶と合わせると食べやすい。",
+    "similarItems": [
+      {
+        "id": "syrniki",
+        "name": "シルニキ",
+        "difference": "ヴァトルーシカはチーズをのせた発酵パン。シルニキはチーズの生地そのものを焼く"
+      },
+      {
+        "id": "pastel-de-nata",
+        "name": "パステル・デ・ナタ",
+        "difference": "ヴァトルーシカはパン生地とフレッシュチーズを使う。パステル・デ・ナタはパイ生地とカスタード"
+      }
+    ],
+    "relatedIds": [
+      "tvorog",
+      "quark"
+    ],
+    "source": [
+      "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D1%82%D1%80%D1%83%D1%88%D0%BA%D0%B0",
+      "https://en.wikipedia.org/wiki/Pirog"
+    ],
+    "tags": [
+      "ロシア料理",
+      "デザート",
+      "パン",
+      "チーズ",
+      "小麦",
+      "焼き物",
+      "ふわふわ",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "塩味のパン",
+      "濃厚なケーキ",
+      "冷たいデザート"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "乳製品不可",
+      "卵アレルギー"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/vatrushka/1.webp",
+      "/images/dishes/vatrushka/2.webp"
+    ]
+  },
+  {
+    "id": "shanga",
+    "name": "シャンガ",
+    "kana": "しゃんが",
+    "aliases": [
+      "シャニガ",
+      "シャンギ"
+    ],
+    "englishName": "Shanga",
+    "originalName": "Шаньга",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "ウラル地方"
+      }
+    ],
+    "summary": "じゃがいもやスメタナを塗って焼いた、ウラルとシベリアの丸い平焼きパン。",
+    "menuDescription": "発酵生地の上にマッシュポテト、スメタナ、トヴォーログなどを塗って焼く。具を包まずのせる、北方の民族に由来するとされるパン。",
+    "whatComesOut": [
+      "手のひら大の丸いパン",
+      "じゃがいもやスメタナの表面"
+    ],
+    "tasteAndTexture": [
+      "柔らかなパン生地",
+      "じゃがいもの素朴な甘み",
+      "焼けた乳製品の香り"
+    ],
+    "orderAdvice": "スープや乳製品の飲み物に合わせたい。素朴で食べやすい。",
+    "similarItems": [
+      {
+        "id": "vatrushka",
+        "name": "ヴァトルーシカ",
+        "difference": "シャンガは縁を高くせず、塩味のじゃがいもなども塗る。ヴァトルーシカは中央に甘いチーズを詰める"
+      },
+      {
+        "id": "kalitka",
+        "name": "カリートカ",
+        "difference": "シャンガはふかふかの発酵生地。カリートカは薄い無発酵のライ麦生地"
+      }
+    ],
+    "relatedIds": [
+      "smetana"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Pirog",
+      "https://travelto.ru/blog/kakaya-eda-na-urale/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "軽食",
+      "パン",
+      "小麦",
+      "野菜",
+      "焼き物",
+      "ふわふわ",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "甘い菓子",
+      "肉料理",
+      "辛い料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/shanga/1.webp",
+      "/images/dishes/shanga/2.webp"
+    ]
+  },
+  {
+    "id": "kalitka",
+    "name": "カリートカ",
+    "kana": "かりーとか",
+    "aliases": [
+      "カリトキ",
+      "カレリア風パイ"
+    ],
+    "englishName": "Kalitka",
+    "originalName": "Калитка",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "カレリア共和国"
+      }
+    ],
+    "summary": "薄いライ麦生地に粥やじゃがいもをのせ、縁を寄せて焼くカレリアの名物。",
+    "menuDescription": "無発酵のライ麦生地に、きびや大麦の粥、マッシュポテトをのせ、縁をひだ状に折って焼く。溶かしバターを塗り、牛乳やスープと合わせる。",
+    "whatComesOut": [
+      "縁にひだのある小さな開きパイ",
+      "粥やじゃがいもの具",
+      "溶かしバター"
+    ],
+    "tasteAndTexture": [
+      "ライ麦の香ばしさ",
+      "とろりとした具",
+      "バターのこく"
+    ],
+    "orderAdvice": "カレリア旅行で最初に試したい軽食。温かいうちがおいしい。",
+    "similarItems": [
+      {
+        "id": "kalakukko",
+        "name": "カラクッコ",
+        "difference": "カリートカは穀物をのせた小さな開きパイ。カラクッコは魚と豚肉をライ麦パンで包む"
+      },
+      {
+        "id": "shanga",
+        "name": "シャンガ",
+        "difference": "カリートカは薄く香ばしいライ麦生地で、縁を折り上げる"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Pirog",
+      "https://experience.tripster.ru/articles/kuhnya-karelii/",
+      "https://aif.ru/food/world/kalitki_i_uha_s_vodoroslyami_recepty_znamenityh_karelskih_blyud"
+    ],
+    "tags": [
+      "ロシア料理",
+      "軽食",
+      "パン",
+      "小麦",
+      "乳製品",
+      "焼き物",
+      "香ばしい",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "甘いパイ",
+      "肉料理",
+      "ふわふわのパン"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kalitka/1.webp",
+      "/images/dishes/kalitka/2.webp"
+    ]
+  },
+  {
+    "id": "rybnik",
+    "name": "ルィブニク",
+    "kana": "るぃぶにく",
+    "aliases": [
+      "ロシア風魚のパイ"
+    ],
+    "englishName": "Rybnik",
+    "originalName": "Рыбник",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "カレリア共和国"
+      }
+    ],
+    "summary": "魚を丸ごと、または大きな切り身で包んで焼く北ロシアのパイ。",
+    "menuDescription": "ライ麦や小麦の生地でタラやニシン、川魚を玉ねぎとともに包む。上の皮を外し、魚と、汁を吸った生地を食べる。",
+    "whatComesOut": [
+      "大きな魚のパイ",
+      "魚の切り身や一尾",
+      "玉ねぎ"
+    ],
+    "tasteAndTexture": [
+      "魚のだしを吸った生地",
+      "ほろりとした身",
+      "玉ねぎの甘み"
+    ],
+    "orderAdvice": "魚好き向き。丸ごとの魚は骨があるので、ゆっくり食べたい。",
+    "caution": "魚の骨に注意。",
+    "similarItems": [
+      {
+        "id": "kalakukko",
+        "name": "カラクッコ",
+        "difference": "ルィブニクは魚を大きなまま包み、皮を開けて食べる。カラクッコは小魚と豚肉を厚いライ麦生地で長時間焼く"
+      },
+      {
+        "id": "coulibiac",
+        "name": "クリビヤック",
+        "difference": "ルィブニクは魚をほぼそのまま包む素朴なパイ。クリビヤックは米や卵を層にする"
+      }
+    ],
+    "relatedIds": [
+      "ukha"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Pirog",
+      "https://experience.tripster.ru/articles/kuhnya-karelii/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "主菜",
+      "パン",
+      "魚介",
+      "小麦",
+      "焼き物",
+      "ジューシー",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "肉のパイ",
+      "甘いパイ",
+      "生魚"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "魚介アレルギー",
+      "魚介が苦手",
+      "川魚が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "perepechi",
+    "name": "ペレペチ",
+    "kana": "ぺれぺち",
+    "englishName": "Perepechi",
+    "originalName": "Перепечи",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "ウドムルト共和国"
+      }
+    ],
+    "summary": "ひだを寄せた生地の器に肉や卵液を入れて焼く、ウドムルトの小さなパイ。",
+    "menuDescription": "無発酵生地を小さなかご形にし、肉、きのこ、キャベツと卵液を入れて焼く。ウドムルト共和国を代表する郷土の軽食。",
+    "whatComesOut": [
+      "縁にひだのある小さな開きパイ",
+      "卵と肉やきのこの具"
+    ],
+    "tasteAndTexture": [
+      "卵のやさしい味",
+      "香ばしい生地",
+      "具の肉汁"
+    ],
+    "orderAdvice": "数種類の具を頼んで食べ比べるのが楽しい。朝食や軽食にも。",
+    "similarItems": [
+      {
+        "id": "quiche",
+        "name": "キッシュ",
+        "difference": "ペレペチは手のひら大で、バターの多い練り込み生地を使わない"
+      },
+      {
+        "id": "kalitka",
+        "name": "カリートカ",
+        "difference": "ペレペチは深いかご形で卵液を入れる。カリートカは薄い舟形に粥をのせる"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://travelto.ru/blog/kakaya-eda-v-izhevske/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "軽食",
+      "小麦",
+      "卵",
+      "豚肉",
+      "焼き物",
+      "香ばしい",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "甘いタルト",
+      "魚介料理",
+      "辛い料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "卵アレルギー",
+      "豚肉不可"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/perepechi/1.webp",
+      "/images/dishes/perepechi/2.webp"
+    ]
+  },
+  {
+    "id": "posikunchiki",
+    "name": "ポシクンチキ",
+    "kana": "ぽしくんちき",
+    "aliases": [
+      "ポセクンチキ"
+    ],
+    "englishName": "Posikunchiki",
+    "originalName": "Посикунчики",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "ペルミ地方"
+      }
+    ],
+    "summary": "かじると肉汁が飛び出す、ペルミ名物の小さな揚げパイ。",
+    "menuDescription": "ひき肉と玉ねぎを薄い生地で半月形に包んで揚げる。名前は中の汁が勢いよく飛び出すことにちなむとされ、からしやスメタナをつける。",
+    "whatComesOut": [
+      "一口半ほどの揚げパイ",
+      "からしやスメタナのソース"
+    ],
+    "tasteAndTexture": [
+      "薄くカリッとした皮",
+      "あふれる肉汁",
+      "玉ねぎの甘み"
+    ],
+    "orderAdvice": "熱い肉汁に注意して小さくかじる。ペルミに行ったら外せない一品。",
+    "caution": "熱い汁が飛び出すことがある。",
+    "similarItems": [
+      {
+        "id": "chebureki",
+        "name": "チェブレキ",
+        "difference": "ポシクンチキは手のひらに収まる小ささ。チェブレキは大きく薄い揚げパイ"
+      },
+      {
+        "id": "empanada",
+        "name": "エンパナーダ",
+        "difference": "ポシクンチキは肉汁の多さが持ち味で、必ず小ぶりに作る"
+      }
+    ],
+    "relatedIds": [
+      "pelmeni"
+    ],
+    "source": [
+      "https://travelto.ru/blog/kakaya-eda-v-permi/",
+      "https://travelto.ru/blog/kakaya-eda-na-urale/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "軽食",
+      "豚肉",
+      "牛肉",
+      "小麦",
+      "揚げ物",
+      "ジューシー",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "あっさり",
+      "魚介料理",
+      "甘い菓子"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "豚肉不可",
+      "牛肉を食べない",
+      "揚げ物が苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/posikunchiki/1.webp"
+    ]
+  },
+  {
+    "id": "echpochmak",
+    "name": "エチポチマク",
+    "kana": "えちぽちまく",
+    "aliases": [
+      "オチポチマク"
+    ],
+    "englishName": "Echpochmak",
+    "originalName": "Эчпочмак",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "タタールスタン共和国"
+      }
+    ],
+    "summary": "肉、じゃがいも、玉ねぎを包んだ、タタールの三角パイ。",
+    "menuDescription": "名前はタタール語で三角を意味する。生の羊肉や牛肉とじゃがいもを詰め、焼く途中で穴からだしを注ぎ、しっとり仕上げる。",
+    "whatComesOut": [
+      "三角形の焼きパイ",
+      "肉とじゃがいもの具",
+      "熱いだし"
+    ],
+    "tasteAndTexture": [
+      "肉汁を吸ったじゃがいも",
+      "柔らかな生地",
+      "玉ねぎの甘み"
+    ],
+    "orderAdvice": "一つで満足感がある。だしや紅茶と一緒に食べるのが現地流。",
+    "similarItems": [
+      {
+        "id": "samsa",
+        "name": "サムサ",
+        "difference": "エチポチマクはじゃがいもが入り、だしを注いで焼く。サムサは層のある生地に羊肉と玉ねぎが定番"
+      },
+      {
+        "id": "piroshki",
+        "name": "ピロシキ",
+        "difference": "エチポチマクは生の肉を三角に包む。ピロシキは加熱済みの多様な具を使う"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Tatar_cuisine",
+      "https://ru.wikipedia.org/wiki/%D0%AD%D1%87%D0%BF%D0%BE%D1%87%D0%BC%D0%B0%D0%BA"
+    ],
+    "tags": [
+      "ロシア料理",
+      "軽食",
+      "羊肉",
+      "牛肉",
+      "小麦",
+      "焼き物",
+      "ジューシー",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "甘いパン",
+      "魚介料理",
+      "あっさり"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "牛肉を食べない",
+      "羊肉が苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/echpochmak/1.webp",
+      "/images/dishes/echpochmak/2.webp"
+    ]
+  },
+  {
+    "id": "chak-chak",
+    "name": "チャクチャク",
+    "kana": "ちゃくちゃく",
+    "englishName": "Chak-chak",
+    "originalName": "Чак-чак",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "タタールスタン共和国"
+      }
+    ],
+    "summary": "細かく揚げた生地を蜂蜜で固めた、タタールの祝い菓子。",
+    "menuDescription": "卵を入れた小麦粉の生地を小さく揚げ、熱い蜂蜜の蜜をからめて山形に固める。婚礼や来客に欠かせない。",
+    "whatComesOut": [
+      "蜂蜜でつやつやした山形の菓子",
+      "好みでナッツ"
+    ],
+    "tasteAndTexture": [
+      "濃い蜂蜜の甘み",
+      "軽いサクサク感と蜜のねっとり感",
+      "卵の香ばしさ"
+    ],
+    "orderAdvice": "お茶請けに少量ずつ。土産用の箱入りも探しやすい。",
+    "caution": "蜂蜜を使うため1歳未満の乳児には与えない。",
+    "similarItems": [
+      {
+        "id": "baklava",
+        "name": "バクラヴァ",
+        "difference": "チャクチャクは揚げ生地を蜂蜜で固める。バクラヴァは薄い生地とナッツを重ねて焼く"
+      },
+      {
+        "id": "gulab-jamun",
+        "name": "グラブジャムン",
+        "difference": "チャクチャクは蜜をからめても軽い歯ごたえが残る"
+      }
+    ],
+    "relatedIds": [
+      "honey",
+      "boortsog"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Tatar_cuisine"
+    ],
+    "tags": [
+      "ロシア料理",
+      "デザート",
+      "菓子",
+      "小麦",
+      "卵",
+      "揚げ物",
+      "サクサク",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "甘さ控えめ",
+      "塩味の料理",
+      "冷たいデザート"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "卵アレルギー",
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chak-chak/1.webp"
+    ]
+  },
+  {
+    "id": "kystyby",
+    "name": "クィストゥブィ",
+    "kana": "くぃすとぅぶぃ",
+    "aliases": [
+      "キスティビ"
+    ],
+    "englishName": "Kystybyi",
+    "originalName": "Кыстыбый",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "タタールスタン共和国"
+      }
+    ],
+    "summary": "マッシュポテトを挟んで二つ折りにした、タタールの薄焼きパン。",
+    "menuDescription": "無発酵の生地をフライパンで焼き、バターを塗ってマッシュポテトやきびの粥を挟む。もとはきび粥が主流だった。",
+    "whatComesOut": [
+      "半月形の薄焼きパン",
+      "マッシュポテト",
+      "溶かしバター"
+    ],
+    "tasteAndTexture": [
+      "しっとりした生地",
+      "なめらかなじゃがいも",
+      "バターのこく"
+    ],
+    "orderAdvice": "安くて食べやすい軽食。辛さも癖もないので最初のタタール料理に向く。",
+    "similarItems": [
+      {
+        "id": "echpochmak",
+        "name": "エチポチマク",
+        "difference": "クィストゥブィは焼いた皮に具を挟む。エチポチマクは生の肉を包んで焼き上げる"
+      },
+      {
+        "id": "chebureki",
+        "name": "チェブレキ",
+        "difference": "クィストゥブィは揚げず、肉も入らないのが基本"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Tatar_cuisine"
+    ],
+    "tags": [
+      "ロシア料理",
+      "軽食",
+      "小麦",
+      "野菜",
+      "乳製品",
+      "焼き物",
+      "もちもち",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "肉料理",
+      "辛い料理",
+      "揚げ物"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kystyby/1.webp",
+      "/images/dishes/kystyby/2.webp"
+    ]
+  },
+  {
+    "id": "gubadia",
+    "name": "グバディヤ",
+    "kana": "ぐばでぃや",
+    "englishName": "Gubadia",
+    "originalName": "Губадия",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "タタールスタン共和国"
+      }
+    ],
+    "summary": "米、卵、干しぶどう、乾いたチーズ状のコルトを重ねた祝いのパイ。",
+    "menuDescription": "円形の生地に米、コルト、ゆで卵、レーズンを層にして詰め、たっぷりのバターで焼く。正式なもてなしに欠かせないタタール料理。",
+    "whatComesOut": [
+      "切り分けた層状の丸いパイ",
+      "米、卵、レーズンの断面"
+    ],
+    "tasteAndTexture": [
+      "コルトのキャラメルに似た甘み",
+      "レーズンの甘酸っぱさ",
+      "バターの香り"
+    ],
+    "orderAdvice": "甘いか塩味か迷う独特の味。紅茶と一緒に少量から試したい。",
+    "similarItems": [
+      {
+        "id": "kurnik",
+        "name": "クールニク",
+        "difference": "グバディヤはコルトとレーズンの甘みがある。クールニクは鶏肉のパイ"
+      },
+      {
+        "id": "belish",
+        "name": "ベリシュ",
+        "difference": "グバディヤは肉なしでも作る甘めの祝い菓子風。ベリシュは肉と穀物の主菜"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Tatar_cuisine",
+      "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D1%82%D0%B0%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D1%83%D1%85%D0%BD%D1%8F"
+    ],
+    "tags": [
+      "ロシア料理",
+      "軽食",
+      "米",
+      "卵",
+      "小麦",
+      "焼き物",
+      "甘み",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "辛い料理",
+      "魚介料理",
+      "あっさり"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "卵アレルギー",
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "belish",
+    "name": "ベリシュ",
+    "kana": "べりしゅ",
+    "aliases": [
+      "バリシュ",
+      "ズル・ベリシュ"
+    ],
+    "englishName": "Balish",
+    "originalName": "Бэлиш",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "タタールスタン共和国"
+      }
+    ],
+    "summary": "脂ののった肉とじゃがいもや穀物を包んで焼く、タタールの大きなパイ。",
+    "menuDescription": "羊、牛、がちょうなどの肉をじゃがいもや米と詰め、途中でだしを注ぎながらじっくり焼く。ふたを開け、具と底の生地を分け合う。",
+    "whatComesOut": [
+      "切り分ける大型の丸いパイ",
+      "角切り肉とじゃがいも",
+      "だし"
+    ],
+    "tasteAndTexture": [
+      "肉汁を吸った底の生地",
+      "ほくほくのじゃがいも",
+      "羊や牛の深い旨み"
+    ],
+    "orderAdvice": "人数がそろったときに。専門店では予約が必要なことがある。",
+    "similarItems": [
+      {
+        "id": "echpochmak",
+        "name": "エチポチマク",
+        "difference": "ベリシュは大人数で分ける大型パイ。エチポチマクは一人用の三角形"
+      },
+      {
+        "id": "belyashi",
+        "name": "ベリャーシ",
+        "difference": "ベリシュはオーブンで焼く大きなパイ。ベリャーシは一人用の揚げパン"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Tatar_cuisine"
+    ],
+    "tags": [
+      "ロシア料理",
+      "主菜",
+      "羊肉",
+      "牛肉",
+      "小麦",
+      "焼き物",
+      "ジューシー",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "あっさり",
+      "魚介料理",
+      "甘いパイ"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "牛肉を食べない",
+      "羊肉が苦手",
+      "こってり系が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 5,
+    "spicinessScore": 0
+  },
+  {
+    "id": "azu",
+    "name": "アズー",
+    "kana": "あずー",
+    "aliases": [
+      "タタール風アズー"
+    ],
+    "englishName": "Azu",
+    "originalName": "Азу",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "タタールスタン共和国"
+      }
+    ],
+    "summary": "細切り肉を塩漬けきゅうりとじゃがいも、トマトで煮たタタールの煮込み。",
+    "menuDescription": "牛肉、羊肉または馬肉を細長く切って炒め、玉ねぎ、トマト、塩漬けきゅうり、じゃがいもと煮る。きゅうりの酸味が味の決め手。",
+    "whatComesOut": [
+      "土鍋や皿の肉煮込み",
+      "じゃがいも",
+      "塩漬けきゅうり"
+    ],
+    "tasteAndTexture": [
+      "トマトと漬物の酸味",
+      "肉の濃い旨み",
+      "ソースを吸ったじゃがいも"
+    ],
+    "orderAdvice": "ご飯にも合う濃い味。ビーフストロガノフよりさっぱりした煮込みが欲しいときに。",
+    "similarItems": [
+      {
+        "id": "beef-stroganoff",
+        "name": "ビーフストロガノフ",
+        "difference": "アズーはトマトと塩漬けきゅうりで酸味を出す。ビーフストロガノフはスメタナでまろやかに仕上げる"
+      },
+      {
+        "id": "goulash",
+        "name": "グーラッシュ",
+        "difference": "アズーは塩漬けきゅうりを入れる。グーラッシュはパプリカの香りが主役"
+      }
+    ],
+    "relatedIds": [
+      "pickles"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Tatar_cuisine",
+      "https://cs.wikipedia.org/wiki/Tatarsk%C3%A1_kuchyn%C4%9B"
+    ],
+    "tags": [
+      "ロシア料理",
+      "主菜",
+      "牛肉",
+      "羊肉",
+      "野菜",
+      "煮込み",
+      "酸味",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "クリーム煮",
+      "魚介料理",
+      "あっさり"
+    ],
+    "avoidedBy": [
+      "牛肉を食べない",
+      "羊肉が苦手",
+      "酸味が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/azu/1.webp"
+    ]
+  },
+  {
+    "id": "talkysh-kaleve",
+    "name": "タルクィシュ・カレヴェ",
+    "kana": "たるくぃしゅかれゔぇ",
+    "englishName": "Talkysh kaleve",
+    "originalName": "Талкыш калеве",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "タタールスタン共和国"
+      }
+    ],
+    "summary": "蜂蜜を細い糸状に引き、小さな円すい形に固めたタタールの菓子。",
+    "menuDescription": "煮詰めた蜂蜜や砂糖を、バターで炒めた小麦粉をまぶしながら細い糸状にし、円すい形に詰める。お茶とともに楽しむ。",
+    "whatComesOut": [
+      "白から淡黄色の小さな円すい形の菓子"
+    ],
+    "tasteAndTexture": [
+      "口でほどける糸状の食感",
+      "蜂蜜の香り",
+      "炒めた粉の香ばしさ"
+    ],
+    "orderAdvice": "繊細で崩れやすい。土産に買うなら箱入りを選びたい。",
+    "caution": "蜂蜜を使うため1歳未満の乳児には与えない。",
+    "similarItems": [
+      {
+        "id": "chak-chak",
+        "name": "チャクチャク",
+        "difference": "タルクィシュ・カレヴェは糸状の口どけが特徴。チャクチャクは揚げ生地を蜂蜜で固める"
+      },
+      {
+        "id": "turron",
+        "name": "トゥロン",
+        "difference": "タルクィシュ・カレヴェはナッツを使わず、綿あめに似てほどける"
+      }
+    ],
+    "relatedIds": [
+      "honey"
+    ],
+    "source": [
+      "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D1%82%D0%B0%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D1%83%D1%85%D0%BD%D1%8F"
+    ],
+    "tags": [
+      "ロシア料理",
+      "デザート",
+      "菓子",
+      "小麦",
+      "サクサク",
+      "甘み",
+      "伝統料理",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "甘さ控えめ",
+      "クリーム系の菓子",
+      "塩味の料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "乳製品不可",
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 5,
+    "heavinessScore": 1,
+    "spicinessScore": 0
+  },
+  {
+    "id": "kulich",
+    "name": "クリーチ",
+    "kana": "くりーち",
+    "aliases": [
+      "復活祭のパン"
+    ],
+    "englishName": "Kulich",
+    "originalName": "Кулич",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "卵とバターをたっぷり使い、円筒形に焼く正教会の復活祭のパン。",
+    "menuDescription": "レーズンや砂糖漬けの果物を入れた甘い発酵生地を高い筒形に焼き、白い砂糖衣と飾りをのせる。教会で祝福を受け、パスハとともに食べる。",
+    "whatComesOut": [
+      "円筒形の甘いパン",
+      "白い糖衣とカラフルな飾り"
+    ],
+    "tasteAndTexture": [
+      "バターと卵の豊かな香り",
+      "しっとりした生地",
+      "レーズンの甘み"
+    ],
+    "orderAdvice": "復活祭前の春だけ多く出回る。パスハを塗って食べるのがおすすめ。",
+    "similarItems": [
+      {
+        "id": "panettone",
+        "name": "パネトーネ",
+        "difference": "クリーチは細い円筒形で糖衣をかける復活祭のパン。パネットーネは丸みのあるクリスマスのパン"
+      },
+      {
+        "id": "brioche",
+        "name": "ブリオッシュ",
+        "difference": "クリーチは果物と香辛料を加え、復活祭に合わせて焼く"
+      }
+    ],
+    "relatedIds": [
+      "paskha"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/List_of_Russian_dishes",
+      "https://en.wikipedia.org/wiki/Easter_bread"
+    ],
+    "tags": [
+      "ロシア料理",
+      "デザート",
+      "パン",
+      "小麦",
+      "卵",
+      "焼き物",
+      "ふわふわ",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "塩味のパン",
+      "甘さ控えめ",
+      "冷たいデザート"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "卵アレルギー",
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kulich/1.webp",
+      "/images/dishes/kulich/2.webp"
+    ]
+  },
+  {
+    "id": "paskha",
+    "name": "パスハ",
+    "kana": "ぱすは",
+    "aliases": [
+      "復活祭のチーズ菓子"
+    ],
+    "englishName": "Paskha",
+    "originalName": "Пасха",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "トヴォーログ、クリーム、バターをピラミッド形に固めた復活祭の菓子。",
+    "menuDescription": "水気を切ったフレッシュチーズに砂糖、バター、果物やナッツを混ぜ、木型で押し固める。型の文字や十字模様が表面に残る。",
+    "whatComesOut": [
+      "四角すい台の白いチーズ菓子",
+      "ドライフルーツやナッツ",
+      "クリーチ"
+    ],
+    "tasteAndTexture": [
+      "濃厚でなめらかなチーズ",
+      "バターのこく",
+      "果物の甘み"
+    ],
+    "orderAdvice": "とても濃いので薄く切って。クリーチに塗るように食べる。",
+    "caution": "生の卵黄を使う作り方がある。",
+    "similarItems": [
+      {
+        "id": "tiramisu",
+        "name": "ティラミス",
+        "difference": "パスハは水切りしたチーズを型で固め、コーヒーやビスケットを使わない"
+      },
+      {
+        "id": "tvorozhnaya-zapekanka",
+        "name": "トヴォロージナヤ・ザペカンカ",
+        "difference": "パスハは焼かずに押し固める。ザペカンカは卵とセモリナを入れて焼く"
+      }
+    ],
+    "relatedIds": [
+      "quark",
+      "kulich"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/List_of_Russian_dishes",
+      "https://en.wikipedia.org/wiki/List_of_Russian_desserts"
+    ],
+    "tags": [
+      "ロシア料理",
+      "デザート",
+      "チーズ",
+      "ナッツ",
+      "クリーミー",
+      "こってり",
+      "甘み",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "軽いデザート",
+      "焼き菓子",
+      "塩味の料理"
+    ],
+    "avoidedBy": [
+      "乳製品不可",
+      "卵アレルギー",
+      "ナッツアレルギー",
+      "甘いものが苦手",
+      "こってり系が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/paskha/1.webp",
+      "/images/dishes/paskha/2.webp"
+    ]
+  },
+  {
+    "id": "tulsky-pryanik",
+    "name": "トゥーラのプリャーニク",
+    "kana": "とぅーらのぷりゃーにく",
+    "aliases": [
+      "トゥーリスキー・プリャーニク"
+    ],
+    "englishName": "Tula pryanik",
+    "originalName": "Тульский пряник",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "トゥーラ州"
+      }
+    ],
+    "summary": "木型で模様を押し、ジャムを挟んだトゥーラ名物の蜂蜜菓子。",
+    "menuDescription": "蜂蜜と香辛料の生地を彫刻した板で型押しし、砂糖蜜でつやを出す。中にジャムや練乳を挟むものが有名で、17世紀から作られてきた。",
+    "whatComesOut": [
+      "模様入りの長方形の焼き菓子",
+      "ジャムや練乳の層"
+    ],
+    "tasteAndTexture": [
+      "蜂蜜と香辛料の香り",
+      "しっとりずっしりした生地",
+      "ジャムの酸味"
+    ],
+    "orderAdvice": "日持ちしやすく土産の定番。薄く切って紅茶と合わせたい。",
+    "caution": "蜂蜜を使うため1歳未満の乳児には与えない。",
+    "similarItems": [
+      {
+        "id": "gingerbread",
+        "name": "ジンジャーブレッド",
+        "difference": "トゥーラのプリャーニクはジャムを挟み、木型の模様を浮き出させる"
+      },
+      {
+        "id": "medovik",
+        "name": "メドヴィク",
+        "difference": "トゥーラのプリャーニクは硬めの型押し菓子。メドヴィクは薄い生地とクリームを重ねるケーキ"
+      }
+    ],
+    "relatedIds": [
+      "honey"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Tula_pryanik"
+    ],
+    "tags": [
+      "ロシア料理",
+      "デザート",
+      "菓子",
+      "小麦",
+      "スパイス",
+      "焼き物",
+      "もちもち",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "クリーム系の菓子",
+      "塩味の料理",
+      "軽い菓子"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tulsky-pryanik/1.webp",
+      "/images/dishes/tulsky-pryanik/2.webp"
+    ]
+  },
+  {
+    "id": "gorodetsky-pryanik",
+    "name": "ゴロジェツのプリャーニク",
+    "kana": "ごろじぇつのぷりゃーにく",
+    "englishName": "Gorodets pryanik",
+    "originalName": "Городецкий пряник",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "ニジニ・ノヴゴロド州"
+      }
+    ],
+    "summary": "全面を糖衣で覆った、ヴォルガ河畔ゴロジェツの蜂蜜菓子。",
+    "menuDescription": "トゥーラと同じ型押しの蜂蜜菓子だが、表だけでなく全体に糖衣をかけるのが特徴。町の菓子作りを伝える土産として知られる。",
+    "whatComesOut": [
+      "糖衣に包まれた厚い焼き菓子",
+      "型押し模様"
+    ],
+    "tasteAndTexture": [
+      "蜂蜜と香辛料の風味",
+      "薄く割れる糖衣",
+      "詰まったしっとり生地"
+    ],
+    "orderAdvice": "トゥーラ産との食べ比べにおすすめ。小さめを選ぶとお茶請けにちょうどよい。",
+    "caution": "蜂蜜を使うため1歳未満の乳児には与えない。",
+    "similarItems": [
+      {
+        "id": "tulsky-pryanik",
+        "name": "トゥーラのプリャーニク",
+        "difference": "ゴロジェツのプリャーニクは全面に糖衣をかける。トゥーラのものは表面のつやと中のジャムが目印"
+      },
+      {
+        "id": "gingerbread",
+        "name": "ジンジャーブレッド",
+        "difference": "ゴロジェツのプリャーニクは厚くしっとり焼き、木型で模様をつける"
+      }
+    ],
+    "relatedIds": [
+      "honey"
+    ],
+    "source": [
+      "https://t-j.ru/list/edible-souvenirs/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "デザート",
+      "菓子",
+      "小麦",
+      "スパイス",
+      "焼き物",
+      "もちもち",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "クリーム系の菓子",
+      "塩味の料理",
+      "甘さ控えめ"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gorodetsky-pryanik/1.webp"
+    ]
+  },
+  {
+    "id": "kozuli",
+    "name": "コズーリ",
+    "kana": "こずーり",
+    "aliases": [
+      "アルハンゲリスクのプリャーニク"
+    ],
+    "englishName": "Kozuli",
+    "originalName": "Козули",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "アルハンゲリスク州"
+      }
+    ],
+    "summary": "動物や家をかたどり、糖衣で彩る北ロシアの冬の焼き菓子。",
+    "menuDescription": "香辛料と焦がし砂糖の生地を動物などの形に焼き、白や色つきの糖衣で模様を描く。クリスマスや年末年始の贈り物にされる。",
+    "whatComesOut": [
+      "動物や星の形の焼き菓子",
+      "色鮮やかな糖衣の模様"
+    ],
+    "tasteAndTexture": [
+      "スパイスと焦がし砂糖の香り",
+      "歯ごたえのある生地",
+      "糖衣の甘み"
+    ],
+    "orderAdvice": "飾って楽しい土産。硬めなので紅茶と一緒に。",
+    "similarItems": [
+      {
+        "id": "gingerbread",
+        "name": "ジンジャーブレッド",
+        "difference": "コズーリは北ロシアの儀礼菓子が起源で、動物の形と糖衣の模様が特色"
+      },
+      {
+        "id": "tulsky-pryanik",
+        "name": "トゥーラのプリャーニク",
+        "difference": "コズーリは薄い型抜きで飾りつける。トゥーラのものは厚い型押しでジャムを挟む"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://ru.ruwiki.ru/wiki/%D0%9A%D0%BE%D0%B7%D1%83%D0%BB%D0%B8"
+    ],
+    "tags": [
+      "ロシア料理",
+      "デザート",
+      "菓子",
+      "小麦",
+      "スパイス",
+      "焼き物",
+      "甘み",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "しっとりした菓子",
+      "塩味の料理",
+      "クリーム系の菓子"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "卵アレルギー",
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 5,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kozuli/1.webp",
+      "/images/dishes/kozuli/2.webp"
+    ]
+  },
+  {
+    "id": "zhavoronki",
+    "name": "ジャヴォロンキ",
+    "kana": "じゃゔぉろんき",
+    "aliases": [
+      "ひばりのパン"
+    ],
+    "englishName": "Lark buns",
+    "originalName": "Жаворонки",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "春の訪れを告げる、ひばりをかたどった小さなパン。",
+    "menuDescription": "生地を結んで鳥の形にし、レーズンの目をつけて焼く。渡り鳥が春を連れてくるという言い伝えに結びついた季節のパン。",
+    "whatComesOut": [
+      "鳥の形の小さなパン",
+      "レーズンの目"
+    ],
+    "tasteAndTexture": [
+      "素朴な小麦の甘み",
+      "ふんわり軽い食感"
+    ],
+    "orderAdvice": "3月ごろのパン店や行事で出会える。飾り気のない味で子どもにも向く。",
+    "similarItems": [
+      {
+        "id": "kozuli",
+        "name": "コズーリ",
+        "difference": "ジャヴォロンキは春に食べる柔らかなパン。コズーリは冬の硬い糖衣菓子"
+      },
+      {
+        "id": "kulich",
+        "name": "クリーチ",
+        "difference": "ジャヴォロンキは春分のころの鳥形パン。クリーチは復活祭の円筒形パン"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://www.culture.ru/s/vopros/vypechka"
+    ],
+    "tags": [
+      "ロシア料理",
+      "デザート",
+      "パン",
+      "小麦",
+      "焼き物",
+      "ふわふわ",
+      "甘み",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "濃厚なケーキ",
+      "塩味の料理",
+      "冷たいデザート"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 4,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/zhavoronki/1.webp"
+    ]
+  },
+  {
+    "id": "oladyi",
+    "name": "オラディ",
+    "kana": "おらでぃ",
+    "aliases": [
+      "オラジイ",
+      "ロシア風パンケーキ"
+    ],
+    "englishName": "Oladyi",
+    "originalName": "Оладьи",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "ケフィアの酸味でふっくら膨らませた、小さく厚いパンケーキ。",
+    "menuDescription": "小麦粉にケフィアや酸乳、卵を混ぜ、スプーンで落として多めの油で焼く。スメタナ、ジャム、蜂蜜を添える朝食の定番。",
+    "whatComesOut": [
+      "小ぶりの厚いパンケーキ数枚",
+      "スメタナやジャム"
+    ],
+    "tasteAndTexture": [
+      "ふわふわの中身とカリッとした縁",
+      "ほのかな酸味",
+      "ジャムの甘み"
+    ],
+    "orderAdvice": "朝食やおやつに向く。甘さは添え物で調整できる。",
+    "similarItems": [
+      {
+        "id": "blini",
+        "name": "ブリヌイ",
+        "difference": "オラディは小さく厚く、ふっくらしている。ブリヌイは薄く大きく焼く"
+      },
+      {
+        "id": "pancake",
+        "name": "パンケーキ",
+        "difference": "オラディは発酵乳の酸味があり、多めの油で揚げ焼きにする"
+      }
+    ],
+    "relatedIds": [
+      "smetana",
+      "honey"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Oladyi"
+    ],
+    "tags": [
+      "ロシア料理",
+      "軽食",
+      "小麦",
+      "卵",
+      "乳製品",
+      "焼き物",
+      "ふわふわ",
+      "甘み"
+    ],
+    "reverseKeywords": [
+      "塩味の料理",
+      "薄いクレープ",
+      "肉料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "卵アレルギー",
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/oladyi/1.webp",
+      "/images/dishes/oladyi/2.webp"
+    ]
+  },
+  {
+    "id": "borodinsky-bread",
+    "name": "ボロジンスキー・パン",
+    "kana": "ぼろじんすきーぱん",
+    "aliases": [
+      "ボロジノパン",
+      "ロシア黒パン"
+    ],
+    "englishName": "Borodinsky bread",
+    "originalName": "Бородинский хлеб",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "コリアンダーと糖蜜の香りがする、ロシアを代表するライ麦黒パン。",
+    "menuDescription": "ライ麦のサワー種に麦芽と糖蜜を加え、コリアンダーやキャラウェイをきかせて焼く。ボロジノの戦いにまつわる伝説があるが、成立はより新しいとされる。",
+    "whatComesOut": [
+      "黒褐色の角形パン",
+      "表面のコリアンダーシード"
+    ],
+    "tasteAndTexture": [
+      "ライ麦の酸味",
+      "糖蜜のほろ苦い甘み",
+      "密でしっとりした食感"
+    ],
+    "orderAdvice": "薄く切り、ニシン、サーロ、バターと合わせたい。スープの相棒にも最適。",
+    "similarItems": [
+      {
+        "id": "focaccia",
+        "name": "フォカッチャ",
+        "difference": "ボロジンスキー・パンはライ麦のサワー種で重く密に焼く。フォカッチャは小麦とオリーブ油の柔らかなパン"
+      },
+      {
+        "id": "kalach",
+        "name": "カラーチ",
+        "difference": "ボロジンスキー・パンは黒く香りの強いライ麦パン。カラーチは白い小麦のパン"
+      }
+    ],
+    "relatedIds": [
+      "coriander-seed",
+      "salo"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/List_of_breads",
+      "https://en.wikipedia.org/wiki/List_of_sourdough_breads"
+    ],
+    "tags": [
+      "ロシア料理",
+      "パン",
+      "小麦",
+      "スパイス",
+      "発酵",
+      "焼き物",
+      "酸味",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "白くて柔らかいパン",
+      "甘い菓子パン",
+      "無発酵のパン"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "酸味が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/borodinsky-bread/1.webp"
+    ]
+  },
+  {
+    "id": "kalach",
+    "name": "カラーチ",
+    "kana": "からーち",
+    "aliases": [
+      "コロムナのカラーチ"
+    ],
+    "englishName": "Kalach",
+    "originalName": "Калач",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "モスクワ州"
+      }
+    ],
+    "summary": "取っ手のような細い部分を持つ、錠前形の白いパン。",
+    "menuDescription": "よくこねた小麦の生地を太い胴と細い持ち手に成形して焼く。コロムナの名物として知られ、焼きたてを割って食べる。",
+    "whatComesOut": [
+      "錠前形の白いパン",
+      "バターやジャム"
+    ],
+    "tasteAndTexture": [
+      "薄く張った皮",
+      "ふんわりしっとりした中身",
+      "小麦の甘み"
+    ],
+    "orderAdvice": "時間がたつと硬くなりやすいので焼きたてを。コロムナ観光の軽食に向く。",
+    "similarItems": [
+      {
+        "id": "brioche",
+        "name": "ブリオッシュ",
+        "difference": "カラーチはバターや卵を抑え、小麦の味を生かす"
+      },
+      {
+        "id": "bublik",
+        "name": "ブーブリク",
+        "difference": "カラーチはゆでずに焼き、錠前形にする。ブーブリクは輪にして湯通しする"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Kolach_(bread)",
+      "https://travelto.ru/blog/kakaya-eda-v-kolomne/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "パン",
+      "小麦",
+      "発酵",
+      "焼き物",
+      "ふわふわ",
+      "もちもち",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "黒パン",
+      "甘い菓子パン",
+      "クラッカー"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "karavai",
+    "name": "カラヴァイ",
+    "kana": "からゔぁい",
+    "aliases": [
+      "婚礼のパン"
+    ],
+    "englishName": "Karavai",
+    "originalName": "Каравай",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "麦の穂や花の飾りをつけた、婚礼と歓迎の大きな丸パン。",
+    "menuDescription": "豊かな発酵生地に小麦の穂、鳥、花などの生地細工を飾って焼く。塩を添えて客を迎える「パンと塩」の習慣でも使われる。",
+    "whatComesOut": [
+      "大きな円形の飾りパン",
+      "塩の小皿"
+    ],
+    "tasteAndTexture": [
+      "ほんのり甘い小麦の味",
+      "厚い皮と柔らかな中身"
+    ],
+    "orderAdvice": "婚礼や歓迎式で出会うパン。差し出されたら端をちぎり、塩をつけて食べる。",
+    "similarItems": [
+      {
+        "id": "kalach",
+        "name": "カラーチ",
+        "difference": "カラヴァイは飾りつきの大きな儀礼パン。カラーチは錠前形の日常的な白パン"
+      },
+      {
+        "id": "kulich",
+        "name": "クリーチ",
+        "difference": "カラヴァイは婚礼や歓迎に使う。クリーチは復活祭の甘いパン"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Kolach_(bread)"
+    ],
+    "tags": [
+      "ロシア料理",
+      "パン",
+      "小麦",
+      "卵",
+      "焼き物",
+      "ふわふわ",
+      "甘み",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "無発酵のパン",
+      "小さなパン",
+      "肉料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "卵アレルギー"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/karavai/1.webp"
+    ]
+  },
+  {
+    "id": "bublik",
+    "name": "ブーブリク",
+    "kana": "ぶーぶりく",
+    "englishName": "Bublik",
+    "originalName": "Бублик",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "湯通ししてから焼く、ベーグルに似た大きな輪のパン。",
+    "menuDescription": "やや甘い小麦の発酵生地を輪にし、短時間ゆでて焼く。けしの実をまぶすことが多く、お茶とともに食べる。",
+    "whatComesOut": [
+      "けしの実つきの輪形パン",
+      "バターやジャム"
+    ],
+    "tasteAndTexture": [
+      "つやのある皮",
+      "もっちり密な中身",
+      "やさしい甘み"
+    ],
+    "orderAdvice": "焼きたてを軽食に。具を挟むより、ちぎってお茶と合わせるのが定番。",
+    "similarItems": [
+      {
+        "id": "lox-bagel",
+        "name": "ロックスベーグル",
+        "difference": "ブーブリクはやや甘く、具を挟まずそのまま食べることが多い。ロックスベーグルはサーモンとクリームチーズを挟む"
+      },
+      {
+        "id": "baranka",
+        "name": "バランカ",
+        "difference": "ブーブリクは大きく柔らかい。バランカは小さく乾いている"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Bublik"
+    ],
+    "tags": [
+      "ロシア料理",
+      "パン",
+      "小麦",
+      "焼き物",
+      "もちもち",
+      "甘み",
+      "大衆料理",
+      "屋台料理"
+    ],
+    "reverseKeywords": [
+      "ふわふわのパン",
+      "黒パン",
+      "肉料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "卵アレルギー"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 3,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bublik/1.webp"
+    ]
+  },
+  {
+    "id": "baranka",
+    "name": "バランカ",
+    "kana": "ばらんか",
+    "englishName": "Baranka",
+    "originalName": "Баранка",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "お茶に浸して食べる、乾いた歯ごたえの輪形パン。",
+    "menuDescription": "湯通しした輪形の生地を焼いて乾かす。ブーブリクより細くて硬く、ひもに通して保存し、紅茶に添える。",
+    "whatComesOut": [
+      "小さめの輪形パン",
+      "紅茶やジャム"
+    ],
+    "tasteAndTexture": [
+      "ぽりっと密な食感",
+      "控えめな甘み",
+      "小麦の香ばしさ"
+    ],
+    "orderAdvice": "そのままでは硬めなので紅茶に浸すとよい。日持ちするため土産にもなる。",
+    "similarItems": [
+      {
+        "id": "bublik",
+        "name": "ブーブリク",
+        "difference": "バランカは小さく乾いた歯ごたえ。ブーブリクは大きくもっちりしている"
+      },
+      {
+        "id": "sushka",
+        "name": "スーシカ",
+        "difference": "バランカはスーシカより太く、やや大きい"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Bublik"
+    ],
+    "tags": [
+      "ロシア料理",
+      "菓子",
+      "パン",
+      "小麦",
+      "焼き物",
+      "香ばしい",
+      "甘み",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "柔らかいパン",
+      "クリーム系の菓子",
+      "塩味の料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/baranka/1.webp"
+    ]
+  },
+  {
+    "id": "sushka",
+    "name": "スーシカ",
+    "kana": "すーしか",
+    "aliases": [
+      "スーシキ"
+    ],
+    "englishName": "Sushki",
+    "originalName": "Сушка",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "カリカリに乾かした、直径5cmほどのミニ輪形菓子。",
+    "menuDescription": "小麦の生地を細い輪にして焼き、クラッカーのように乾かす。けしの実やバニラで風味をつけ、お茶に添える。",
+    "whatComesOut": [
+      "小さな硬い輪が数個",
+      "けしの実"
+    ],
+    "tasteAndTexture": [
+      "カリッと砕ける食感",
+      "ほのかな甘み",
+      "小麦の香り"
+    ],
+    "orderAdvice": "お茶やコーヒーのつまみに。軽くて分けやすい。",
+    "caution": "かなり硬いので歯に不安があれば飲み物に浸す。",
+    "similarItems": [
+      {
+        "id": "baranka",
+        "name": "バランカ",
+        "difference": "スーシカはさらに小さく、完全に乾いてカリカリ。バランカは太く密な食感"
+      },
+      {
+        "id": "boortsog",
+        "name": "ボールツォグ",
+        "difference": "スーシカは焼いて乾かした輪。ボールツォグは揚げた小麦菓子"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Sushki"
+    ],
+    "tags": [
+      "ロシア料理",
+      "菓子",
+      "小麦",
+      "焼き物",
+      "サクサク",
+      "甘み",
+      "大衆料理",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "柔らかいパン",
+      "濃厚なケーキ",
+      "塩味の料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 3,
+    "heavinessScore": 1,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sushka/1.webp"
+    ]
+  },
+  {
+    "id": "khvorost",
+    "name": "フヴォーロスト",
+    "kana": "ふゔぉーろすと",
+    "aliases": [
+      "小枝の揚げ菓子"
+    ],
+    "englishName": "Khvorost",
+    "originalName": "Хворост",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "薄い生地をねじって揚げ、粉砂糖をかけた「小枝」の菓子。",
+    "menuDescription": "卵を入れた生地を薄く伸ばして切り込みを入れ、ねじって油で揚げる。名前は枯れ枝を意味し、見た目と音にちなむ。",
+    "whatComesOut": [
+      "リボン状の揚げ菓子",
+      "たっぷりの粉砂糖"
+    ],
+    "tasteAndTexture": [
+      "パリパリと軽い歯ごたえ",
+      "粉砂糖の甘み",
+      "卵の香ばしさ"
+    ],
+    "orderAdvice": "粉砂糖が散りやすいので皿の上で。濃い紅茶とよく合う。",
+    "similarItems": [
+      {
+        "id": "churros",
+        "name": "チュロス",
+        "difference": "フヴォーロストは薄い生地をねじり、軽く割れるように揚げる。チュロスは絞り出した生地で太い"
+      },
+      {
+        "id": "chak-chak",
+        "name": "チャクチャク",
+        "difference": "フヴォーロストは粉砂糖で食べる。チャクチャクは蜂蜜で固める"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/List_of_Russian_desserts",
+      "https://lifehacker.ru/deserty-iz-detstva/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "菓子",
+      "小麦",
+      "卵",
+      "揚げ物",
+      "サクサク",
+      "甘み",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "しっとりした菓子",
+      "塩味の料理",
+      "あっさり"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "卵アレルギー",
+      "揚げ物が苦手",
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 3,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/khvorost/1.webp"
+    ]
+  },
+  {
+    "id": "zefir",
+    "name": "ゼフィール",
+    "kana": "ぜふぃーる",
+    "aliases": [
+      "ロシア風マシュマロ"
+    ],
+    "englishName": "Zefir",
+    "originalName": "Зефир",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "りんごのピューレと卵白を泡立てて固めた、ふわりと軽いロシア菓子。",
+    "menuDescription": "果実のピューレに砂糖と卵白を加えて泡立て、寒天やペクチンで固める。名前はギリシャ神話の西風ゼピュロスに由来する。",
+    "whatComesOut": [
+      "二つ合わせた渦巻き形の菓子",
+      "粉砂糖やチョコレートの衣"
+    ],
+    "tasteAndTexture": [
+      "ふんわりほどける口当たり",
+      "りんごの甘酸っぱさ",
+      "軽い後味"
+    ],
+    "orderAdvice": "弾力の強いマシュマロより果実感がある。紅茶と合わせる土産に最適。",
+    "similarItems": [
+      {
+        "id": "pastila",
+        "name": "パスチラ",
+        "difference": "ゼフィールは凝固剤を使い、卵白が多くふんわり丸い。パスチラは焼いて乾かし、軽くしっとり仕上げる"
+      },
+      {
+        "id": "meringue",
+        "name": "メレンゲ",
+        "difference": "ゼフィールは果実ピューレ入りで中まで柔らかい。メレンゲは焼いて軽く乾かすことが多い"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB_(%E9%A3%9F%E5%93%81)"
+    ],
+    "tags": [
+      "ロシア料理",
+      "菓子",
+      "果物",
+      "卵",
+      "ふわふわ",
+      "甘み",
+      "酸味",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "濃厚なケーキ",
+      "塩味の料理",
+      "歯ごたえのある菓子"
+    ],
+    "avoidedBy": [
+      "卵アレルギー",
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 4,
+    "heavinessScore": 1,
+    "spicinessScore": 0
+  },
+  {
+    "id": "pastila",
+    "name": "パスチラ",
+    "kana": "ぱすちら",
+    "aliases": [
+      "コロムナのパスチラ",
+      "ベリョフのパスチラ"
+    ],
+    "englishName": "Pastila",
+    "originalName": "Пастила",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "モスクワ州"
+      },
+      {
+        "country": "ロシア",
+        "locality": "トゥーラ州"
+      }
+    ],
+    "summary": "酸味のあるりんごと卵白を焼き乾かした、ロシア伝統の果実菓子。",
+    "menuDescription": "焼いたりんごのピューレを卵白と泡立て、低温で乾かして仕上げる。コロムナとベリョフの製法が名高く、ベリョフのものは薄い層を重ねる。",
+    "whatComesOut": [
+      "薄茶色の層状または角形の菓子",
+      "粉砂糖"
+    ],
+    "tasteAndTexture": [
+      "りんごの甘酸っぱさ",
+      "しっとり軽い気泡",
+      "焼いた果実の香り"
+    ],
+    "orderAdvice": "砂糖菓子より果物の味が欲しい人に。産地違いの食べ比べも楽しい。",
+    "similarItems": [
+      {
+        "id": "zefir",
+        "name": "ゼフィール",
+        "difference": "パスチラは低温で乾かし、焼きりんごの味が濃い。ゼフィールは寒天などで固めて丸く絞る"
+      },
+      {
+        "id": "turron",
+        "name": "トゥロン",
+        "difference": "パスチラは果実と卵白で軽く作り、ナッツを主役にしない"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB_(%E9%A3%9F%E5%93%81)",
+      "https://t-j.ru/list/edible-souvenirs/",
+      "https://www.culture.ru/materials/255181/7-dorevolyucionnykh-gastronomicheskikh-brendov-rossii"
+    ],
+    "tags": [
+      "ロシア料理",
+      "菓子",
+      "卵",
+      "焼き物",
+      "ふわふわ",
+      "甘み",
+      "酸味",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "濃厚なケーキ",
+      "チョコレート菓子",
+      "塩味の料理"
+    ],
+    "avoidedBy": [
+      "卵アレルギー",
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 4,
+    "heavinessScore": 1,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pastila/1.webp",
+      "/images/dishes/pastila/2.webp"
+    ]
+  },
+  {
+    "id": "napoleon-cake",
+    "name": "ナポレオン（ケーキ）",
+    "kana": "なぽれおんけーき",
+    "aliases": [
+      "ロシア風ミルフィーユ"
+    ],
+    "englishName": "Napoleon cake",
+    "originalName": "Торт «Наполеон»",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "薄いパイ生地とカスタードを何層も重ねた、ロシアの祝いケーキ。",
+    "menuDescription": "薄く焼いた生地にカスタードをたっぷり塗り、寝かせてなじませ、砕いた生地をまぶす。新年や誕生日の定番。",
+    "whatComesOut": [
+      "多層のケーキ",
+      "砕いたパイ生地",
+      "カスタードクリーム"
+    ],
+    "tasteAndTexture": [
+      "クリームを吸ったしっとりした層",
+      "バターとバニラの香り",
+      "外側の軽いサクサク感"
+    ],
+    "orderAdvice": "一切れでも食べ応えがある。サクサク好きなら、しっとり仕立てか店に確認を。",
+    "similarItems": [
+      {
+        "id": "medovik",
+        "name": "メドヴィク",
+        "difference": "ナポレオンはパイ生地とカスタードを重ねる。メドヴィクは蜂蜜の生地とスメタナのクリームを使う"
+      },
+      {
+        "id": "pastel-de-nata",
+        "name": "パステル・デ・ナタ",
+        "difference": "ナポレオンはパイとクリームを多層に重ねて切り分ける"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/List_of_Russian_desserts",
+      "https://vfokuse.mail.ru/articles/69632766-klassicheskie-sovetskie-recepty/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "デザート",
+      "小麦",
+      "卵",
+      "焼き物",
+      "クリーミー",
+      "サクサク",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "甘さ控えめ",
+      "軽いデザート",
+      "塩味の料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "卵アレルギー",
+      "乳製品不可",
+      "甘いものが苦手",
+      "こってり系が苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/napoleon-cake/1.webp"
+    ]
+  },
+  {
+    "id": "ptichye-moloko",
+    "name": "プチーチエ・モロコー",
+    "kana": "ぷちーちえもろこー",
+    "aliases": [
+      "鳥のミルク"
+    ],
+    "englishName": "Bird's milk cake",
+    "originalName": "Птичье молоко",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "モスクワ"
+      }
+    ],
+    "summary": "ふわふわのスフレをチョコレートで覆った、モスクワ生まれの「鳥のミルク」ケーキ。",
+    "menuDescription": "薄いスポンジに寒天で固めた軽いスフレを重ね、チョコレートをかける。1978年にレストラン「プラハ」のウラジーミル・グラリニクらが、ポーランド由来の同名菓子をケーキにした。",
+    "whatComesOut": [
+      "四角いチョコレートケーキ",
+      "白いスフレの厚い層"
+    ],
+    "tasteAndTexture": [
+      "口で溶けるスフレ",
+      "練乳とバニラの甘み",
+      "薄いチョコレートのほろ苦さ"
+    ],
+    "orderAdvice": "見た目より軽く、初めてのソ連菓子に向く。",
+    "similarItems": [
+      {
+        "id": "praga-cake",
+        "name": "プラーガ（ケーキ）",
+        "difference": "プチーチエ・モロコーは白いスフレが主役で軽い。プラーガは濃いチョコレートスポンジ"
+      },
+      {
+        "id": "zefir",
+        "name": "ゼフィール",
+        "difference": "プチーチエ・モロコーはバターや練乳入りでチョコレートをかける。ゼフィールは果実の酸味がある"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Ptasie_mleczko",
+      "https://www.rbc.ru/life/news/63a1d3659a7947ac4e9bab27"
+    ],
+    "tags": [
+      "ロシア料理",
+      "デザート",
+      "卵",
+      "小麦",
+      "ふわふわ",
+      "クリーミー",
+      "甘み",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "果物のデザート",
+      "塩味の料理",
+      "どっしりしたケーキ"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "卵アレルギー",
+      "乳製品不可",
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ptichye-moloko/1.webp"
+    ]
+  },
+  {
+    "id": "praga-cake",
+    "name": "プラーガ（ケーキ）",
+    "kana": "ぷらーがけーき",
+    "aliases": [
+      "プラハケーキ"
+    ],
+    "englishName": "Praga cake",
+    "originalName": "Торт «Прага»",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "モスクワ"
+      }
+    ],
+    "summary": "アプリコットジャムとチョコレートクリームを使う、モスクワのチョコレートケーキ。",
+    "menuDescription": "チョコレートスポンジにバタークリームを挟み、アプリコットジャムとチョコレートで覆う。名はチェコの首都ではなく、考案されたモスクワのレストラン「プラハ」に由来する。",
+    "whatComesOut": [
+      "丸いチョコレートケーキ",
+      "クリームの層",
+      "つやのあるチョコレート"
+    ],
+    "tasteAndTexture": [
+      "濃いカカオ",
+      "バタークリームのこく",
+      "ジャムの酸味"
+    ],
+    "orderAdvice": "チョコレート好き向け。濃厚なので紅茶かコーヒーを合わせたい。",
+    "similarItems": [
+      {
+        "id": "sachertorte",
+        "name": "ザッハトルテ",
+        "difference": "プラーガはチョコレートのバタークリームを挟む。ザッハトルテはクリームを挟まず、ジャムと糖衣で仕上げる"
+      },
+      {
+        "id": "ptichye-moloko",
+        "name": "プチーチエ・モロコー",
+        "difference": "プラーガは濃厚なスポンジとクリーム。プチーチエ・モロコーは軽いスフレ"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B0%D0%B3%D0%B0_(%D1%82%D0%BE%D1%80%D1%82)",
+      "https://www.rbc.ru/life/news/63a1d3659a7947ac4e9bab27"
+    ],
+    "tags": [
+      "ロシア料理",
+      "デザート",
+      "小麦",
+      "卵",
+      "焼き物",
+      "こってり",
+      "甘み",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "果物のデザート",
+      "軽い菓子",
+      "塩味の料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "卵アレルギー",
+      "乳製品不可",
+      "甘いものが苦手",
+      "こってり系が苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 3,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/praga-cake/1.webp",
+      "/images/dishes/praga-cake/2.webp"
+    ]
+  },
+  {
+    "id": "muraveynik",
+    "name": "ムラヴェイニク",
+    "kana": "むらゔぇいにく",
+    "aliases": [
+      "蟻塚ケーキ"
+    ],
+    "englishName": "Anthill cake",
+    "originalName": "Муравейник",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "砕いたクッキーを練乳クリームで山盛りに固めた「蟻塚」ケーキ。",
+    "menuDescription": "焼いた生地を砕き、煮詰めた練乳とバターのクリームを混ぜて山形に積む。けしの実やチョコレートを散らす、ソ連時代に広まった家庭菓子。",
+    "whatComesOut": [
+      "小山形のケーキ",
+      "けしの実や削りチョコレート"
+    ],
+    "tasteAndTexture": [
+      "キャラメルのような練乳",
+      "ざくざくした生地",
+      "バターのこく"
+    ],
+    "orderAdvice": "とても甘いので小さめに。練乳や生キャラメルが好きなら相性がよい。",
+    "similarItems": [
+      {
+        "id": "chak-chak",
+        "name": "チャクチャク",
+        "difference": "ムラヴェイニクは焼いた生地を練乳でまとめる。チャクチャクは揚げ生地を蜂蜜で固める"
+      },
+      {
+        "id": "kartoshka-pastry",
+        "name": "カルトーシカ（菓子）",
+        "difference": "ムラヴェイニクは大きな山形で切り分ける。カルトーシカは一人用でココア味"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://www.rbc.ru/life/news/6a25ec609a794728294a9b8f",
+      "https://vm.ru/society/1113967-borsh-manka-i-oreshki-nezabyvaemye-blyuda-iz-sssr"
+    ],
+    "tags": [
+      "ロシア料理",
+      "デザート",
+      "小麦",
+      "焼き物",
+      "甘み",
+      "こってり",
+      "サクサク",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "甘さ控えめ",
+      "果物のデザート",
+      "塩味の料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "卵アレルギー",
+      "乳製品不可",
+      "甘いものが苦手",
+      "こってり系が苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 0
+  },
+  {
+    "id": "grafskie-razvaliny",
+    "name": "グラーフスキエ・ラズヴァリーヌィ",
+    "kana": "ぐらーふすきえらずゔぁりーぬぃ",
+    "aliases": [
+      "伯爵の廃墟"
+    ],
+    "englishName": "Count's Ruins cake",
+    "originalName": "Графские развалины",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "メレンゲとクリームを崩れた城のように積んだ「伯爵の廃墟」。",
+    "menuDescription": "焼いたメレンゲをクリームでつなぎながら山形に積み、溶かしたチョコレートを垂らす。誕生にはいくつもの逸話があるが定説はない。",
+    "whatComesOut": [
+      "積み上げた白いメレンゲ",
+      "バタークリーム",
+      "垂らしたチョコレート"
+    ],
+    "tasteAndTexture": [
+      "さくっと溶けるメレンゲ",
+      "濃いクリーム",
+      "チョコレートの苦み"
+    ],
+    "orderAdvice": "甘さは強め。見た目が華やかなので祝いの席に向く。",
+    "similarItems": [
+      {
+        "id": "pavlova",
+        "name": "パブロバ",
+        "difference": "グラーフスキエ・ラズヴァリーヌィは小さなメレンゲを積み、バタークリームでつなぐ。パブロバは大きなメレンゲに果物をのせる"
+      },
+      {
+        "id": "muraveynik",
+        "name": "ムラヴェイニク",
+        "difference": "グラーフスキエ・ラズヴァリーヌィはメレンゲが主役。ムラヴェイニクは砕いた焼き生地を使う"
+      }
+    ],
+    "relatedIds": [
+      "meringue"
+    ],
+    "source": [
+      "https://sport24.ru/lifestyle/article-v-sssr-retsept-etogo-prazdnichnogo-torta-peredavali-iz-ruk-v-ruki-my-nashli-yego-gotovim-grafskiye-razvaliny"
+    ],
+    "tags": [
+      "ロシア料理",
+      "デザート",
+      "卵",
+      "焼き物",
+      "サクサク",
+      "クリーミー",
+      "甘み",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "甘さ控えめ",
+      "果物のデザート",
+      "塩味の料理"
+    ],
+    "avoidedBy": [
+      "卵アレルギー",
+      "乳製品不可",
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "leningradsky-cake",
+    "name": "レニングラーツキー（ケーキ）",
+    "kana": "れにんぐらーつきーけーき",
+    "englishName": "Leningradsky cake",
+    "originalName": "Ленинградский торт",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "サンクトペテルブルク"
+      }
+    ],
+    "summary": "サブレ生地にチョコレートクリームを重ね、糖衣をかけた四角いケーキ。",
+    "menuDescription": "レニングラードの菓子店で働くヴィクトリア・タタルスカヤが考案。コニャック香る軽いチョコレートバタークリームを砂状の生地に挟む。",
+    "whatComesOut": [
+      "四角い層状ケーキ",
+      "チョコレート糖衣と文字飾り"
+    ],
+    "tasteAndTexture": [
+      "ほろりとしたサブレ",
+      "ココアとコニャックの香り",
+      "バターのこく"
+    ],
+    "orderAdvice": "スポンジよりクッキー風の食感が好きな人向け。コーヒーにも合う。",
+    "caution": "コニャックを使うものがある。",
+    "similarItems": [
+      {
+        "id": "praga-cake",
+        "name": "プラーガ（ケーキ）",
+        "difference": "レニングラーツキーはサブレ生地の層が主体。プラーガは柔らかなチョコレートスポンジ"
+      },
+      {
+        "id": "napoleon-cake",
+        "name": "ナポレオン（ケーキ）",
+        "difference": "レニングラーツキーはチョコレートバタークリームを使う。ナポレオンはパイとカスタード"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Leningradsky_cake"
+    ],
+    "tags": [
+      "ロシア料理",
+      "デザート",
+      "小麦",
+      "ナッツ",
+      "焼き物",
+      "サクサク",
+      "甘み",
+      "祝祭料理"
+    ],
+    "reverseKeywords": [
+      "果物のデザート",
+      "ふわふわのケーキ",
+      "塩味の料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "卵アレルギー",
+      "乳製品不可",
+      "ナッツアレルギー",
+      "甘いものが苦手",
+      "こってり系が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/leningradsky-cake/1.webp",
+      "/images/dishes/leningradsky-cake/2.webp"
+    ]
+  },
+  {
+    "id": "kartoshka-pastry",
+    "name": "カルトーシカ（菓子）",
+    "kana": "かるとーしかかし",
+    "aliases": [
+      "じゃがいもケーキ"
+    ],
+    "englishName": "Kartoshka pastry",
+    "originalName": "Пирожное «Картошка»",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "ケーキくずとココア、練乳を丸めた「じゃがいも」形の菓子。",
+    "menuDescription": "砕いたスポンジやビスケットをバター、練乳、ココアと混ぜ、じゃがいもの形にする。芽に見立てたクリームをのせることもある。",
+    "whatComesOut": [
+      "小さな楕円形のココア菓子",
+      "白いクリームの飾り"
+    ],
+    "tasteAndTexture": [
+      "しっとり密な食感",
+      "ココアと練乳の甘み",
+      "ほのかな洋酒の香り"
+    ],
+    "orderAdvice": "名前と違いじゃがいもは入らない。一つ単位で買いやすく、間食に向く。",
+    "caution": "ラム酒やコニャックを使うものがある。",
+    "similarItems": [
+      {
+        "id": "muraveynik",
+        "name": "ムラヴェイニク",
+        "difference": "カルトーシカは細かいケーキくずを一人用に丸める。ムラヴェイニクはざくざくの生地を山形に積む"
+      },
+      {
+        "id": "korokke",
+        "name": "コロッケ",
+        "difference": "カルトーシカは形がじゃがいもに似た菓子で、芋も揚げ衣も使わない"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://themoscowtimes.com/2022/10/23/chocolate-potatoes-the-taste-of-soviet-childhood-a79165",
+      "https://en.wikipedia.org/wiki/List_of_Russian_desserts"
+    ],
+    "tags": [
+      "ロシア料理",
+      "菓子",
+      "小麦",
+      "乳製品",
+      "もちもち",
+      "甘み",
+      "こってり",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "じゃがいも料理",
+      "軽い菓子",
+      "塩味の料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "卵アレルギー",
+      "乳製品不可",
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kartoshka-pastry/1.webp",
+      "/images/dishes/kartoshka-pastry/2.webp"
+    ]
+  },
+  {
+    "id": "sharlotka",
+    "name": "シャルロートカ",
+    "kana": "しゃるろーとか",
+    "aliases": [
+      "ロシア風りんごケーキ"
+    ],
+    "englishName": "Sharlotka",
+    "originalName": "Шарлотка",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "卵の軽い生地にりんごをたっぷり入れて焼く、ロシアの家庭ケーキ。",
+    "menuDescription": "卵と砂糖を泡立てて小麦粉を混ぜ、切ったりんごにかけて焼く。古くはパンと果物で作り、今はスポンジ風が主流。",
+    "whatComesOut": [
+      "焼きりんご入りの丸いケーキ",
+      "粉砂糖やシナモン"
+    ],
+    "tasteAndTexture": [
+      "ふんわりした生地",
+      "りんごの酸味と果汁",
+      "香ばしい表面"
+    ],
+    "orderAdvice": "酸味のあるりんごを使ったものがおすすめ。焼きたても冷めてもおいしい。",
+    "similarItems": [
+      {
+        "id": "tsvetaevsky-pirog",
+        "name": "ツヴェターエワのりんごパイ",
+        "difference": "シャルロートカは軽い卵生地にりんごを混ぜて焼く。ツヴェターエワのパイはサブレ生地とスメタナのクリーム"
+      },
+      {
+        "id": "pancake",
+        "name": "パンケーキ",
+        "difference": "シャルロートカは型に入れてオーブンで焼き、りんごを生地と同じくらいたっぷり使う"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://ilex.by/blogger/sharlotka-istoriya-lyubimogo-piroga/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "デザート",
+      "小麦",
+      "卵",
+      "焼き物",
+      "ふわふわ",
+      "酸味",
+      "季節料理"
+    ],
+    "reverseKeywords": [
+      "濃厚なケーキ",
+      "チョコレート菓子",
+      "塩味の料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "卵アレルギー"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "tsvetaevsky-pirog",
+    "name": "ツヴェターエワのりんごパイ",
+    "kana": "つゔぇたーえわのりんごぱい",
+    "aliases": [
+      "ツヴェターエフスキー・ピローグ"
+    ],
+    "englishName": "Tsvetaeva apple pie",
+    "originalName": "Цветаевский пирог",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "りんごをスメタナのクリームで覆って焼く、詩人の一家の名を持つパイ。",
+    "menuDescription": "サブレ生地に薄切りりんごを並べ、スメタナ、卵、砂糖のクリームを流して焼く。詩人ツヴェターエワ姉妹の思い出と結びつけられるが、名の由来は確定していない。",
+    "whatComesOut": [
+      "切り分けた開きパイ",
+      "りんごとクリームの層"
+    ],
+    "tasteAndTexture": [
+      "とろりとしたクリーム",
+      "りんごの酸味",
+      "ほろりとした生地"
+    ],
+    "orderAdvice": "よく冷やすとチーズケーキに近い食感。甘酸っぱい菓子が好きな人に。",
+    "similarItems": [
+      {
+        "id": "sharlotka",
+        "name": "シャルロートカ",
+        "difference": "ツヴェターエワのりんごパイはクリームを流した開きパイ。シャルロートカは軽いスポンジ"
+      },
+      {
+        "id": "quiche",
+        "name": "キッシュ",
+        "difference": "ツヴェターエワのりんごパイは甘いスメタナの卵液を使うデザート"
+      }
+    ],
+    "relatedIds": [
+      "smetana"
+    ],
+    "source": [
+      "https://aif.ru/dontknows/eternal/pochemu_cvetaevskiy_pirog_tak_nazyvaetsya"
+    ],
+    "tags": [
+      "ロシア料理",
+      "デザート",
+      "小麦",
+      "卵",
+      "焼き物",
+      "クリーミー",
+      "酸味",
+      "甘み"
+    ],
+    "reverseKeywords": [
+      "塩味の料理",
+      "チョコレート菓子",
+      "軽いスポンジ"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "卵アレルギー",
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tsvetaevsky-pirog/1.webp"
+    ]
+  },
+  {
+    "id": "moskovskaya-plyushka",
+    "name": "モスクワ風プリューシカ",
+    "kana": "もすくわふうぷりゅーしか",
+    "aliases": [
+      "ハート形の砂糖パン"
+    ],
+    "englishName": "Moscow plyushka",
+    "originalName": "Московская плюшка",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "モスクワ"
+      }
+    ],
+    "summary": "砂糖をたっぷり振って焼いた、ハート形の甘いパン。",
+    "menuDescription": "バターと砂糖を巻き込んだ発酵生地を切り開き、ハート形にして焼く。ソ連の国家規格にも形や砂糖の量が定められた、おなじみの菓子パン。",
+    "whatComesOut": [
+      "ハート形のパン",
+      "焼けた砂糖の表面"
+    ],
+    "tasteAndTexture": [
+      "ふかふかの生地",
+      "カリッとした砂糖",
+      "バターの香り"
+    ],
+    "orderAdvice": "朝食やおやつに。牛乳やケフィアとの組み合わせも定番。",
+    "similarItems": [
+      {
+        "id": "vatrushka",
+        "name": "ヴァトルーシカ",
+        "difference": "モスクワ風プリューシカは具をのせず、砂糖とバターを巻き込む。ヴァトルーシカは中央にチーズを詰める"
+      },
+      {
+        "id": "brioche",
+        "name": "ブリオッシュ",
+        "difference": "モスクワ風プリューシカは砂糖を巻き込んだハート形"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://sport24.ru/lifestyle/article-moskovskaya-plyushka-istoriya-ingrediyenty-kak-prigotovit-samostoyatelno-prostoy-i-bystryy-retsept-sovetskiy-gost"
+    ],
+    "tags": [
+      "ロシア料理",
+      "菓子",
+      "パン",
+      "小麦",
+      "焼き物",
+      "ふわふわ",
+      "甘み",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "塩味のパン",
+      "濃厚なケーキ",
+      "黒パン"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "卵アレルギー",
+      "乳製品不可",
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/moskovskaya-plyushka/1.webp"
+    ]
+  },
+  {
+    "id": "varenye",
+    "name": "ヴァレーニエ",
+    "kana": "ゔぁれーにえ",
+    "aliases": [
+      "ロシア風ジャム"
+    ],
+    "englishName": "Varenye",
+    "originalName": "Варенье",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "果実の形を残して砂糖煮にした、さらりとしたロシアのジャム。",
+    "menuDescription": "ベリーや果物をつぶさずシロップで煮る。紅茶に添えて口に含んだり、ブリヌイやシルニキにかけたりする。",
+    "whatComesOut": [
+      "小皿に入った果実とシロップ",
+      "紅茶"
+    ],
+    "tasteAndTexture": [
+      "果実の形と食感",
+      "濃い甘み",
+      "ベリーの酸味"
+    ],
+    "orderAdvice": "紅茶に直接入れず、少しずつなめながら飲む楽しみ方もある。",
+    "similarItems": [
+      {
+        "id": "lingonberry-jam",
+        "name": "リンゴンベリージャム",
+        "difference": "ヴァレーニエは果物の種類が幅広く、甘いシロップが多い"
+      },
+      {
+        "id": "compote",
+        "name": "コンポート",
+        "difference": "ヴァレーニエは保存がきくまで砂糖で煮る。コンポートは薄めのシロップで軽く煮る"
+      }
+    ],
+    "relatedIds": [
+      "blini",
+      "syrniki"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Russian_cuisine"
+    ],
+    "tags": [
+      "ロシア料理",
+      "果物",
+      "煮込み",
+      "甘み",
+      "酸味",
+      "家庭料理",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "甘さ控えめ",
+      "塩味の料理",
+      "クリーム系の菓子"
+    ],
+    "avoidedBy": [
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 3,
+    "heavinessScore": 1,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/varenye/1.webp",
+      "/images/dishes/varenye/2.webp"
+    ]
+  },
+  {
+    "id": "kissel",
+    "name": "キセーリ",
+    "kana": "きせーり",
+    "aliases": [
+      "キセリ"
+    ],
+    "englishName": "Kissel",
+    "originalName": "Кисель",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "果汁やベリーをでんぷんでとろみづけした、飲むようなデザート。",
+    "menuDescription": "クランベリーなどの果汁を砂糖と煮て、じゃがいもでんぷんでとろみをつける。薄ければ飲み物、濃ければ匙で食べる。古くはオーツ麦を発酵させて作った。",
+    "whatComesOut": [
+      "赤いとろみのある果汁",
+      "グラスまたは小鉢"
+    ],
+    "tasteAndTexture": [
+      "つるりとした口当たり",
+      "ベリーの甘酸っぱさ",
+      "温冷で変わるとろみ"
+    ],
+    "orderAdvice": "食後や体が冷えたときに。飲むタイプか食べるタイプかは店で違う。",
+    "similarItems": [
+      {
+        "id": "compote",
+        "name": "コンポート",
+        "difference": "キセーリはでんぷんでとろみをつける。コンポートは果物の形とさらりとした煮汁を味わう"
+      },
+      {
+        "id": "mors",
+        "name": "モルス",
+        "difference": "キセーリはとろりとしている。モルスはさらりとしたベリー飲料"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Russian_cuisine",
+      "https://en.wikipedia.org/wiki/List_of_Russian_dishes"
+    ],
+    "tags": [
+      "ロシア料理",
+      "デザート",
+      "果物",
+      "煮込み",
+      "甘み",
+      "酸味",
+      "もちもち",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "さらさらの飲み物",
+      "濃厚なケーキ",
+      "塩味の料理"
+    ],
+    "avoidedBy": [
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 1,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kissel/1.webp"
+    ]
+  },
+  {
+    "id": "kulaga",
+    "name": "クラガ",
+    "kana": "くらが",
+    "englishName": "Kulaga",
+    "originalName": "Кулага",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "ライ麦粉とガマズミの実を蒸らして甘みを引き出す、古いロシアの菓子。",
+    "menuDescription": "ライ麦粉や麦芽を湯で練り、赤いガマズミの実を加えてかまどでゆっくり加熱する。砂糖が貴重だった時代の甘味。",
+    "whatComesOut": [
+      "赤茶色のとろりとした甘味",
+      "ガマズミの実"
+    ],
+    "tasteAndTexture": [
+      "麦芽のような自然な甘み",
+      "ベリーの酸味とほろ苦さ",
+      "粥状の口当たり"
+    ],
+    "orderAdvice": "食文化の催しなどで出会う希少な味。強い甘さを期待せずに試したい。",
+    "similarItems": [
+      {
+        "id": "kissel",
+        "name": "キセーリ",
+        "difference": "クラガはライ麦を加熱して甘みを出す。キセーリは果汁をでんぷんで固める"
+      },
+      {
+        "id": "mannaya-kasha",
+        "name": "マンナヤ・カーシャ",
+        "difference": "クラガは乳を使わないライ麦とベリーの甘味"
+      }
+    ],
+    "relatedIds": [
+      "russian-stove-cooking"
+    ],
+    "source": [
+      "https://books.yandex.ru/books/ZvthkBGz/read-online"
+    ],
+    "tags": [
+      "ロシア料理",
+      "デザート",
+      "小麦",
+      "果物",
+      "煮込み",
+      "甘み",
+      "酸味",
+      "精進料理"
+    ],
+    "reverseKeywords": [
+      "濃厚なケーキ",
+      "クリーム系の菓子",
+      "塩味の料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "mors",
+    "name": "モルス",
+    "kana": "もるす",
+    "aliases": [
+      "ベリーの果汁飲料"
+    ],
+    "englishName": "Mors",
+    "originalName": "Морс",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "クランベリーやリンゴンベリーで作る、甘酸っぱいロシアのベリー飲料。",
+    "menuDescription": "ベリーの果汁に水と砂糖を合わせた無炭酸飲料。搾りかすを煮出して香りを移す作り方もあり、冷やしても温めても飲まれる。",
+    "whatComesOut": [
+      "赤いベリー飲料のグラスやピッチャー"
+    ],
+    "tasteAndTexture": [
+      "きりっとした酸味",
+      "控えめな甘み",
+      "ベリーのほのかな渋み"
+    ],
+    "orderAdvice": "脂の多い料理の相手に最適。アルコールを飲まない人の定番としてもおすすめ。",
+    "similarItems": [
+      {
+        "id": "kompot",
+        "name": "コンポート（飲み物）",
+        "difference": "モルスはベリーの果汁を生かす。コンポートは果物を丸ごと水で煮出す"
+      },
+      {
+        "id": "sbiten",
+        "name": "スビテン",
+        "difference": "モルスはベリーの酸味が主役。スビテンは蜂蜜と香辛料の温かい飲み物"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Lingonberry_water"
+    ],
+    "tags": [
+      "ロシア料理",
+      "果物",
+      "甘み",
+      "酸味",
+      "あっさり",
+      "伝統料理",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "炭酸飲料",
+      "甘い乳飲料",
+      "お酒"
+    ],
+    "avoidedBy": [
+      "酸味が苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 3,
+    "heavinessScore": 1,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mors/1.webp"
+    ]
+  },
+  {
+    "id": "kompot",
+    "name": "コンポート（飲み物）",
+    "kana": "こんぽーとのみもの",
+    "aliases": [
+      "カンポート",
+      "果物の煮出し飲料"
+    ],
+    "englishName": "Kompot",
+    "originalName": "Компот",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "果物を多めの水で煮出し、煮汁ごと飲む家庭の飲み物。",
+    "menuDescription": "いちご、りんご、さくらんぼ、干した果物などを砂糖と煮て冷ます。学校給食や食堂の定番で、底の果物も食べる。",
+    "whatComesOut": [
+      "果物入りの透明な飲み物"
+    ],
+    "tasteAndTexture": [
+      "果物のやさしい甘み",
+      "さらりとした口当たり",
+      "煮た果肉の柔らかさ"
+    ],
+    "orderAdvice": "食堂の昼食に添えるならこれ。甘さは控えめから強めまで店による。",
+    "similarItems": [
+      {
+        "id": "compote",
+        "name": "コンポート",
+        "difference": "コンポート（飲み物）は煮汁を飲むのが主目的。フランス式のコンポートは果肉を食べるデザート"
+      },
+      {
+        "id": "mors",
+        "name": "モルス",
+        "difference": "コンポート（飲み物）は果物を煮出す。モルスはベリーを搾った果汁を使う"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://en.m.wikipedia.org/wiki/List_of_Russian_dishes",
+      "https://en.wikipedia.org/wiki/Russian_cuisine"
+    ],
+    "tags": [
+      "ロシア料理",
+      "果物",
+      "甘み",
+      "あっさり",
+      "家庭料理",
+      "大衆料理"
+    ],
+    "reverseKeywords": [
+      "炭酸飲料",
+      "お酒",
+      "濃厚な飲み物"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 1,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kompot/1.webp"
+    ]
+  },
+  {
+    "id": "kefir",
+    "name": "ケフィア",
+    "kana": "けふぃあ",
+    "aliases": [
+      "ケフィール"
+    ],
+    "englishName": "Kefir",
+    "originalName": "Кефир",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "北コーカサス"
+      }
+    ],
+    "summary": "乳酸菌と酵母で発酵させた、とろりと酸味のある乳飲料。",
+    "menuDescription": "ケフィア粒で牛乳を発酵させるコーカサス由来の飲み物。そのまま飲むほか、オクローシカやオラディにも使う。",
+    "whatComesOut": [
+      "白い発酵乳のグラスやパック"
+    ],
+    "tasteAndTexture": [
+      "さわやかな酸味",
+      "ほんのり炭酸と酵母の香り",
+      "とろりとした口当たり"
+    ],
+    "orderAdvice": "朝食や寝る前に。酸味が強ければ蜂蜜やジャムを加えるとよい。",
+    "caution": "発酵でごく微量のアルコールを含むことがある。",
+    "similarItems": [
+      {
+        "id": "airag",
+        "name": "アイラグ",
+        "difference": "ケフィアは牛乳をケフィア粒で発酵させる。アイラグは馬乳を発酵させる"
+      },
+      {
+        "id": "lassi",
+        "name": "ラッシー",
+        "difference": "ケフィアは酵母も働いて軽い発泡感が出る。ラッシーはヨーグルトを水などで割る"
+      }
+    ],
+    "relatedIds": [
+      "oladyi",
+      "okroshka"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/List_of_fermented_milk_products",
+      "https://en.wikipedia.org/wiki/Russian_cuisine"
+    ],
+    "tags": [
+      "ロシア料理",
+      "乳製品",
+      "発酵",
+      "酸味",
+      "クリーミー",
+      "家庭料理",
+      "大衆料理"
+    ],
+    "reverseKeywords": [
+      "甘い乳飲料",
+      "炭酸飲料",
+      "酸味のない飲み物"
+    ],
+    "avoidedBy": [
+      "乳製品不可",
+      "発酵食品が苦手",
+      "酸味が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 3,
+    "heavinessScore": 1,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kefir/1.webp",
+      "/images/dishes/kefir/2.webp"
+    ]
+  },
+  {
+    "id": "ryazhenka",
+    "name": "リャージェンカ",
+    "kana": "りゃーじぇんか",
+    "englishName": "Ryazhenka",
+    "originalName": "Ряженка",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "ウクライナ"
+      },
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "長く温めた牛乳を発酵させた、キャラメル色のまろやかな乳飲料。",
+    "menuDescription": "牛乳を低温で長時間温めて薄茶色にし、乳酸菌で発酵させる。ウクライナ起源とされ、ロシアの店頭にも並ぶ。",
+    "whatComesOut": [
+      "淡いベージュ色のとろりとした発酵乳"
+    ],
+    "tasteAndTexture": [
+      "焼いた牛乳の香ばしい甘み",
+      "ごく穏やかな酸味",
+      "ヨーグルトのような濃さ"
+    ],
+    "orderAdvice": "ケフィアの酸味が苦手な人に向く。甘いパンやパスチラと合わせたい。",
+    "similarItems": [
+      {
+        "id": "kefir",
+        "name": "ケフィア",
+        "difference": "リャージェンカは焼いた牛乳を使い、酸味が穏やかで香ばしい。ケフィアは酵母も働き酸味が鋭い"
+      },
+      {
+        "id": "varenets",
+        "name": "ヴァレネツ",
+        "difference": "リャージェンカは乳酸菌で発酵させる。ヴァレネツは焼いた牛乳にスメタナを加える作り方が伝統的"
+      }
+    ],
+    "relatedIds": [
+      "smetana"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Ryazhenka"
+    ],
+    "tags": [
+      "ロシア料理",
+      "ウクライナ料理",
+      "乳製品",
+      "発酵",
+      "クリーミー",
+      "香ばしい",
+      "甘み",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "さっぱりした飲み物",
+      "炭酸飲料",
+      "強い酸味"
+    ],
+    "avoidedBy": [
+      "乳製品不可",
+      "発酵食品が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ryazhenka/1.webp",
+      "/images/dishes/ryazhenka/2.webp"
+    ]
+  },
+  {
+    "id": "varenets",
+    "name": "ヴァレネツ",
+    "kana": "ゔぁれねつ",
+    "englishName": "Varenets",
+    "originalName": "Варенец",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "シベリア"
+      }
+    ],
+    "summary": "オーブンで煮詰めた牛乳にスメタナを加えて発酵させる乳飲料。",
+    "menuDescription": "かまどで長く温めた牛乳をスメタナで発酵させる。表面にできた茶色い乳の膜を混ぜ込む作り方もある。",
+    "whatComesOut": [
+      "クリーム色の濃い発酵乳"
+    ],
+    "tasteAndTexture": [
+      "焼いた牛乳のこく",
+      "軽い酸味",
+      "なめらかでとろりとした質感"
+    ],
+    "orderAdvice": "朝食や甘いパンのお供に。市販品はリャージェンカの隣で探しやすい。",
+    "similarItems": [
+      {
+        "id": "ryazhenka",
+        "name": "リャージェンカ",
+        "difference": "ヴァレネツはスメタナを種に使う伝統があり、やや酸味が立つ。リャージェンカは専用の乳酸菌を使う"
+      },
+      {
+        "id": "kefir",
+        "name": "ケフィア",
+        "difference": "ヴァレネツは焼いた牛乳の香りがある。ケフィアは軽い発泡感を持つ"
+      }
+    ],
+    "relatedIds": [
+      "smetana"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Russian_cuisine",
+      "https://en.wikipedia.org/wiki/List_of_fermented_milk_products"
+    ],
+    "tags": [
+      "ロシア料理",
+      "乳製品",
+      "発酵",
+      "クリーミー",
+      "香ばしい",
+      "酸味",
+      "伝統料理",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "さっぱりした飲み物",
+      "炭酸飲料",
+      "甘い飲み物"
+    ],
+    "avoidedBy": [
+      "乳製品不可",
+      "発酵食品が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 4,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/varenets/1.webp"
+    ]
+  },
+  {
+    "id": "prostokvasha",
+    "name": "プロストクヴァーシャ",
+    "kana": "ぷろすとくゔぁーしゃ",
+    "aliases": [
+      "ロシア風酸乳"
+    ],
+    "englishName": "Prostokvasha",
+    "originalName": "Простокваша",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "牛乳を自然な酸で固まらせた、最も素朴なロシアの酸乳。",
+    "menuDescription": "牛乳を乳酸発酵させたゆるい凝乳。そのまま飲み、パンやパンケーキの生地にも加える。",
+    "whatComesOut": [
+      "白くゆるく固まった酸乳"
+    ],
+    "tasteAndTexture": [
+      "素直な乳の酸味",
+      "軽くふるふるした舌ざわり"
+    ],
+    "orderAdvice": "ヨーグルトに近いので試しやすい。砂糖やベリーを添えるのもよい。",
+    "similarItems": [
+      {
+        "id": "kefir",
+        "name": "ケフィア",
+        "difference": "プロストクヴァーシャは乳酸発酵が中心で発泡感がない。ケフィアは酵母も含む粒で発酵させる"
+      },
+      {
+        "id": "lassi",
+        "name": "ラッシー",
+        "difference": "プロストクヴァーシャは香辛料や水で割らず、固まった乳のまま食べる"
+      }
+    ],
+    "relatedIds": [
+      "oladyi"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/List_of_fermented_milk_products"
+    ],
+    "tags": [
+      "ロシア料理",
+      "乳製品",
+      "発酵",
+      "酸味",
+      "あっさり",
+      "家庭料理",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "甘い乳飲料",
+      "炭酸飲料",
+      "濃厚な料理"
+    ],
+    "avoidedBy": [
+      "乳製品不可",
+      "発酵食品が苦手",
+      "酸味が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 3,
+    "heavinessScore": 1,
+    "spicinessScore": 0
+  },
+  {
+    "id": "medovukha",
+    "name": "メドヴーハ",
+    "kana": "めどゔーは",
+    "aliases": [
+      "スラブの蜂蜜酒"
+    ],
+    "englishName": "Medovukha",
+    "originalName": "Медовуха",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "蜂蜜を発酵させて作る、ロシアの軽めの酒。",
+    "menuDescription": "蜂蜜、水、酵母を発酵させ、香辛料やベリーで風味をつける。長期熟成のミードより短期間で安く作れる蜂蜜酒として広まった。",
+    "whatComesOut": [
+      "琥珀色の酒のグラスやジョッキ"
+    ],
+    "tasteAndTexture": [
+      "蜂蜜の香り",
+      "軽い甘みと酸味",
+      "やわらかな発泡感"
+    ],
+    "orderAdvice": "スーズダリなどの観光地で飲み比べが楽しい。度数は商品ごとに確認したい。",
+    "caution": "アルコール飲料。20歳未満は飲めない。飲んだ後の運転は不可。",
+    "similarItems": [
+      {
+        "id": "mead",
+        "name": "ミード",
+        "difference": "メドヴーハは短期間で発酵させる手頃な酒。伝統的なミードは長く熟成させるものもある"
+      },
+      {
+        "id": "sbiten",
+        "name": "スビテン",
+        "difference": "メドヴーハは発酵させた酒。スビテンは香辛料と蜂蜜の温かい飲み物でノンアルコールが多い"
+      }
+    ],
+    "relatedIds": [
+      "honey"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Russian_cuisine"
+    ],
+    "tags": [
+      "ロシア料理",
+      "スパイス",
+      "発酵",
+      "甘み",
+      "酸味",
+      "伝統料理",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "ノンアルコール飲料",
+      "苦い酒",
+      "辛口の酒"
+    ],
+    "avoidedBy": [
+      "アルコール不可"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/medovukha/1.webp",
+      "/images/dishes/medovukha/2.webp"
+    ]
+  },
+  {
+    "id": "ivan-chai",
+    "name": "イワン・チャイ",
+    "kana": "いわんちゃい",
+    "aliases": [
+      "コポリエ茶",
+      "ヤナギランのお茶"
+    ],
+    "englishName": "Ivan chai",
+    "originalName": "Иван-чай",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "ヤナギランの葉を発酵させた、カフェインを含まないロシアの野草茶。",
+    "menuDescription": "葉をもんで発酵、乾燥させて淹れる。産地コポリエにちなみコポリエ茶とも呼ばれ、近年は国産ハーブティーとして再び人気を集めている。",
+    "whatComesOut": [
+      "茶色の温かいお茶",
+      "蜂蜜やベリー"
+    ],
+    "tasteAndTexture": [
+      "草花の甘い香り",
+      "紅茶に似たこくと弱い渋み"
+    ],
+    "orderAdvice": "夜にも飲みやすい。土産ならベリーやミントを混ぜたものも選べる。",
+    "similarItems": [
+      {
+        "id": "hibiscus-tea",
+        "name": "ハイビスカスティー",
+        "difference": "イワン・チャイは葉を発酵させ、酸味が少なく紅茶風。ハイビスカスティーは赤く酸味が強い"
+      },
+      {
+        "id": "chai",
+        "name": "チャイ",
+        "difference": "イワン・チャイは野草茶でカフェインがなく、スパイスやミルクを使わないのが基本"
+      }
+    ],
+    "relatedIds": [
+      "honey"
+    ],
+    "source": [
+      "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BF%D0%BE%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D1%87%D0%B0%D0%B9"
+    ],
+    "tags": [
+      "ロシア料理",
+      "ハーブ",
+      "発酵",
+      "香ばしい",
+      "あっさり",
+      "伝統料理",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "濃い紅茶",
+      "甘い乳飲料",
+      "お酒"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 4,
+    "heavinessScore": 1,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ivan-chai/1.webp"
+    ]
+  },
+  {
+    "id": "baikal-drink",
+    "name": "バイカル（飲料）",
+    "kana": "ばいかるいんりょう",
+    "aliases": [
+      "ロシアのコーラ"
+    ],
+    "englishName": "Baikal",
+    "originalName": "Байкал",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "シベリアのハーブで香りづけした、ソ連生まれの褐色炭酸飲料。",
+    "menuDescription": "エゾウコギなどの植物エキスを使った清涼飲料。1970年代に、海外のコーラに対抗する国産飲料として開発された。",
+    "whatComesOut": [
+      "濃い茶色の炭酸飲料"
+    ],
+    "tasteAndTexture": [
+      "ハーブと松を思わせる香り",
+      "ほろ苦い甘み",
+      "軽い炭酸"
+    ],
+    "orderAdvice": "コーラより薬草の香りがはっきりしている。ソ連風食堂で試したい。",
+    "similarItems": [
+      {
+        "id": "tarkhun",
+        "name": "タルフーン",
+        "difference": "バイカルは褐色で複数の薬草が香る。タルフーンは緑色でエストラゴンの香り"
+      },
+      {
+        "id": "ginger-ale",
+        "name": "ジンジャーエール",
+        "difference": "バイカルは針葉樹や薬草の風味が中心"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Baikal_(drink)",
+      "https://vkusvill.ru/media/journal/gaz-i-navsegda-iz-chego-delayut-baykal-i-tarkhun-po-sovetskim-gostam.html"
+    ],
+    "tags": [
+      "ロシア料理",
+      "ハーブ",
+      "甘み",
+      "香ばしい",
+      "大衆料理"
+    ],
+    "reverseKeywords": [
+      "無炭酸飲料",
+      "乳飲料",
+      "甘さ控えめ"
+    ],
+    "avoidedBy": [
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 1,
+    "spicinessScore": 0
+  },
+  {
+    "id": "tarkhun",
+    "name": "タルフーン",
+    "kana": "たるふーん",
+    "aliases": [
+      "エストラゴンソーダ"
+    ],
+    "englishName": "Tarkhun",
+    "originalName": "Тархун",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "ジョージア"
+      },
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "エストラゴンの香りがする、鮮やかな緑色の炭酸飲料。",
+    "menuDescription": "エストラゴンのエキスを使った甘いソーダ。ジョージアで生まれ、ソ連全土で親しまれた。",
+    "whatComesOut": [
+      "エメラルド色の炭酸飲料"
+    ],
+    "tasteAndTexture": [
+      "アニスのような甘い香り",
+      "すっきりした炭酸",
+      "ハーブの余韻"
+    ],
+    "orderAdvice": "色は派手だが味はさわやか。グリル肉やハチャプリと合わせたい。",
+    "caution": "着色料を使う商品が多い。",
+    "similarItems": [
+      {
+        "id": "baikal-drink",
+        "name": "バイカル（飲料）",
+        "difference": "タルフーンはエストラゴン一つの香りを前面に出す。バイカルは複数の薬草を使う"
+      },
+      {
+        "id": "ginger-ale",
+        "name": "ジンジャーエール",
+        "difference": "タルフーンは辛みがなく、アニスに似た甘い香りがする"
+      }
+    ],
+    "relatedIds": [
+      "estragon"
+    ],
+    "source": [
+      "https://vkusvill.ru/media/journal/gaz-i-navsegda-iz-chego-delayut-baykal-i-tarkhun-po-sovetskim-gostam.html"
+    ],
+    "tags": [
+      "ロシア料理",
+      "ジョージア料理",
+      "ハーブ",
+      "甘み",
+      "あっさり",
+      "大衆料理"
+    ],
+    "reverseKeywords": [
+      "無炭酸飲料",
+      "乳飲料",
+      "甘さ控えめ"
+    ],
+    "avoidedBy": [
+      "甘いものが苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 5,
+    "heavinessScore": 1,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tarkhun/1.webp"
+    ]
+  },
+  {
+    "id": "khrenovukha",
+    "name": "フレノヴーハ",
+    "kana": "ふれのゔーは",
+    "aliases": [
+      "西洋わさびのウォッカ"
+    ],
+    "englishName": "Khrenovukha",
+    "originalName": "Хреновуха",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "ホースラディッシュを漬け込んだ、刺激的なウォッカ。",
+    "menuDescription": "ウォッカなどの蒸留酒にホースラディッシュと蜂蜜、香辛料を漬けて香りを移す。冷やして小さなグラスで飲み、塩漬けや肉の前菜を合わせる。",
+    "whatComesOut": [
+      "淡い黄色の酒",
+      "塩漬け野菜やサーロ"
+    ],
+    "tasteAndTexture": [
+      "鼻に抜けるつんとした刺激",
+      "蜂蜜のほのかな甘み",
+      "強いアルコール"
+    ],
+    "orderAdvice": "辛口の酒が好きな人向け。前菜と一緒に一杯だけ試したい。",
+    "caution": "度数の高いアルコール飲料。20歳未満は飲めない。飲んだ後の運転は不可。",
+    "similarItems": [
+      {
+        "id": "vodka",
+        "name": "ウォッカ",
+        "difference": "フレノヴーハはホースラディッシュの辛みと蜂蜜を移す。ウォッカは香りを抑えた蒸留酒"
+      },
+      {
+        "id": "medovukha",
+        "name": "メドヴーハ",
+        "difference": "フレノヴーハは蒸留酒に漬け込む強い酒。メドヴーハは蜂蜜を発酵させた軽い酒"
+      }
+    ],
+    "relatedIds": [
+      "horseradish",
+      "honey"
+    ],
+    "source": [
+      "https://charter97.org/ru/news/2023/8/5/558559/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "スパイス",
+      "ピリ辛",
+      "香ばしい",
+      "伝統料理",
+      "大衆料理"
+    ],
+    "reverseKeywords": [
+      "甘い酒",
+      "度数の低い酒",
+      "ノンアルコール飲料"
+    ],
+    "avoidedBy": [
+      "アルコール不可",
+      "辛いものが苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 4,
+    "heavinessScore": 1,
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/khrenovukha/1.webp"
+    ]
+  },
+  {
+    "id": "tvorog",
+    "name": "トヴォーログ",
+    "kana": "とゔぉーろぐ",
+    "aliases": [
+      "ロシア風カッテージチーズ"
+    ],
+    "englishName": "Tvorog",
+    "originalName": "Творог",
+    "category": "チーズ",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "ロシアの朝食と菓子を支える、酸味のあるほろほろのフレッシュチーズ。",
+    "menuDescription": "酸乳を温めて水分を切った熟成させないチーズ。スメタナとジャムで食べるほか、シルニキ、パスハ、ヴァトルーシカの材料になる。",
+    "whatComesOut": [
+      "白い粒状のチーズ",
+      "スメタナ、蜂蜜、ジャム"
+    ],
+    "tasteAndTexture": [
+      "乳のやさしい酸味",
+      "ほろほろまたはしっとりした食感",
+      "控えめな塩気"
+    ],
+    "orderAdvice": "脂肪分が高いほどしっとりする。朝食ならスメタナとベリーを添えて。",
+    "similarItems": [
+      {
+        "id": "cottage-cheese",
+        "name": "カッテージチーズ",
+        "difference": "トヴォーログは水分が少なくほろほろで、酸味がある。カッテージチーズは粒が大きくクリームで湿らせることが多い"
+      },
+      {
+        "id": "quark",
+        "name": "クワルク",
+        "difference": "トヴォーログは粒が残り、よく水を切る。クワルクはなめらかなペースト状が多い"
+      }
+    ],
+    "relatedIds": [
+      "syrniki",
+      "vatrushka",
+      "paskha"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/List_of_fermented_milk_products",
+      "https://en.wikipedia.org/wiki/List_of_Russian_dishes"
+    ],
+    "tags": [
+      "ロシア料理",
+      "チーズ",
+      "乳製品",
+      "発酵",
+      "酸味",
+      "あっさり",
+      "家庭料理",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "熟成チーズ",
+      "濃厚な味",
+      "塩辛いチーズ"
+    ],
+    "avoidedBy": [
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tvorog/1.webp"
+    ]
+  },
+  {
+    "id": "adygeysky-syr",
+    "name": "アディゲチーズ",
+    "kana": "あでぃげちーず",
+    "aliases": [
+      "チェルケスチーズ",
+      "アディゲイスキー・シール"
+    ],
+    "englishName": "Circassian cheese",
+    "originalName": "Адыгейский сыр",
+    "category": "チーズ",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "アディゲ共和国"
+      }
+    ],
+    "summary": "加熱しても溶けにくい、北コーカサスの白いフレッシュチーズ。",
+    "menuDescription": "温めた牛乳を酸で固め、かごで形をつける。生でも、焼いて香辛料をまぶしても食べられ、アディゲ共和国の名を守る地理的表示の対象。",
+    "whatComesOut": [
+      "かご模様の白いチーズ",
+      "トマトや香草"
+    ],
+    "tasteAndTexture": [
+      "穏やかな乳の甘みと酸味",
+      "弾力のあるしっとり感",
+      "軽い塩気"
+    ],
+    "orderAdvice": "くせがなくサラダ向き。焼くと外が香ばしく、形も崩れにくい。",
+    "similarItems": [
+      {
+        "id": "paneer",
+        "name": "パニール",
+        "difference": "アディゲチーズは塩を加え、かごの模様をつけて生でも食べる。パニールは無塩が多く煮込みに使う"
+      },
+      {
+        "id": "feta",
+        "name": "フェタ",
+        "difference": "アディゲチーズは塩水で熟成させず、塩気が軽い"
+      }
+    ],
+    "relatedIds": [
+      "khalyuzhi",
+      "sulguni"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Circassian_cheese",
+      "https://znanierussia.ru/articles/%D0%90%D0%B4%D1%8B%D0%B3%D0%B5%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D1%8B%D1%80"
+    ],
+    "tags": [
+      "ロシア料理",
+      "チーズ",
+      "乳製品",
+      "焼き物",
+      "あっさり",
+      "郷土料理",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "塩辛いチーズ",
+      "とろけるチーズ",
+      "青かびチーズ"
+    ],
+    "avoidedBy": [
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 4,
+    "heavinessScore": 2,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/adygeysky-syr/1.webp",
+      "/images/dishes/adygeysky-syr/2.webp"
+    ]
+  },
+  {
+    "id": "khalyuzhi",
+    "name": "ハリュージ",
+    "kana": "はりゅーじ",
+    "aliases": [
+      "ハリュージュ",
+      "アディゲ風チーズ揚げパイ"
+    ],
+    "englishName": "Haliva",
+    "originalName": "Халюжи",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "アディゲ共和国"
+      }
+    ],
+    "summary": "アディゲチーズを薄い生地で半月形に包んで揚げる軽食。",
+    "menuDescription": "薄く伸ばした生地に、ほぐした白いチーズと香草を詰めて揚げる。アディゲのカフェでスープやお茶に添えられる。",
+    "whatComesOut": [
+      "半月形の揚げパイ",
+      "白いチーズの具"
+    ],
+    "tasteAndTexture": [
+      "パリッと薄い皮",
+      "しっとりしたチーズ",
+      "控えめな塩気"
+    ],
+    "orderAdvice": "揚げたてを数個分け合うのがおすすめ。肉が苦手でも選びやすい。",
+    "similarItems": [
+      {
+        "id": "chebureki",
+        "name": "チェブレキ",
+        "difference": "ハリュージは小ぶりでチーズが主役。チェブレキは大きく、肉汁の多いひき肉が定番"
+      },
+      {
+        "id": "khachapuri",
+        "name": "ハチャプリ",
+        "difference": "ハリュージは小さく揚げる。ハチャプリは大きく焼くチーズパン"
+      }
+    ],
+    "relatedIds": [
+      "adygeysky-syr"
+    ],
+    "source": [
+      "https://travelto.ru/blog/kakaya-eda-v-maykope/",
+      "https://auto.ru/mag/article/syr-supy-i-pirozhki-gastronomicheskiy-gid-po-adygee/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "軽食",
+      "チーズ",
+      "小麦",
+      "揚げ物",
+      "サクサク",
+      "香ばしい",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "肉料理",
+      "甘い菓子",
+      "あっさり"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "乳製品不可",
+      "揚げ物が苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/khalyuzhi/1.webp"
+    ]
+  },
+  {
+    "id": "doktorskaya-kolbasa",
+    "name": "ドクトルスカヤ・カルバサ",
+    "kana": "どくとるすかやかるばさ",
+    "aliases": [
+      "ドクターソーセージ",
+      "医者のソーセージ"
+    ],
+    "englishName": "Doctor's sausage",
+    "originalName": "Докторская колбаса",
+    "category": "肉",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "きめ細かく癖のない、ソ連を代表するボイルソーセージ。",
+    "menuDescription": "豚肉と牛肉を細かく乳化させて加熱した太いソーセージ。1930年代に栄養不足や胃の不調がある人のために作られ、名前が生まれた。",
+    "whatComesOut": [
+      "薄切りの淡いピンク色のソーセージ",
+      "パンやマスタード"
+    ],
+    "tasteAndTexture": [
+      "なめらかな舌ざわり",
+      "ほのかなカルダモンの香り",
+      "穏やかな塩気"
+    ],
+    "orderAdvice": "サンドイッチの定番。オリビエサラダの具としても出会える。",
+    "similarItems": [
+      {
+        "id": "mortadella",
+        "name": "モルタデッラ",
+        "difference": "ドクトルスカヤ・カルバサは脂の角切りを入れず、味も控えめ。モルタデッラは脂身やピスタチオが入る"
+      },
+      {
+        "id": "frankfurter",
+        "name": "フランクフルター",
+        "difference": "ドクトルスカヤ・カルバサは太く、冷たい薄切りで食べる"
+      }
+    ],
+    "relatedIds": [
+      "olivier-salad"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Doctor's_sausage"
+    ],
+    "tags": [
+      "ロシア料理",
+      "豚肉",
+      "牛肉",
+      "低温調理",
+      "あっさり",
+      "ジューシー",
+      "大衆料理",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "燻製の強い香り",
+      "スパイシーな肉",
+      "魚介料理"
+    ],
+    "avoidedBy": [
+      "豚肉不可",
+      "牛肉を食べない",
+      "乳製品不可",
+      "卵アレルギー"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/doktorskaya-kolbasa/1.webp"
+    ]
+  },
+  {
+    "id": "sosiska-v-teste",
+    "name": "ソシースカ・フ・テスチェ",
+    "kana": "そしーすかふてすちぇ",
+    "aliases": [
+      "ロシア風ソーセージパン"
+    ],
+    "englishName": "Sausage in dough",
+    "originalName": "Сосиска в тесте",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "ソーセージに発酵生地を巻いて焼く、学校や駅売店の定番軽食。",
+    "menuDescription": "細長い生地をソーセージにらせん状に巻き、オーブンで焼くか油で揚げる。ソ連の学生食堂の思い出の味として親しまれる。",
+    "whatComesOut": [
+      "生地を巻いたソーセージ"
+    ],
+    "tasteAndTexture": [
+      "ふんわりした甘めのパン",
+      "塩気のあるソーセージ"
+    ],
+    "orderAdvice": "安く手早く食べたいときに。温めてもらうとおいしい。",
+    "similarItems": [
+      {
+        "id": "hot-dog",
+        "name": "ホットドッグ",
+        "difference": "ソシースカ・フ・テスチェはパン生地を巻いて一緒に焼く。ホットドッグは焼いたパンに挟む"
+      },
+      {
+        "id": "piroshki",
+        "name": "ピロシキ",
+        "difference": "ソシースカ・フ・テスチェは端からソーセージが見える。ピロシキは具を完全に包む"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://sport24.ru/life/article-okazyvayetsya-ideyu-legendarnoy-zakuski-epokhi-sssr-ukrali-u-amerikantsev-otkuda-poshla-sosiska-v-teste",
+      "https://t-j.ru/sosiska-v-teste/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "軽食",
+      "パン",
+      "豚肉",
+      "小麦",
+      "焼き物",
+      "ジューシー",
+      "屋台料理"
+    ],
+    "reverseKeywords": [
+      "魚介料理",
+      "甘いパン",
+      "あっさり"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "豚肉不可",
+      "卵アレルギー"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 2,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sosiska-v-teste/1.webp"
+    ]
+  },
+  {
+    "id": "osetinsky-pirog",
+    "name": "オセチア風パイ",
+    "kana": "おせちあふうぱい",
+    "aliases": [
+      "オセチアのピローグ",
+      "ウアリバフ"
+    ],
+    "englishName": "Ossetian pie",
+    "originalName": "Осетинский пирог",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "北オセチア共和国"
+      }
+    ],
+    "summary": "薄い生地に具をたっぷり詰めた、コーカサスの円形パイ。",
+    "menuDescription": "チーズ、じゃがいも、ビーツの葉、肉などを包んで平たく焼き、溶かしバターを塗る。儀式では三枚を重ね、太陽、水、大地を表すとされる。",
+    "whatComesOut": [
+      "薄い円形パイを放射状に切ったもの",
+      "溶かしバター"
+    ],
+    "tasteAndTexture": [
+      "薄く柔らかな生地",
+      "とろけるチーズや肉汁",
+      "バターの香り"
+    ],
+    "orderAdvice": "一枚が大きいので数人で違う味を選びたい。チーズとビーツの葉は軽めで食べやすい。",
+    "similarItems": [
+      {
+        "id": "khachapuri",
+        "name": "ハチャプリ",
+        "difference": "オセチア風パイは具を完全に閉じ込めた薄い円形で、葉野菜や肉も使う。ハチャプリはチーズが主役"
+      },
+      {
+        "id": "calzone",
+        "name": "カルツォーネ",
+        "difference": "オセチア風パイは半月形に折らず、円形に焼いて分ける"
+      }
+    ],
+    "relatedIds": [
+      "beet",
+      "sulguni"
+    ],
+    "source": [
+      "https://artsandculture.google.com/story/PQWhDQydhJQVpw",
+      "https://lady.mail.ru/article/343558-kavkazskaya-kuhnya-chast-3/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "主菜",
+      "小麦",
+      "チーズ",
+      "牛肉",
+      "焼き物",
+      "もちもち",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "甘いパイ",
+      "魚介料理",
+      "厚いパン"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/osetinsky-pirog/1.webp",
+      "/images/dishes/osetinsky-pirog/2.webp"
+    ]
+  },
+  {
+    "id": "khychin",
+    "name": "ヒチン",
+    "kana": "ひちん",
+    "aliases": [
+      "ヒチヌィ"
+    ],
+    "englishName": "Khychin",
+    "originalName": "Хычин",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "カバルダ・バルカル共和国"
+      }
+    ],
+    "summary": "チーズとじゃがいもを薄く包んで焼く、バルカルとカラチャイのパン。",
+    "menuDescription": "じゃがいもとチーズ、香草や肉を無発酵の生地で包み、油をひかないフライパンで焼く。溶かしバターを塗って重ねる。",
+    "whatComesOut": [
+      "熱い薄焼きパン",
+      "バターやヨーグルトソース"
+    ],
+    "tasteAndTexture": [
+      "もちもちの薄い皮",
+      "じゃがいもとチーズのなめらかさ",
+      "バターの塩気"
+    ],
+    "orderAdvice": "熱々のうちにちぎって。コーカサス山麓の温泉地で軽食に選びたい。",
+    "similarItems": [
+      {
+        "id": "osetinsky-pirog",
+        "name": "オセチア風パイ",
+        "difference": "ヒチンはフライパンで焼く薄いパン。オセチア風パイはオーブンで焼く大きなパイ"
+      },
+      {
+        "id": "khachapuri",
+        "name": "ハチャプリ",
+        "difference": "ヒチンはじゃがいもを混ぜ、乾いたフライパンで薄く焼く"
+      }
+    ],
+    "relatedIds": [
+      "adygeysky-syr"
+    ],
+    "source": [
+      "https://travelto.ru/blog/kakaya-eda-v-kislovodske/",
+      "https://lady.mail.ru/article/343558-kavkazskaya-kuhnya-chast-3/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "軽食",
+      "小麦",
+      "チーズ",
+      "野菜",
+      "焼き物",
+      "もちもち",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "厚いパン",
+      "甘い菓子",
+      "魚介料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/khychin/1.webp",
+      "/images/dishes/khychin/2.webp"
+    ]
+  },
+  {
+    "id": "chudu",
+    "name": "チュドゥ",
+    "kana": "ちゅどぅ",
+    "englishName": "Chudu",
+    "originalName": "Чуду",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "ダゲスタン共和国"
+      }
+    ],
+    "summary": "肉、チーズ、かぼちゃ、香草などを薄い生地で挟むダゲスタンのパイ。",
+    "menuDescription": "薄く伸ばした生地に具を広げ、半月形や円形にして焼く。地域や民族により厚さと形が異なる。",
+    "whatComesOut": [
+      "薄いパイ数枚",
+      "肉、かぼちゃ、香草などの具",
+      "溶かしバター"
+    ],
+    "tasteAndTexture": [
+      "薄く香ばしい生地",
+      "具ごとの甘みや酸味",
+      "バターのこく"
+    ],
+    "orderAdvice": "種類が多いので二、三種を分けたい。野菜入りも豊富。",
+    "similarItems": [
+      {
+        "id": "khychin",
+        "name": "ヒチン",
+        "difference": "チュドゥは具も形も幅広く、かぼちゃや野草も使う。ヒチンはじゃがいもとチーズが定番"
+      },
+      {
+        "id": "osetinsky-pirog",
+        "name": "オセチア風パイ",
+        "difference": "チュドゥは薄い生地で具を挟み、手早く焼く。オセチア風パイは具を厚く詰めてオーブンで焼く"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://experience.tripster.ru/articles/kuhnya-dagestana/",
+      "https://lady.mail.ru/article/343558-kavkazskaya-kuhnya-chast-3/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "軽食",
+      "小麦",
+      "チーズ",
+      "羊肉",
+      "焼き物",
+      "香ばしい",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "甘いパイ",
+      "魚介料理",
+      "厚いパン"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "乳製品不可",
+      "羊肉が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chudu/1.webp",
+      "/images/dishes/chudu/2.webp"
+    ]
+  },
+  {
+    "id": "khinkal",
+    "name": "ヒンカル",
+    "kana": "ひんかる",
+    "aliases": [
+      "ダゲスタン風ヒンカル"
+    ],
+    "englishName": "Khinkal",
+    "originalName": "Хинкал",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "ダゲスタン共和国"
+      }
+    ],
+    "summary": "ゆでた小麦生地に羊肉、だし、にんにくソースを添えるダゲスタンの主食。",
+    "menuDescription": "平たい、またはふっくらした生地をだしでゆで、肉とソースを別盛りにする。厚みや形は民族ごとに違う。",
+    "whatComesOut": [
+      "ゆでた生地の盛り合わせ",
+      "羊肉や牛肉",
+      "にんにくソースとだし"
+    ],
+    "tasteAndTexture": [
+      "もちっとした生地",
+      "濃い肉だし",
+      "にんにくの刺激"
+    ],
+    "orderAdvice": "量が多く満腹になる。にんにくが平気なら現地の昼食に。",
+    "similarItems": [
+      {
+        "id": "khinkali",
+        "name": "ヒンカリ",
+        "difference": "ヒンカルは具を包まない生地に肉を添える。ジョージアのヒンカリは肉汁入りの包み餃子"
+      },
+      {
+        "id": "zhizhig-galnash",
+        "name": "ジジグ・ガルナシュ",
+        "difference": "ヒンカルは生地の形が民族ごとに多様。ジジグ・ガルナシュは指で巻いた小さな生地"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://www.gw2ru.com/russian-kitchen/237083-khinkal-national-dish-dagestan",
+      "https://experience.tripster.ru/articles/kuhnya-dagestana/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "主菜",
+      "羊肉",
+      "牛肉",
+      "小麦",
+      "煮込み",
+      "もちもち",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "包み餃子",
+      "魚介料理",
+      "あっさり"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "羊肉が苦手",
+      "牛肉を食べない",
+      "にんにくが苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/khinkal/1.webp"
+    ]
+  },
+  {
+    "id": "kurze",
+    "name": "クルゼ",
+    "kana": "くるぜ",
+    "aliases": [
+      "ダゲスタン餃子"
+    ],
+    "englishName": "Kurze",
+    "originalName": "Курзе",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "ダゲスタン共和国"
+      }
+    ],
+    "summary": "編み目のようなひだで閉じる、ダゲスタンの細長い餃子。",
+    "menuDescription": "肉、チーズ、かぼちゃ、野草などを包んでゆでる。しずく形とひだが特徴で、スメタナやにんにくソースをつける。",
+    "whatComesOut": [
+      "編み込み模様の餃子",
+      "スメタナやトマトとにんにくのソース"
+    ],
+    "tasteAndTexture": [
+      "薄くもちもちの皮",
+      "肉汁または野菜の甘み",
+      "にんにくの香り"
+    ],
+    "orderAdvice": "ペリメニより大ぶりなので数個でも満足しやすい。具を確認して選びたい。",
+    "similarItems": [
+      {
+        "id": "pelmeni",
+        "name": "ペリメニ",
+        "difference": "クルゼはしずく形で編み込み状に閉じ、野草やかぼちゃも包む。ペリメニは小さな耳形で肉が定番"
+      },
+      {
+        "id": "khinkali",
+        "name": "ヒンカリ",
+        "difference": "クルゼは細長く、中の汁は少なめ。ヒンカリは大きなきんちゃく形でスープが入る"
+      }
+    ],
+    "relatedIds": [
+      "smetana"
+    ],
+    "source": [
+      "https://www.gw2ru.com/russian-kitchen/237690-dagestan-cuisine-main-dishes",
+      "https://experience.tripster.ru/articles/kuhnya-dagestana/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "主菜",
+      "羊肉",
+      "小麦",
+      "野菜",
+      "もちもち",
+      "ジューシー",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "揚げ物",
+      "魚介料理",
+      "甘い料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "羊肉が苦手",
+      "牛肉を食べない",
+      "にんにくが苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kurze/1.webp"
+    ]
+  },
+  {
+    "id": "zhizhig-galnash",
+    "name": "ジジグ・ガルナシュ",
+    "kana": "じじぐがるなしゅ",
+    "aliases": [
+      "チェチェン風ガルシュキ"
+    ],
+    "englishName": "Zhizhig galnash",
+    "originalName": "Жижиг-галнаш",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "チェチェン共和国"
+      }
+    ],
+    "summary": "肉と小麦やとうもろこしの団子を、にんにくソースとだしで食べるチェチェン料理。",
+    "menuDescription": "羊肉や牛肉を煮てだしを取り、同じだしで団子をゆでる。強いにんにくソースをつけ、熱いだしを飲みながら食べる。",
+    "whatComesOut": [
+      "煮た肉",
+      "小さな団子",
+      "にんにくソース",
+      "だしの椀"
+    ],
+    "tasteAndTexture": [
+      "煮込んだ肉の旨み",
+      "弾力のある団子",
+      "強いにんにくの香り"
+    ],
+    "orderAdvice": "腹持ちのよい一皿。とうもろこし版は素朴でほろりとした食感になる。",
+    "similarItems": [
+      {
+        "id": "khinkal",
+        "name": "ヒンカル",
+        "difference": "ジジグ・ガルナシュは指で巻いた小さな団子が特徴。ダゲスタンのヒンカルは平たいものから膨らんだものまで幅広い"
+      },
+      {
+        "id": "gnocchi",
+        "name": "ニョッキ",
+        "difference": "ジジグ・ガルナシュは肉、だし、にんにくソースを別々に添える"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://library.kspu.ru/jirbis2/images/News/2026/Kuhni-narodov/Chechenskaya%20kuhnya.pdf",
+      "https://lady.mail.ru/article/343558-kavkazskaya-kuhnya-chast-3/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "主菜",
+      "羊肉",
+      "牛肉",
+      "小麦",
+      "煮込み",
+      "もちもち",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "あっさり",
+      "魚介料理",
+      "甘い料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "羊肉が苦手",
+      "牛肉を食べない",
+      "にんにくが苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/zhizhig-galnash/1.webp"
+    ]
+  },
+  {
+    "id": "dzykka",
+    "name": "ジッカ",
+    "kana": "じっか",
+    "aliases": [
+      "ズィッカ",
+      "オセチア風チーズ粥"
+    ],
+    "englishName": "Dzykka",
+    "originalName": "Дзыкка",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "北オセチア共和国"
+      }
+    ],
+    "summary": "フレッシュチーズとバター、とうもろこし粉を練った濃厚な粥。",
+    "menuDescription": "若いチーズを溶かし、とうもろこし粉や小麦粉を加えて油分が浮くまで練る。オセチアのもてなしにも出る料理。",
+    "whatComesOut": [
+      "とろりと伸びるチーズの粥",
+      "溶け出したバター"
+    ],
+    "tasteAndTexture": [
+      "伸びるチーズの濃いこく",
+      "とうもろこしの甘み",
+      "軽い塩気"
+    ],
+    "orderAdvice": "かなり重いので少量で十分。チーズ好きなら熱いうちに。",
+    "similarItems": [
+      {
+        "id": "mamaliga",
+        "name": "ママリーガ",
+        "difference": "ジッカはチーズが主役で粉はつなぎ。ママリガはとうもろこし粥が主体"
+      },
+      {
+        "id": "polenta",
+        "name": "ポレンタ",
+        "difference": "ジッカはチーズを溶かしながら粉を加え、油分とともに濃く仕上げる"
+      }
+    ],
+    "relatedIds": [
+      "sulguni"
+    ],
+    "source": [
+      "https://lady.mail.ru/article/343558-kavkazskaya-kuhnya-chast-3/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "主菜",
+      "チーズ",
+      "煮込み",
+      "こってり",
+      "クリーミー",
+      "もちもち",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "あっさり",
+      "肉料理",
+      "冷たい料理"
+    ],
+    "avoidedBy": [
+      "乳製品不可",
+      "小麦アレルギー",
+      "こってり系が苦手"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 5,
+    "heavinessScore": 5,
+    "spicinessScore": 0
+  },
+  {
+    "id": "kalmytsky-chai",
+    "name": "カルムイク茶",
+    "kana": "かるむいくちゃ",
+    "aliases": [
+      "ジョンバ"
+    ],
+    "englishName": "Kalmyk tea",
+    "originalName": "Калмыцкий чай",
+    "category": "飲み物",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "カルムイク共和国"
+      }
+    ],
+    "summary": "茶に牛乳、バター、塩を入れる、カルムイクの滋養ある飲み物。",
+    "menuDescription": "固めた茶葉を煮出し、牛乳、バター、塩を加える。炒めた小麦粉や羊の脂を入れるものもあり、スープに近い。",
+    "whatComesOut": [
+      "薄茶色のミルクティー",
+      "揚げ菓子のボルツォグ"
+    ],
+    "tasteAndTexture": [
+      "乳とバターの厚み",
+      "はっきりした塩気",
+      "茶の香ばしさ"
+    ],
+    "orderAdvice": "甘いミルクティーを想像せず、軽いスープのつもりで。揚げパンと合わせたい。",
+    "similarItems": [
+      {
+        "id": "chai",
+        "name": "チャイ",
+        "difference": "カルムイク茶は塩とバターを入れる。インドのチャイは砂糖と香辛料で甘く仕上げる"
+      },
+      {
+        "id": "tarag",
+        "name": "タラグ",
+        "difference": "カルムイク茶は茶を煮出した温かい飲み物。タラグは発酵乳"
+      }
+    ],
+    "relatedIds": [
+      "boortsog"
+    ],
+    "source": [
+      "https://www.repository.cam.ac.uk/handle/1810/277858",
+      "https://travelto.ru/blog/chto-privezti-iz-kalmykii/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "乳製品",
+      "香ばしい",
+      "こってり",
+      "クリーミー",
+      "郷土料理",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "甘いミルクティー",
+      "冷たい飲み物",
+      "あっさり"
+    ],
+    "avoidedBy": [
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kalmytsky-chai/1.webp",
+      "/images/dishes/kalmytsky-chai/2.webp"
+    ]
+  },
+  {
+    "id": "beriki",
+    "name": "ベリキ",
+    "kana": "べりき",
+    "aliases": [
+      "カルムイク餃子"
+    ],
+    "englishName": "Beriki",
+    "originalName": "Берики",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "カルムイク共和国"
+      }
+    ],
+    "summary": "羊肉を包んでゆでる、カルムイクの大ぶりな餃子。",
+    "menuDescription": "刻んだ羊肉や牛肉と玉ねぎを小麦粉の皮で包み、ゆでてバターなどを添える。ペリメニにあたる地元の料理。",
+    "whatComesOut": [
+      "大ぶりのゆで餃子",
+      "バターや香草"
+    ],
+    "tasteAndTexture": [
+      "羊の旨みと肉汁",
+      "厚めでもちっとした皮",
+      "玉ねぎの甘み"
+    ],
+    "orderAdvice": "羊肉好きに。脂があるのでカルムイク茶より普通の茶が合う人もいる。",
+    "similarItems": [
+      {
+        "id": "pelmeni",
+        "name": "ペリメニ",
+        "difference": "ベリキは羊肉を使うことが多く、大きめ。ペリメニは小さく、豚と牛の合いびきが定番"
+      },
+      {
+        "id": "buuz",
+        "name": "ボーズ",
+        "difference": "ベリキはゆでる。ボーズは蒸して仕上げる"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://recepty.mobi/en/main-dishes/meat-dishes/main-dishes-with-pork/beriks-in-kalmyk-style.html",
+      "https://tonkosti.ru/%D0%96%D1%83%D1%80%D0%BD%D0%B0%D0%BB/%D0%A3_%D0%BD%D0%B0%D1%81_%D1%82%D0%B0%D0%BA_%D0%BD%D0%B5_%D0%BA%D0%BE%D1%80%D0%BC%D1%8F%D1%82:_5_%D1%80%D0%B5%D0%B3%D0%B8%D0%BE%D0%BD%D0%BE%D0%B2_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8,_%D1%81%D1%82%D0%B0%D0%B2%D1%88%D0%B8%D1%85_%D0%B3%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9_%D1%81%D0%B5%D0%BD%D1%81%D0%B0%D1%86%D0%B8%D0%B5%D0%B9"
+    ],
+    "tags": [
+      "ロシア料理",
+      "主菜",
+      "羊肉",
+      "小麦",
+      "もちもち",
+      "ジューシー",
+      "郷土料理",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "魚介料理",
+      "あっさり",
+      "揚げ物"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "羊肉が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 3,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/beriki/1.webp"
+    ]
+  },
+  {
+    "id": "podkogylyo",
+    "name": "ポドコギリョ",
+    "kana": "ぽどこぎりょ",
+    "aliases": [
+      "パドコギル",
+      "マリ風餃子"
+    ],
+    "englishName": "Podkogyli",
+    "originalName": "Подкогыльо",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "マリ・エル共和国"
+      }
+    ],
+    "summary": "半月形に大きく包む、マリ人の伝統的な餃子。",
+    "menuDescription": "肉、トヴォーログ、じゃがいも、穀物などを無発酵の生地で包んでゆでる。地域によって焼くものもある。",
+    "whatComesOut": [
+      "大ぶりの半月形餃子",
+      "バターやスメタナ"
+    ],
+    "tasteAndTexture": [
+      "もっちりした皮",
+      "具ごとの素朴な旨み",
+      "乳製品のまろやかさ"
+    ],
+    "orderAdvice": "具の種類が多い。肉なしを選べることもあるので確認したい。",
+    "similarItems": [
+      {
+        "id": "varenyky",
+        "name": "ヴァレニキ",
+        "difference": "ポドコギリョは大ぶりで、生肉の具もよく使う。ヴァレニキはじゃがいもやベリーなど加熱不要の具が中心"
+      },
+      {
+        "id": "pelmeni",
+        "name": "ペリメニ",
+        "difference": "ポドコギリョは半月形のまま端を合わせず、具も肉に限らない"
+      }
+    ],
+    "relatedIds": [
+      "tvorog",
+      "smetana"
+    ],
+    "source": [
+      "https://www.gw2ru.com/russian-kitchen/2790-huge-dumpling-with-potatoes-and-cheese-podkogol-recipe-photos",
+      "https://fedpress.ru/article/3458447"
+    ],
+    "tags": [
+      "ロシア料理",
+      "主菜",
+      "小麦",
+      "豚肉",
+      "チーズ",
+      "もちもち",
+      "郷土料理",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "揚げ物",
+      "魚介料理",
+      "辛い料理"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "豚肉不可",
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "koman-melna",
+    "name": "コマン・メルナ",
+    "kana": "こまんめるな",
+    "aliases": [
+      "三層ブリヌイ"
+    ],
+    "englishName": "Koman melna",
+    "originalName": "Коман мелна",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "マリ・エル共和国"
+      }
+    ],
+    "summary": "種類の違う生地を重ねて焼き上げる、マリ人の多層パンケーキ。",
+    "menuDescription": "ライ麦などの薄い生地を焼き、オーツ麦や小麦の種とスメタナを順に塗り、重ねて焼く。古い信仰の時代にさかのぼるとされる。",
+    "whatComesOut": [
+      "厚みのある層状パンケーキ",
+      "バターやスメタナ"
+    ],
+    "tasteAndTexture": [
+      "穀物の香ばしさ",
+      "しっとり重なる層",
+      "発酵乳の酸味"
+    ],
+    "orderAdvice": "食べ応えがあるので一枚を分けてもよい。素朴な穀物の味が好きな人に。",
+    "similarItems": [
+      {
+        "id": "blini",
+        "name": "ブリヌイ",
+        "difference": "コマン・メルナは三種の生地を一枚に重ねて焼く。ブリヌイは一種の薄い生地を一枚ずつ焼く"
+      },
+      {
+        "id": "okonomiyaki",
+        "name": "お好み焼き",
+        "difference": "コマン・メルナは具を混ぜず、穀物の層とスメタナを味わう"
+      }
+    ],
+    "relatedIds": [
+      "smetana"
+    ],
+    "source": [
+      "https://fedpress.ru/article/3458447"
+    ],
+    "tags": [
+      "ロシア料理",
+      "軽食",
+      "小麦",
+      "乳製品",
+      "焼き物",
+      "香ばしい",
+      "酸味",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "甘いパンケーキ",
+      "肉料理",
+      "軽いクレープ"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "乳製品不可",
+      "卵アレルギー"
+    ],
+    "beginnerFriendlyScore": 3,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "khuplu",
+    "name": "フプル",
+    "kana": "ふぷる",
+    "aliases": [
+      "チュヴァシ風肉パイ"
+    ],
+    "englishName": "Khuplu",
+    "originalName": "Хуплу",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "チュヴァシ共和国"
+      }
+    ],
+    "summary": "豚肉とじゃがいもを詰めた、チュヴァシの大きな祝祭パイ。",
+    "menuDescription": "円形の生地に肉、じゃがいも、玉ねぎや穀物を詰めて焼く。まず上の皮を外し、具と切った皮を合わせて食べる。",
+    "whatComesOut": [
+      "大きな丸い肉パイ",
+      "じゃがいもと肉の具"
+    ],
+    "tasteAndTexture": [
+      "肉汁を吸った底の皮",
+      "ほくほくのじゃがいも",
+      "香ばしい上皮"
+    ],
+    "orderAdvice": "大人数向けの祝い料理。温かいうちに分け合いたい。",
+    "similarItems": [
+      {
+        "id": "belish",
+        "name": "ベリシュ",
+        "difference": "フプルは豚肉も使うチュヴァシの祝いのパイ。ベリシュはムスリムのタタール料理で羊や牛を使う"
+      },
+      {
+        "id": "kurnik",
+        "name": "クールニク",
+        "difference": "フプルは肉とじゃがいもが中心。クールニクは鶏肉、卵、穀物を層にする"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://fedpress.ru/article/3458447"
+    ],
+    "tags": [
+      "ロシア料理",
+      "主菜",
+      "豚肉",
+      "野菜",
+      "小麦",
+      "焼き物",
+      "ジューシー",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "あっさり",
+      "魚介料理",
+      "甘いパイ"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "豚肉不可",
+      "こってり系が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 5,
+    "heavinessScore": 4,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/khuplu/1.webp"
+    ]
+  },
+  {
+    "id": "sagudai",
+    "name": "サグダイ",
+    "kana": "さぐだい",
+    "aliases": [
+      "シベリア風魚のマリネ"
+    ],
+    "englishName": "Sagudai",
+    "originalName": "Сагудай",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "シベリア"
+      }
+    ],
+    "summary": "生の魚を塩、油、玉ねぎで短時間あえる、シベリアの漁師の前菜。",
+    "menuDescription": "オームリやホワイトフィッシュの新鮮な身を切り、塩、こしょう、玉ねぎ、油、酢などで手早くあえる。バイカル湖周辺でも名物。",
+    "whatComesOut": [
+      "生魚の角切り",
+      "玉ねぎ",
+      "黒パンやじゃがいも"
+    ],
+    "tasteAndTexture": [
+      "とろりとした魚の脂",
+      "玉ねぎの辛み",
+      "軽い酸味"
+    ],
+    "orderAdvice": "刺身やポキが好きな人に。冷凍処理をしている信頼できる店で選びたい。",
+    "caution": "淡水魚の生食には寄生虫の危険がある。",
+    "similarItems": [
+      {
+        "id": "stroganina",
+        "name": "ストロガニーナ",
+        "difference": "サグダイは玉ねぎや油であえる。ストロガニーナは凍った魚を薄く削って食べる"
+      },
+      {
+        "id": "ceviche",
+        "name": "セビーチェ",
+        "difference": "サグダイは油と塩が中心で、酸で締める時間が短い"
+      }
+    ],
+    "relatedIds": [
+      "sturgeon"
+    ],
+    "source": [
+      "https://vkusvill.ru/media/journal/saguday-buuzy-varene-iz-shishek-chto-i-kak-eli-na-baykale.html",
+      "https://www.vokrugsveta.ru/articles/delikatesy-sibiri-i-dalnego-vostoka-4-tradicionnykh-recepta-id6159365/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "前菜",
+      "魚介",
+      "マリネ",
+      "生食",
+      "酸味",
+      "あっさり",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "加熱した料理",
+      "肉料理",
+      "クリーム煮"
+    ],
+    "avoidedBy": [
+      "魚介アレルギー",
+      "魚介が苦手",
+      "生が苦手",
+      "川魚が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 1,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sagudai/1.webp"
+    ]
+  },
+  {
+    "id": "indigirka-salad",
+    "name": "インディギルカ",
+    "kana": "いんでぃぎるか",
+    "aliases": [
+      "ヤクート風凍魚サラダ"
+    ],
+    "englishName": "Indigirka salad",
+    "originalName": "Салат «Индигирка»",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "サハ共和国"
+      }
+    ],
+    "summary": "凍ったままの白身魚を角切りにして玉ねぎとあえる、ヤクーツクの名物。",
+    "menuDescription": "チールなどの北方の魚を凍った状態で小さく切り、玉ねぎ、塩、こしょう、油を混ぜる。料理人インノケンチー・タルバホフが広めた現代の名物。",
+    "whatComesOut": [
+      "凍った魚の小さな角切り",
+      "玉ねぎと油"
+    ],
+    "tasteAndTexture": [
+      "舌で溶ける冷たい魚",
+      "しゃりっとした食感",
+      "玉ねぎの刺激"
+    ],
+    "orderAdvice": "溶ける前にすぐ食べる。ストロガニーナと並べて試すと違いが分かる。",
+    "caution": "生食のため寄生虫と鮮度管理に注意。",
+    "similarItems": [
+      {
+        "id": "stroganina",
+        "name": "ストロガニーナ",
+        "difference": "インディギルカは角切りにして玉ねぎと油であえる。ストロガニーナは薄く削って塩こしょうをつける"
+      },
+      {
+        "id": "sagudai",
+        "name": "サグダイ",
+        "difference": "インディギルカは凍ったまま食べる。サグダイは解けた身を短時間あえる"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://travelto.ru/blog/kakaya-eda-v-yakutii/",
+      "https://vkusvill.ru/media/journal/pishcha-s-dushoy-chto-i-kak-edyat-v-yakutii.html"
+    ],
+    "tags": [
+      "ロシア料理",
+      "サラダ",
+      "前菜",
+      "魚介",
+      "生食",
+      "あっさり",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "温かい料理",
+      "加熱した魚",
+      "こってり"
+    ],
+    "avoidedBy": [
+      "魚介アレルギー",
+      "魚介が苦手",
+      "生が苦手",
+      "川魚が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 1,
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/indigirka-salad/1.webp"
+    ]
+  },
+  {
+    "id": "raskolotka",
+    "name": "ラスコロトカ",
+    "kana": "らすころとか",
+    "aliases": [
+      "凍魚の砕き"
+    ],
+    "englishName": "Raskolotka",
+    "originalName": "Расколотка",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "シベリア"
+      }
+    ],
+    "summary": "カチカチに凍った魚を叩き割り、塩こしょうで食べる北の前菜。",
+    "menuDescription": "凍った川魚をハンマーや斧の背で叩き、砕けた身を塩とこしょうにつける。調理道具をほとんど使わない漁師の食べ方。",
+    "whatComesOut": [
+      "砕けた凍り魚の身",
+      "塩とこしょう"
+    ],
+    "tasteAndTexture": [
+      "氷のような歯ざわり",
+      "口で溶ける脂",
+      "澄んだ魚の味"
+    ],
+    "orderAdvice": "極寒地らしい体験。安全に処理した魚を出す店で少量から。",
+    "caution": "寄生虫と鋭い骨に注意。",
+    "similarItems": [
+      {
+        "id": "stroganina",
+        "name": "ストロガニーナ",
+        "difference": "ラスコロトカは凍った魚を叩いて不ぞろいに砕く。ストロガニーナは薄い削り節状にする"
+      },
+      {
+        "id": "indigirka-salad",
+        "name": "インディギルカ",
+        "difference": "ラスコロトカは味つけせず塩こしょうをつける。インディギルカは角切りを玉ねぎとあえる"
+      }
+    ],
+    "relatedIds": [
+      "vodka"
+    ],
+    "source": [
+      "https://experience.tripster.ru/articles/sibirskaya-kuhnya/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "前菜",
+      "魚介",
+      "生食",
+      "あっさり",
+      "郷土料理",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "温かい料理",
+      "加熱した魚",
+      "肉料理"
+    ],
+    "avoidedBy": [
+      "魚介アレルギー",
+      "魚介が苦手",
+      "生が苦手",
+      "川魚が苦手"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 1,
+    "spicinessScore": 0
+  },
+  {
+    "id": "kerchekh",
+    "name": "ケルチェフ",
+    "kana": "けるちぇふ",
+    "aliases": [
+      "ヤクート風ベリークリーム"
+    ],
+    "englishName": "Kyorchekh",
+    "originalName": "Кёрчэх",
+    "category": "デザート",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "サハ共和国"
+      }
+    ],
+    "summary": "泡立てたクリームにベリーを混ぜる、ヤクートのふわふわのデザート。",
+    "menuDescription": "濃い生クリームや牛乳を専用の棒で泡立て、コケモモやブルーベリーを加える。小さく凍らせて出すこともある。",
+    "whatComesOut": [
+      "ベリー入りの白いクリーム",
+      "北のベリー"
+    ],
+    "tasteAndTexture": [
+      "空気を含んだ軽いクリーム",
+      "ベリーの酸味",
+      "冷たい口どけ"
+    ],
+    "orderAdvice": "脂の多い肉や魚の後に最適。ヤクート料理初心者にも食べやすい。",
+    "similarItems": [
+      {
+        "id": "panna-cotta",
+        "name": "パンナコッタ",
+        "difference": "ケルチェフはゼラチンで固めず、泡立ててベリーを混ぜる"
+      },
+      {
+        "id": "kissel",
+        "name": "キセーリ",
+        "difference": "ケルチェフは乳のクリームが主役。キセーリは果汁をでんぷんで固める"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://travelto.ru/blog/kakaya-eda-v-yakutii/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "デザート",
+      "果物",
+      "ふわふわ",
+      "クリーミー",
+      "酸味",
+      "甘み",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "焼き菓子",
+      "塩味の料理",
+      "濃厚なチョコレート"
+    ],
+    "avoidedBy": [
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 5,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "salamat",
+    "name": "サラマト",
+    "kana": "さらまと",
+    "aliases": [
+      "サラマータ"
+    ],
+    "englishName": "Salamat",
+    "originalName": "Саламат",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "サハ共和国"
+      },
+      {
+        "country": "ロシア",
+        "locality": "ブリヤート"
+      }
+    ],
+    "summary": "スメタナやクリームに粉を入れて練った、脂の浮く熱い粥。",
+    "menuDescription": "濃い乳製品を温め、小麦粉などを加えて油分が分かれるまで混ぜる。ヤクートとブリヤートで親しまれる栄養豊かな料理。",
+    "whatComesOut": [
+      "とろりとした乳色の粥",
+      "表面に浮くバター"
+    ],
+    "tasteAndTexture": [
+      "焼けた乳の香ばしさ",
+      "濃厚な脂のこく",
+      "なめらかな粥状"
+    ],
+    "orderAdvice": "とても重いので数人で一皿がちょうどよい。黒パンを添えて。",
+    "similarItems": [
+      {
+        "id": "dzykka",
+        "name": "ジッカ",
+        "difference": "サラマトはスメタナやクリームと小麦粉が中心。ジッカは溶かしたチーズが主役"
+      },
+      {
+        "id": "mannaya-kasha",
+        "name": "マンナヤ・カーシャ",
+        "difference": "サラマトは塩味で脂が濃い。マンナヤ・カーシャは牛乳のやさしい朝食"
+      }
+    ],
+    "relatedIds": [
+      "smetana"
+    ],
+    "source": [
+      "https://travelto.ru/blog/kakaya-eda-v-yakutii/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "軽食",
+      "乳製品",
+      "小麦",
+      "煮込み",
+      "こってり",
+      "クリーミー",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "あっさり",
+      "肉料理",
+      "甘い料理"
+    ],
+    "avoidedBy": [
+      "乳製品不可",
+      "小麦アレルギー",
+      "こってり系が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 5,
+    "spicinessScore": 0
+  },
+  {
+    "id": "treska-v-tvoroge",
+    "name": "トレスカ・フ・トヴォーロゲ",
+    "kana": "とれすかふとゔぉーろげ",
+    "aliases": [
+      "ポモールのタラとチーズ焼き"
+    ],
+    "englishName": "Cod baked with tvorog",
+    "originalName": "Треска в твороге",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "アルハンゲリスク州"
+      }
+    ],
+    "summary": "白海沿岸の人々が作る、タラとトヴォーログの蒸し焼き。",
+    "menuDescription": "タラの身を酸味のあるフレッシュチーズと合わせて鍋やオーブンで加熱する。北ロシアのポモールの素朴な村料理として知られる。",
+    "whatComesOut": [
+      "白いタラの切り身",
+      "温かいトヴォーログ",
+      "玉ねぎやじゃがいも"
+    ],
+    "tasteAndTexture": [
+      "ふっくらした淡白な身",
+      "チーズの軽い酸味",
+      "乳のやさしいこく"
+    ],
+    "orderAdvice": "濃いソースが苦手な人に向く。北ロシアで魚料理に迷ったら選びたい。",
+    "similarItems": [
+      {
+        "id": "lohikeitto",
+        "name": "ロヒケイット",
+        "difference": "トレスカ・フ・トヴォーロゲは汁の少ないタラ料理。ロヒケイットはサーモンのクリームスープ"
+      },
+      {
+        "id": "gratin",
+        "name": "グラタン",
+        "difference": "トレスカ・フ・トヴォーロゲはとろけるチーズやベシャメルを使わず、フレッシュチーズの酸味で食べる"
+      }
+    ],
+    "relatedIds": [
+      "tvorog"
+    ],
+    "source": [
+      "https://tonkosti.ru/%D0%96%D1%83%D1%80%D0%BD%D0%B0%D0%BB/%D0%97%D0%B0%D0%B2%D1%82%D1%80%D0%B0%D0%BA_%D1%81%D1%8A%D0%B5%D1%88%D1%8C_%D1%81%D0%B0%D0%BC_%D0%B8_%D0%B4%D1%80%D1%83%D0%B3%D0%B8%D0%B5_%D0%B3%D0%B0%D1%81%D1%82%D1%80%D0%BE%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%8B_%D0%BF%D1%83%D1%82%D0%B5%D1%88%D0%B5%D1%81%D1%82%D0%B2%D1%83%D1%8E%D1%89%D0%B8%D0%BC_%D0%BF%D0%BE_%D0%9F%D0%BE%D0%BC%D0%BE%D1%80%D1%8C%D1%8E"
+    ],
+    "tags": [
+      "ロシア料理",
+      "主菜",
+      "魚介",
+      "チーズ",
+      "焼き物",
+      "あっさり",
+      "酸味",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "肉料理",
+      "こってり",
+      "辛い料理"
+    ],
+    "avoidedBy": [
+      "魚介アレルギー",
+      "魚介が苦手",
+      "乳製品不可"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 4,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "pyanse",
+    "name": "ピャンセ",
+    "kana": "ぴゃんせ",
+    "aliases": [
+      "ピャンセイ"
+    ],
+    "englishName": "Pyanse",
+    "originalName": "Пян-се",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア",
+        "locality": "サハリン州"
+      }
+    ],
+    "summary": "肉とキャベツを詰めた、サハリンの高麗人社会発の大きな蒸しまんじゅう。",
+    "menuDescription": "朝鮮半島の王饅頭（ワンマンドゥ）をもとに、1980年代初めにサハリンのホルムスクで生まれたとされる。ひき肉とキャベツを発酵生地で包んで蒸し、ウラジオストクの屋台の味としても定着した。",
+    "whatComesOut": [
+      "大きな白い蒸しまんじゅう",
+      "にんじんのあえ物やソース"
+    ],
+    "tasteAndTexture": [
+      "ふかふかの皮",
+      "キャベツの甘み",
+      "こしょうのきいた肉汁"
+    ],
+    "orderAdvice": "一つで軽い昼食になる。にんじんサラダのモルコフチャを添えると味が締まる。",
+    "similarItems": [
+      {
+        "id": "buuz",
+        "name": "ボーズ",
+        "difference": "ピャンセは発酵生地でキャベツが多い。ボーズは無発酵の皮で肉汁が中心"
+      },
+      {
+        "id": "piroshki",
+        "name": "ピロシキ",
+        "difference": "ピャンセは蒸して作る。ピロシキは焼くか揚げる"
+      }
+    ],
+    "relatedIds": [
+      "morkovcha"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Pyanse",
+      "https://eastrussia.ru/material/koreyskaya-kukhnya-na-dalnem-vostoke-puteshestvie-v-mir-vkusov-i-aromatov_/"
+    ],
+    "tags": [
+      "ロシア料理",
+      "軽食",
+      "豚肉",
+      "野菜",
+      "小麦",
+      "蒸し料理",
+      "ジューシー",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "揚げ物",
+      "魚介料理",
+      "甘いパン"
+    ],
+    "avoidedBy": [
+      "小麦アレルギー",
+      "豚肉不可",
+      "にんにくが苦手"
+    ],
+    "beginnerFriendlyScore": 5,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pyanse/1.webp",
+      "/images/dishes/pyanse/2.webp"
+    ]
+  },
+  {
+    "id": "russian-khe",
+    "name": "ヘー（高麗人の魚のあえ物）",
+    "kana": "へーこうらいじんのさかなのあえもの",
+    "aliases": [
+      "フェ",
+      "ヘ・イズ・ルィブィ"
+    ],
+    "englishName": "Khe",
+    "originalName": "Хе",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "ロシア"
+      },
+      {
+        "country": "ウズベキスタン"
+      }
+    ],
+    "summary": "生魚を酢と唐辛子、にんにくであえる、旧ソ連の高麗人料理。",
+    "menuDescription": "朝鮮半島のフェをもとに、川魚や白身を酢で締めて、玉ねぎ、にんじん、コリアンダー、唐辛子であえる。",
+    "whatComesOut": [
+      "酢で締めた魚の細切り",
+      "玉ねぎとにんじん"
+    ],
+    "tasteAndTexture": [
+      "酢の鋭い酸味",
+      "唐辛子とにんにく",
+      "締まった魚の歯ごたえ"
+    ],
+    "orderAdvice": "酸味と辛みが強く酒に合う。生魚が不安なら肉やなすの加熱版を探したい。",
+    "caution": "淡水魚は酢で締めても寄生虫の危険が残る。",
+    "similarItems": [
+      {
+        "id": "ceviche",
+        "name": "セビーチェ",
+        "difference": "ヘーは酢と唐辛子、コリアンダーであえる。セビーチェは柑橘の果汁を使う"
+      },
+      {
+        "id": "morkovcha",
+        "name": "モルコフチャ",
+        "difference": "ヘーは魚が主役。モルコフチャはにんじんだけで作るサラダ"
+      }
+    ],
+    "relatedIds": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Koryo-saram_cuisine"
+    ],
+    "tags": [
+      "ロシア料理",
+      "ウズベキスタン料理",
+      "前菜",
+      "魚介",
+      "マリネ",
+      "生食",
+      "ピリ辛",
+      "酸味"
+    ],
+    "reverseKeywords": [
+      "加熱した魚",
+      "甘い味",
+      "クリーミーな料理"
+    ],
+    "avoidedBy": [
+      "魚介アレルギー",
+      "魚介が苦手",
+      "生が苦手",
+      "辛いものが苦手",
+      "にんにくが苦手",
+      "酸味が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 1,
+    "spicinessScore": 3
   }
 ]
