@@ -363221,7 +363221,12 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/okroshka/1.webp",
+      "/images/dishes/okroshka/2.webp",
+      "/images/dishes/okroshka/3.webp"
+    ]
   },
   {
     "id": "svekolnik",
@@ -363436,7 +363441,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tyurya/1.webp"
+    ]
   },
   {
     "id": "rassolnik",
@@ -363512,7 +363520,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/rassolnik/1.webp",
+      "/images/dishes/rassolnik/2.webp"
+    ]
   },
   {
     "id": "kalya",
@@ -363647,7 +363659,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gribnoy-sup/1.webp"
+    ]
   },
   {
     "id": "shchavelevy-sup",
@@ -363723,7 +363738,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/shchavelevy-sup/1.webp",
+      "/images/dishes/shchavelevy-sup/2.webp"
+    ]
   },
   {
     "id": "gorokhovy-sup",
@@ -363938,7 +363957,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/zalivnoye/1.webp"
+    ]
   },
   {
     "id": "mimosa-salad",
@@ -364012,7 +364034,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mimosa-salad/1.webp"
+    ]
   },
   {
     "id": "krabovy-salat",
@@ -364084,7 +364109,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/krabovy-salat/1.webp"
+    ]
   },
   {
     "id": "forshmak",
@@ -364157,7 +364185,11 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/forshmak/1.webp",
+      "/images/dishes/forshmak/2.webp"
+    ]
   },
   {
     "id": "baklazhannaya-ikra",
@@ -364228,7 +364260,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/baklazhannaya-ikra/1.webp"
+    ]
   },
   {
     "id": "kabachkovaya-ikra",
@@ -364293,7 +364328,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kabachkovaya-ikra/1.webp"
+    ]
   },
   {
     "id": "salo",
@@ -364372,7 +364410,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/salo/1.webp"
+    ]
   },
   {
     "id": "solenye-ogurtsy",
@@ -364518,7 +364559,11 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/solenye-griby/1.webp",
+      "/images/dishes/solenye-griby/2.webp"
+    ]
   },
   {
     "id": "mochenye-yabloki",
@@ -364588,7 +364633,11 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mochenye-yabloki/1.webp",
+      "/images/dishes/mochenye-yabloki/2.webp"
+    ]
   },
   {
     "id": "buzhenina",
@@ -364732,7 +364781,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/morkovcha/1.webp",
+      "/images/dishes/morkovcha/2.webp"
+    ]
   },
   {
     "id": "zhulien",
@@ -365092,7 +365145,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/draniki/1.webp"
+    ]
   },
   {
     "id": "makarony-po-flotski",
@@ -365163,7 +365219,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/makarony-po-flotski/1.webp",
+      "/images/dishes/makarony-po-flotski/2.webp"
+    ]
   },
   {
     "id": "tvorozhnaya-zapekanka",
@@ -365236,7 +365296,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tvorozhnaya-zapekanka/1.webp"
+    ]
   },
   {
     "id": "guryevskaya-kasha",
@@ -365380,7 +365443,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mannaya-kasha/1.webp",
+      "/images/dishes/mannaya-kasha/2.webp"
+    ]
   },
   {
     "id": "myaso-po-frantsuzski",
@@ -365453,7 +365520,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/myaso-po-frantsuzski/1.webp"
+    ]
   },
   {
     "id": "veal-orlov",
@@ -365530,7 +365600,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/veal-orlov/1.webp"
+    ]
   },
   {
     "id": "kotlety",
@@ -365674,7 +365747,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tefteli/1.webp",
+      "/images/dishes/tefteli/2.webp"
+    ]
   },
   {
     "id": "lenivye-golubtsy",
@@ -365892,7 +365969,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kurnik/1.webp",
+      "/images/dishes/kurnik/2.webp"
+    ]
   },
   {
     "id": "rasstegai",
@@ -365965,7 +366046,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/rasstegai/1.webp",
+      "/images/dishes/rasstegai/2.webp"
+    ]
   },
   {
     "id": "vatrushka",
@@ -366034,7 +366119,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/vatrushka/1.webp",
+      "/images/dishes/vatrushka/2.webp"
+    ]
   },
   {
     "id": "shanga",
@@ -366106,7 +366195,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/shanga/1.webp",
+      "/images/dishes/shanga/2.webp"
+    ]
   },
   {
     "id": "kalitka",
@@ -366178,7 +366271,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kalitka/1.webp",
+      "/images/dishes/kalitka/2.webp"
+    ]
   },
   {
     "id": "rybnik",
@@ -366319,7 +366416,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/perepechi/1.webp",
+      "/images/dishes/perepechi/2.webp"
+    ]
   },
   {
     "id": "posikunchiki",
@@ -366393,7 +366494,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/posikunchiki/1.webp"
+    ]
   },
   {
     "id": "echpochmak",
@@ -366464,7 +366568,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/echpochmak/1.webp",
+      "/images/dishes/echpochmak/2.webp"
+    ]
   },
   {
     "id": "chak-chak",
@@ -366534,7 +366642,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chak-chak/1.webp"
+    ]
   },
   {
     "id": "kystyby",
@@ -366603,7 +366714,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kystyby/1.webp",
+      "/images/dishes/kystyby/2.webp"
+    ]
   },
   {
     "id": "gubadia",
@@ -366815,7 +366930,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/azu/1.webp"
+    ]
   },
   {
     "id": "talkysh-kaleve",
@@ -366954,7 +367072,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kulich/1.webp",
+      "/images/dishes/kulich/2.webp"
+    ]
   },
   {
     "id": "paskha",
@@ -367030,7 +367152,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/paskha/1.webp",
+      "/images/dishes/paskha/2.webp"
+    ]
   },
   {
     "id": "tulsky-pryanik",
@@ -367101,7 +367227,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tulsky-pryanik/1.webp",
+      "/images/dishes/tulsky-pryanik/2.webp"
+    ]
   },
   {
     "id": "gorodetsky-pryanik",
@@ -367169,7 +367299,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gorodetsky-pryanik/1.webp"
+    ]
   },
   {
     "id": "kozuli",
@@ -367238,7 +367371,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kozuli/1.webp",
+      "/images/dishes/kozuli/2.webp"
+    ]
   },
   {
     "id": "zhavoronki",
@@ -367303,7 +367440,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/zhavoronki/1.webp"
+    ]
   },
   {
     "id": "oladyi",
@@ -367375,7 +367515,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/oladyi/1.webp",
+      "/images/dishes/oladyi/2.webp"
+    ]
   },
   {
     "id": "borodinsky-bread",
@@ -367447,7 +367591,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/borodinsky-bread/1.webp"
+    ]
   },
   {
     "id": "kalach",
@@ -367581,7 +367728,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/karavai/1.webp"
+    ]
   },
   {
     "id": "bublik",
@@ -367645,7 +367795,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bublik/1.webp"
+    ]
   },
   {
     "id": "baranka",
@@ -367708,7 +367861,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/baranka/1.webp"
+    ]
   },
   {
     "id": "sushka",
@@ -367775,7 +367931,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sushka/1.webp"
+    ]
   },
   {
     "id": "khvorost",
@@ -367845,7 +368004,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/khvorost/1.webp"
+    ]
   },
   {
     "id": "zefir",
@@ -367987,7 +368149,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pastila/1.webp",
+      "/images/dishes/pastila/2.webp"
+    ]
   },
   {
     "id": "napoleon-cake",
@@ -368059,7 +368225,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/napoleon-cake/1.webp"
+    ]
   },
   {
     "id": "ptichye-moloko",
@@ -368130,7 +368299,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ptichye-moloko/1.webp"
+    ]
   },
   {
     "id": "praga-cake",
@@ -368203,7 +368375,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/praga-cake/1.webp",
+      "/images/dishes/praga-cake/2.webp"
+    ]
   },
   {
     "id": "muraveynik",
@@ -368415,7 +368591,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/leningradsky-cake/1.webp",
+      "/images/dishes/leningradsky-cake/2.webp"
+    ]
   },
   {
     "id": "kartoshka-pastry",
@@ -368486,7 +368666,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kartoshka-pastry/1.webp",
+      "/images/dishes/kartoshka-pastry/2.webp"
+    ]
   },
   {
     "id": "sharlotka",
@@ -368623,7 +368807,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tsvetaevsky-pirog/1.webp"
+    ]
   },
   {
     "id": "moskovskaya-plyushka",
@@ -368693,7 +368880,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/moskovskaya-plyushka/1.webp"
+    ]
   },
   {
     "id": "varenye",
@@ -368761,7 +368951,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/varenye/1.webp",
+      "/images/dishes/varenye/2.webp"
+    ]
   },
   {
     "id": "kissel",
@@ -368828,7 +369022,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kissel/1.webp"
+    ]
   },
   {
     "id": "kulaga",
@@ -368957,7 +369154,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mors/1.webp"
+    ]
   },
   {
     "id": "kompot",
@@ -369019,7 +369219,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kompot/1.webp"
+    ]
   },
   {
     "id": "kefir",
@@ -369091,7 +369294,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kefir/1.webp",
+      "/images/dishes/kefir/2.webp"
+    ]
   },
   {
     "id": "ryazhenka",
@@ -369159,7 +369366,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ryazhenka/1.webp",
+      "/images/dishes/ryazhenka/2.webp"
+    ]
   },
   {
     "id": "varenets",
@@ -369226,7 +369437,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/varenets/1.webp"
+    ]
   },
   {
     "id": "prostokvasha",
@@ -369360,7 +369574,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/medovukha/1.webp",
+      "/images/dishes/medovukha/2.webp"
+    ]
   },
   {
     "id": "ivan-chai",
@@ -369424,7 +369642,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ivan-chai/1.webp"
+    ]
   },
   {
     "id": "baikal-drink",
@@ -369556,7 +369777,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tarkhun/1.webp"
+    ]
   },
   {
     "id": "khrenovukha",
@@ -369625,7 +369849,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/khrenovukha/1.webp"
+    ]
   },
   {
     "id": "tvorog",
@@ -369696,7 +369923,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tvorog/1.webp"
+    ]
   },
   {
     "id": "adygeysky-syr",
@@ -369767,7 +369997,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/adygeysky-syr/1.webp",
+      "/images/dishes/adygeysky-syr/2.webp"
+    ]
   },
   {
     "id": "khalyuzhi",
@@ -369840,7 +370074,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/khalyuzhi/1.webp"
+    ]
   },
   {
     "id": "doktorskaya-kolbasa",
@@ -369912,7 +370149,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/doktorskaya-kolbasa/1.webp"
+    ]
   },
   {
     "id": "sosiska-v-teste",
@@ -369979,7 +370219,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sosiska-v-teste/1.webp"
+    ]
   },
   {
     "id": "osetinsky-pirog",
@@ -370052,7 +370295,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/osetinsky-pirog/1.webp",
+      "/images/dishes/osetinsky-pirog/2.webp"
+    ]
   },
   {
     "id": "khychin",
@@ -370123,7 +370370,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/khychin/1.webp",
+      "/images/dishes/khychin/2.webp"
+    ]
   },
   {
     "id": "chudu",
@@ -370191,7 +370442,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chudu/1.webp",
+      "/images/dishes/chudu/2.webp"
+    ]
   },
   {
     "id": "khinkal",
@@ -370263,7 +370518,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/khinkal/1.webp"
+    ]
   },
   {
     "id": "kurze",
@@ -370336,7 +370594,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kurze/1.webp"
+    ]
   },
   {
     "id": "zhizhig-galnash",
@@ -370409,7 +370670,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/zhizhig-galnash/1.webp"
+    ]
   },
   {
     "id": "dzykka",
@@ -370550,7 +370814,11 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kalmytsky-chai/1.webp",
+      "/images/dishes/kalmytsky-chai/2.webp"
+    ]
   },
   {
     "id": "beriki",
@@ -370619,7 +370887,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/beriki/1.webp"
+    ]
   },
   {
     "id": "podkogylyo",
@@ -370833,7 +371104,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/khuplu/1.webp"
+    ]
   },
   {
     "id": "sagudai",
@@ -370908,7 +371182,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sagudai/1.webp"
+    ]
   },
   {
     "id": "indigirka-salad",
@@ -370979,7 +371256,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/indigirka-salad/1.webp"
+    ]
   },
   {
     "id": "raskolotka",
@@ -371337,7 +371617,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pyanse/1.webp",
+      "/images/dishes/pyanse/2.webp"
+    ]
   },
   {
     "id": "russian-khe",
