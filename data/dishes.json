@@ -376661,7 +376661,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/flammekueche/1.webp",
+      "/images/dishes/flammekueche/2.webp"
+    ]
   },
   {
     "id": "baeckeoffe",
@@ -376740,7 +376744,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/baeckeoffe/1.webp",
+      "/images/dishes/baeckeoffe/2.webp"
+    ]
   },
   {
     "id": "kouglof",
@@ -376817,7 +376825,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/kouglof/1.webp",
+      "/images/dishes/kouglof/2.webp"
+    ]
   },
   {
     "id": "kouign-amann",
@@ -376893,7 +376905,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/kouign-amann/1.webp"
+    ]
   },
   {
     "id": "far-breton",
@@ -377043,7 +377058,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/gateau-breton/1.webp"
+    ]
   },
   {
     "id": "kig-ha-farz",
@@ -377193,7 +377211,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/cotriade/1.webp",
+      "/images/dishes/cotriade/2.webp"
+    ]
   },
   {
     "id": "galette-saucisse",
@@ -377265,7 +377287,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/galette-saucisse/1.webp"
+    ]
   },
   {
     "id": "gateau-basque",
@@ -377413,7 +377438,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/axoa/1.webp",
+      "/images/dishes/axoa/2.webp"
+    ]
   },
   {
     "id": "ttoro",
@@ -377489,7 +377518,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/ttoro/1.webp"
+    ]
   },
   {
     "id": "poulet-basquaise",
@@ -377565,7 +377597,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 3,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/poulet-basquaise/1.webp"
+    ]
   },
   {
     "id": "confit-de-canard",
@@ -377641,7 +377676,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/confit-de-canard/1.webp"
+    ]
   },
   {
     "id": "pommes-sarladaises",
@@ -377714,7 +377752,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/pommes-sarladaises/1.webp"
+    ]
   },
   {
     "id": "salade-landaise",
@@ -377789,7 +377830,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/salade-landaise/1.webp"
+    ]
   },
   {
     "id": "tourin",
@@ -377865,7 +377909,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/tourin/1.webp"
+    ]
   },
   {
     "id": "pastis-landais",
@@ -378014,7 +378061,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pastis-gascon/1.webp"
+    ]
   },
   {
     "id": "truffade",
@@ -378085,7 +378135,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/truffade/1.webp"
+    ]
   },
   {
     "id": "pounti",
@@ -378160,7 +378213,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/pounti/1.webp"
+    ]
   },
   {
     "id": "tripoux",
@@ -378237,7 +378293,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/tripoux/1.webp"
+    ]
   },
   {
     "id": "pate-aux-pommes-de-terre",
@@ -378468,7 +378527,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/flaugnarde/1.webp"
+    ]
   },
   {
     "id": "potee-auvergnate",
@@ -378764,7 +378826,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/petit-sale-aux-lentilles/1.webp",
+      "/images/dishes/petit-sale-aux-lentilles/2.webp"
+    ]
   },
   {
     "id": "gratin-dauphinois",
@@ -378839,7 +378905,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/gratin-dauphinois/1.webp"
+    ]
   },
   {
     "id": "ravioles-du-dauphine",
@@ -378915,7 +378984,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/ravioles-du-dauphine/1.webp"
+    ]
   },
   {
     "id": "diots",
@@ -378990,7 +379062,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/diots/1.webp"
+    ]
   },
   {
     "id": "farcon",
@@ -379142,7 +379217,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/gateau-de-savoie/1.webp"
+    ]
   },
   {
     "id": "matefaim",
@@ -379297,7 +379375,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/cervelle-de-canut/1.webp",
+      "/images/dishes/cervelle-de-canut/2.webp"
+    ]
   },
   {
     "id": "tablier-de-sapeur",
@@ -379376,7 +379458,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/tablier-de-sapeur/1.webp"
+    ]
   },
   {
     "id": "rosette-de-lyon",
@@ -379451,7 +379536,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/rosette-de-lyon/1.webp",
+      "/images/dishes/rosette-de-lyon/2.webp"
+    ]
   },
   {
     "id": "salade-lyonnaise",
@@ -379528,7 +379617,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/salade-lyonnaise/1.webp"
+    ]
   },
   {
     "id": "bugnes",
@@ -379604,7 +379696,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/bugnes/1.webp"
+    ]
   },
   {
     "id": "tarte-aux-pralines",
@@ -379680,7 +379775,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/tarte-aux-pralines/1.webp"
+    ]
   },
   {
     "id": "poulet-de-bresse",
@@ -379753,7 +379851,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/poulet-de-bresse/1.webp",
+      "/images/dishes/poulet-de-bresse/2.webp"
+    ]
   },
   {
     "id": "oeufs-en-meurette",
@@ -379831,7 +379933,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/oeufs-en-meurette/1.webp",
+      "/images/dishes/oeufs-en-meurette/2.webp"
+    ]
   },
   {
     "id": "jambon-persille",
@@ -379908,7 +380014,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/jambon-persille/1.webp"
+    ]
   },
   {
     "id": "pochouse",
@@ -380067,7 +380176,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pain-d-epices/1.webp"
+    ]
   },
   {
     "id": "saucisse-de-morteau",
@@ -380141,7 +380253,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/saucisse-de-morteau/1.webp"
+    ]
   },
   {
     "id": "saucisse-de-montbeliard",
@@ -380214,7 +380329,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/saucisse-de-montbeliard/1.webp"
+    ]
   },
   {
     "id": "coq-au-vin-jaune",
@@ -380367,7 +380485,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/croute-aux-morilles/1.webp"
+    ]
   },
   {
     "id": "bouchee-a-la-reine",
@@ -380520,7 +380641,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pate-lorrain/1.webp"
+    ]
   },
   {
     "id": "bergamote-de-nancy",
@@ -380589,7 +380713,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/bergamote-de-nancy/1.webp"
+    ]
   },
   {
     "id": "baba-au-rhum",
@@ -380670,7 +380797,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/baba-au-rhum/1.webp"
+    ]
   },
   {
     "id": "potjevleesch",
@@ -380747,7 +380877,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/potjevleesch/1.webp",
+      "/images/dishes/potjevleesch/2.webp"
+    ]
   },
   {
     "id": "ficelle-picarde",
@@ -380899,7 +381033,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/flamiche/1.webp"
+    ]
   },
   {
     "id": "welsh",
@@ -381053,7 +381190,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/tarte-au-sucre/1.webp",
+      "/images/dishes/tarte-au-sucre/2.webp"
+    ]
   },
   {
     "id": "tarte-au-maroilles",
@@ -381128,7 +381269,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/tarte-au-maroilles/1.webp"
+    ]
   },
   {
     "id": "chicons-au-gratin",
@@ -381205,7 +381349,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/chicons-au-gratin/1.webp"
+    ]
   },
   {
     "id": "gateau-battu",
@@ -381355,7 +381502,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/tripes-a-la-mode-de-caen/1.webp"
+    ]
   },
   {
     "id": "teurgoule",
@@ -381427,7 +381577,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/teurgoule/1.webp"
+    ]
   },
   {
     "id": "andouille-de-vire",
@@ -381500,7 +381653,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/andouille-de-vire/1.webp"
+    ]
   },
   {
     "id": "andouille-de-guemene",
@@ -381573,7 +381729,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/andouille-de-guemene/1.webp"
+    ]
   },
   {
     "id": "marmite-dieppoise",
@@ -381803,7 +381962,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/canard-a-la-rouennaise/1.webp"
+    ]
   },
   {
     "id": "tarte-normande",
@@ -381880,7 +382042,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/tarte-normande/1.webp"
+    ]
   },
   {
     "id": "poulet-vallee-d-auge",
@@ -382030,7 +382195,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/tarte-tatin/1.webp",
+      "/images/dishes/tarte-tatin/2.webp"
+    ]
   },
   {
     "id": "tarte-aux-pommes",
@@ -382104,7 +382273,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/tarte-aux-pommes/1.webp"
+    ]
   },
   {
     "id": "paris-brest",
@@ -382180,7 +382352,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/paris-brest/1.webp"
+    ]
   },
   {
     "id": "saint-honore",
@@ -382256,7 +382431,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/saint-honore/1.webp"
+    ]
   },
   {
     "id": "opera-cake",
@@ -382333,7 +382511,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/opera-cake/1.webp"
+    ]
   },
   {
     "id": "mille-feuille",
@@ -382407,7 +382588,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/mille-feuille/1.webp",
+      "/images/dishes/mille-feuille/2.webp"
+    ]
   },
   {
     "id": "religieuse",
@@ -382482,7 +382667,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/religieuse/1.webp"
+    ]
   },
   {
     "id": "croquembouche",
@@ -382633,7 +382821,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/oeufs-a-la-neige/1.webp"
+    ]
   },
   {
     "id": "profiterole",
@@ -382706,7 +382897,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/profiterole/1.webp",
+      "/images/dishes/profiterole/2.webp"
+    ]
   },
   {
     "id": "charlotte",
@@ -382782,7 +382977,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/charlotte/1.webp"
+    ]
   },
   {
     "id": "peche-melba",
@@ -382855,7 +383053,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/peche-melba/1.webp"
+    ]
   },
   {
     "id": "poire-belle-helene",
@@ -382928,7 +383129,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/poire-belle-helene/1.webp"
+    ]
   },
   {
     "id": "crepe-suzette",
@@ -383003,7 +383207,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/crepe-suzette/1.webp"
+    ]
   },
   {
     "id": "mont-blanc",
@@ -383078,7 +383285,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/mont-blanc/1.webp"
+    ]
   },
   {
     "id": "fraisier",
@@ -383154,7 +383364,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/fraisier/1.webp"
+    ]
   },
   {
     "id": "tarte-au-citron",
@@ -383229,7 +383442,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/tarte-au-citron/1.webp"
+    ]
   },
   {
     "id": "tarte-bourdaloue",
@@ -383452,7 +383668,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/mousse-au-chocolat/1.webp",
+      "/images/dishes/mousse-au-chocolat/2.webp"
+    ]
   },
   {
     "id": "marquise-au-chocolat",
@@ -383526,7 +383746,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/marquise-au-chocolat/1.webp"
+    ]
   },
   {
     "id": "dacquoise",
@@ -383601,7 +383824,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/dacquoise/1.webp"
+    ]
   },
   {
     "id": "vacherin-glace",
@@ -383756,7 +383982,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/omelette-norvegienne/1.webp",
+      "/images/dishes/omelette-norvegienne/2.webp"
+    ]
   },
   {
     "id": "pithiviers",
@@ -383904,7 +384134,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/calisson/1.webp",
+      "/images/dishes/calisson/2.webp"
+    ]
   },
   {
     "id": "nougat-de-montelimar",
@@ -383979,7 +384213,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/nougat-de-montelimar/1.webp"
+    ]
   },
   {
     "id": "navette-de-marseille",
@@ -384049,7 +384286,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/navette-de-marseille/1.webp"
+    ]
   },
   {
     "id": "tarte-tropezienne",
@@ -384124,7 +384364,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/tarte-tropezienne/1.webp"
+    ]
   },
   {
     "id": "pissaladiere",
@@ -384269,7 +384512,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/socca/1.webp",
+      "/images/dishes/socca/2.webp"
+    ]
   },
   {
     "id": "pan-bagnat",
@@ -384346,7 +384593,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pan-bagnat/1.webp"
+    ]
   },
   {
     "id": "panisse",
@@ -384419,7 +384669,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/panisse/1.webp"
+    ]
   },
   {
     "id": "fougasse",
@@ -384492,7 +384745,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/fougasse/1.webp",
+      "/images/dishes/fougasse/2.webp"
+    ]
   },
   {
     "id": "anchoiade",
@@ -384567,7 +384824,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/anchoiade/1.webp"
+    ]
   },
   {
     "id": "soupe-au-pistou",
@@ -384644,7 +384904,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/soupe-au-pistou/1.webp"
+    ]
   },
   {
     "id": "tian",
@@ -384716,7 +384979,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/tian/1.webp",
+      "/images/dishes/tian/2.webp"
+    ]
   },
   {
     "id": "gardianne-de-taureau",
@@ -384790,7 +385057,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/gardianne-de-taureau/1.webp"
+    ]
   },
   {
     "id": "pieds-et-paquets",
@@ -384868,7 +385138,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pieds-et-paquets/1.webp"
+    ]
   },
   {
     "id": "artichauts-a-la-barigoule",
@@ -385014,7 +385287,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/papeton-d-aubergines/1.webp"
+    ]
   },
   {
     "id": "tielle",
@@ -385089,7 +385365,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/tielle/1.webp"
+    ]
   },
   {
     "id": "petit-pate-de-pezenas",
@@ -385160,7 +385439,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/petit-pate-de-pezenas/1.webp"
+    ]
   },
   {
     "id": "cargolade",
@@ -385313,7 +385595,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/estofinado/1.webp"
+    ]
   },
   {
     "id": "figatellu",
@@ -385389,7 +385674,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/figatellu/1.webp"
+    ]
   },
   {
     "id": "fiadone",
@@ -385773,7 +386061,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/blaff/1.webp"
+    ]
   },
   {
     "id": "accras-de-morue",
@@ -385935,7 +386226,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 3
+    "spicinessScore": 3,
+    "images": [
+      "/images/dishes/boudin-creole/1.webp"
+    ]
   },
   {
     "id": "bouillon-d-awara",
@@ -386013,7 +386307,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/bouillon-d-awara/1.webp"
+    ]
   },
   {
     "id": "bougna",
@@ -386231,7 +386528,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/bokit/1.webp"
+    ]
   },
   {
     "id": "gigot-d-agneau",
@@ -386305,7 +386605,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/gigot-d-agneau/1.webp"
+    ]
   },
   {
     "id": "souris-d-agneau",
@@ -386378,7 +386681,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/souris-d-agneau/1.webp"
+    ]
   },
   {
     "id": "boeuf-miroton",
@@ -386453,7 +386759,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/boeuf-miroton/1.webp"
+    ]
   },
   {
     "id": "boeuf-a-la-mode",
@@ -386604,7 +386913,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/tete-de-veau/1.webp"
+    ]
   },
   {
     "id": "poule-au-pot",
@@ -386760,7 +387072,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/poulet-chasseur/1.webp"
+    ]
   },
   {
     "id": "poulet-a-l-estragon",
@@ -386834,7 +387149,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/poulet-a-l-estragon/1.webp"
+    ]
   },
   {
     "id": "pate-en-croute",
@@ -387214,7 +387532,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/oeuf-mayonnaise/1.webp"
+    ]
   },
   {
     "id": "oeufs-mimosa",
@@ -387284,7 +387605,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/oeufs-mimosa/1.webp"
+    ]
   },
   {
     "id": "carottes-rapees",
@@ -387356,7 +387680,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/carottes-rapees/1.webp"
+    ]
   },
   {
     "id": "soupe-aux-truffes-vge",
@@ -387436,7 +387763,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/soupe-aux-truffes-vge/1.webp"
+    ]
   },
   {
     "id": "pommes-anna",
@@ -387508,7 +387838,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pommes-anna/1.webp"
+    ]
   },
   {
     "id": "pommes-dauphine",
@@ -387654,7 +387987,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pommes-duchesse/1.webp"
+    ]
   },
   {
     "id": "pommes-soufflees",
@@ -387723,7 +388059,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pommes-soufflees/1.webp"
+    ]
   },
   {
     "id": "souffle-au-fromage",
@@ -387875,7 +388214,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/jambon-beurre/1.webp"
+    ]
   },
   {
     "id": "saumon-a-l-oseille",
@@ -388029,7 +388371,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/raie-au-beurre-noir/1.webp"
+    ]
   },
   {
     "id": "salade-de-chevre-chaud",
@@ -388255,7 +388600,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/mogettes/1.webp",
+      "/images/dishes/mogettes/2.webp"
+    ]
   },
   {
     "id": "prefou",
@@ -388331,7 +388680,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/prefou/1.webp"
+    ]
   },
   {
     "id": "tourteau-fromage",
@@ -388479,7 +388831,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/jambon-de-bayonne/1.webp"
+    ]
   },
   {
     "id": "fouee",
@@ -388707,7 +389062,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/farci-poitevin/1.webp"
+    ]
   },
   {
     "id": "chaudree",
@@ -388785,7 +389143,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/chaudree/1.webp"
+    ]
   },
   {
     "id": "gateau-nantais",
@@ -388860,7 +389221,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/gateau-nantais/1.webp",
+      "/images/dishes/gateau-nantais/2.webp"
+    ]
   },
   {
     "id": "fenetra",
@@ -389078,7 +389443,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pompe-a-l-huile/1.webp"
+    ]
   },
   {
     "id": "chouquette",
@@ -389148,7 +389516,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/chouquette/1.webp"
+    ]
   },
   {
     "id": "pain-au-chocolat",
@@ -389222,7 +389593,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pain-au-chocolat/1.webp"
+    ]
   },
   {
     "id": "pain-aux-raisins",
@@ -389296,7 +389670,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pain-aux-raisins/1.webp",
+      "/images/dishes/pain-aux-raisins/2.webp"
+    ]
   },
   {
     "id": "chausson-aux-pommes",
@@ -389371,7 +389749,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/chausson-aux-pommes/1.webp"
+    ]
   },
   {
     "id": "palmier",
@@ -389444,7 +389825,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/palmier/1.webp"
+    ]
   },
   {
     "id": "sable-normand",
@@ -389591,7 +389975,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/petit-beurre/1.webp"
+    ]
   },
   {
     "id": "pate-de-fruits",
@@ -389660,7 +390047,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pate-de-fruits/1.webp"
+    ]
   },
   {
     "id": "guimauve",
@@ -389729,7 +390119,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/guimauve/1.webp"
+    ]
   },
   {
     "id": "crepe-dentelle",
@@ -389951,7 +390344,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/biscuit-rose-de-reims/1.webp"
+    ]
   },
   {
     "id": "pet-de-nonne",
@@ -390099,7 +390495,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pots-de-creme/1.webp"
+    ]
   },
   {
     "id": "pastis",
@@ -390170,7 +390569,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pastis/1.webp",
+      "/images/dishes/pastis/2.webp"
+    ]
   },
   {
     "id": "kir",
@@ -390240,7 +390643,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/kir/1.webp",
+      "/images/dishes/kir/2.webp"
+    ]
   },
   {
     "id": "creme-de-cassis",
@@ -390310,7 +390717,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/creme-de-cassis/1.webp",
+      "/images/dishes/creme-de-cassis/2.webp"
+    ]
   },
   {
     "id": "armagnac",
@@ -390379,7 +390790,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/armagnac/1.webp",
+      "/images/dishes/armagnac/2.webp"
+    ]
   },
   {
     "id": "chartreuse",
@@ -390448,7 +390863,11 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/chartreuse/1.webp",
+      "/images/dishes/chartreuse/2.webp"
+    ]
   },
   {
     "id": "absinthe",
@@ -390518,6 +390937,9 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/absinthe/1.webp"
+    ]
   }
 ]
