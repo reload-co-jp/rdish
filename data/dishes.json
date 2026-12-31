@@ -377985,7 +377985,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pastis-landais/1.webp"
+    ]
   },
   {
     "id": "pastis-gascon",
@@ -378372,7 +378375,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pate-aux-pommes-de-terre/1.webp"
+    ]
   },
   {
     "id": "clafoutis",
@@ -378448,7 +378454,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/clafoutis/1.webp"
+    ]
   },
   {
     "id": "flaugnarde",
@@ -387459,7 +387468,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/vol-au-vent/1.webp"
+    ]
   },
   {
     "id": "oeuf-mayonnaise",

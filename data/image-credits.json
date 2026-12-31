@@ -8300,5 +8300,33 @@
     "license": "CC BY-SA 2.5",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Absinthe-glass.jpg"
+  },
+  "/images/dishes/pastis-landais/1.webp": {
+    "title": "Pastis landais.jpg",
+    "author": "不明",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pastis_landais.jpg"
+  },
+  "/images/dishes/pate-aux-pommes-de-terre/1.webp": {
+    "title": "Pâté de pommes de terre.JPG",
+    "author": "Babsy",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:P%C3%A2t%C3%A9_de_pommes_de_terre.JPG"
+  },
+  "/images/dishes/clafoutis/1.webp": {
+    "title": "Cherry clafoutis at Vivat Bacchus, London Bridge, London.jpg",
+    "author": "Ewan Munro",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cherry_clafoutis_at_Vivat_Bacchus,_London_Bridge,_London.jpg"
+  },
+  "/images/dishes/vol-au-vent/1.webp": {
+    "title": "Seafood Vol-au-vent.jpg",
+    "author": "Richard N Horne",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seafood_Vol-au-vent.jpg"
   }
 }
