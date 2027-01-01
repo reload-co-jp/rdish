@@ -454343,6 +454343,9 @@
     "source": [
       "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/narimiso.html"
     ],
+    "images": [
+      "/images/dishes/nari-miso/1.webp"
+    ],
     "tags": [
       "九州",
       "日本料理",
@@ -454427,6 +454430,11 @@
       "https://en.wikipedia.org/wiki/Cassava",
       "https://www.fao.org/4/T0554E/T0554E06.htm"
     ],
+    "images": [
+      "/images/dishes/cassava/1.webp",
+      "/images/dishes/cassava/2.webp",
+      "/images/dishes/cassava/3.webp"
+    ],
     "tags": [
       "南米料理",
       "アフリカ料理",
@@ -454506,6 +454514,10 @@
     "source": [
       "https://en.wikipedia.org/wiki/Chu%C3%B1o",
       "https://www.npr.org/sections/thesalt/2017/11/28/564866619/the-ancient-andean-tradition-of-eating-clay-may-have-helped-to-protect-health"
+    ],
+    "images": [
+      "/images/dishes/chuno/1.webp",
+      "/images/dishes/chuno/2.webp"
     ],
     "tags": [
       "ペルー料理",
@@ -454716,6 +454728,11 @@
       "https://www.maff.go.jp/j/syouan/nouan/rinsanbutsu/sugihira_take.html",
       "https://www.mhlw.go.jp/topics/syokuchu/poison/kinoko_04.html"
     ],
+    "images": [
+      "/images/dishes/sugihiratake/1.webp",
+      "/images/dishes/sugihiratake/2.webp",
+      "/images/dishes/sugihiratake/3.webp"
+    ],
     "tags": [
       "きのこ"
     ],
@@ -454765,6 +454782,11 @@
     "source": [
       "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%8B%E3%83%86%E3%83%B3%E3%82%B0%E3%82%BF%E3%82%B1"
     ],
+    "images": [
+      "/images/dishes/beni-tengutake/1.webp",
+      "/images/dishes/beni-tengutake/2.webp",
+      "/images/dishes/beni-tengutake/3.webp"
+    ],
     "tags": [
       "きのこ"
     ],
@@ -454813,6 +454835,11 @@
     "source": [
       "https://www.ruokavirasto.fi/en/themes/risk-assessment/risk-assessment-news/news-about-risk-assessment/report-nearly-one-fifth-of-toxin-remains-in-false-morels-despite-boiling-recommendation/",
       "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A3%E3%82%B0%E3%83%9E%E3%82%A2%E3%83%9F%E3%82%AC%E3%82%B5%E3%82%BF%E3%82%B1"
+    ],
+    "images": [
+      "/images/dishes/shaguma-amigasatake/1.webp",
+      "/images/dishes/shaguma-amigasatake/2.webp",
+      "/images/dishes/shaguma-amigasatake/3.webp"
     ],
     "tags": [
       "きのこ"

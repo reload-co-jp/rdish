@@ -457,7 +457,7 @@ export const DishDetail: FC<Props> = ({ dish, allDishes, updatedAt }) => {
           <div style={{ minWidth: 0 }}>
             <Photo
               src={mainImage}
-              alt={`${dish.name}の料理写真`}
+              alt={`${dish.name}の${dish.doNotEat ? "写真" : "料理写真"}`}
               sizes="(max-width: 48rem) 100vw, 32rem"
               priority
             />
@@ -474,7 +474,7 @@ export const DishDetail: FC<Props> = ({ dish, allDishes, updatedAt }) => {
                   <Photo
                     key={src}
                     src={src}
-                    alt={`${dish.name}の料理写真 ${i + 2}`}
+                    alt={`${dish.name}の${dish.doNotEat ? "写真" : "料理写真"} ${i + 2}`}
                     sizes="(max-width: 48rem) 33vw, 11rem"
                   />
                 ))}

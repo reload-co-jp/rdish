@@ -38,7 +38,7 @@ const cover = coverArticle && articleCover(coverArticle)
 
 const newEntries = [...allDishes]
   .reverse()
-  .filter((d) => d.images?.length)
+  .filter((d) => d.images?.length && !d.doNotEat)
   .slice(0, 9)
 
 // 各特集グループの先頭を1件ずつ（写真は掲載料理から）
