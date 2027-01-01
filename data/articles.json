@@ -39165,6 +39165,7 @@
           },
           {
             "heading": "ナリ味噌",
+            "dishId": "nari-miso",
             "properties": [
               {
                 "label": "国・地域",
@@ -39194,6 +39195,7 @@
         "dishes": [
           {
             "heading": "キャッサバ粉",
+            "dishId": "cassava",
             "properties": [
               {
                 "label": "国・地域",
@@ -39271,6 +39273,7 @@
         "dishes": [
           {
             "heading": "チューニョ",
+            "dishId": "chuno",
             "properties": [
               {
                 "label": "国・地域",
@@ -39294,6 +39297,7 @@
           },
           {
             "heading": "チャコ（食べる粘土）",
+            "dishId": "chaco-clay",
             "properties": [
               {
                 "label": "国・地域",
@@ -39347,6 +39351,7 @@
         "dishes": [
           {
             "heading": "ふぐの子のぬか漬け",
+            "dishId": "fugunoko-nukazuke-ishikawa",
             "properties": [
               {
                 "label": "国・地域",
@@ -39899,6 +39904,7 @@
       },
       {
         "name": "ナリ味噌",
+        "dishId": "nari-miso",
         "region": "日本（奄美大島・徳之島）",
         "details": [
           {
@@ -39913,6 +39919,7 @@
       },
       {
         "name": "キャッサバ粉",
+        "dishId": "cassava",
         "region": "南米・カリブ海地域",
         "details": [
           {
@@ -39957,6 +39964,7 @@
       },
       {
         "name": "チューニョ",
+        "dishId": "chuno",
         "region": "ペルー、ボリビア",
         "details": [
           {
@@ -39971,6 +39979,7 @@
       },
       {
         "name": "チャコ（食べる粘土）",
+        "dishId": "chaco-clay",
         "region": "ペルー、ボリビア",
         "details": [
           {
@@ -40000,6 +40009,7 @@
       },
       {
         "name": "ふぐの子のぬか漬け",
+        "dishId": "fugunoko-nukazuke-ishikawa",
         "region": "日本（石川県）",
         "details": [
           {
@@ -40413,6 +40423,11 @@
       "hotaruika-sumiso-ae",
       "mokuzugani",
       "zui-xie",
+      "nari-miso",
+      "cassava",
+      "chuno",
+      "chaco-clay",
+      "fugunoko-nukazuke-ishikawa",
       "fugu",
       "tetchiri",
       "unagi",
