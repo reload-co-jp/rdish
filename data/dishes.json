@@ -376958,7 +376958,7 @@
       "kouign-amann"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Far_breton"
     ],
     "tags": [
       "フランス料理",
@@ -376983,7 +376983,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/far-breton/1.webp",
+      "/images/dishes/far-breton/2.webp"
+    ]
   },
   {
     "id": "gateau-breton",
@@ -377136,7 +377140,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/kig-ha-farz/1.webp"
+    ]
   },
   {
     "id": "cotriade",
@@ -377339,7 +377346,7 @@
       "piperade"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/G%C3%A2teau_basque"
     ],
     "tags": [
       "フランス料理",
@@ -377365,7 +377372,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/gateau-basque/1.webp",
+      "/images/dishes/gateau-basque/2.webp"
+    ]
   },
   {
     "id": "axoa",
@@ -377959,7 +377970,7 @@
       "kouglof"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Pastis_landais"
     ],
     "tags": [
       "フランス料理",
@@ -378351,7 +378362,7 @@
       "creme-fraiche"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/P%C3%A2t%C3%A9_aux_pommes_de_terre"
     ],
     "tags": [
       "フランス料理",
@@ -378429,7 +378440,7 @@
       "custard-pudding"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Clafoutis"
     ],
     "tags": [
       "フランス料理",
@@ -378613,7 +378624,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/potee-auvergnate/1.webp"
+    ]
   },
   {
     "id": "potee-lorraine",
@@ -379126,7 +379140,7 @@
       "gateau-de-savoie"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Farcement"
     ],
     "tags": [
       "フランス料理",
@@ -379151,7 +379165,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/farcon/1.webp"
+    ]
   },
   {
     "id": "gateau-de-savoie",
@@ -379283,7 +379300,7 @@
       "galette"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Matafan"
     ],
     "tags": [
       "フランス料理",
@@ -379308,7 +379325,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/matefaim/1.webp",
+      "/images/dishes/matefaim/2.webp"
+    ]
   },
   {
     "id": "cervelle-de-canut",
@@ -380104,7 +380125,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pochouse/1.webp"
+    ]
   },
   {
     "id": "pain-d-epices",
@@ -380393,7 +380417,7 @@
       "fricassee"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Coq_au_vin_jaune"
     ],
     "tags": [
       "フランス料理",
@@ -380418,7 +380442,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/coq-au-vin-jaune/1.webp",
+      "/images/dishes/coq-au-vin-jaune/2.webp"
+    ]
   },
   {
     "id": "croute-aux-morilles",
@@ -380547,7 +380575,7 @@
       "veloute"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Bouch%C3%A9e_%C3%A0_la_reine"
     ],
     "tags": [
       "フランス料理",
@@ -380572,7 +380600,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/bouchee-a-la-reine/1.webp",
+      "/images/dishes/bouchee-a-la-reine/2.webp"
+    ]
   },
   {
     "id": "pate-lorrain",
@@ -380941,7 +380973,7 @@
       "mornay-sauce"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Ficelle_picarde"
     ],
     "tags": [
       "フランス料理",
@@ -380967,7 +380999,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/ficelle-picarde/1.webp"
+    ]
   },
   {
     "id": "flamiche",
@@ -381097,7 +381132,7 @@
       "cheddar-cheese"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Welsh_(plat)"
     ],
     "tags": [
       "フランス料理",
@@ -381124,7 +381159,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 5,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/welsh/1.webp",
+      "/images/dishes/welsh/2.webp"
+    ]
   },
   {
     "id": "tarte-au-sucre",
@@ -381407,7 +381446,7 @@
       "kouglof"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/G%C3%A2teau_battu"
     ],
     "tags": [
       "フランス料理",
@@ -381432,7 +381471,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/gateau-battu/1.webp",
+      "/images/dishes/gateau-battu/2.webp"
+    ]
   },
   {
     "id": "tripes-a-la-mode-de-caen",
@@ -382106,7 +382149,7 @@
       "fricassee"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Poulet_vall%C3%A9e_d'Auge"
     ],
     "tags": [
       "フランス料理",
@@ -382131,7 +382174,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/poulet-vallee-d-auge/1.webp"
+    ]
   },
   {
     "id": "tarte-tatin",
@@ -382756,7 +382802,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/croquembouche/1.webp"
+    ]
   },
   {
     "id": "oeufs-a-la-neige",
@@ -383503,7 +383552,7 @@
       "galette-des-rois"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Tarte_Bourdaloue"
     ],
     "tags": [
       "フランス料理",
@@ -383529,7 +383578,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/tarte-bourdaloue/1.webp"
+    ]
   },
   {
     "id": "fondant-au-chocolat",
@@ -383605,7 +383657,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/fondant-au-chocolat/1.webp"
+    ]
   },
   {
     "id": "mousse-au-chocolat",
@@ -384045,7 +384100,7 @@
       "feuilletage"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Pithiviers_(p%C3%A2tisserie)"
     ],
     "tags": [
       "フランス料理",
@@ -384071,7 +384126,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pithiviers/1.webp",
+      "/images/dishes/pithiviers/2.webp"
+    ]
   },
   {
     "id": "calisson",
@@ -384427,7 +384486,7 @@
       "socca"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Pissaladi%C3%A8re"
     ],
     "tags": [
       "フランス料理",
@@ -384452,7 +384511,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pissaladiere/1.webp",
+      "/images/dishes/pissaladiere/2.webp"
+    ]
   },
   {
     "id": "socca",
@@ -385528,7 +385591,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/cargolade/1.webp"
+    ]
   },
   {
     "id": "estofinado",
@@ -385736,7 +385802,7 @@
       "brocciu"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Fiadone"
     ],
     "tags": [
       "フランス料理",
@@ -385760,7 +385826,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/fiadone/1.webp"
+    ]
   },
   {
     "id": "canistrelli",
@@ -385832,7 +385901,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/canistrelli/1.webp"
+    ]
   },
   {
     "id": "aziminu",
@@ -385961,7 +386033,7 @@
       "boucanage"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Rougail_saucisses"
     ],
     "tags": [
       "フランス料理",
@@ -385985,7 +386057,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 3
+    "spicinessScore": 3,
+    "images": [
+      "/images/dishes/rougail-saucisse/1.webp"
+    ]
   },
   {
     "id": "blaff",
@@ -386127,7 +386202,7 @@
       "frire"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Acras_de_morue"
     ],
     "tags": [
       "フランス料理",
@@ -386155,7 +386230,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/accras-de-morue/1.webp"
+    ]
   },
   {
     "id": "boudin-creole",
@@ -386367,7 +386445,7 @@
       "coconut-milk"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Bougna"
     ],
     "tags": [
       "フランス料理",
@@ -386393,7 +386471,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/bougna/1.webp"
+    ]
   },
   {
     "id": "feroce-d-avocat",
@@ -386467,7 +386548,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 4
+    "spicinessScore": 4,
+    "images": [
+      "/images/dishes/feroce-d-avocat/1.webp"
+    ]
   },
   {
     "id": "bokit",
@@ -386846,7 +386930,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/boeuf-a-la-mode/1.webp"
+    ]
   },
   {
     "id": "tete-de-veau",
@@ -386981,7 +387068,7 @@
       "sauce-supreme"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Poule_au_pot"
     ],
     "tags": [
       "フランス料理",
@@ -387006,7 +387093,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/poule-au-pot/1.webp",
+      "/images/dishes/poule-au-pot/2.webp"
+    ]
   },
   {
     "id": "poulet-chasseur",
@@ -387214,7 +387305,7 @@
       "charcuterie"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/P%C3%A2t%C3%A9_en_cro%C3%BBte"
     ],
     "tags": [
       "フランス料理",
@@ -387241,7 +387332,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pate-en-croute/1.webp",
+      "/images/dishes/pate-en-croute/2.webp"
+    ]
   },
   {
     "id": "fromage-de-tete",
@@ -387316,7 +387411,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/fromage-de-tete/1.webp",
+      "/images/dishes/fromage-de-tete/2.webp"
+    ]
   },
   {
     "id": "boudin-blanc",
@@ -387365,7 +387464,7 @@
       "truffle"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Boudin_blanc"
     ],
     "tags": [
       "フランス料理",
@@ -387391,7 +387490,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/boudin-blanc/1.webp",
+      "/images/dishes/boudin-blanc/2.webp"
+    ]
   },
   {
     "id": "vol-au-vent",
@@ -387442,7 +387545,7 @@
       "quenelle"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Vol-au-vent"
     ],
     "tags": [
       "フランス料理",
@@ -387902,7 +388005,7 @@
       "frire"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Pommes_dauphine"
     ],
     "tags": [
       "フランス料理",
@@ -387928,7 +388031,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pommes-dauphine/1.webp"
+    ]
   },
   {
     "id": "pommes-duchesse",
@@ -388124,7 +388230,7 @@
       "gruyere-cheese"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Souffl%C3%A9_au_fromage"
     ],
     "tags": [
       "フランス料理",
@@ -388149,7 +388255,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/souffle-au-fromage/1.webp",
+      "/images/dishes/souffle-au-fromage/2.webp"
+    ]
   },
   {
     "id": "jambon-beurre",
@@ -388279,7 +388389,7 @@
       "salmon"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Escalope_de_saumon_%C3%A0_l'oseille"
     ],
     "tags": [
       "フランス料理",
@@ -388305,7 +388415,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/saumon-a-l-oseille/1.webp"
+    ]
   },
   {
     "id": "raie-au-beurre-noir",
@@ -388437,7 +388550,7 @@
       "crottin-de-chavignol"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Salade_de_ch%C3%A8vre_chaud"
     ],
     "tags": [
       "フランス料理",
@@ -388462,7 +388575,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/salade-de-chevre-chaud/1.webp",
+      "/images/dishes/salade-de-chevre-chaud/2.webp"
+    ]
   },
   {
     "id": "cuisses-de-grenouille",
@@ -388513,7 +388630,7 @@
       "persillade"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Cuisses_de_grenouille"
     ],
     "tags": [
       "フランス料理",
@@ -388539,7 +388656,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/cuisses-de-grenouille/1.webp",
+      "/images/dishes/cuisses-de-grenouille/2.webp"
+    ]
   },
   {
     "id": "mogettes",
@@ -388745,7 +388866,7 @@
       "chevre"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Tourteau_fromag%C3%A9"
     ],
     "tags": [
       "フランス料理",
@@ -388770,7 +388891,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/tourteau-fromage/1.webp",
+      "/images/dishes/tourteau-fromage/2.webp"
+    ]
   },
   {
     "id": "jambon-de-bayonne",
@@ -388902,7 +389027,7 @@
       "mogettes"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Fou%C3%A9e"
     ],
     "tags": [
       "フランス料理",
@@ -388926,7 +389051,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/fouee/1.webp"
+    ]
   },
   {
     "id": "broye-du-poitou",
@@ -388975,7 +389103,7 @@
       "gateau-breton"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/Broy%C3%A9_poitevin"
     ],
     "tags": [
       "フランス料理",
@@ -389000,7 +389128,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/broye-du-poitou/1.webp"
+    ]
   },
   {
     "id": "farci-poitevin",
@@ -389282,7 +389413,7 @@
       "dacquoise"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/F%C3%A9n%C3%A9tra"
     ],
     "tags": [
       "フランス料理",
@@ -389308,7 +389439,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/fenetra/1.webp",
+      "/images/dishes/fenetra/2.webp"
+    ]
   },
   {
     "id": "gateau-a-la-broche",
@@ -389357,7 +389492,7 @@
       "croquembouche"
     ],
     "source": [
-      "https://fr.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://fr.wikipedia.org/wiki/G%C3%A2teau_%C3%A0_la_broche"
     ],
     "tags": [
       "フランス料理",
@@ -389382,7 +389517,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/gateau-a-la-broche/1.webp"
+    ]
   },
   {
     "id": "pompe-a-l-huile",
@@ -390256,7 +390394,7 @@
       "financier"
     ],
     "source": [
-      "https://en.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E7%89%A9"
+      "https://en.wikipedia.org/wiki/Tuile"
     ],
     "tags": [
       "フランス料理",
@@ -390282,7 +390420,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/tuile/1.webp"
+    ]
   },
   {
     "id": "biscuit-rose-de-reims",
@@ -390435,7 +390576,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pet-de-nonne/1.webp"
+    ]
   },
   {
     "id": "pots-de-creme",
