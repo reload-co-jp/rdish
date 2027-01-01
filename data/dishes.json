@@ -424383,7 +424383,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/biangbiang-mian/1.webp",
+      "/images/dishes/biangbiang-mian/2.webp"
+    ]
   },
   {
     "id": "wanzhou-kao-yu",
@@ -424531,7 +424535,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/san-da-pao/1.webp"
+    ]
   },
   {
     "id": "san-xian-dou-pi",
@@ -424606,7 +424613,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/san-xian-dou-pi/1.webp",
+      "/images/dishes/san-xian-dou-pi/2.webp"
+    ]
   },
   {
     "id": "si-wa-wa",
@@ -424681,7 +424692,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/si-wa-wa/1.webp"
+    ]
   },
   {
     "id": "zhong-shi-niu-liu",
@@ -424898,7 +424912,11 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/jiu-zhuan-da-chang/1.webp",
+      "/images/dishes/jiu-zhuan-da-chang/2.webp"
+    ]
   },
   {
     "id": "erguotou",
@@ -424967,7 +424985,11 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/erguotou/1.webp",
+      "/images/dishes/erguotou/2.webp"
+    ]
   },
   {
     "id": "wu-liang-ye",
@@ -425036,7 +425058,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/wu-liang-ye/1.webp"
+    ]
   },
   {
     "id": "wu-xiang-dou",
@@ -425255,7 +425280,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/yuan-xiao/1.webp",
+      "/images/dishes/yuan-xiao/2.webp"
+    ]
   },
   {
     "id": "guang-bing",
@@ -425327,7 +425356,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/guang-bing/1.webp"
+    ]
   },
   {
     "id": "ba-bao-fan",
@@ -425404,7 +425436,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ba-bao-fan/1.webp",
+      "/images/dishes/ba-bao-fan/2.webp"
+    ]
   },
   {
     "id": "zao-tang",
@@ -425548,7 +425584,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 4
+    "spicinessScore": 4,
+    "images": [
+      "/images/dishes/mao-cai/1.webp"
+    ]
   },
   {
     "id": "dong-gua-zhong",
@@ -425622,7 +425661,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/dong-gua-zhong/1.webp"
+    ]
   },
   {
     "id": "dong-gua-cha",
@@ -425690,7 +425732,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/dong-gua-cha/1.webp"
+    ]
   },
   {
     "id": "bing-fen",
@@ -425767,7 +425812,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bing-fen/1.webp",
+      "/images/dishes/bing-fen/2.webp"
+    ]
   },
   {
     "id": "tang-hu-lu",
@@ -425843,7 +425892,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tang-hu-lu/1.webp",
+      "/images/dishes/tang-hu-lu/2.webp"
+    ]
   },
   {
     "id": "liang-pi",
@@ -425925,7 +425978,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/liang-pi/1.webp",
+      "/images/dishes/liang-pi/2.webp"
+    ]
   },
   {
     "id": "liang-cha",
@@ -426067,7 +426124,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/liang-xia/1.webp"
+    ]
   },
   {
     "id": "feng-li-su",
@@ -426142,7 +426202,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/feng-li-su/1.webp"
+    ]
   },
   {
     "id": "qie-gao",
@@ -426217,7 +426280,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/qie-gao/1.webp"
+    ]
   },
   {
     "id": "gua-bao",
@@ -426297,7 +426363,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gua-bao/1.webp",
+      "/images/dishes/gua-bao/2.webp"
+    ]
   },
   {
     "id": "bao-bing",
@@ -426372,7 +426442,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bao-bing/1.webp",
+      "/images/dishes/bao-bing/2.webp"
+    ]
   },
   {
     "id": "ti-jian",
@@ -426446,7 +426520,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ti-jian/1.webp"
+    ]
   },
   {
     "id": "nan-jing-ban-ya",
@@ -426596,7 +426673,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 3
+    "spicinessScore": 3,
+    "images": [
+      "/images/dishes/lao-you-fen/1.webp"
+    ]
   },
   {
     "id": "lu-zhu-huo-shao",
@@ -426671,7 +426751,11 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/lu-zhu-huo-shao/1.webp",
+      "/images/dishes/lu-zhu-huo-shao/2.webp"
+    ]
   },
   {
     "id": "cha-siu-bao",
@@ -426749,7 +426833,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cha-siu-bao/1.webp",
+      "/images/dishes/cha-siu-bao/2.webp"
+    ]
   },
   {
     "id": "ji-di-zhou",
@@ -426824,7 +426912,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ji-di-zhou/1.webp"
+    ]
   },
   {
     "id": "shuang-pi-nai",
@@ -426901,7 +426992,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/shuang-pi-nai/1.webp",
+      "/images/dishes/shuang-pi-nai/2.webp"
+    ]
   },
   {
     "id": "fan-sha-yu",
@@ -426973,7 +427068,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/fan-sha-yu/1.webp"
+    ]
   },
   {
     "id": "ke-le-ji-chi",
@@ -427261,7 +427359,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/zhou-cun-shao-bing/1.webp"
+    ]
   },
   {
     "id": "xian-shui-jiao",
@@ -427336,7 +427437,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/xian-shui-jiao/1.webp",
+      "/images/dishes/xian-shui-jiao/2.webp"
+    ]
   },
   {
     "id": "xian-dou-jiang",
@@ -427414,7 +427519,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/xian-dou-jiang/1.webp",
+      "/images/dishes/xian-dou-jiang/2.webp"
+    ]
   },
   {
     "id": "ha-er-bin-hong-chang",
@@ -427570,7 +427679,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/xiang-you-shan-hu/1.webp"
+    ]
   },
   {
     "id": "xi-zhou-ba-ba",
@@ -427643,7 +427755,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/xi-zhou-ba-ba/1.webp"
+    ]
   },
   {
     "id": "si-xi-wan-zi",
@@ -427716,7 +427831,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/si-xi-wan-zi/1.webp"
+    ]
   },
   {
     "id": "si-chuan-pao-cai",
@@ -427789,7 +427907,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/si-chuan-pao-cai/1.webp",
+      "/images/dishes/si-chuan-pao-cai/2.webp"
+    ]
   },
   {
     "id": "si-guo-tang",
@@ -427863,7 +427985,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/si-guo-tang/1.webp"
+    ]
   },
   {
     "id": "di-san-xian",
@@ -427939,7 +428064,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/di-san-xian/1.webp",
+      "/images/dishes/di-san-xian/2.webp"
+    ]
   },
   {
     "id": "di-guo-ji",
@@ -428016,7 +428145,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 5,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/di-guo-ji/1.webp"
+    ]
   },
   {
     "id": "tan-zi-rou",
@@ -428165,7 +428297,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/da-zhu-gan-si/1.webp"
+    ]
   },
   {
     "id": "da-pan-ji",
@@ -428242,7 +428377,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 5,
-    "spicinessScore": 3
+    "spicinessScore": 3,
+    "images": [
+      "/images/dishes/da-pan-ji/1.webp",
+      "/images/dishes/da-pan-ji/2.webp"
+    ]
   },
   {
     "id": "da-hong-pao",
@@ -428310,7 +428449,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/da-hong-pao/1.webp"
+    ]
   },
   {
     "id": "tai-yuan-tou-nao",
@@ -428462,7 +428604,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ao-zao-mian/1.webp"
+    ]
   },
   {
     "id": "nai-gai-cha",
@@ -428605,7 +428750,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/nai-dou-fu/1.webp"
+    ]
   },
   {
     "id": "jiang-zhuang-nai",
@@ -428678,7 +428826,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/jiang-zhuang-nai/1.webp",
+      "/images/dishes/jiang-zhuang-nai/2.webp"
+    ]
   },
   {
     "id": "ta-si-mi",
@@ -428751,7 +428903,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ta-si-mi/1.webp"
+    ]
   },
   {
     "id": "song-sao-yu-geng",
@@ -428828,7 +428983,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/song-sao-yu-geng/1.webp"
+    ]
   },
   {
     "id": "ding-sheng-gao",
@@ -428980,7 +429138,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 3
+    "spicinessScore": 3,
+    "images": [
+      "/images/dishes/yi-bin-ran-mian/1.webp",
+      "/images/dishes/yi-bin-ran-mian/2.webp"
+    ]
   },
   {
     "id": "hakka-stir-fry",
@@ -429126,7 +429288,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/xuan-wei-huo-tui/1.webp"
+    ]
   },
   {
     "id": "xiao-mi-jiu",
@@ -429270,7 +429435,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/xiao-guo-mi-xian/1.webp",
+      "/images/dishes/xiao-guo-mi-xian/2.webp"
+    ]
   },
   {
     "id": "xiao-ji-dun-mo-gu",
@@ -429422,7 +429591,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/shan-zhu-niu-rou-qiu/1.webp",
+      "/images/dishes/shan-zhu-niu-rou-qiu/2.webp"
+    ]
   },
   {
     "id": "qi-shan-sao-zi-mian",
@@ -429500,7 +429673,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/qi-shan-sao-zi-mian/1.webp"
+    ]
   },
   {
     "id": "gan-chao-niu-he",
@@ -429575,7 +429751,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gan-chao-niu-he/1.webp",
+      "/images/dishes/gan-chao-niu-he/2.webp"
+    ]
   },
   {
     "id": "gan-zha-wan-zi",
@@ -429797,7 +429977,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/de-zhou-pa-ji/1.webp",
+      "/images/dishes/de-zhou-pa-ji/2.webp"
+    ]
   },
   {
     "id": "da-lu-mian",
@@ -429874,7 +430058,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/da-lu-mian/1.webp",
+      "/images/dishes/da-lu-mian/2.webp"
+    ]
   },
   {
     "id": "ba-zi-rou",
@@ -429948,7 +430136,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ba-zi-rou/1.webp",
+      "/images/dishes/ba-zi-rou/2.webp"
+    ]
   },
   {
     "id": "hu-guo-cai",
@@ -430020,7 +430212,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hu-guo-cai/1.webp",
+      "/images/dishes/hu-guo-cai/2.webp"
+    ]
   },
   {
     "id": "pai-huang-gua",
@@ -430170,7 +430366,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pai-gu-nian-gao/1.webp"
+    ]
   },
   {
     "id": "pai-gu-ou-tang",
@@ -430246,7 +430445,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pai-gu-ou-tang/1.webp"
+    ]
   },
   {
     "id": "jiao-tuan",
@@ -430393,7 +430595,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/lei-cha/1.webp",
+      "/images/dishes/lei-cha/2.webp"
+    ]
   },
   {
     "id": "qiao-yu",
@@ -430618,7 +430824,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chun-bing/1.webp"
+    ]
   },
   {
     "id": "pu-er-cha",
@@ -430688,7 +430897,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pu-er-cha/1.webp",
+      "/images/dishes/pu-er-cha/2.webp"
+    ]
   },
   {
     "id": "mu-gua-niu-nai",
@@ -430757,7 +430970,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mu-gua-niu-nai/1.webp"
+    ]
   },
   {
     "id": "chop-suey",
@@ -430832,7 +431048,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chop-suey/1.webp",
+      "/images/dishes/chop-suey/2.webp"
+    ]
   },
   {
     "id": "xing-ren-bing",
@@ -430907,7 +431127,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/xing-ren-bing/1.webp"
+    ]
   },
   {
     "id": "guilin-mi-fen",
@@ -430983,7 +431206,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/guilin-mi-fen/1.webp"
+    ]
   },
   {
     "id": "tao-su",
@@ -431060,7 +431286,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tao-su/1.webp",
+      "/images/dishes/tao-su/2.webp"
+    ]
   },
   {
     "id": "liang-xi-cui-shan",
@@ -431134,7 +431364,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/liang-xi-cui-shan/1.webp"
+    ]
   },
   {
     "id": "guan-cai-ban",
@@ -431210,7 +431443,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/guan-cai-ban/1.webp",
+      "/images/dishes/guan-cai-ban/2.webp"
+    ]
   },
   {
     "id": "ye-zi-ji",
@@ -431435,7 +431672,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/qing-zheng-wu-chang-yu/1.webp",
+      "/images/dishes/qing-zheng-wu-chang-yu/2.webp"
+    ]
   },
   {
     "id": "shui-jian-bao",
@@ -431509,7 +431750,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/shui-jian-bao/1.webp"
+    ]
   },
   {
     "id": "shui-pen-yang-rou",
@@ -431582,7 +431826,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/shui-pen-yang-rou/1.webp"
+    ]
   },
   {
     "id": "qi-guo-ji",
@@ -431658,7 +431905,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/qi-guo-ji/1.webp"
+    ]
   },
   {
     "id": "mian-yang-san-zheng",
@@ -431732,7 +431982,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mian-yang-san-zheng/1.webp"
+    ]
   },
   {
     "id": "sa-qi-ma",
@@ -431811,7 +432064,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sa-qi-ma/1.webp"
+    ]
   },
   {
     "id": "you-po-mian",
@@ -432035,7 +432291,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/you-men-da-xia/1.webp"
+    ]
   },
   {
     "id": "you-bao-shuang-cui",
@@ -432110,7 +432369,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/you-bao-shuang-cui/1.webp"
+    ]
   },
   {
     "id": "you-jiao",
@@ -432186,7 +432448,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/you-jiao/1.webp"
+    ]
   },
   {
     "id": "you-mian-jin",
@@ -432256,7 +432521,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/you-mian-jin/1.webp"
+    ]
   },
   {
     "id": "liu-sha-bao",
@@ -432331,7 +432599,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/liu-sha-bao/1.webp"
+    ]
   },
   {
     "id": "jiang-shui-mian",
@@ -432486,7 +432757,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/hai-nan-fen/1.webp"
+    ]
   },
   {
     "id": "hai-tang-gao",
@@ -432636,7 +432910,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/huai-nan-niu-rou-tang/1.webp"
+    ]
   },
   {
     "id": "qing-tuan",
@@ -432712,7 +432989,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/qing-tuan/1.webp",
+      "/images/dishes/qing-tuan/2.webp"
+    ]
   },
   {
     "id": "fu-ding-rou-pian",
@@ -432788,7 +433069,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/fu-ding-rou-pian/1.webp"
+    ]
   },
   {
     "id": "si-wa-nai-cha",
@@ -432859,7 +433143,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/si-wa-nai-cha/1.webp"
+    ]
   },
   {
     "id": "chao-zhou-fen-guo",
@@ -432932,7 +433219,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chao-zhou-fen-guo/1.webp"
+    ]
   },
   {
     "id": "chao-shan-niu-rou-huo-guo",
@@ -433009,7 +433299,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chao-shan-niu-rou-huo-guo/1.webp"
+    ]
   },
   {
     "id": "guan-tang-jiao",
@@ -433083,7 +433376,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/guan-tang-jiao/1.webp"
+    ]
   },
   {
     "id": "chao-nian-gao",
@@ -433159,7 +433455,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chao-nian-gao/1.webp"
+    ]
   },
   {
     "id": "chao-niu-nai",
@@ -433310,7 +433609,11 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chao-gan/1.webp",
+      "/images/dishes/chao-gan/2.webp"
+    ]
   },
   {
     "id": "zha-gao",
@@ -433460,7 +433763,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/kao-leng-mian/1.webp"
+    ]
   },
   {
     "id": "kao-quan-yang",
@@ -433534,7 +433840,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 5,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/kao-quan-yang/1.webp",
+      "/images/dishes/kao-quan-yang/2.webp"
+    ]
   },
   {
     "id": "kao-bao-zi",
@@ -433608,7 +433918,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kao-bao-zi/1.webp"
+    ]
   },
   {
     "id": "jian-dui",
@@ -433689,7 +434002,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/jian-dui/1.webp",
+      "/images/dishes/jian-dui/2.webp"
+    ]
   },
   {
     "id": "deng-zhan-gao",
@@ -433840,7 +434157,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kao-fu/1.webp",
+      "/images/dishes/kao-fu/2.webp"
+    ]
   },
   {
     "id": "siu-mai",
@@ -433915,7 +434236,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/siu-mai/1.webp"
+    ]
   },
   {
     "id": "shao-bing",
@@ -433990,7 +434314,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/shao-bing/1.webp",
+      "/images/dishes/shao-bing/2.webp"
+    ]
   },
   {
     "id": "shao-e",
@@ -434067,7 +434395,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/shao-e/1.webp",
+      "/images/dishes/shao-e/2.webp"
+    ]
   },
   {
     "id": "hui-mian",
@@ -434144,7 +434476,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hui-mian/1.webp"
+    ]
   },
   {
     "id": "re-gan-mian",
@@ -434222,7 +434557,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/re-gan-mian/1.webp"
+    ]
   },
   {
     "id": "jian-niang-san-bao",
@@ -434294,7 +434632,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/jian-niang-san-bao/1.webp"
+    ]
   },
   {
     "id": "bao-du",
@@ -434368,7 +434709,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bao-du/1.webp",
+      "/images/dishes/bao-du/2.webp"
+    ]
   },
   {
     "id": "ai-yu-dong",
@@ -434440,7 +434785,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ai-yu-dong/1.webp",
+      "/images/dishes/ai-yu-dong/2.webp"
+    ]
   },
   {
     "id": "pian-er-chuan",
@@ -434517,7 +434866,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pian-er-chuan/1.webp"
+    ]
   },
   {
     "id": "niu-bie-huo-guo",
@@ -434668,7 +435020,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gou-bu-li/1.webp"
+    ]
   },
   {
     "id": "zhu-pa-bao",
@@ -434741,7 +435096,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/zhu-pa-bao/1.webp",
+      "/images/dishes/zhu-pa-bao/2.webp"
+    ]
   },
   {
     "id": "zhu-jiao-jiang",
@@ -434893,7 +435252,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mao-er-duo/1.webp"
+    ]
   },
   {
     "id": "zhen-zhu-wan-zi",
@@ -434968,7 +435330,12 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/zhen-zhu-wan-zi/1.webp",
+      "/images/dishes/zhen-zhu-wan-zi/2.webp",
+      "/images/dishes/zhen-zhu-wan-zi/3.webp"
+    ]
   },
   {
     "id": "zhen-zhu-nai-cha",
@@ -435119,7 +435486,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/wa-guan-tang/1.webp",
+      "/images/dishes/wa-guan-tang/2.webp"
+    ]
   },
   {
     "id": "zeng-gao",
@@ -435265,7 +435636,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/tian-mo/1.webp"
+    ]
   },
   {
     "id": "tian-shao-bai",
@@ -435341,7 +435715,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tian-shao-bai/1.webp"
+    ]
   },
   {
     "id": "sheng-jian",
@@ -435420,7 +435797,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sheng-jian/1.webp",
+      "/images/dishes/sheng-jian/2.webp"
+    ]
   },
   {
     "id": "fan-qie-chao-dan",
@@ -435495,7 +435876,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/fan-qie-chao-dan/1.webp"
+    ]
   },
   {
     "id": "bai-hao-yin-zhen",
@@ -435564,7 +435948,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bai-hao-yin-zhen/1.webp",
+      "/images/dishes/bai-hao-yin-zhen/2.webp"
+    ]
   },
   {
     "id": "lun-jiao-gao",
@@ -435789,7 +436177,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/pi-dan-shou-rou-zhou/1.webp"
+    ]
   },
   {
     "id": "yan-jian-rou",
@@ -435939,7 +436330,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/yan-su-ji/1.webp",
+      "/images/dishes/yan-su-ji/2.webp"
+    ]
   },
   {
     "id": "bo-zai-gao",
@@ -436011,7 +436406,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bo-zai-gao/1.webp",
+      "/images/dishes/bo-zai-gao/2.webp"
+    ]
   },
   {
     "id": "wan-zai-chi",
@@ -436086,7 +436485,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/wan-zai-chi/1.webp",
+      "/images/dishes/wan-zai-chi/2.webp"
+    ]
   },
   {
     "id": "wa-gwei",
@@ -436160,7 +436563,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/wa-gwei/1.webp"
+    ]
   },
   {
     "id": "bi-luo-xia-ren",
@@ -436304,7 +436710,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/qi-men-hong-cha/1.webp",
+      "/images/dishes/qi-men-hong-cha/2.webp"
+    ]
   },
   {
     "id": "wo-tou",
@@ -436376,7 +436786,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/wo-tou/1.webp",
+      "/images/dishes/wo-tou/2.webp"
+    ]
   },
   {
     "id": "zhu-sheng-mian",
@@ -436450,7 +436864,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/zhu-sheng-mian/1.webp"
+    ]
   },
   {
     "id": "tong-zai-mi-gao",
@@ -436524,7 +436941,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tong-zai-mi-gao/1.webp",
+      "/images/dishes/tong-zai-mi-gao/2.webp"
+    ]
   },
   {
     "id": "mi-xue-gao",
@@ -436599,7 +437020,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mi-xue-gao/1.webp",
+      "/images/dishes/mi-xue-gao/2.webp"
+    ]
   },
   {
     "id": "ban-tiao",
@@ -436672,7 +437097,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ban-tiao/1.webp",
+      "/images/dishes/ban-tiao/2.webp"
+    ]
   },
   {
     "id": "nian-dou-bao",
@@ -436744,7 +437173,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/nian-dou-bao/1.webp"
+    ]
   },
   {
     "id": "ci-fan-tuan",
@@ -436821,7 +437253,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ci-fan-tuan/1.webp"
+    ]
   },
   {
     "id": "ci-fan-gao",
@@ -436892,7 +437327,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ci-fan-gao/1.webp",
+      "/images/dishes/ci-fan-gao/2.webp"
+    ]
   },
   {
     "id": "guo-zhi",
@@ -436967,7 +437406,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/guo-zhi/1.webp",
+      "/images/dishes/guo-zhi/2.webp"
+    ]
   },
   {
     "id": "hu-tang-fen",
@@ -437042,7 +437485,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/hu-tang-fen/1.webp",
+      "/images/dishes/hu-tang-fen/2.webp"
+    ]
   },
   {
     "id": "tsampa",
@@ -437114,7 +437561,11 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tsampa/1.webp",
+      "/images/dishes/tsampa/2.webp"
+    ]
   },
   {
     "id": "tang-bu-shuai",
@@ -437190,7 +437641,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tang-bu-shuai/1.webp"
+    ]
   },
   {
     "id": "tang-you-ba-ba",
@@ -437415,7 +437869,12 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/nuo-mi-ji/1.webp",
+      "/images/dishes/nuo-mi-ji/2.webp",
+      "/images/dishes/nuo-mi-ji/3.webp"
+    ]
   },
   {
     "id": "hong-tao-guo",
@@ -437489,7 +437948,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hong-tao-guo/1.webp"
+    ]
   },
   {
     "id": "luo-han-zhai",
@@ -437719,7 +438181,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 5,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/yang-rou-pao-mo/1.webp",
+      "/images/dishes/yang-rou-pao-mo/2.webp"
+    ]
   },
   {
     "id": "lao-ma-ti-hua",
@@ -437874,7 +438340,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/lao-po-bing/1.webp",
+      "/images/dishes/lao-po-bing/2.webp"
+    ]
   },
   {
     "id": "rou-jia-mo",
@@ -437953,7 +438423,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/rou-jia-mo/1.webp",
+      "/images/dishes/rou-jia-mo/2.webp"
+    ]
   },
   {
     "id": "rou-song",
@@ -438026,7 +438500,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/rou-song/1.webp"
+    ]
   },
   {
     "id": "chang-wang-mian",
@@ -438180,7 +438657,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/hu-jiao-bing/1.webp",
+      "/images/dishes/hu-jiao-bing/2.webp"
+    ]
   },
   {
     "id": "hu-la-tang",
@@ -438257,7 +438738,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 3
+    "spicinessScore": 3,
+    "images": [
+      "/images/dishes/hu-la-tang/1.webp",
+      "/images/dishes/hu-la-tang/2.webp"
+    ]
   },
   {
     "id": "yan-du-xian",
@@ -438333,7 +438818,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/yan-du-xian/1.webp"
+    ]
   },
   {
     "id": "chou-gui-yu",
@@ -438408,7 +438896,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/chou-gui-yu/1.webp"
+    ]
   },
   {
     "id": "ting-zai-zhou",
@@ -438485,7 +438976,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ting-zai-zhou/1.webp",
+      "/images/dishes/ting-zai-zhou/2.webp"
+    ]
   },
   {
     "id": "ai-wo-wo",
@@ -438559,7 +439054,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ai-wo-wo/1.webp"
+    ]
   },
   {
     "id": "yu-yuan",
@@ -438631,7 +439129,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/yu-yuan/1.webp",
+      "/images/dishes/yu-yuan/2.webp"
+    ]
   },
   {
     "id": "yu-jiao",
@@ -438706,7 +439208,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/yu-jiao/1.webp"
+    ]
   },
   {
     "id": "fu-rong-ji-pian",
@@ -438779,7 +439284,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/fu-rong-ji-pian/1.webp"
+    ]
   },
   {
     "id": "zhi-ma-hu",
@@ -438854,7 +439362,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/zhi-ma-hu/1.webp"
+    ]
   },
   {
     "id": "hua-juan",
@@ -438926,7 +439437,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hua-juan/1.webp",
+      "/images/dishes/hua-juan/2.webp"
+    ]
   },
   {
     "id": "mian-wo",
@@ -439000,7 +439515,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mian-wo/1.webp"
+    ]
   },
   {
     "id": "qie-he",
@@ -439144,7 +439662,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mao-tai/1.webp"
+    ]
   },
   {
     "id": "mo-li-hua-cha",
@@ -439215,7 +439736,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mo-li-hua-cha/1.webp"
+    ]
   },
   {
     "id": "cao-tou-quan-zi",
@@ -439437,7 +439961,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/you-mian-kao-lao-lao/1.webp"
+    ]
   },
   {
     "id": "cai-pu-dan",
@@ -439583,7 +440110,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bo-lo-bao/1.webp",
+      "/images/dishes/bo-lo-bao/2.webp"
+    ]
   },
   {
     "id": "luo-bo-gao",
@@ -439660,7 +440191,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/luo-bo-gao/1.webp",
+      "/images/dishes/luo-bo-gao/2.webp"
+    ]
   },
   {
     "id": "pu-guo-ji",
@@ -439735,7 +440270,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pu-guo-ji/1.webp"
+    ]
   },
   {
     "id": "cong-bao-hui",
@@ -439809,7 +440347,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cong-bao-hui/1.webp"
+    ]
   },
   {
     "id": "cong-you-ban-mian",
@@ -439885,7 +440426,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cong-you-ban-mian/1.webp"
+    ]
   },
   {
     "id": "cong-shao-hai-shen",
@@ -439959,7 +440503,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cong-shao-hai-shen/1.webp"
+    ]
   },
   {
     "id": "suutei-tsai",
@@ -440032,7 +440579,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/suutei-tsai/1.webp",
+      "/images/dishes/suutei-tsai/2.webp"
+    ]
   },
   {
     "id": "zheng-shui-dan",
@@ -440106,7 +440657,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/zheng-shui-dan/1.webp",
+      "/images/dishes/zheng-shui-dan/2.webp"
+    ]
   },
   {
     "id": "li-hao-chao-la-rou",
@@ -440332,7 +440887,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/ma-yi-shang-shu/1.webp",
+      "/images/dishes/ma-yi-shang-shu/2.webp"
+    ]
   },
   {
     "id": "dan-san",
@@ -440406,7 +440965,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/dan-san/1.webp"
+    ]
   },
   {
     "id": "dan-hong-gao",
@@ -440556,7 +441118,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/dan-huang-su/1.webp",
+      "/images/dishes/dan-huang-su/2.webp"
+    ]
   },
   {
     "id": "li-bing",
@@ -440932,7 +441498,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/dou-zhi/1.webp"
+    ]
   },
   {
     "id": "dou-hua",
@@ -441010,7 +441579,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/dou-hua/1.webp",
+      "/images/dishes/dou-hua/2.webp"
+    ]
   },
   {
     "id": "lu-da-gun",
@@ -441084,7 +441657,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/lu-da-gun/1.webp"
+    ]
   },
   {
     "id": "chi-zhi-pai-gu",
@@ -441240,7 +441816,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chi-you-ji/1.webp",
+      "/images/dishes/chi-you-ji/2.webp"
+    ]
   },
   {
     "id": "wan-za-mian",
@@ -441320,7 +441900,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 4
+    "spicinessScore": 4,
+    "images": [
+      "/images/dishes/wan-za-mian/1.webp"
+    ]
   },
   {
     "id": "wan-dou-huang",
@@ -441391,7 +441974,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/wan-dou-huang/1.webp"
+    ]
   },
   {
     "id": "gong-wan",
@@ -441463,7 +442049,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gong-wan/1.webp",
+      "/images/dishes/gong-wan/2.webp"
+    ]
   },
   {
     "id": "sai-pang-xie",
@@ -441537,7 +442127,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sai-pang-xie/1.webp"
+    ]
   },
   {
     "id": "qiao-jiao-niu-rou",
@@ -441613,7 +442206,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/qiao-jiao-niu-rou/1.webp",
+      "/images/dishes/qiao-jiao-niu-rou/2.webp"
+    ]
   },
   {
     "id": "che-zai-mian",
@@ -441688,7 +442285,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/che-zai-mian/1.webp",
+      "/images/dishes/che-zai-mian/2.webp"
+    ]
   },
   {
     "id": "ruan-dou-chang-yu",
@@ -441837,7 +442438,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 3
+    "spicinessScore": 3,
+    "images": [
+      "/images/dishes/la-tiao/1.webp",
+      "/images/dishes/la-tiao/2.webp"
+    ]
   },
   {
     "id": "dao-kou-shao-ji",
@@ -441910,7 +442515,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/dao-kou-shao-ji/1.webp"
+    ]
   },
   {
     "id": "su-you-cha",
@@ -441982,7 +442590,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/su-you-cha/1.webp"
+    ]
   },
   {
     "id": "jiang-niu-rou",
@@ -442125,7 +442736,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/suan-mei-tang/1.webp"
+    ]
   },
   {
     "id": "suan-tang-yu",
@@ -442284,7 +442898,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 4
+    "spicinessScore": 4,
+    "images": [
+      "/images/dishes/suan-la-fen/1.webp"
+    ]
   },
   {
     "id": "chong-qing-xiao-mian",
@@ -442362,7 +442979,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 4
+    "spicinessScore": 4,
+    "images": [
+      "/images/dishes/chong-qing-xiao-mian/1.webp",
+      "/images/dishes/chong-qing-xiao-mian/2.webp"
+    ]
   },
   {
     "id": "jin-hua-huo-tui",
@@ -442432,7 +443053,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/jin-hua-huo-tui/1.webp",
+      "/images/dishes/jin-hua-huo-tui/2.webp"
+    ]
   },
   {
     "id": "tie-dan",
@@ -442504,7 +443129,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tie-dan/1.webp"
+    ]
   },
   {
     "id": "tie-guan-yin",
@@ -442573,7 +443201,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tie-guan-yin/1.webp",
+      "/images/dishes/tie-guan-yin/2.webp"
+    ]
   },
   {
     "id": "guo-ba-cai",
@@ -442648,7 +443280,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/guo-ba-cai/1.webp",
+      "/images/dishes/guo-ba-cai/2.webp"
+    ]
   },
   {
     "id": "guo-kui",
@@ -442720,7 +443356,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/guo-kui/1.webp",
+      "/images/dishes/guo-kui/2.webp"
+    ]
   },
   {
     "id": "guo-gai-mian",
@@ -442794,7 +443434,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/guo-gai-mian/1.webp"
+    ]
   },
   {
     "id": "men-ding-rou-bing",
@@ -442867,7 +443510,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/men-ding-rou-bing/1.webp",
+      "/images/dishes/men-ding-rou-bing/2.webp"
+    ]
   },
   {
     "id": "yang-chun-mian",
@@ -442943,7 +443590,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/yang-chun-mian/1.webp"
+    ]
   },
   {
     "id": "a-gei",
@@ -443017,7 +443667,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/a-gei/1.webp"
+    ]
   },
   {
     "id": "chen-cun-fen",
@@ -443090,7 +443743,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chen-cun-fen/1.webp"
+    ]
   },
   {
     "id": "gao-li-dou-sha",
@@ -443167,7 +443823,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gao-li-dou-sha/1.webp"
+    ]
   },
   {
     "id": "mian-cha",
@@ -443238,7 +443897,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mian-cha/1.webp",
+      "/images/dishes/mian-cha/2.webp"
+    ]
   },
   {
     "id": "jiu-cai-he-zi",
@@ -443314,7 +443977,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/jiu-cai-he-zi/1.webp",
+      "/images/dishes/jiu-cai-he-zi/2.webp"
+    ]
   },
   {
     "id": "er-kuai",
@@ -443385,7 +444052,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/er-kuai/1.webp",
+      "/images/dishes/er-kuai/2.webp"
+    ]
   },
   {
     "id": "he-le-mian",
@@ -443460,7 +444131,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/he-le-mian/1.webp"
+    ]
   },
   {
     "id": "san-zi",
@@ -443535,7 +444209,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/san-zi/1.webp",
+      "/images/dishes/san-zi/2.webp"
+    ]
   },
   {
     "id": "nang",
@@ -443610,7 +444288,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/nang/1.webp"
+    ]
   },
   {
     "id": "ma-lai-gao",
@@ -443685,7 +444366,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ma-lai-gao/1.webp",
+      "/images/dishes/ma-lai-gao/2.webp"
+    ]
   },
   {
     "id": "ma-ti-gao",
@@ -443759,7 +444444,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ma-ti-gao/1.webp"
+    ]
   },
   {
     "id": "lv-rou-huo-shao",
@@ -443835,7 +444523,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/lv-rou-huo-shao/1.webp",
+      "/images/dishes/lv-rou-huo-shao/2.webp"
+    ]
   },
   {
     "id": "xian-zhu-juan",
@@ -443987,7 +444679,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/xian-rou-yue-bing/1.webp"
+    ]
   },
   {
     "id": "xian-hua-bing",
@@ -444060,7 +444755,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/xian-hua-bing/1.webp"
+    ]
   },
   {
     "id": "shan-yu-yi-mian",
@@ -444136,7 +444834,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/shan-yu-yi-mian/1.webp"
+    ]
   },
   {
     "id": "ji-zai-bing",
@@ -444289,7 +444990,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ji-wei-bao/1.webp",
+      "/images/dishes/ji-wei-bao/2.webp"
+    ]
   },
   {
     "id": "egg-waffle",
@@ -444364,7 +445069,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/egg-waffle/1.webp",
+      "/images/dishes/egg-waffle/2.webp"
+    ]
   },
   {
     "id": "ji-dou-liang-fen",
@@ -444439,7 +445148,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/ji-dou-liang-fen/1.webp"
+    ]
   },
   {
     "id": "yuan-yang-chao-fan",
@@ -444516,7 +445228,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/yuan-yang-chao-fan/1.webp"
+    ]
   },
   {
     "id": "ma-dou-fu",
@@ -444592,7 +445307,10 @@
     "beginnerFriendlyScore": 1,
     "uniquenessScore": 5,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/ma-dou-fu/1.webp"
+    ]
   },
   {
     "id": "huang-men-ji",
@@ -444671,7 +445389,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/huang-men-ji/1.webp"
+    ]
   },
   {
     "id": "long-xu-tang",
@@ -444747,7 +445468,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/long-xu-tang/1.webp"
+    ]
   },
   {
     "id": "gui-ling-gao",
@@ -444818,7 +445542,11 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gui-ling-gao/1.webp",
+      "/images/dishes/gui-ling-gao/2.webp"
+    ]
   },
   {
     "id": "da-chang-bao-xiao-chang",
@@ -444892,7 +445620,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/da-chang-bao-xiao-chang/1.webp",
+      "/images/dishes/da-chang-bao-xiao-chang/2.webp"
+    ]
   },
   {
     "id": "tai-yang-bing",
@@ -444966,7 +445698,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tai-yang-bing/1.webp"
+    ]
   },
   {
     "id": "yun-pian-gao",
@@ -445115,7 +445850,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/nai-huang-bao/1.webp"
+    ]
   },
   {
     "id": "cha-siu-su",
@@ -445192,7 +445930,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/cha-siu-su/1.webp"
+    ]
   },
   {
     "id": "ga-li-yu-dan",
@@ -445265,7 +446006,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/ga-li-yu-dan/1.webp",
+      "/images/dishes/ga-li-yu-dan/2.webp"
+    ]
   },
   {
     "id": "yuan-yang",
@@ -445336,7 +446081,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/yuan-yang/1.webp"
+    ]
   },
   {
     "id": "run-bing",
@@ -445489,7 +446237,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/si-shen-tang/1.webp"
+    ]
   },
   {
     "id": "huo-ji-rou-fan",
@@ -445564,7 +446315,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/huo-ji-rou-fan/1.webp",
+      "/images/dishes/huo-ji-rou-fan/2.webp"
+    ]
   },
   {
     "id": "kong-rou-fan",
@@ -445639,7 +446394,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/kong-rou-fan/1.webp",
+      "/images/dishes/kong-rou-fan/2.webp"
+    ]
   },
   {
     "id": "wu-geng-chang-wang",
@@ -445714,7 +446473,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 3
+    "spicinessScore": 3,
+    "images": [
+      "/images/dishes/wu-geng-chang-wang/1.webp"
+    ]
   },
   {
     "id": "ba-si-di-gua",
@@ -445790,7 +446552,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ba-si-di-gua/1.webp",
+      "/images/dishes/ba-si-di-gua/2.webp"
+    ]
   },
   {
     "id": "dang-gui-ya",
@@ -446015,7 +446781,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/qing-bu-liang/1.webp"
+    ]
   },
   {
     "id": "yang-zhi-gan-lu",
@@ -446088,7 +446857,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/yang-zhi-gan-lu/1.webp"
+    ]
   },
   {
     "id": "wen-chang-ji",
@@ -446162,7 +446934,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/wen-chang-ji/1.webp"
+    ]
   },
   {
     "id": "jiang-si-da-chang",
@@ -446536,7 +447311,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ba-bao-ya/1.webp"
+    ]
   },
   {
     "id": "lu-e",
@@ -446686,7 +447464,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/yue-liang-xia-bing/1.webp"
+    ]
   },
   {
     "id": "pai-gu-fan",
@@ -446836,7 +447617,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tong-zi-ji/1.webp"
+    ]
   },
   {
     "id": "fang-kuai-su",
@@ -446907,7 +447691,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/fang-kuai-su/1.webp"
+    ]
   },
   {
     "id": "ye-er-ba",
@@ -446980,7 +447767,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ye-er-ba/1.webp"
+    ]
   },
   {
     "id": "xian-jian-bing",
@@ -447054,7 +447844,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/xian-jian-bing/1.webp"
+    ]
   },
   {
     "id": "tai-gu-bing",
@@ -447274,7 +448067,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/zha-liang/1.webp",
+      "/images/dishes/zha-liang/2.webp"
+    ]
   },
   {
     "id": "zha-zi-ji",
@@ -447350,7 +448147,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/zha-zi-ji/1.webp",
+      "/images/dishes/zha-zi-ji/2.webp"
+    ]
   },
   {
     "id": "ju-zhu-pa-fan",
@@ -447427,7 +448228,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 5,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ju-zhu-pa-fan/1.webp",
+      "/images/dishes/ju-zhu-pa-fan/2.webp"
+    ]
   },
   {
     "id": "niu-she-bing",
@@ -447499,7 +448304,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/niu-she-bing/1.webp",
+      "/images/dishes/niu-she-bing/2.webp"
+    ]
   },
   {
     "id": "dong-shan-ya-tou",
@@ -447572,7 +448381,10 @@
     "beginnerFriendlyScore": 2,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/dong-shan-ya-tou/1.webp"
+    ]
   },
   {
     "id": "rui-shi-ji-yi",
@@ -447645,7 +448457,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/rui-shi-ji-yi/1.webp",
+      "/images/dishes/rui-shi-ji-yi/2.webp"
+    ]
   },
   {
     "id": "tian-shui-mian",
@@ -447798,7 +448614,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/sheng-chao-nuo-mi-fan/1.webp"
+    ]
   },
   {
     "id": "yan-shui-ji",
@@ -447872,7 +448691,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/yan-shui-ji/1.webp"
+    ]
   },
   {
     "id": "jian-zong",
@@ -447946,7 +448768,10 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/jian-zong/1.webp"
+    ]
   },
   {
     "id": "fu-jian-chao-fan",
@@ -448020,7 +448845,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/fu-jian-chao-fan/1.webp"
+    ]
   },
   {
     "id": "tang-hua",
@@ -448091,7 +448919,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tang-hua/1.webp"
+    ]
   },
   {
     "id": "tang-cong",
@@ -448164,7 +448995,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tang-cong/1.webp"
+    ]
   },
   {
     "id": "hong-you-chao-shou",
@@ -448241,7 +449075,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 3
+    "spicinessScore": 3,
+    "images": [
+      "/images/dishes/hong-you-chao-shou/1.webp"
+    ]
   },
   {
     "id": "hong-dou-bing",
@@ -448314,7 +449151,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hong-dou-bing/1.webp"
+    ]
   },
   {
     "id": "lv-dou-peng",
@@ -448680,7 +449520,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/chong-yang-gao/1.webp"
+    ]
   },
   {
     "id": "ji-ya-xue-tang",
@@ -448901,7 +449744,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hua-zhi-geng/1.webp"
+    ]
   },
   {
     "id": "bo-luo-fan",
@@ -448975,7 +449821,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bo-luo-fan/1.webp"
+    ]
   },
   {
     "id": "wu-wei-ban-ya",
@@ -449123,7 +449972,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/li-lian-gui-xun-rou-da-bing/1.webp"
+    ]
   },
   {
     "id": "fu-pi-juan",
@@ -449197,7 +450049,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/fu-pi-juan/1.webp",
+      "/images/dishes/fu-pi-juan/2.webp"
+    ]
   },
   {
     "id": "mang-gong-bing",
@@ -449343,7 +450199,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/li-gao-tang/1.webp",
+      "/images/dishes/li-gao-tang/2.webp"
+    ]
   },
   {
     "id": "tiao-tou-gao",
@@ -449417,7 +450277,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tiao-tou-gao/1.webp"
+    ]
   },
   {
     "id": "gui-hua-gao",
@@ -449488,7 +450351,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gui-hua-gao/1.webp"
+    ]
   },
   {
     "id": "ye-zhi-gao",
@@ -449560,7 +450426,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ye-zhi-gao/1.webp"
+    ]
   },
   {
     "id": "guo-zi-gan",
@@ -449634,7 +450503,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/guo-zi-gan/1.webp"
+    ]
   },
   {
     "id": "you-ta-zi",
@@ -449856,7 +450728,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/xing-ren-cha/1.webp",
+      "/images/dishes/xing-ren-cha/2.webp"
+    ]
   },
   {
     "id": "tang-suan",
@@ -449927,7 +450803,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/tang-suan/1.webp"
+    ]
   },
   {
     "id": "suan-tang-shui-jiao",
@@ -450005,7 +450884,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/suan-tang-shui-jiao/1.webp"
+    ]
   },
   {
     "id": "qing-cao-cha",
@@ -450151,7 +451033,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/shi-bing-tong/1.webp"
+    ]
   },
   {
     "id": "ba-fei-tang",
@@ -450296,7 +451181,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 1,
-    "spicinessScore": 3
+    "spicinessScore": 3,
+    "images": [
+      "/images/dishes/bo-pi-la-jiao/1.webp"
+    ]
   },
   {
     "id": "cha-shao-can-bao",
@@ -450517,7 +451405,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 3
+    "spicinessScore": 3,
+    "images": [
+      "/images/dishes/ling-shui-suan-fen/1.webp"
+    ]
   },
   {
     "id": "gao-qiao-song-bing",
@@ -450740,7 +451631,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/zheng-rou-bing/1.webp",
+      "/images/dishes/zheng-rou-bing/2.webp"
+    ]
   },
   {
     "id": "xia-ren-fan",
@@ -450814,7 +451709,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/xia-ren-fan/1.webp"
+    ]
   },
   {
     "id": "dan-hua-tang",
@@ -450886,7 +451784,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/dan-hua-tang/1.webp",
+      "/images/dishes/dan-hua-tang/2.webp"
+    ]
   },
   {
     "id": "dan-bing",
@@ -451182,7 +452084,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 5,
     "heavinessScore": 4,
-    "spicinessScore": 2
+    "spicinessScore": 2,
+    "images": [
+      "/images/dishes/fei-zhou-ji/1.webp"
+    ]
   },
   {
     "id": "yu-su",
@@ -451329,7 +452234,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 4
+    "spicinessScore": 4,
+    "images": [
+      "/images/dishes/ma-la-xiang-guo/1.webp",
+      "/images/dishes/ma-la-xiang-guo/2.webp"
+    ]
   },
   {
     "id": "ma-jiang-mian",
@@ -451404,7 +452313,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ma-jiang-mian/1.webp",
+      "/images/dishes/ma-jiang-mian/2.webp"
+    ]
   },
   {
     "id": "ba-si",
@@ -451475,7 +452388,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ba-si/1.webp"
+    ]
   },
   {
     "id": "lu-dou-gao",
@@ -451546,7 +452462,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 1,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/lu-dou-gao/1.webp"
+    ]
   },
   {
     "id": "liang-mian",
@@ -451620,7 +452539,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/liang-mian/1.webp",
+      "/images/dishes/liang-mian/2.webp"
+    ]
   },
   {
     "id": "hong-gui-guo",
@@ -451695,7 +452618,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/hong-gui-guo/1.webp",
+      "/images/dishes/hong-gui-guo/2.webp"
+    ]
   },
   {
     "id": "ning-meng-ya",
@@ -451770,7 +452697,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 3
+    "spicinessScore": 3,
+    "images": [
+      "/images/dishes/ning-meng-ya/1.webp"
+    ]
   },
   {
     "id": "dan-zai-mian",
@@ -451848,7 +452778,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/dan-zai-mian/1.webp",
+      "/images/dishes/dan-zai-mian/2.webp"
+    ]
   },
   {
     "id": "song-gao",
@@ -451922,7 +452856,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/song-gao/1.webp"
+    ]
   },
   {
     "id": "sa-tang",
@@ -451997,7 +452934,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/sa-tang/1.webp"
+    ]
   },
   {
     "id": "mu-kang-bu-dian",
@@ -452070,7 +453010,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/mu-kang-bu-dian/1.webp",
+      "/images/dishes/mu-kang-bu-dian/2.webp"
+    ]
   },
   {
     "id": "fu-ling-bing",
@@ -452442,7 +453386,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/lian-rong-bao/1.webp",
+      "/images/dishes/lian-rong-bao/2.webp"
+    ]
   },
   {
     "id": "ling-yu-qiu",
@@ -452515,7 +453463,11 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/ling-yu-qiu/1.webp",
+      "/images/dishes/ling-yu-qiu/2.webp"
+    ]
   },
   {
     "id": "xi-ning-ji",
@@ -452592,7 +453544,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/xi-ning-ji/1.webp"
+    ]
   },
   {
     "id": "bai-yun-zhu-shou",
@@ -452744,7 +453699,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/yan-mian/1.webp"
+    ]
   },
   {
     "id": "san-ji-di-tang",
@@ -452895,6 +453853,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/bao-zai-fan/1.webp",
+      "/images/dishes/bao-zai-fan/2.webp"
+    ]
   }
 ]
