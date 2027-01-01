@@ -39610,6 +39610,7 @@
         "dishes": [
           {
             "heading": "シャグマアミガサタケ",
+            "dishId": "shaguma-amigasatake",
             "properties": [
               {
                 "label": "国・地域",
@@ -39634,6 +39635,7 @@
           },
           {
             "heading": "ベニテングタケ",
+            "dishId": "beni-tengutake",
             "properties": [
               {
                 "label": "国・地域",
@@ -39658,6 +39660,7 @@
           },
           {
             "heading": "スギヒラタケ",
+            "dishId": "sugihiratake",
             "properties": [
               {
                 "label": "国・地域",
@@ -40431,7 +40434,10 @@
       "fugu",
       "tetchiri",
       "unagi",
-      "warabi-mochi"
+      "warabi-mochi",
+      "sugihiratake",
+      "beni-tengutake",
+      "shaguma-amigasatake"
     ],
     "sources": [
       {

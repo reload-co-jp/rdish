@@ -25,6 +25,8 @@ function titleAlias(dish: DishItem): string | undefined {
 export function buildDishTitle(dish: DishItem): string {
   const alias = titleAlias(dish)
   const similar = dish.similarItems[0]?.name
+  if (dish.doNotEat)
+    return `${dish.name}は食べられる？毒性と食べてはいけない理由`
   const hook = HOOK_BY_CATEGORY[dish.category] ?? "食べ方"
   const heads = [
     alias ? `${dish.name}（${alias}）とは？` : null,
@@ -47,6 +49,12 @@ export function buildDishTitle(dish: DishItem): string {
  * 表記ゆれ（原語・別名）→ 何が出てくるか → 味 → 違いの順で、検索結果の2行に収まる情報を前寄せする。
  */
 export function buildDishDescription(dish: DishItem): string {
+  if (dish.doNotEat) {
+    const text = `【食用不可】${dish.summary}${dish.doNotEat}`
+    return text.length <= DESCRIPTION_MAX
+      ? text
+      : text.slice(0, DESCRIPTION_MAX - 1) + "…"
+  }
   // 原語はラテン文字かつ短いものだけ（タイ文字・長い英訳は検索結果で読みにくい）
   const original = [dish.originalName, dish.englishName].find(
     (n): n is string =>

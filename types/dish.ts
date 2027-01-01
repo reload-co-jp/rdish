@@ -38,6 +38,9 @@ export type DishItem = {
   tasteAndTexture: string[]
   orderAdvice: string
   caution?: string
+  // 食用にすべきでないもの（毒きのこ等）の警告文。書くとページ・一覧に警告が出て、
+  // 味やスコア、注文のコツは表示されなくなる
+  doNotEat?: string
   similarItems: SimilarItem[]
   relatedIds: string[]
   source?: string[]

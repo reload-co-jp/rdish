@@ -31,6 +31,7 @@ export function representativeDishes(
   return [...dishes]
     .sort(
       (a, b) =>
+        Number(Boolean(a.doNotEat)) - Number(Boolean(b.doNotEat)) ||
         Number(b.category === "料理") - Number(a.category === "料理") ||
         b.beginnerFriendlyScore - a.beginnerFriendlyScore ||
         a.uniquenessScore - b.uniquenessScore

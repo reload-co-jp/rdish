@@ -186,11 +186,20 @@ export default async function DishPage({
         text: dish.tasteAndTexture.join("、"),
       },
     },
-    dish.orderAdvice && {
+    dish.doNotEat && {
       "@type": "Question",
-      name: `${dish.name}を注文するときのコツは？`,
-      acceptedAnswer: { "@type": "Answer", text: dish.orderAdvice },
+      name: `${dish.name}は食べられますか？`,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: `食べないでください。${dish.doNotEat}`,
+      },
     },
+    !dish.doNotEat &&
+      dish.orderAdvice && {
+        "@type": "Question",
+        name: `${dish.name}を注文するときのコツは？`,
+        acceptedAnswer: { "@type": "Answer", text: dish.orderAdvice },
+      },
     dish.caution && {
       "@type": "Question",
       name: `${dish.name}を食べるときの注意点は？`,

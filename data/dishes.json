@@ -454672,5 +454672,155 @@
     "uniquenessScore": 5,
     "heavinessScore": 2,
     "spicinessScore": 0
+  },
+  {
+    "id": "sugihiratake",
+    "name": "スギヒラタケ",
+    "kana": "すぎひらたけ",
+    "aliases": [
+      "スギカノカ",
+      "スギワカイ",
+      "スギモタセ"
+    ],
+    "englishName": "Angel wing mushroom",
+    "originalName": "Pleurocybella porrigens",
+    "category": "食材",
+    "regions": [
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "食べてはいけない野生のきのこ。かつては食用とされたが、急性脳症との関連が疑われ、死亡例がある。",
+    "doNotEat": "急性脳症を起こして死亡するおそれがある。健康な人、少しだけ食べた人、何度も食べてきた人も発症している。産地や調理法にかかわらず、安全な食べ方は分かっていない。古い図鑑やウェブサイトの「食用」という記述を信じない。食べてしまい、脱力感やふらつきなどの異常を感じたら、すぐに医療機関を受診し、食べたきのこを伝える。",
+    "history": "東北、北陸、中部地方を中心に、野生のものが広く食べられていた。2004年に、食べたことが関わるとみられる急性脳症が約60人に起こり、19人が亡くなった。その後の研究では、もともと含まれる複数の成分が関係するという見方が示されている。国は今も、食べないよう呼びかけている。\n\n（出典: https://www.maff.go.jp/j/syouan/nouan/rinsanbutsu/sugihira_take.html）",
+    "menuDescription": "スギやマツなどの針葉樹の切り株や倒木に、主に8月から10月ごろに生える。傘は2〜6cmほどの白い耳形や扇形で、いくつも重なり合って群生する。地方によって多くの呼び名があり、気づかずに食べてしまうおそれがある。",
+    "whatComesOut": [],
+    "tasteAndTexture": [],
+    "orderAdvice": "食べない。採らない、人に譲らない、もらっても口にしない。",
+    "similarItems": [
+      {
+        "name": "ヒラタケ",
+        "difference": "名前は似ているが別の科のきのこ。ヒラタケは栽培されて広く市販される食用きのこで、スギヒラタケは食べてはいけない"
+      },
+      {
+        "name": "ブナハリタケ",
+        "difference": "スギヒラタケは針葉樹に生え、傘の裏に白いひだがある。ブナハリタケは広葉樹に生え、裏は針状の突起になる。見分けに自信がなければ食べない"
+      }
+    ],
+    "relatedIds": [
+      "shiitake",
+      "eringi",
+      "mushroom"
+    ],
+    "source": [
+      "https://www.maff.go.jp/j/syouan/nouan/rinsanbutsu/sugihira_take.html",
+      "https://www.mhlw.go.jp/topics/syokuchu/poison/kinoko_04.html"
+    ],
+    "tags": [
+      "きのこ"
+    ],
+    "reverseKeywords": [],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 1,
+    "spicinessScore": 0
+  },
+  {
+    "id": "beni-tengutake",
+    "name": "ベニテングタケ",
+    "kana": "べにてんぐたけ",
+    "aliases": [
+      "ハエトリタケ",
+      "アカハエトリ"
+    ],
+    "englishName": "Fly agaric",
+    "originalName": "Amanita muscaria",
+    "category": "食材",
+    "regions": [
+      {
+        "country": "日本"
+      },
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "食べてはいけない毒きのこ。赤い傘に白いいぼがつく姿で知られ、腹痛や嘔吐、幻覚、けいれんなどを起こす。",
+    "doNotEat": "イボテン酸やムッシモールなどの毒を含み、腹痛、嘔吐、下痢のほか、精神錯乱、幻覚、けいれんを起こす。塩漬けやゆでこぼしをする風習が伝わるが、毒がどれだけ残るかは分からない。まねて食べない。食べてしまったら、症状がなくてもすぐに医療機関へ相談する。",
+    "history": "英語名のフライ・アガリックは、ハエを捕るために使われたことにちなむ。長野県の小諸地方などには、煮こぼして塩漬けにし、冬の備えにした風習が伝わる。シベリアなどでは儀式にも使われた。安全な食べ方として認められたものではない。\n\n（出典: https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%8B%E3%83%86%E3%83%B3%E3%82%B0%E3%82%BF%E3%82%B1）",
+    "menuDescription": "北半球の温帯から寒い地域に広く生え、日本では中部地方より北で見られる。柄は白く、赤い傘についた白いいぼが目立つ。童話やアニメ、ゲームのきのこのモデルとしてもなじみ深い。",
+    "whatComesOut": [],
+    "tasteAndTexture": [],
+    "orderAdvice": "食べない。採らない、人に譲らない、もらっても口にしない。",
+    "similarItems": [
+      {
+        "name": "タマゴタケ",
+        "difference": "どちらも赤い傘をもつテングタケ属のきのこ。タマゴタケは食用とされるが、ベニテングタケのいぼが取れると見間違えやすい。野生のものを自己判断で食べない"
+      }
+    ],
+    "relatedIds": [
+      "shaguma-amigasatake",
+      "sugihiratake",
+      "mushroom"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%8B%E3%83%86%E3%83%B3%E3%82%B0%E3%82%BF%E3%82%B1"
+    ],
+    "tags": [
+      "きのこ"
+    ],
+    "reverseKeywords": [],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 1,
+    "spicinessScore": 0
+  },
+  {
+    "id": "shaguma-amigasatake",
+    "name": "シャグマアミガサタケ",
+    "kana": "しゃぐまあみがさたけ",
+    "aliases": [
+      "ニセアミガサタケ"
+    ],
+    "englishName": "False morel",
+    "originalName": "Gyromitra esculenta",
+    "category": "食材",
+    "regions": [
+      {
+        "country": "フィンランド"
+      },
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "食べてはいけない猛毒のきのこ。フィンランドにはゆでて食べる習慣があるが、ゆでても毒は残る。",
+    "doNotEat": "ギロミトリンという毒を含み、吐き気、嘔吐、下痢を起こす。重い場合は神経の症状や肝臓の障害が出て、死亡することもある。2回ゆでても平均で約18%、乾燥では最大で半分ほどの毒が残るとされ、安全な摂取量は決まっていない。毒抜きをまねて食べない。食べてしまったら、症状がなくてもすぐに医療機関へ相談する。",
+    "history": "学名の「エスクレンタ」は「食用になる」という意味。フィンランドでは春の味として親しまれ、豊作の年には最大300万食が食べられると推計されている。近年の死亡例はないが、軽い中毒の相談は毎年寄せられる。2025年、同国の食品庁は、勧めてきたゆで方でも毒が残るとする報告書を公表した。\n\n（出典: https://www.ruokavirasto.fi/en/themes/risk-assessment/risk-assessment-news/news-about-risk-assessment/report-nearly-one-fifth-of-toxin-remains-in-false-morels-despite-boiling-recommendation/ / https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A3%E3%82%B0%E3%83%9E%E3%82%A2%E3%83%9F%E3%82%AC%E3%82%B5%E3%82%BF%E3%82%B1）",
+    "menuDescription": "主に春、マツなどの針葉樹の下に生える。頭の部分は赤褐色から黒っぽい色で、しわの多い脳のような形をしている。日本では北海道や本州で見られる。",
+    "whatComesOut": [],
+    "tasteAndTexture": [],
+    "orderAdvice": "食べない。採らない、人に譲らない、もらっても口にしない。",
+    "similarItems": [
+      {
+        "name": "アミガサタケ（モリーユ）",
+        "difference": "シャグマアミガサタケの頭は脳のようなしわ状。アミガサタケは網目状のくぼみがあり、フランス料理で加熱して使う"
+      }
+    ],
+    "relatedIds": [
+      "beni-tengutake",
+      "sugihiratake",
+      "croute-aux-morilles"
+    ],
+    "source": [
+      "https://www.ruokavirasto.fi/en/themes/risk-assessment/risk-assessment-news/news-about-risk-assessment/report-nearly-one-fifth-of-toxin-remains-in-false-morels-despite-boiling-recommendation/",
+      "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A3%E3%82%B0%E3%83%9E%E3%82%A2%E3%83%9F%E3%82%AC%E3%82%B5%E3%82%BF%E3%82%B1"
+    ],
+    "tags": [
+      "きのこ"
+    ],
+    "reverseKeywords": [],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 1,
+    "spicinessScore": 0
   }
 ]

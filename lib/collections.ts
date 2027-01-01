@@ -124,6 +124,7 @@ export const allCollections: Collection[] = axes.flatMap((axis) =>
     if (!slug) return []
     const dishes = allDishes.filter(
       (dish) =>
+        !dish.doNotEat &&
         dish.category === "料理" &&
         dish.tags.includes(country) &&
         axis.filter(dish)

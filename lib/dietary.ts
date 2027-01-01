@@ -646,6 +646,7 @@ function buildTopic(axis: DietaryAxis): DietaryTopic {
   const safeAll = axis.safeFilter
     ? allDishes.filter(
         (dish) =>
+          !dish.doNotEat &&
           !avoidIds.has(dish.id) &&
           safeCategories.includes(dish.category) &&
           !mentionsExcludedTerm(dish, axis) &&

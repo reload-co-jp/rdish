@@ -406,6 +406,32 @@ export const DishDetail: FC<Props> = ({ dish, allDishes, updatedAt }) => {
               別名：{dish.aliases.join("、")}
             </p>
           )}
+          {dish.doNotEat && (
+            <div
+              role="note"
+              style={{
+                background: "var(--c-danger-tint)",
+                border: "1px solid var(--c-danger)",
+                borderRadius: "var(--radius)",
+                marginTop: "var(--sp-6)",
+                padding: "var(--sp-4)",
+                maxWidth: "40em",
+              }}
+            >
+              <h2
+                style={{
+                  color: "var(--c-danger)",
+                  fontSize: "var(--fs-lg)",
+                  fontWeight: 700,
+                  marginBottom: "var(--sp-2)",
+                }}
+              >
+                <span aria-hidden="true">⚠︎ </span>
+                食べないでください
+              </h2>
+              <p style={{ lineHeight: 1.8 }}>{dish.doNotEat}</p>
+            </div>
+          )}
           <div
             style={{
               borderLeft: "2px solid var(--c-accent)",
@@ -486,7 +512,7 @@ export const DishDetail: FC<Props> = ({ dish, allDishes, updatedAt }) => {
 
       {/* ---------- 本文 ---------- */}
       <div style={{ maxWidth: "var(--w-content)" }}>
-        <Section title="メニューで見たら">
+        <Section title={dish.doNotEat ? "特徴" : "メニューで見たら"}>
           <p style={{ lineHeight: 1.9, color: "var(--c-text-2)" }}>
             <LinkedText
               text={dish.menuDescription}
@@ -496,29 +522,33 @@ export const DishDetail: FC<Props> = ({ dish, allDishes, updatedAt }) => {
           </p>
         </Section>
 
-        <Section title={isDish ? "何が出てくるか" : "どんな形で出てくるか"}>
-          <ul style={{ paddingLeft: "1.25rem", lineHeight: 1.8 }}>
-            {dish.whatComesOut.map((item) => (
-              <li key={item} style={{ color: "var(--c-text-2)" }}>
-                <LinkedText
-                  text={item}
-                  dishes={allDishes}
-                  currentId={dish.id}
-                />
-              </li>
-            ))}
-          </ul>
-        </Section>
+        {!dish.doNotEat && (
+          <>
+            <Section title={isDish ? "何が出てくるか" : "どんな形で出てくるか"}>
+              <ul style={{ paddingLeft: "1.25rem", lineHeight: 1.8 }}>
+                {dish.whatComesOut.map((item) => (
+                  <li key={item} style={{ color: "var(--c-text-2)" }}>
+                    <LinkedText
+                      text={item}
+                      dishes={allDishes}
+                      currentId={dish.id}
+                    />
+                  </li>
+                ))}
+              </ul>
+            </Section>
 
-        <Section title="味・食感">
-          <ul style={{ paddingLeft: "1.25rem", lineHeight: 1.8 }}>
-            {dish.tasteAndTexture.map((t) => (
-              <li key={t} style={{ color: "var(--c-text-2)" }}>
-                {t}
-              </li>
-            ))}
-          </ul>
-        </Section>
+            <Section title="味・食感">
+              <ul style={{ paddingLeft: "1.25rem", lineHeight: 1.8 }}>
+                {dish.tasteAndTexture.map((t) => (
+                  <li key={t} style={{ color: "var(--c-text-2)" }}>
+                    {t}
+                  </li>
+                ))}
+              </ul>
+            </Section>
+          </>
+        )}
 
         {history && (
           <Section title="歴史・由来">
@@ -540,82 +570,86 @@ export const DishDetail: FC<Props> = ({ dish, allDishes, updatedAt }) => {
           </Section>
         )}
 
-        <Section title="頼む判断">
-          <div>
-            <h3
-              style={{
-                fontSize: "var(--fs-md)",
-                fontWeight: 700,
-                marginBottom: "var(--sp-1)",
-              }}
-            >
-              {dish.name}を注文するときのコツは？
-            </h3>
-            <p style={{ lineHeight: 1.9, color: "var(--c-text-2)" }}>
-              <LinkedText
-                text={dish.orderAdvice}
-                dishes={allDishes}
-                currentId={dish.id}
-              />
-            </p>
-            {dish.caution && (
-              <aside
-                style={{
-                  background: "var(--c-tint)",
-                  borderLeft: "3px solid var(--c-text-sub)",
-                  borderRadius: "var(--radius)",
-                  marginTop: "var(--sp-4)",
-                  padding: "var(--sp-3) var(--sp-4)",
-                }}
-              >
+        {!dish.doNotEat && (
+          <>
+            <Section title="頼む判断">
+              <div>
                 <h3
                   style={{
-                    fontSize: "var(--fs-sm)",
+                    fontSize: "var(--fs-md)",
                     fontWeight: 700,
                     marginBottom: "var(--sp-1)",
                   }}
                 >
-                  <span aria-hidden="true">⚠︎ </span>
-                  {dish.name}を食べるときの注意点は？
+                  {dish.name}を注文するときのコツは？
                 </h3>
-                <p
-                  style={{
-                    fontSize: "var(--fs-sm)",
-                    lineHeight: 1.8,
-                    color: "var(--c-text-2)",
-                  }}
-                >
+                <p style={{ lineHeight: 1.9, color: "var(--c-text-2)" }}>
                   <LinkedText
-                    text={dish.caution}
+                    text={dish.orderAdvice}
                     dishes={allDishes}
                     currentId={dish.id}
                   />
                 </p>
-              </aside>
-            )}
-          </div>
-        </Section>
+                {dish.caution && (
+                  <aside
+                    style={{
+                      background: "var(--c-tint)",
+                      borderLeft: "3px solid var(--c-text-sub)",
+                      borderRadius: "var(--radius)",
+                      marginTop: "var(--sp-4)",
+                      padding: "var(--sp-3) var(--sp-4)",
+                    }}
+                  >
+                    <h3
+                      style={{
+                        fontSize: "var(--fs-sm)",
+                        fontWeight: 700,
+                        marginBottom: "var(--sp-1)",
+                      }}
+                    >
+                      <span aria-hidden="true">⚠︎ </span>
+                      {dish.name}を食べるときの注意点は？
+                    </h3>
+                    <p
+                      style={{
+                        fontSize: "var(--fs-sm)",
+                        lineHeight: 1.8,
+                        color: "var(--c-text-2)",
+                      }}
+                    >
+                      <LinkedText
+                        text={dish.caution}
+                        dishes={allDishes}
+                        currentId={dish.id}
+                      />
+                    </p>
+                  </aside>
+                )}
+              </div>
+            </Section>
 
-        <Section title="スコア">
-          <div
-            style={{
-              display: "grid",
-              gridTemplateColumns:
-                "repeat(auto-fill, minmax(min(100%, 12rem), 1fr))",
-              gap: "var(--sp-4) var(--sp-6)",
-            }}
-          >
-            {SCORES.map((s) => (
-              <ScoreMeter
-                key={s.key}
-                label={s.label}
-                low={s.low}
-                high={s.high}
-                score={dish[s.key]}
-              />
-            ))}
-          </div>
-        </Section>
+            <Section title="スコア">
+              <div
+                style={{
+                  display: "grid",
+                  gridTemplateColumns:
+                    "repeat(auto-fill, minmax(min(100%, 12rem), 1fr))",
+                  gap: "var(--sp-4) var(--sp-6)",
+                }}
+              >
+                {SCORES.map((s) => (
+                  <ScoreMeter
+                    key={s.key}
+                    label={s.label}
+                    low={s.low}
+                    high={s.high}
+                    score={dish[s.key]}
+                  />
+                ))}
+              </div>
+            </Section>
+          </>
+        )}
       </div>
 
       <AdSense />
