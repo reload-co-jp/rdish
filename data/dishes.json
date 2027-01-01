@@ -403863,6 +403863,11 @@
       "gachas",
       "chorizo",
       "sopa-de-ajo"
+    ],
+    "images": [
+      "/images/dishes/migas/1.webp",
+      "/images/dishes/migas/2.webp",
+      "/images/dishes/migas/3.webp"
     ]
   },
   {
@@ -404012,6 +404017,9 @@
       "bourride",
       "mayonnaise",
       "merluza"
+    ],
+    "images": [
+      "/images/dishes/gazpachuelo/1.webp"
     ]
   },
   {
@@ -404088,6 +404096,9 @@
       "gazpacho",
       "piperade",
       "trempo"
+    ],
+    "images": [
+      "/images/dishes/pipirrana/1.webp"
     ]
   },
   {
@@ -404164,6 +404175,9 @@
       "gazpacho",
       "ajo-blanco",
       "jamon-serrano"
+    ],
+    "images": [
+      "/images/dishes/porra-antequerana/1.webp"
     ]
   },
   {
@@ -404240,6 +404254,9 @@
       "marinera-murciana",
       "tapas",
       "mayonnaise"
+    ],
+    "images": [
+      "/images/dishes/ensaladilla-rusa/1.webp"
     ]
   },
   {
@@ -404309,6 +404326,11 @@
       "mechouia-salad",
       "romesco",
       "coca-de-recapte"
+    ],
+    "images": [
+      "/images/dishes/escalivada/1.webp",
+      "/images/dishes/escalivada/2.webp",
+      "/images/dishes/escalivada/3.webp"
     ]
   },
   {
@@ -404385,6 +404407,9 @@
       "caldo-verde",
       "bacalhau",
       "chickpea"
+    ],
+    "images": [
+      "/images/dishes/potaje-de-vigilia/1.webp"
     ]
   },
   {
@@ -404461,6 +404486,9 @@
       "pot-au-feu",
       "fabada",
       "morcilla-de-burgos"
+    ],
+    "images": [
+      "/images/dishes/olla-podrida/1.webp"
     ]
   },
   {
@@ -404536,6 +404564,9 @@
       "caldo-gallego",
       "cocido-lebaniego",
       "white-bean"
+    ],
+    "images": [
+      "/images/dishes/cocido-montanes/1.webp"
     ]
   },
   {
@@ -404612,6 +404643,9 @@
       "cocido-madrileno",
       "chickpea",
       "escudella"
+    ],
+    "images": [
+      "/images/dishes/cocido-lebaniego/1.webp"
     ]
   },
   {
@@ -404690,6 +404724,9 @@
       "bollito-misto",
       "escudella",
       "cecina-de-leon"
+    ],
+    "images": [
+      "/images/dishes/cocido-maragato/1.webp"
     ]
   },
   {
@@ -404765,6 +404802,9 @@
       "cocido-andaluz",
       "pringa",
       "swiss-chard"
+    ],
+    "images": [
+      "/images/dishes/berza-jerezana/1.webp"
     ]
   },
   {
@@ -404916,6 +404956,11 @@
       "pulled-pork",
       "cocido-andaluz",
       "montadito"
+    ],
+    "images": [
+      "/images/dishes/pringa/1.webp",
+      "/images/dishes/pringa/2.webp",
+      "/images/dishes/pringa/3.webp"
     ]
   },
   {
@@ -404991,6 +405036,9 @@
       "caldo-gallego",
       "cocido-montanes",
       "fabes-con-almejas"
+    ],
+    "images": [
+      "/images/dishes/pote-asturiano/1.webp"
     ]
   },
   {
@@ -405140,6 +405188,9 @@
       "machaca",
       "pimenton-de-la-vera",
       "huevos-rotos"
+    ],
+    "images": [
+      "/images/dishes/picadillo-de-chorizo/1.webp"
     ]
   },
   {
@@ -405216,6 +405267,11 @@
       "pate-lorrain",
       "tuna-melt",
       "cocarroi"
+    ],
+    "images": [
+      "/images/dishes/empanada-gallega/1.webp",
+      "/images/dishes/empanada-gallega/2.webp",
+      "/images/dishes/empanada-gallega/3.webp"
     ]
   },
   {
@@ -405289,6 +405345,9 @@
       "scallop",
       "percebes",
       "albarino"
+    ],
+    "images": [
+      "/images/dishes/zamburinas/1.webp"
     ]
   },
   {
@@ -405366,6 +405425,10 @@
       "frixuelos",
       "galette",
       "leche-frita"
+    ],
+    "images": [
+      "/images/dishes/filloa/1.webp",
+      "/images/dishes/filloa/2.webp"
     ]
   },
   {
@@ -405441,6 +405504,9 @@
       "pithiviers",
       "marzipan",
       "tecula-mecula"
+    ],
+    "images": [
+      "/images/dishes/tarta-de-santiago/1.webp"
     ]
   },
   {
@@ -405512,6 +405578,10 @@
       "hot-toddy",
       "orujo",
       "carajillo"
+    ],
+    "images": [
+      "/images/dishes/queimada/1.webp",
+      "/images/dishes/queimada/2.webp"
     ]
   },
   {
@@ -405591,6 +405661,10 @@
       "schnitzel",
       "sidra-de-asturias",
       "cotoletta-alla-milanese"
+    ],
+    "images": [
+      "/images/dishes/cachopo/1.webp",
+      "/images/dishes/cachopo/2.webp"
     ]
   },
   {
@@ -405667,6 +405741,9 @@
       "almejas-a-la-marinera",
       "white-bean",
       "cockle"
+    ],
+    "images": [
+      "/images/dishes/fabes-con-almejas/1.webp"
     ]
   },
   {
@@ -405740,6 +405817,10 @@
       "teurgoule",
       "natillas",
       "cinnamon"
+    ],
+    "images": [
+      "/images/dishes/arroz-con-leche/1.webp",
+      "/images/dishes/arroz-con-leche/2.webp"
     ]
   },
   {
@@ -405817,6 +405898,10 @@
       "bartolillo",
       "pestino",
       "sidra-de-asturias"
+    ],
+    "images": [
+      "/images/dishes/casadielles/1.webp",
+      "/images/dishes/casadielles/2.webp"
     ]
   },
   {
@@ -405894,6 +405979,11 @@
       "filloa",
       "arroz-con-leche",
       "casadielles"
+    ],
+    "images": [
+      "/images/dishes/frixuelos/1.webp",
+      "/images/dishes/frixuelos/2.webp",
+      "/images/dishes/frixuelos/3.webp"
     ]
   },
   {
@@ -405969,6 +406059,10 @@
       "cava",
       "cachopo",
       "chorizo-a-la-sidra"
+    ],
+    "images": [
+      "/images/dishes/sidra-de-asturias/1.webp",
+      "/images/dishes/sidra-de-asturias/2.webp"
     ]
   },
   {
@@ -406044,6 +406138,10 @@
       "magdalena",
       "quesada-pasiega",
       "butter"
+    ],
+    "images": [
+      "/images/dishes/sobao-pasiego/1.webp",
+      "/images/dishes/sobao-pasiego/2.webp"
     ]
   },
   {
@@ -406120,6 +406218,9 @@
       "sobao-pasiego",
       "cuajada",
       "basque-cheesecake"
+    ],
+    "images": [
+      "/images/dishes/quesada-pasiega/1.webp"
     ]
   },
   {
@@ -406194,6 +406295,11 @@
       "chopitos",
       "squid",
       "bocadillo-de-calamares"
+    ],
+    "images": [
+      "/images/dishes/rabas/1.webp",
+      "/images/dishes/rabas/2.webp",
+      "/images/dishes/rabas/3.webp"
     ]
   },
   {
@@ -406268,6 +406374,9 @@
       "cock-a-leekie",
       "leek",
       "marmitako"
+    ],
+    "images": [
+      "/images/dishes/porrusalda/1.webp"
     ]
   },
   {
@@ -406344,6 +406453,10 @@
       "merluza-en-salsa-verde",
       "merluza",
       "txakoli"
+    ],
+    "images": [
+      "/images/dishes/kokotxas/1.webp",
+      "/images/dishes/kokotxas/2.webp"
     ]
   },
   {
@@ -406418,6 +406531,9 @@
       "pescado-veracruzana",
       "bacalhau",
       "bacalao-al-ajoarriero"
+    ],
+    "images": [
+      "/images/dishes/bacalao-a-la-vizcaina/1.webp"
     ]
   },
   {
@@ -406499,6 +406615,10 @@
       "kokotxas",
       "merluza",
       "salsa_verde"
+    ],
+    "images": [
+      "/images/dishes/merluza-en-salsa-verde/1.webp",
+      "/images/dishes/merluza-en-salsa-verde/2.webp"
     ]
   },
   {
@@ -406575,6 +406695,10 @@
       "boquerones-vinagre",
       "anchovy",
       "txakoli"
+    ],
+    "images": [
+      "/images/dishes/gilda/1.webp",
+      "/images/dishes/gilda/2.webp"
     ]
   },
   {
@@ -406650,6 +406774,11 @@
       "merguez",
       "huevos-rotos",
       "botifarra"
+    ],
+    "images": [
+      "/images/dishes/chistorra/1.webp",
+      "/images/dishes/chistorra/2.webp",
+      "/images/dishes/chistorra/3.webp"
     ]
   },
   {
@@ -406726,6 +406855,9 @@
       "trifle",
       "pantxineta",
       "creme-brulee"
+    ],
+    "images": [
+      "/images/dishes/goxua/1.webp"
     ]
   },
   {
@@ -406805,6 +406937,11 @@
       "gateau-basque",
       "goxua",
       "miguelitos"
+    ],
+    "images": [
+      "/images/dishes/pantxineta/1.webp",
+      "/images/dishes/pantxineta/2.webp",
+      "/images/dishes/pantxineta/3.webp"
     ]
   },
   {
@@ -406878,6 +407015,9 @@
       "natillas",
       "salsa-di-noci",
       "arroz-con-leche"
+    ],
+    "images": [
+      "/images/dishes/intxaursaltsa/1.webp"
     ]
   },
   {
@@ -406951,6 +407091,10 @@
       "panna-cotta",
       "mato",
       "honey"
+    ],
+    "images": [
+      "/images/dishes/cuajada/1.webp",
+      "/images/dishes/cuajada/2.webp"
     ]
   },
   {
@@ -407023,6 +407167,9 @@
       "cava",
       "gilda",
       "pintxos"
+    ],
+    "images": [
+      "/images/dishes/txakoli/1.webp"
     ]
   },
   {
@@ -407094,6 +407241,9 @@
       "sambuca",
       "resoli",
       "licor-43"
+    ],
+    "images": [
+      "/images/dishes/pacharan/1.webp"
     ]
   },
   {
@@ -407168,6 +407318,10 @@
       "beef-stew",
       "chorizo",
       "jagaimo"
+    ],
+    "images": [
+      "/images/dishes/patatas-a-la-riojana/1.webp",
+      "/images/dishes/patatas-a-la-riojana/2.webp"
     ]
   },
   {
@@ -407242,6 +407396,9 @@
       "arrosticini",
       "lamb",
       "patatas-a-la-riojana"
+    ],
+    "images": [
+      "/images/dishes/chuletillas-al-sarmiento/1.webp"
     ]
   },
   {
@@ -407316,6 +407473,10 @@
       "chili-con-carne",
       "loubia",
       "olla-podrida"
+    ],
+    "images": [
+      "/images/dishes/caparrones/1.webp",
+      "/images/dishes/caparrones/2.webp"
     ]
   },
   {
@@ -407393,6 +407554,9 @@
       "casadielles",
       "brik",
       "turron"
+    ],
+    "images": [
+      "/images/dishes/fardelejos/1.webp"
     ]
   },
   {
@@ -407469,6 +407633,11 @@
       "pisto-manchego",
       "artichoke",
       "cogollos-de-tudela"
+    ],
+    "images": [
+      "/images/dishes/menestra-de-verduras/1.webp",
+      "/images/dishes/menestra-de-verduras/2.webp",
+      "/images/dishes/menestra-de-verduras/3.webp"
     ]
   },
   {
@@ -407547,6 +407716,10 @@
       "saltimbocca",
       "brown-trout",
       "jamon-serrano"
+    ],
+    "images": [
+      "/images/dishes/trucha-a-la-navarra/1.webp",
+      "/images/dishes/trucha-a-la-navarra/2.webp"
     ]
   },
   {
@@ -407621,6 +407794,10 @@
       "atascaburras",
       "bacalhau",
       "pimiento-piquillo"
+    ],
+    "images": [
+      "/images/dishes/bacalao-al-ajoarriero/1.webp",
+      "/images/dishes/bacalao-al-ajoarriero/2.webp"
     ]
   },
   {
@@ -407766,6 +407943,9 @@
       "endive",
       "anchovy",
       "menestra-de-verduras"
+    ],
+    "images": [
+      "/images/dishes/cogollos-de-tudela/1.webp"
     ]
   },
   {
@@ -407838,6 +408018,10 @@
       "lamb",
       "cordero-al-chilindron",
       "gigot-d-agneau"
+    ],
+    "images": [
+      "/images/dishes/ternasco-de-aragon/1.webp",
+      "/images/dishes/ternasco-de-aragon/2.webp"
     ]
   },
   {
@@ -407910,6 +408094,9 @@
       "calisson",
       "compote",
       "guirlache"
+    ],
+    "images": [
+      "/images/dishes/frutas-de-aragon/1.webp"
     ]
   },
   {
@@ -407983,6 +408170,10 @@
       "turron",
       "nougat-de-montelimar",
       "honeycomb-toffee"
+    ],
+    "images": [
+      "/images/dishes/guirlache/1.webp",
+      "/images/dishes/guirlache/2.webp"
     ]
   },
   {
@@ -408056,6 +408247,11 @@
       "bratwurst",
       "aioli",
       "chistorra"
+    ],
+    "images": [
+      "/images/dishes/botifarra/1.webp",
+      "/images/dishes/botifarra/2.webp",
+      "/images/dishes/botifarra/3.webp"
     ]
   },
   {
@@ -408128,6 +408324,10 @@
       "salchichon",
       "pan-con-tomate",
       "chorizo"
+    ],
+    "images": [
+      "/images/dishes/fuet/1.webp",
+      "/images/dishes/fuet/2.webp"
     ]
   },
   {
@@ -408203,6 +408403,9 @@
       "esqueixada",
       "romesco",
       "anchovy"
+    ],
+    "images": [
+      "/images/dishes/xato/1.webp"
     ]
   },
   {
@@ -408278,6 +408481,9 @@
       "pissaladiere",
       "escalivada",
       "coca-de-trampo"
+    ],
+    "images": [
+      "/images/dishes/coca-de-recapte/1.webp"
     ]
   },
   {
@@ -408356,6 +408562,10 @@
       "brioche",
       "cava",
       "coca-de-llanda"
+    ],
+    "images": [
+      "/images/dishes/coca-de-sant-joan/1.webp",
+      "/images/dishes/coca-de-sant-joan/2.webp"
     ]
   },
   {
@@ -408432,6 +408642,9 @@
       "fagioli-all-uccelletto",
       "white-bean",
       "bacalhau"
+    ],
+    "images": [
+      "/images/dishes/empedrat/1.webp"
     ]
   },
   {
@@ -408505,6 +408718,9 @@
       "mashed-potato",
       "patatas-revolconas",
       "escudella"
+    ],
+    "images": [
+      "/images/dishes/trinxat/1.webp"
     ]
   },
   {
@@ -408581,6 +408797,9 @@
       "carne-de-porco-a-alentejana",
       "picada",
       "zarzuela-de-mariscos"
+    ],
+    "images": [
+      "/images/dishes/mar-i-muntanya/1.webp"
     ]
   },
   {
@@ -408656,6 +408875,9 @@
       "escargot",
       "cargolade",
       "aioli"
+    ],
+    "images": [
+      "/images/dishes/caracoles-a-la-llauna/1.webp"
     ]
   },
   {
@@ -408804,6 +409026,9 @@
       "risotto",
       "arroz-con-liebre",
       "arroz-caldoso"
+    ],
+    "images": [
+      "/images/dishes/arros-a-la-cassola/1.webp"
     ]
   },
   {
@@ -408878,6 +409103,10 @@
       "ricciarelli",
       "huesos-de-santo",
       "marron-glace"
+    ],
+    "images": [
+      "/images/dishes/panellets/1.webp",
+      "/images/dishes/panellets/2.webp"
     ]
   },
   {
@@ -408953,6 +409182,10 @@
       "guirlache",
       "navette-de-marseille",
       "crema-catalana"
+    ],
+    "images": [
+      "/images/dishes/carquinyolis/1.webp",
+      "/images/dishes/carquinyolis/2.webp"
     ]
   },
   {
@@ -409032,6 +409265,10 @@
       "bartolillo",
       "crema-catalana",
       "bombolone"
+    ],
+    "images": [
+      "/images/dishes/xuixo/1.webp",
+      "/images/dishes/xuixo/2.webp"
     ]
   },
   {
@@ -409174,6 +409411,9 @@
       "amaro",
       "pacharan",
       "chartreuse"
+    ],
+    "images": [
+      "/images/dishes/ratafia/1.webp"
     ]
   },
   {
@@ -409241,6 +409481,9 @@
       "pisto-manchego",
       "tumbet",
       "sofrito"
+    ],
+    "images": [
+      "/images/dishes/samfaina/1.webp"
     ]
   },
   {
@@ -409314,6 +409557,9 @@
       "pesto",
       "mar-i-muntanya",
       "romesco"
+    ],
+    "images": [
+      "/images/dishes/picada/1.webp"
     ]
   },
   {
@@ -409389,6 +409635,9 @@
       "beef-bourguignon",
       "picada",
       "estofado"
+    ],
+    "images": [
+      "/images/dishes/fricando/1.webp"
     ]
   },
   {
@@ -409466,6 +409715,9 @@
       "tourteau-fromage",
       "quesada-pasiega",
       "pintxos"
+    ],
+    "images": [
+      "/images/dishes/basque-cheesecake/1.webp"
     ]
   },
   {
@@ -409537,6 +409789,9 @@
       "pimientos-padron",
       "gilda",
       "caparrones"
+    ],
+    "images": [
+      "/images/dishes/guindilla-de-ibarra/1.webp"
     ]
   },
   {
@@ -409604,6 +409859,9 @@
       "pimenton-de-la-vera",
       "bacalao-a-la-vizcaina",
       "marmitako"
+    ],
+    "images": [
+      "/images/dishes/pimiento-choricero/1.webp"
     ]
   },
   {
@@ -409680,6 +409938,10 @@
       "paella",
       "arroz-con-costra",
       "cocido-andaluz"
+    ],
+    "images": [
+      "/images/dishes/arroz-al-horno/1.webp",
+      "/images/dishes/arroz-al-horno/2.webp"
     ]
   },
   {
@@ -409756,6 +410018,11 @@
       "fideua",
       "aioli",
       "caldero-murciano"
+    ],
+    "images": [
+      "/images/dishes/arroz-a-banda/1.webp",
+      "/images/dishes/arroz-a-banda/2.webp",
+      "/images/dishes/arroz-a-banda/3.webp"
     ]
   },
   {
@@ -409831,6 +410098,10 @@
       "omurice",
       "paella",
       "arros-a-la-cassola"
+    ],
+    "images": [
+      "/images/dishes/arroz-con-costra/1.webp",
+      "/images/dishes/arroz-con-costra/2.webp"
     ]
   },
   {
@@ -409904,6 +410175,11 @@
       "arroz-con-bogavante",
       "arroz-de-marisco",
       "arros-a-la-cassola"
+    ],
+    "images": [
+      "/images/dishes/arroz-caldoso/1.webp",
+      "/images/dishes/arroz-caldoso/2.webp",
+      "/images/dishes/arroz-caldoso/3.webp"
     ]
   },
   {
@@ -409980,6 +410256,9 @@
       "jellied-eels",
       "suquet",
       "pimenton-de-la-vera"
+    ],
+    "images": [
+      "/images/dishes/all-i-pebre/1.webp"
     ]
   },
   {
@@ -410055,6 +410334,10 @@
       "esqueixada",
       "titaina",
       "bacalhau"
+    ],
+    "images": [
+      "/images/dishes/esgarraet/1.webp",
+      "/images/dishes/esgarraet/2.webp"
     ]
   },
   {
@@ -410131,6 +410414,9 @@
       "caponata",
       "esgarraet",
       "mojama"
+    ],
+    "images": [
+      "/images/dishes/titaina/1.webp"
     ]
   },
   {
@@ -410201,6 +410487,11 @@
       "leche-merengada",
       "atole",
       "farton"
+    ],
+    "images": [
+      "/images/dishes/horchata-de-chufa/1.webp",
+      "/images/dishes/horchata-de-chufa/2.webp",
+      "/images/dishes/horchata-de-chufa/3.webp"
     ]
   },
   {
@@ -410277,6 +410568,9 @@
       "churros",
       "horchata-de-chufa",
       "ensaimada"
+    ],
+    "images": [
+      "/images/dishes/farton/1.webp"
     ]
   },
   {
@@ -410355,6 +410649,10 @@
       "zeppola",
       "huesos-de-santo",
       "churros"
+    ],
+    "images": [
+      "/images/dishes/bunuelos-de-viento/1.webp",
+      "/images/dishes/bunuelos-de-viento/2.webp"
     ]
   },
   {
@@ -410431,6 +410729,9 @@
       "castella",
       "magdalena",
       "coca-de-sant-joan"
+    ],
+    "images": [
+      "/images/dishes/coca-de-llanda/1.webp"
     ]
   },
   {
@@ -410507,6 +410808,10 @@
       "marzipan",
       "panellets",
       "mona-de-pascua"
+    ],
+    "images": [
+      "/images/dishes/arnadi/1.webp",
+      "/images/dishes/arnadi/2.webp"
     ]
   },
   {
@@ -410581,6 +410886,9 @@
       "anchoiade",
       "esgarraet",
       "pimiento-choricero"
+    ],
+    "images": [
+      "/images/dishes/pericana/1.webp"
     ]
   },
   {
@@ -410656,6 +410964,10 @@
       "casatiello",
       "hornazo",
       "arnadi"
+    ],
+    "images": [
+      "/images/dishes/mona-de-pascua/1.webp",
+      "/images/dishes/mona-de-pascua/2.webp"
     ]
   },
   {
@@ -410726,6 +411038,9 @@
       "sangria",
       "cava",
       "horchata-de-chufa"
+    ],
+    "images": [
+      "/images/dishes/agua-de-valencia/1.webp"
     ]
   },
   {
@@ -410799,6 +411114,10 @@
       "chorizo",
       "pa-amb-oli",
       "mahon-cheese"
+    ],
+    "images": [
+      "/images/dishes/sobrasada/1.webp",
+      "/images/dishes/sobrasada/2.webp"
     ]
   },
   {
@@ -410876,6 +411195,10 @@
       "kouign-amann",
       "sobrasada",
       "hot-chocolate"
+    ],
+    "images": [
+      "/images/dishes/ensaimada/1.webp",
+      "/images/dishes/ensaimada/2.webp"
     ]
   },
   {
@@ -410946,6 +411269,9 @@
       "parmigiana-di-melanzane",
       "samfaina",
       "ratatouille"
+    ],
+    "images": [
+      "/images/dishes/tumbet/1.webp"
     ]
   },
   {
@@ -411020,6 +411346,9 @@
       "sopa-de-ajo",
       "pappa-al-pomodoro",
       "arros-brut"
+    ],
+    "images": [
+      "/images/dishes/sopes-mallorquines/1.webp"
     ]
   },
   {
@@ -411096,6 +411425,9 @@
       "arroz-con-liebre",
       "arros-a-la-cassola",
       "sopes-mallorquines"
+    ],
+    "images": [
+      "/images/dishes/arros-brut/1.webp"
     ]
   },
   {
@@ -411169,6 +411501,10 @@
       "bruschetta",
       "sobrasada",
       "mahon-cheese"
+    ],
+    "images": [
+      "/images/dishes/pa-amb-oli/1.webp",
+      "/images/dishes/pa-amb-oli/2.webp"
     ]
   },
   {
@@ -411237,6 +411573,9 @@
       "caprese",
       "coca-de-trampo",
       "tomato"
+    ],
+    "images": [
+      "/images/dishes/trempo/1.webp"
     ]
   },
   {
@@ -411309,6 +411648,9 @@
       "focaccia",
       "trempo",
       "pizza"
+    ],
+    "images": [
+      "/images/dishes/coca-de-trampo/1.webp"
     ]
   },
   {
@@ -411384,6 +411726,9 @@
       "spanakopita",
       "espinacas-a-la-catalana",
       "swiss-chard"
+    ],
+    "images": [
+      "/images/dishes/cocarroi/1.webp"
     ]
   },
   {
@@ -411461,6 +411806,10 @@
       "fiadone",
       "mint",
       "mato"
+    ],
+    "images": [
+      "/images/dishes/flao/1.webp",
+      "/images/dishes/flao/2.webp"
     ]
   },
   {
@@ -411533,6 +411882,11 @@
       "frittata",
       "zucchini",
       "revuelto"
+    ],
+    "images": [
+      "/images/dishes/zarangollo/1.webp",
+      "/images/dishes/zarangollo/2.webp",
+      "/images/dishes/zarangollo/3.webp"
     ]
   },
   {
@@ -411608,6 +411962,11 @@
       "habas-con-jamon",
       "chorizo",
       "caparrones"
+    ],
+    "images": [
+      "/images/dishes/michirones/1.webp",
+      "/images/dishes/michirones/2.webp",
+      "/images/dishes/michirones/3.webp"
     ]
   },
   {
@@ -411685,6 +412044,9 @@
       "suquet",
       "aioli",
       "arroz-caldoso"
+    ],
+    "images": [
+      "/images/dishes/caldero-murciano/1.webp"
     ]
   },
   {
@@ -411762,6 +412124,11 @@
       "bunuelos-de-viento",
       "zarangollo",
       "leche-frita"
+    ],
+    "images": [
+      "/images/dishes/paparajotes/1.webp",
+      "/images/dishes/paparajotes/2.webp",
+      "/images/dishes/paparajotes/3.webp"
     ]
   },
   {
@@ -411838,6 +412205,10 @@
       "canape",
       "anchovy",
       "tapas"
+    ],
+    "images": [
+      "/images/dishes/marinera-murciana/1.webp",
+      "/images/dishes/marinera-murciana/2.webp"
     ]
   },
   {
@@ -411914,6 +412285,10 @@
       "salade_nicoise",
       "tomato",
       "titaina"
+    ],
+    "images": [
+      "/images/dishes/mojete-murciano/1.webp",
+      "/images/dishes/mojete-murciano/2.webp"
     ]
   },
   {
@@ -411987,6 +412362,10 @@
       "katsuobushi",
       "jamon-serrano",
       "fino"
+    ],
+    "images": [
+      "/images/dishes/mojama/1.webp",
+      "/images/dishes/mojama/2.webp"
     ]
   },
   {
@@ -412061,6 +412440,9 @@
       "carajillo",
       "licor-43",
       "cafe-bombon"
+    ],
+    "images": [
+      "/images/dishes/asiatico-cafe/1.webp"
     ]
   },
   {
@@ -412134,6 +412516,9 @@
       "minestrone",
       "chickpea",
       "mint"
+    ],
+    "images": [
+      "/images/dishes/olla-gitana/1.webp"
     ]
   },
   {
@@ -412211,6 +412596,9 @@
       "aligot",
       "bacalao-al-ajoarriero",
       "morteruelo"
+    ],
+    "images": [
+      "/images/dishes/atascaburras/1.webp"
     ]
   },
   {
@@ -412286,6 +412674,9 @@
       "leberkaese",
       "rillette",
       "gachas"
+    ],
+    "images": [
+      "/images/dishes/morteruelo/1.webp"
     ]
   },
   {
@@ -412359,6 +412750,10 @@
       "estofado",
       "tapas",
       "chorizo"
+    ],
+    "images": [
+      "/images/dishes/carcamusas/1.webp",
+      "/images/dishes/carcamusas/2.webp"
     ]
   },
   {
@@ -412433,6 +412828,9 @@
       "machaca",
       "revuelto",
       "chorizo"
+    ],
+    "images": [
+      "/images/dishes/duelos-y-quebrantos/1.webp"
     ]
   },
   {
@@ -412660,6 +413058,9 @@
       "pantxineta",
       "xuixo",
       "ponche-segoviano"
+    ],
+    "images": [
+      "/images/dishes/miguelitos/1.webp"
     ]
   },
   {
@@ -412730,6 +413131,9 @@
       "pacharan",
       "alaju",
       "carajillo"
+    ],
+    "images": [
+      "/images/dishes/resoli/1.webp"
     ]
   },
   {
@@ -412804,6 +413208,9 @@
       "chinchulin",
       "gallinejas",
       "tapas"
+    ],
+    "images": [
+      "/images/dishes/zarajos/1.webp"
     ]
   },
   {
@@ -412880,6 +413287,9 @@
       "callos",
       "oreja-a-la-plancha",
       "chinchulin"
+    ],
+    "images": [
+      "/images/dishes/gallinejas/1.webp"
     ]
   },
   {
@@ -413028,6 +413438,10 @@
       "pescaito-frito",
       "bacalhau",
       "rebozado"
+    ],
+    "images": [
+      "/images/dishes/soldaditos-de-pavia/1.webp",
+      "/images/dishes/soldaditos-de-pavia/2.webp"
     ]
   },
   {
@@ -413179,6 +413593,11 @@
       "bocadillo",
       "rabas",
       "squid"
+    ],
+    "images": [
+      "/images/dishes/bocadillo-de-calamares/1.webp",
+      "/images/dishes/bocadillo-de-calamares/2.webp",
+      "/images/dishes/bocadillo-de-calamares/3.webp"
     ]
   },
   {
@@ -413256,6 +413675,10 @@
       "leche-frita",
       "churros",
       "casadielles"
+    ],
+    "images": [
+      "/images/dishes/bartolillo/1.webp",
+      "/images/dishes/bartolillo/2.webp"
     ]
   },
   {
@@ -413332,6 +413755,10 @@
       "garlic_shrimp",
       "gambas-a-la-plancha",
       "setas-al-ajillo"
+    ],
+    "images": [
+      "/images/dishes/gambas-al-ajillo/1.webp",
+      "/images/dishes/gambas-al-ajillo/2.webp"
     ]
   },
   {
@@ -413405,6 +413832,10 @@
       "ahijo",
       "mushroom",
       "croqueta"
+    ],
+    "images": [
+      "/images/dishes/setas-al-ajillo/1.webp",
+      "/images/dishes/setas-al-ajillo/2.webp"
     ]
   },
   {
@@ -413479,6 +413910,10 @@
       "pollo-alla-diavola",
       "roast-chicken",
       "gambas-al-ajillo"
+    ],
+    "images": [
+      "/images/dishes/pollo-al-ajillo/1.webp",
+      "/images/dishes/pollo-al-ajillo/2.webp"
     ]
   },
   {
@@ -413552,6 +413987,10 @@
       "trinxat",
       "pimenton-de-la-vera",
       "chicharron"
+    ],
+    "images": [
+      "/images/dishes/patatas-revolconas/1.webp",
+      "/images/dishes/patatas-revolconas/2.webp"
     ]
   },
   {
@@ -413627,6 +414066,9 @@
       "tortilla",
       "jagaimo",
       "rebozado"
+    ],
+    "images": [
+      "/images/dishes/patatas-a-la-importancia/1.webp"
     ]
   },
   {
@@ -413704,6 +414146,10 @@
       "casatiello",
       "mona-de-pascua",
       "chorizo"
+    ],
+    "images": [
+      "/images/dishes/hornazo/1.webp",
+      "/images/dishes/hornazo/2.webp"
     ]
   },
   {
@@ -413778,6 +414224,10 @@
       "morcilla-de-burgos",
       "huevos-rotos",
       "patatera"
+    ],
+    "images": [
+      "/images/dishes/farinato/1.webp",
+      "/images/dishes/farinato/2.webp"
     ]
   },
   {
@@ -413855,6 +414305,10 @@
       "sundae",
       "pimiento-piquillo",
       "olla-podrida"
+    ],
+    "images": [
+      "/images/dishes/morcilla-de-burgos/1.webp",
+      "/images/dishes/morcilla-de-burgos/2.webp"
     ]
   },
   {
@@ -414007,6 +414461,10 @@
       "andouille-de-vire",
       "lacon-con-grelos",
       "cocido-maragato"
+    ],
+    "images": [
+      "/images/dishes/botillo/1.webp",
+      "/images/dishes/botillo/2.webp"
     ]
   },
   {
@@ -414080,6 +414538,10 @@
       "jamon-serrano",
       "pastrami",
       "cocido-maragato"
+    ],
+    "images": [
+      "/images/dishes/cecina-de-leon/1.webp",
+      "/images/dishes/cecina-de-leon/2.webp"
     ]
   },
   {
@@ -414153,6 +414615,9 @@
       "tocino-de-cielo",
       "huesos-de-santo",
       "foi-thong"
+    ],
+    "images": [
+      "/images/dishes/yemas-de-santa-teresa/1.webp"
     ]
   },
   {
@@ -414230,6 +414695,9 @@
       "marzipan",
       "opera-cake",
       "cochinillo-asado"
+    ],
+    "images": [
+      "/images/dishes/ponche-segoviano/1.webp"
     ]
   },
   {
@@ -414307,6 +414775,9 @@
       "sable-normand",
       "lard",
       "perrunillas"
+    ],
+    "images": [
+      "/images/dishes/mantecados/1.webp"
     ]
   },
   {
@@ -414383,6 +414854,9 @@
       "polvoron",
       "magdalena",
       "lard"
+    ],
+    "images": [
+      "/images/dishes/perrunillas/1.webp"
     ]
   },
   {
@@ -414460,6 +414934,10 @@
       "chiacchiere",
       "honey",
       "casadielles"
+    ],
+    "images": [
+      "/images/dishes/pestino/1.webp",
+      "/images/dishes/pestino/2.webp"
     ]
   },
   {
@@ -414538,6 +415016,10 @@
       "bread-pudding",
       "leche-frita",
       "bunuelos-de-viento"
+    ],
+    "images": [
+      "/images/dishes/torrija/1.webp",
+      "/images/dishes/torrija/2.webp"
     ]
   },
   {
@@ -414614,6 +415096,10 @@
       "bartolillo",
       "natillas",
       "torrija"
+    ],
+    "images": [
+      "/images/dishes/leche-frita/1.webp",
+      "/images/dishes/leche-frita/2.webp"
     ]
   },
   {
@@ -414688,6 +415174,11 @@
       "anglaise",
       "arroz-con-leche",
       "custard-pudding"
+    ],
+    "images": [
+      "/images/dishes/natillas/1.webp",
+      "/images/dishes/natillas/2.webp",
+      "/images/dishes/natillas/3.webp"
     ]
   },
   {
@@ -414763,6 +415254,11 @@
       "panellets",
       "yemas-de-santa-teresa",
       "bunuelos-de-viento"
+    ],
+    "images": [
+      "/images/dishes/huesos-de-santo/1.webp",
+      "/images/dishes/huesos-de-santo/2.webp",
+      "/images/dishes/huesos-de-santo/3.webp"
     ]
   },
   {
@@ -414836,6 +415332,10 @@
       "youtiao",
       "hot-chocolate",
       "cafe-con-leche"
+    ],
+    "images": [
+      "/images/dishes/porras/1.webp",
+      "/images/dishes/porras/2.webp"
     ]
   },
   {
@@ -414910,6 +415410,10 @@
       "yemas-de-santa-teresa",
       "sherry",
       "foi-thong"
+    ],
+    "images": [
+      "/images/dishes/tocino-de-cielo/1.webp",
+      "/images/dishes/tocino-de-cielo/2.webp"
     ]
   },
   {
@@ -414984,6 +415488,10 @@
       "buche-de-noel",
       "pionono",
       "natillas"
+    ],
+    "images": [
+      "/images/dishes/brazo-de-gitano/1.webp",
+      "/images/dishes/brazo-de-gitano/2.webp"
     ]
   },
   {
@@ -415058,6 +415566,10 @@
       "crepe-dentelle",
       "olive-oil",
       "aniseed"
+    ],
+    "images": [
+      "/images/dishes/torta-de-aceite/1.webp",
+      "/images/dishes/torta-de-aceite/2.webp"
     ]
   },
   {
@@ -415134,6 +415646,9 @@
       "baba-au-rhum",
       "crema-catalana",
       "cafe-con-leche"
+    ],
+    "images": [
+      "/images/dishes/pionono/1.webp"
     ]
   },
   {
@@ -415206,6 +415721,9 @@
       "pate-de-fruits",
       "manchego",
       "mato"
+    ],
+    "images": [
+      "/images/dishes/membrillo/1.webp"
     ]
   },
   {
@@ -415346,6 +415864,10 @@
       "morcilla-de-burgos",
       "farinato",
       "jamon-iberico"
+    ],
+    "images": [
+      "/images/dishes/patatera/1.webp",
+      "/images/dishes/patatera/2.webp"
     ]
   },
   {
@@ -415493,6 +416015,10 @@
       "capocollo",
       "salchichon",
       "jamon-serrano"
+    ],
+    "images": [
+      "/images/dishes/lomo-embuchado/1.webp",
+      "/images/dishes/lomo-embuchado/2.webp"
     ]
   },
   {
@@ -415565,6 +416091,10 @@
       "chorizo",
       "fuet",
       "lomo-embuchado"
+    ],
+    "images": [
+      "/images/dishes/salchichon/1.webp",
+      "/images/dishes/salchichon/2.webp"
     ]
   },
   {
@@ -415637,6 +416167,10 @@
       "soppressata",
       "jamon-iberico",
       "patatera"
+    ],
+    "images": [
+      "/images/dishes/morcon/1.webp",
+      "/images/dishes/morcon/2.webp"
     ]
   },
   {
@@ -415713,6 +416247,10 @@
       "fish-and-chips",
       "sherry-vinegar",
       "manzanilla-sherry"
+    ],
+    "images": [
+      "/images/dishes/cazon-en-adobo/1.webp",
+      "/images/dishes/cazon-en-adobo/2.webp"
     ]
   },
   {
@@ -415787,6 +416325,9 @@
       "percebes",
       "pescaito-frito",
       "tortita-camaron"
+    ],
+    "images": [
+      "/images/dishes/ortiguillas/1.webp"
     ]
   },
   {
@@ -415863,6 +416404,10 @@
       "ensaladilla-rusa",
       "sherry-vinegar",
       "jagaimo"
+    ],
+    "images": [
+      "/images/dishes/papas-alinas/1.webp",
+      "/images/dishes/papas-alinas/2.webp"
     ]
   },
   {
@@ -416014,6 +416559,9 @@
       "shioyaki",
       "pescaito-frito",
       "tinto-de-verano"
+    ],
+    "images": [
+      "/images/dishes/espeto-de-sardinas/1.webp"
     ]
   },
   {
@@ -416091,6 +416639,11 @@
       "huevos-rotos",
       "patatas-a-lo-pobre",
       "lomo-de-orza"
+    ],
+    "images": [
+      "/images/dishes/plato-alpujarreno/1.webp",
+      "/images/dishes/plato-alpujarreno/2.webp",
+      "/images/dishes/plato-alpujarreno/3.webp"
     ]
   },
   {
@@ -416166,6 +416719,9 @@
       "esqueixada",
       "bacalhau",
       "olive-oil"
+    ],
+    "images": [
+      "/images/dishes/remojon/1.webp"
     ]
   },
   {
@@ -416241,6 +416797,11 @@
       "fave",
       "jamon-serrano",
       "revuelto"
+    ],
+    "images": [
+      "/images/dishes/habas-con-jamon/1.webp",
+      "/images/dishes/habas-con-jamon/2.webp",
+      "/images/dishes/habas-con-jamon/3.webp"
     ]
   },
   {
@@ -416464,6 +417025,10 @@
       "fegato-alla-veneziana",
       "sherry",
       "callos"
+    ],
+    "images": [
+      "/images/dishes/rinones-al-jerez/1.webp",
+      "/images/dishes/rinones-al-jerez/2.webp"
     ]
   },
   {
@@ -416540,6 +417105,9 @@
       "steak-sandwich",
       "mollete-antequera",
       "montadito"
+    ],
+    "images": [
+      "/images/dishes/serranito/1.webp"
     ]
   },
   {
@@ -416610,6 +417178,9 @@
       "bocadillo",
       "pringa",
       "tapas"
+    ],
+    "images": [
+      "/images/dishes/montadito/1.webp"
     ]
   },
   {
@@ -416682,6 +417253,10 @@
       "ciabatta",
       "pan-con-tomate",
       "serranito"
+    ],
+    "images": [
+      "/images/dishes/mollete-antequera/1.webp",
+      "/images/dishes/mollete-antequera/2.webp"
     ]
   },
   {
@@ -416755,6 +417330,9 @@
       "marmitako",
       "maguro",
       "mojama"
+    ],
+    "images": [
+      "/images/dishes/atun-encebollado/1.webp"
     ]
   },
   {
@@ -416830,6 +417408,9 @@
       "fideua",
       "rabbit-meat",
       "andrajos"
+    ],
+    "images": [
+      "/images/dishes/gurullos/1.webp"
     ]
   },
   {
@@ -416977,6 +417558,10 @@
       "patatas-bravas",
       "plato-alpujarreno",
       "tortilla"
+    ],
+    "images": [
+      "/images/dishes/patatas-a-lo-pobre/1.webp",
+      "/images/dishes/patatas-a-lo-pobre/2.webp"
     ]
   },
   {
@@ -417198,6 +417783,10 @@
       "sobrasada",
       "lard",
       "mollete-antequera"
+    ],
+    "images": [
+      "/images/dishes/manteca-colora/1.webp",
+      "/images/dishes/manteca-colora/2.webp"
     ]
   },
   {
@@ -417346,6 +417935,11 @@
       "mojo-sauce",
       "almogrote",
       "sancocho-canario"
+    ],
+    "images": [
+      "/images/dishes/papas-arrugadas/1.webp",
+      "/images/dishes/papas-arrugadas/2.webp",
+      "/images/dishes/papas-arrugadas/3.webp"
     ]
   },
   {
@@ -417417,6 +418011,10 @@
       "polenta",
       "sancocho-canario",
       "frangollo"
+    ],
+    "images": [
+      "/images/dishes/gofio/1.webp",
+      "/images/dishes/gofio/2.webp"
     ]
   },
   {
@@ -417492,6 +418090,9 @@
       "bacalhau",
       "gofio",
       "papas-arrugadas"
+    ],
+    "images": [
+      "/images/dishes/sancocho-canario/1.webp"
     ]
   },
   {
@@ -417569,6 +418170,9 @@
       "pot-au-feu",
       "ropa-vieja",
       "gofio"
+    ],
+    "images": [
+      "/images/dishes/puchero-canario/1.webp"
     ]
   },
   {
@@ -417643,6 +418247,10 @@
       "mojo-sauce",
       "majorero",
       "papas-arrugadas"
+    ],
+    "images": [
+      "/images/dishes/almogrote/1.webp",
+      "/images/dishes/almogrote/2.webp"
     ]
   },
   {
@@ -417717,6 +418325,9 @@
       "intxaursaltsa",
       "honey",
       "frangollo"
+    ],
+    "images": [
+      "/images/dishes/bienmesabe-canario/1.webp"
     ]
   },
   {
@@ -417790,6 +418401,10 @@
       "latte-macchiato",
       "licor-43",
       "cafe-bombon"
+    ],
+    "images": [
+      "/images/dishes/barraquito/1.webp",
+      "/images/dishes/barraquito/2.webp"
     ]
   },
   {
@@ -417859,6 +418474,9 @@
       "mead",
       "honey",
       "barraquito"
+    ],
+    "images": [
+      "/images/dishes/ron-miel/1.webp"
     ]
   },
   {
@@ -417935,6 +418553,9 @@
       "atole",
       "gofio",
       "arroz-con-leche"
+    ],
+    "images": [
+      "/images/dishes/frangollo/1.webp"
     ]
   },
   {
@@ -418006,6 +418627,10 @@
       "marsala",
       "fino",
       "oloroso"
+    ],
+    "images": [
+      "/images/dishes/sherry/1.webp",
+      "/images/dishes/sherry/2.webp"
     ]
   },
   {
@@ -418077,6 +418702,10 @@
       "oloroso",
       "sherry",
       "jamon-iberico"
+    ],
+    "images": [
+      "/images/dishes/fino/1.webp",
+      "/images/dishes/fino/2.webp"
     ]
   },
   {
@@ -418148,6 +418777,10 @@
       "txakoli",
       "rebujito",
       "pescaito-frito"
+    ],
+    "images": [
+      "/images/dishes/manzanilla-sherry/1.webp",
+      "/images/dishes/manzanilla-sherry/2.webp"
     ]
   },
   {
@@ -418217,6 +418850,9 @@
       "oloroso",
       "sherry",
       "setas-al-ajillo"
+    ],
+    "images": [
+      "/images/dishes/amontillado/1.webp"
     ]
   },
   {
@@ -418286,6 +418922,10 @@
       "pedro-ximenez",
       "sherry",
       "rabo-de-toro"
+    ],
+    "images": [
+      "/images/dishes/oloroso/1.webp",
+      "/images/dishes/oloroso/2.webp"
     ]
   },
   {
@@ -418359,6 +418999,9 @@
       "vin-santo",
       "oloroso",
       "natillas"
+    ],
+    "images": [
+      "/images/dishes/pedro-ximenez/1.webp"
     ]
   },
   {
@@ -418431,6 +419074,10 @@
       "spritz",
       "manzanilla-sherry",
       "fino"
+    ],
+    "images": [
+      "/images/dishes/rebujito/1.webp",
+      "/images/dishes/rebujito/2.webp"
     ]
   },
   {
@@ -418501,6 +419148,10 @@
       "cava",
       "zamburinas",
       "pulpo-a-feira"
+    ],
+    "images": [
+      "/images/dishes/albarino/1.webp",
+      "/images/dishes/albarino/2.webp"
     ]
   },
   {
@@ -418571,6 +419222,10 @@
       "chianti",
       "chuletillas-al-sarmiento",
       "patatas-a-la-riojana"
+    ],
+    "images": [
+      "/images/dishes/rioja-wine/1.webp",
+      "/images/dishes/rioja-wine/2.webp"
     ]
   },
   {
@@ -418640,6 +419295,9 @@
       "porto",
       "lechazo-asado",
       "morcilla-de-burgos"
+    ],
+    "images": [
+      "/images/dishes/ribera-del-duero/1.webp"
     ]
   },
   {
@@ -418708,6 +419366,9 @@
       "irish-coffee",
       "brandy-de-jerez",
       "licor-43"
+    ],
+    "images": [
+      "/images/dishes/carajillo/1.webp"
     ]
   },
   {
@@ -418777,6 +419438,10 @@
       "barraquito",
       "cortado",
       "asiatico-cafe"
+    ],
+    "images": [
+      "/images/dishes/cafe-bombon/1.webp",
+      "/images/dishes/cafe-bombon/2.webp"
     ]
   },
   {
@@ -418844,6 +419509,9 @@
       "cafe-con-leche",
       "espresso",
       "cafe-bombon"
+    ],
+    "images": [
+      "/images/dishes/cortado/1.webp"
     ]
   },
   {
@@ -418912,6 +419580,11 @@
       "cappuccino",
       "cortado",
       "churros"
+    ],
+    "images": [
+      "/images/dishes/cafe-con-leche/1.webp",
+      "/images/dishes/cafe-con-leche/2.webp",
+      "/images/dishes/cafe-con-leche/3.webp"
     ]
   },
   {
@@ -418986,6 +419659,10 @@
       "oeufs-a-la-neige",
       "natillas",
       "cafe-con-leche"
+    ],
+    "images": [
+      "/images/dishes/leche-merengada/1.webp",
+      "/images/dishes/leche-merengada/2.webp"
     ]
   },
   {
@@ -419058,6 +419735,9 @@
       "amaretto",
       "carajillo",
       "barraquito"
+    ],
+    "images": [
+      "/images/dishes/licor-43/1.webp"
     ]
   },
   {
@@ -419127,6 +419807,10 @@
       "brandy",
       "queimada",
       "cocido-lebaniego"
+    ],
+    "images": [
+      "/images/dishes/orujo/1.webp",
+      "/images/dishes/orujo/2.webp"
     ]
   },
   {
@@ -419195,6 +419879,10 @@
       "brandy",
       "sherry",
       "carajillo"
+    ],
+    "images": [
+      "/images/dishes/brandy-de-jerez/1.webp",
+      "/images/dishes/brandy-de-jerez/2.webp"
     ]
   },
   {
@@ -419269,6 +419957,10 @@
       "fabada",
       "lentilles",
       "chorizo"
+    ],
+    "images": [
+      "/images/dishes/lentejas-con-chorizo/1.webp",
+      "/images/dishes/lentejas-con-chorizo/2.webp"
     ]
   },
   {
@@ -419343,6 +420035,10 @@
       "tonno-di-coniglio",
       "plato-alpujarreno",
       "lomo-embuchado"
+    ],
+    "images": [
+      "/images/dishes/lomo-de-orza/1.webp",
+      "/images/dishes/lomo-de-orza/2.webp"
     ]
   },
   {
@@ -419495,6 +420191,9 @@
       "souvlaki",
       "pimenton-de-la-vera",
       "cumin"
+    ],
+    "images": [
+      "/images/dishes/pincho-moruno/1.webp"
     ]
   },
   {
@@ -419570,6 +420269,11 @@
       "boquerones-fritos",
       "squid",
       "pescaito-frito"
+    ],
+    "images": [
+      "/images/dishes/chopitos/1.webp",
+      "/images/dishes/chopitos/2.webp",
+      "/images/dishes/chopitos/3.webp"
     ]
   },
   {
@@ -419644,6 +420348,11 @@
       "tortilla",
       "habas-con-jamon",
       "zarangollo"
+    ],
+    "images": [
+      "/images/dishes/revuelto/1.webp",
+      "/images/dishes/revuelto/2.webp",
+      "/images/dishes/revuelto/3.webp"
     ]
   },
   {
@@ -419790,6 +420499,10 @@
       "potato-salad",
       "aioli",
       "tapas"
+    ],
+    "images": [
+      "/images/dishes/patatas-alioli/1.webp",
+      "/images/dishes/patatas-alioli/2.webp"
     ]
   },
   {
@@ -419939,6 +420652,9 @@
       "daube",
       "pote-asturiano",
       "sidra-de-asturias"
+    ],
+    "images": [
+      "/images/dishes/carne-gobernada/1.webp"
     ]
   },
   {
@@ -420013,6 +420729,10 @@
       "pane-carasau",
       "torta-de-aceite",
       "jamon-iberico"
+    ],
+    "images": [
+      "/images/dishes/regana/1.webp",
+      "/images/dishes/regana/2.webp"
     ]
   },
   {
@@ -420084,6 +420804,9 @@
       "pan-con-tomate",
       "escalivada",
       "baguette"
+    ],
+    "images": [
+      "/images/dishes/pan-de-cristal/1.webp"
     ]
   },
   {
@@ -420156,6 +420879,9 @@
       "birria",
       "cochinillo-asado",
       "ternasco-de-aragon"
+    ],
+    "images": [
+      "/images/dishes/cabrito-asado/1.webp"
     ]
   },
   {
@@ -420232,6 +420958,10 @@
       "bangers-and-mash",
       "aioli",
       "white-bean"
+    ],
+    "images": [
+      "/images/dishes/butifarra-con-alubias/1.webp",
+      "/images/dishes/butifarra-con-alubias/2.webp"
     ]
   },
   {
@@ -420308,6 +421038,9 @@
       "pieds-et-paquets",
       "tumbet",
       "fennel"
+    ],
+    "images": [
+      "/images/dishes/frit-mallorqui/1.webp"
     ]
   },
   {
@@ -420378,6 +421111,10 @@
       "pastis",
       "flao",
       "aniseed"
+    ],
+    "images": [
+      "/images/dishes/hierbas-ibicencas/1.webp",
+      "/images/dishes/hierbas-ibicencas/2.webp"
     ]
   },
   {
@@ -420454,6 +421191,9 @@
       "petit-pate-de-pezenas",
       "marinera-murciana",
       "zarangollo"
+    ],
+    "images": [
+      "/images/dishes/pastel-de-carne-murciano/1.webp"
     ]
   },
   {
@@ -420529,6 +421269,10 @@
       "caparrones",
       "cochinillo-asado",
       "white-bean"
+    ],
+    "images": [
+      "/images/dishes/judiones-de-la-granja/1.webp",
+      "/images/dishes/judiones-de-la-granja/2.webp"
     ]
   },
   {
@@ -420606,6 +421350,10 @@
       "chiacchiere",
       "pestino",
       "miguelitos"
+    ],
+    "images": [
+      "/images/dishes/flores-fritas/1.webp",
+      "/images/dishes/flores-fritas/2.webp"
     ]
   },
   {
@@ -420683,6 +421431,9 @@
       "pastel-de-nata",
       "perrunillas",
       "yemas-de-santa-teresa"
+    ],
+    "images": [
+      "/images/dishes/tecula-mecula/1.webp"
     ]
   },
   {
@@ -420758,6 +421509,9 @@
       "coca-de-llanda",
       "sobao-pasiego",
       "cafe-con-leche"
+    ],
+    "images": [
+      "/images/dishes/magdalena/1.webp"
     ]
   },
   {
@@ -420836,6 +421590,9 @@
       "miguelitos",
       "sobao-pasiego",
       "quesada-pasiega"
+    ],
+    "images": [
+      "/images/dishes/corbata-de-unquera/1.webp"
     ]
   },
   {
@@ -420913,6 +421670,10 @@
       "coca-de-llanda",
       "filloa",
       "tarta-de-santiago"
+    ],
+    "images": [
+      "/images/dishes/bica-gallega/1.webp",
+      "/images/dishes/bica-gallega/2.webp"
     ]
   },
   {
@@ -420984,6 +421745,9 @@
       "mato",
       "membrillo",
       "cuajada"
+    ],
+    "images": [
+      "/images/dishes/queso-de-burgos/1.webp"
     ]
   },
   {
@@ -421058,6 +421822,9 @@
       "mont-d-or",
       "membrillo",
       "jamon-iberico"
+    ],
+    "images": [
+      "/images/dishes/queso-de-la-serena/1.webp"
     ]
   },
   {
@@ -421130,6 +421897,10 @@
       "cabrales",
       "tetilla",
       "sidra-de-asturias"
+    ],
+    "images": [
+      "/images/dishes/afuega-l-pitu/1.webp",
+      "/images/dishes/afuega-l-pitu/2.webp"
     ]
   },
   {
@@ -421203,6 +421974,10 @@
       "idiazabal",
       "sidra-de-asturias",
       "valdeon"
+    ],
+    "images": [
+      "/images/dishes/gamoneu/1.webp",
+      "/images/dishes/gamoneu/2.webp"
     ]
   },
   {
@@ -421274,6 +422049,9 @@
       "brie",
       "membrillo",
       "san-simon-da-costa"
+    ],
+    "images": [
+      "/images/dishes/arzua-ulloa/1.webp"
     ]
   },
   {
@@ -421346,6 +422124,9 @@
       "provolone",
       "tetilla",
       "arzua-ulloa"
+    ],
+    "images": [
+      "/images/dishes/san-simon-da-costa/1.webp"
     ]
   },
   {
@@ -421421,6 +422202,9 @@
       "mantecados",
       "polvoron",
       "pestino"
+    ],
+    "images": [
+      "/images/dishes/roscos-de-vino/1.webp"
     ]
   },
   {
@@ -421499,6 +422283,9 @@
       "bugnes",
       "filloa",
       "flores-fritas"
+    ],
+    "images": [
+      "/images/dishes/orejas-de-carnaval/1.webp"
     ]
   },
   {
@@ -421653,6 +422440,9 @@
       "torrija",
       "hot-chocolate",
       "porras"
+    ],
+    "images": [
+      "/images/dishes/picatostes/1.webp"
     ]
   },
   {
@@ -421873,6 +422663,10 @@
       "membrillo",
       "manchego",
       "alaju"
+    ],
+    "images": [
+      "/images/dishes/pan-de-higo/1.webp",
+      "/images/dishes/pan-de-higo/2.webp"
     ]
   },
   {
@@ -421944,6 +422738,9 @@
       "murcia-al-vino",
       "pimenton-de-la-vera",
       "queso-de-la-serena"
+    ],
+    "images": [
+      "/images/dishes/queso-ibores/1.webp"
     ]
   },
   {
@@ -422018,6 +422815,9 @@
       "majorero",
       "mojo-sauce",
       "papas-arrugadas"
+    ],
+    "images": [
+      "/images/dishes/queso-palmero/1.webp"
     ]
   },
   {
@@ -422092,6 +422892,9 @@
       "roquefort",
       "valdeon",
       "cocido-lebaniego"
+    ],
+    "images": [
+      "/images/dishes/picon-bejes-tresviso/1.webp"
     ]
   },
   {
@@ -422164,6 +422967,9 @@
       "arrabbiata",
       "aioli",
       "oreja-a-la-plancha"
+    ],
+    "images": [
+      "/images/dishes/salsa-brava/1.webp"
     ]
   },
   {
@@ -422231,6 +423037,10 @@
       "paprika",
       "romesco",
       "caldero-murciano"
+    ],
+    "images": [
+      "/images/dishes/nora/1.webp",
+      "/images/dishes/nora/2.webp"
     ]
   },
   {
@@ -422381,6 +423191,10 @@
       "olla-gitana",
       "gurullos",
       "fennel"
+    ],
+    "images": [
+      "/images/dishes/olla-de-trigo/1.webp",
+      "/images/dishes/olla-de-trigo/2.webp"
     ]
   },
   {
@@ -422531,6 +423345,9 @@
       "papas-alinas",
       "bacalhau",
       "olive-oil"
+    ],
+    "images": [
+      "/images/dishes/ensalada-malaguena/1.webp"
     ]
   },
   {
@@ -422676,6 +423493,9 @@
       "acquacotta",
       "thyme",
       "trinxat"
+    ],
+    "images": [
+      "/images/dishes/sopa-de-tomillo/1.webp"
     ]
   },
   {
@@ -422750,6 +423570,10 @@
       "leek",
       "romesco",
       "botifarra"
+    ],
+    "images": [
+      "/images/dishes/calcot/1.webp",
+      "/images/dishes/calcot/2.webp"
     ]
   },
   {
@@ -422827,6 +423651,10 @@
       "fideua",
       "aioli",
       "suquet"
+    ],
+    "images": [
+      "/images/dishes/arros-rossejat/1.webp",
+      "/images/dishes/arros-rossejat/2.webp"
     ]
   },
   {
@@ -422899,6 +423727,11 @@
       "ensaladilla-rusa",
       "mayonnaise",
       "mojete-murciano"
+    ],
+    "images": [
+      "/images/dishes/huevos-rellenos/1.webp",
+      "/images/dishes/huevos-rellenos/2.webp",
+      "/images/dishes/huevos-rellenos/3.webp"
     ]
   },
   {
@@ -422971,6 +423804,9 @@
       "frittata",
       "huevos-a-la-flamenca",
       "chorizo"
+    ],
+    "images": [
+      "/images/dishes/tortilla-paisana/1.webp"
     ]
   },
   {
@@ -423042,6 +423878,9 @@
       "pa-de-pages",
       "caldo-gallego",
       "pulpo-a-feira"
+    ],
+    "images": [
+      "/images/dishes/pan-de-cea/1.webp"
     ]
   },
   {
@@ -423114,6 +423953,9 @@
       "pan-con-tomate",
       "escalivada",
       "botifarra"
+    ],
+    "images": [
+      "/images/dishes/pa-de-pages/1.webp"
     ]
   },
   {
@@ -423186,6 +424028,9 @@
       "mogettes",
       "fabada",
       "fabes-con-almejas"
+    ],
+    "images": [
+      "/images/dishes/faba-asturiana/1.webp"
     ]
   },
   {
@@ -423257,6 +424102,9 @@
       "jamon-iberico",
       "ternasco-de-aragon",
       "pan-con-tomate"
+    ],
+    "images": [
+      "/images/dishes/jamon-de-teruel/1.webp"
     ]
   },
   {
@@ -423330,6 +424178,9 @@
       "salami",
       "chistorra",
       "bocadillo"
+    ],
+    "images": [
+      "/images/dishes/chorizo-de-pamplona/1.webp"
     ]
   },
   {
@@ -423408,6 +424259,9 @@
       "beef-bourguignon",
       "oloroso",
       "estofado"
+    ],
+    "images": [
+      "/images/dishes/carrillada/1.webp"
     ]
   }
 ]
