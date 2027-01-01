@@ -429218,7 +429218,10 @@
     "beginnerFriendlyScore": 4,
     "uniquenessScore": 3,
     "heavinessScore": 3,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/hakka-stir-fry/1.webp"
+    ]
   },
   {
     "id": "xuan-wei-huo-tui",
@@ -430291,7 +430294,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 1,
     "heavinessScore": 1,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/pai-huang-gua/1.webp",
+      "/images/dishes/pai-huang-gua/2.webp"
+    ]
   },
   {
     "id": "pai-gu-nian-gao",
@@ -432679,7 +432686,11 @@
     "beginnerFriendlyScore": 3,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 1
+    "spicinessScore": 1,
+    "images": [
+      "/images/dishes/jiang-shui-mian/1.webp",
+      "/images/dishes/jiang-shui-mian/2.webp"
+    ]
   },
   {
     "id": "hai-nan-fen",
@@ -433686,7 +433697,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 2,
     "heavinessScore": 4,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/zha-gao/1.webp"
+    ]
   },
   {
     "id": "kao-leng-mian",
@@ -441041,7 +441055,11 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/dan-hong-gao/1.webp",
+      "/images/dishes/dan-hong-gao/2.webp"
+    ]
   },
   {
     "id": "dan-huang-su",
@@ -451330,7 +451348,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 3,
     "heavinessScore": 2,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/liang-gao/1.webp"
+    ]
   },
   {
     "id": "ling-shui-suan-fen",
@@ -451484,7 +451505,10 @@
     "beginnerFriendlyScore": 5,
     "uniquenessScore": 4,
     "heavinessScore": 3,
-    "spicinessScore": 0
+    "spicinessScore": 0,
+    "images": [
+      "/images/dishes/gao-qiao-song-bing/1.webp"
+    ]
   },
   {
     "id": "yang-gao",
