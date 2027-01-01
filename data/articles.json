@@ -37682,5 +37682,1352 @@
         "url": "https://ich.unesco.org/en/USL/culture-of-ukrainian-borscht-cooking-01852"
       }
     ]
+  },
+  {
+    "id": "steam-history-world",
+    "slug": "steam-history-world",
+    "title": "世界の蒸し料理の歴史",
+    "subtitle": "焼け石の穴から甑、蒸籠、クスクス鍋まで——湯気が育てた食の物語",
+    "description": "旧石器時代の調理穴から、中国の土器の蒸し器、日本の甑、宋代の蒸餅、北アフリカのクスクス鍋、イギリスのプディング、スチームコンベクションオーブンまで、世界の蒸し料理の歴史をたどる。5つの地域の代表的な料理を、生まれた背景と蒸し方から解説し、由来をめぐるよくある誤解もコラムで紹介する。",
+    "publishedAt": "2027-01-01",
+    "intro": "水を沸かし、立ちのぼる湯気で火を通す。蒸し料理は、食材を湯に沈めず、火にも直接当てない。だから形が崩れにくく、香りや味が逃げにくい。この調理法には、大きく二つの流れがある。ひとつは、穴のあいた器を湯の上に重ねるもの。もうひとつは、焼いた石と食材を土や葉で覆い、食材の水分で蒸し焼きにするものだ。ここでは両方を「蒸し料理」としてとらえ、歴史をたどったあと、5つの地域の代表的な料理を見ていく。",
+    "history": [
+      {
+        "period": "約3万年前〜",
+        "heading": "土の穴と、焼いた石",
+        "body": "器がなくても、蒸し焼きはできる。地面に穴を掘り、焼いた石と食材を入れて覆えばよい。中央ヨーロッパでは、約3万年前にさかのぼる調理穴が知られている。チェコのパヴロフ遺跡では、炭と焼けた石の詰まった穴が見つかり、マンモスの肉を調理した跡とみられている。どこまで「蒸す」調理だったかは分からないが、焼け石の熱を閉じ込める発想は、のちの地中蒸し焼きに通じる。"
+      },
+      {
+        "period": "紀元前5000年ごろ〜紀元前11世紀",
+        "heading": "中国で生まれた、重ねる蒸し器",
+        "body": "湯の上に器を重ねる蒸し器は、新石器時代の中国に現れた。黄河流域の半坡遺跡からは紀元前5000年ごろの土器の蒸し器が見つかり、長江下流の河姆渡文化にも、底に穴のあいた「甑」があった。殷代には青銅製も作られ、王妃の婦好の墓からは、甑を三つ並べた大型の蒸し器が出土している。考古学では、粉をひいて焼く西アジアと、粒のまま煮たり蒸したりする東アジアとの対比が、農耕の始まりより古くさかのぼる可能性も論じられている。"
+      },
+      {
+        "period": "紀元前1世紀〜紀元後8世紀ごろ",
+        "heading": "蒸したとうもろこし、蒸した米",
+        "body": "中米では、とうもろこしの生地を葉で包むタマルが食べられていた。紀元前100年ごろのサン・バルトロ遺跡の壁画にも、その姿が描かれている。日本では古墳時代の中期に、甑がかまどとともに朝鮮半島から伝わり、各地に広まった。ただし、甑の出土は煮炊き用の甕より少ない。蒸した米は祭りや祝いの食べ物で、ふだんは炊いて食べていたとみる研究者も多い。"
+      },
+      {
+        "period": "10〜14世紀",
+        "heading": "蒸餅を売る町、湯気で蒸す粒",
+        "body": "宋代の都市では、小麦の生地を蒸した「蒸餅」が広く売られていた。南宋の『斉東野語』によれば、皇帝の仁宗の名「禎」と音が近いことをはばかり、宮中で「炊餅」と呼び替えたという。『水滸伝』の武大郎が売り歩くのも、この炊餅である。同じころ、北アフリカとイベリア半島では、煮込みの湯気で粒を蒸すクスクスが料理書に記された。南インドのイドゥリも、今に近い作り方が13世紀以降の文献に現れる。"
+      },
+      {
+        "period": "17〜19世紀",
+        "heading": "プディングの布と、蒸気を閉じ込めた鍋",
+        "body": "17世紀のイングランドでは、動物の腸の代わりに布で包む方法が広まり、さまざまなプディングが作られた。初めはゆでるのが普通で、のちに鉢に入れて蒸すものも増えた。1679年には、フランス生まれの科学者ドニ・パパンが、ロンドンの王立協会で「骨をやわらかくする新しい蒸解器」を披露した。蒸気を閉じ込めて圧力と温度を上げる、圧力鍋の先祖である。日本では江戸時代に、茶碗蒸しやうなぎのせいろ蒸しが名物になっていった。"
+      },
+      {
+        "period": "20世紀",
+        "heading": "店先の湯気と、厨房の蒸気",
+        "body": "1927年、新宿の中村屋が中華まんを売り出し、蒸したての饅頭は日本の冬の味になっていく。プロの厨房では、蒸気と熱風を一台で使い分けるオーブンが登場した。ドイツのラツィオナル社は1976年に最初の機種を発表し、普及を進めた。より早い1960年代の開発例を挙げる資料もある。温度と湿度を細かく決められるようになり、蒸し料理は大量調理の現場にも入っていった。"
+      },
+      {
+        "period": "21世紀",
+        "heading": "湯気の文化を受け継ぐ",
+        "body": "2020年、アルジェリア、モーリタニア、モロッコ、チュニジアの4か国が共同で申請した「クスクスの生産と消費に関する知識、ノウハウ、慣習」が、ユネスコの無形文化遺産に登録された。2026年12月には中国料理も登録され、対象となる82の技のなかには南翔小籠の製法も含まれる。蒸し料理は、器や手順、食卓の作法まで含めた文化として受け継がれている。"
+      }
+    ],
+    "regions": [
+      {
+        "heading": "東アジア——湯気が主食をつくる",
+        "intro": "中国の蒸し料理は、穀物を蒸すところから始まった。粒のまま蒸していた穀物が粉になり、発酵した生地や薄い皮が生まれ、やがて具を包む点心へ広がっていく。魚や肉の持ち味を生かす蒸し物も、この長い積み重ねの上にある。",
+        "dishes": [
+          {
+            "heading": "饅頭",
+            "dishId": "mantou",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "中国"
+              },
+              {
+                "label": "主な材料",
+                "value": "小麦粉、発酵種"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "後漢末には「蒸餅」と呼ばれる蒸した小麦の食べ物があったとされる。昔の「饅頭」は具入りも指したが、のちに具のないものを饅頭、具を包むものを包子と呼び分けるようになった"
+              },
+              {
+                "label": "蒸し方",
+                "value": "発酵させた生地を丸め、蒸籠でふくらませる"
+              }
+            ]
+          },
+          {
+            "heading": "小籠包",
+            "dishId": "xiaolongbao",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "中国（上海・江南）"
+              },
+              {
+                "label": "主な材料",
+                "value": "小麦粉の皮、豚肉、煮こごり"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "上海近郊の南翔で、清の同治年間（1862〜1874年）に黄明賢という店主が売り出したという話がよく知られる。常州を発祥とする説もある"
+              },
+              {
+                "label": "蒸し方",
+                "value": "小さな蒸籠で蒸し、皮の中で煮こごりをスープに変える"
+              }
+            ]
+          },
+          {
+            "heading": "腸粉",
+            "dishId": "cheung-fun",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "中国（広東）"
+              },
+              {
+                "label": "主な材料",
+                "value": "米粉、海老、牛肉、叉焼"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "唐代の瀧州で生まれたとする説もあるが、確かな記録が現れるのは民国時代とされる"
+              },
+              {
+                "label": "蒸し方",
+                "value": "米粉の生地を薄く広げて蒸し、具を巻く"
+              }
+            ]
+          },
+          {
+            "heading": "清蒸魚",
+            "dishId": "qing-zheng-yu",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "中国（広東など）"
+              },
+              {
+                "label": "主な材料",
+                "value": "白身魚、ねぎ、生姜、醤油だれ"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "広東料理を代表する魚料理。味付けを控えるため、魚の鮮度がそのまま表れる"
+              },
+              {
+                "label": "蒸し方",
+                "value": "丸ごと蒸し、ねぎと生姜をのせて熱い油をかける"
+              }
+            ]
+          },
+          {
+            "heading": "チム",
+            "dishId": "jjim",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "韓国"
+              },
+              {
+                "label": "主な材料",
+                "value": "肉、魚介、卵など"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "蒸す料理と、少ない煮汁で蒸し煮にする料理の両方を指す言葉。カルビチムやケランチムなど、幅広い料理の名に使われる"
+              },
+              {
+                "label": "蒸し方",
+                "value": "蒸気で蒸すか、少なめの煮汁で蒸し煮にする"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "日本——甑の飯から、湯気の立つ名物へ",
+        "intro": "日本では、米を蒸す甑が古墳時代に広まった。日々の飯が炊いたものに落ち着いたあとも、蒸した米は祝いの席に残った。江戸時代以降は、卵や鰻、小麦の生地を蒸す料理が、町の名物として親しまれていく。",
+        "dishes": [
+          {
+            "heading": "おこわ",
+            "dishId": "okowa",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "日本"
+              },
+              {
+                "label": "主な材料",
+                "value": "もち米、小豆、山菜、栗など"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "甑で蒸した「強飯」に「お」を付けた女房言葉が名の由来。炊いた飯が主流になったあとは、祝い事や行事の料理になった"
+              },
+              {
+                "label": "蒸し方",
+                "value": "水に浸したもち米を、蒸気で蒸し上げる"
+              }
+            ]
+          },
+          {
+            "heading": "茶碗蒸し",
+            "dishId": "chawanmushi",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "日本"
+              },
+              {
+                "label": "主な材料",
+                "value": "卵、だし、鶏肉、海老、銀杏など"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "長崎の卓袱料理の一品から広まったとする説と、寛政年間に京や大坂で始まったとする説がある。長崎の「吉宗」は1866年に茶碗蒸しと蒸し寿司の専門店として創業した"
+              },
+              {
+                "label": "蒸し方",
+                "value": "だしで割った卵液を器に注ぎ、やわらかく固める"
+              }
+            ]
+          },
+          {
+            "heading": "うなぎのせいろ蒸し",
+            "dishId": "unagi-no-seiro",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "日本（福岡県柳川市）"
+              },
+              {
+                "label": "主な材料",
+                "value": "鰻、たれをまぶした飯、錦糸卵"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "柳川の「元祖本吉屋」が、1681年の創業時に世に出したと伝わる"
+              },
+              {
+                "label": "蒸し方",
+                "value": "たれをまぶした飯に蒲焼きをのせ、せいろごと蒸す"
+              }
+            ]
+          },
+          {
+            "heading": "中華まん",
+            "dishId": "chukaman",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "日本"
+              },
+              {
+                "label": "主な材料",
+                "value": "小麦粉の生地、豚肉や小豆あん"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "1927年に新宿の中村屋が、肉入りとあん入りの2種を売り出した。一部の中華料理店の味だったものが、広く知られるきっかけになったとされる"
+              },
+              {
+                "label": "蒸し方",
+                "value": "発酵させた生地で具を包み、蒸してふくらませる"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "東南アジア・南アジア・中央アジア——もち米、発酵生地、旅する包子",
+        "intro": "東南アジア大陸部の山あいでは、もち米を蒸して主食にする。南インドでは発酵させた米と豆の生地が蒸しパンになり、ヒマラヤや中央アジアでは肉を包んだ蒸し餃子が交易路に沿って広がった。",
+        "dishes": [
+          {
+            "heading": "カオ・ニヤオ",
+            "dishId": "khao-niao",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "ラオス、タイ北部・東北部"
+              },
+              {
+                "label": "主な材料",
+                "value": "もち米"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "ラオスで栽培される米の約8割がもち米とされる。ラオスの人々は自らを「もち米の子」と呼ぶ"
+              },
+              {
+                "label": "蒸し方",
+                "value": "水に浸した米を竹かごに入れて蒸し、手で丸めて食べる"
+              }
+            ]
+          },
+          {
+            "heading": "アモック",
+            "dishId": "amok",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "カンボジア"
+              },
+              {
+                "label": "主な材料",
+                "value": "淡水魚、ココナッツミルク、香草のペースト、卵"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "カンボジアを代表する料理。タイにも、魚介のカレーを蒸す「ホーモック」という近い料理がある"
+              },
+              {
+                "label": "蒸し方",
+                "value": "バナナの葉の器に入れ、ムースのように蒸し固める"
+              }
+            ]
+          },
+          {
+            "heading": "イドゥリ",
+            "dishId": "idli",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "インド南部"
+              },
+              {
+                "label": "主な材料",
+                "value": "米、ウラド豆"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "920年ごろのカンナダ語の書物に「イッダリゲ」の名が見えるが、豆だけの生地で、蒸したとも書かれていない。今に近い作り方が文献に現れるのは1250年以降とされる"
+              },
+              {
+                "label": "蒸し方",
+                "value": "発酵させた生地を、くぼみのある型で蒸す"
+              }
+            ]
+          },
+          {
+            "heading": "モモ",
+            "dishId": "momo",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "ネパール、チベット"
+              },
+              {
+                "label": "主な材料",
+                "value": "小麦粉の皮、水牛肉や鶏肉、野菜"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "チベットで交易をしていたネワール商人が持ち帰ったとする説が有力だが、チベット人の移住者が伝えたとする説もある"
+              },
+              {
+                "label": "蒸し方",
+                "value": "肉や野菜を包んで蒸し、辛いたれで食べる"
+              }
+            ]
+          },
+          {
+            "heading": "マントゥ",
+            "dishId": "manti",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "中央アジア、トルコ"
+              },
+              {
+                "label": "主な材料",
+                "value": "小麦粉の皮、羊肉や牛肉、玉ねぎ"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "名は中国の「饅頭」に由来するという説がある。元の宮廷の料理書『飲膳正要』（1330年）にも記録が見られる"
+              },
+              {
+                "label": "蒸し方",
+                "value": "中央アジアでは大きめに包んで蒸す。トルコでは小さく作り、ゆでることが多い"
+              }
+            ]
+          },
+          {
+            "heading": "ダム・プクト",
+            "dishId": "dum-pukht",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "インド、パキスタン"
+              },
+              {
+                "label": "主な材料",
+                "value": "肉、米、香辛料"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "18世紀のアワド太守アーサフッダウラが、飢饉の救済工事で出した鍋の香りに気づいたという話が有名。ただし伝説の色が濃く、ムガル帝国の時代にさかのぼるとする説もある"
+              },
+              {
+                "label": "蒸し方",
+                "value": "蓋を生地で密閉し、弱火で素材の蒸気だけを使う"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "北アフリカ・ヨーロッパ——煮込みの湯気、布の中のプディング",
+        "intro": "北アフリカには、煮込みの湯気で穀物を蒸す二段重ねの鍋がある。オーブンで焼く文化が強いヨーロッパでは、蒸し料理は主役になりにくかったが、プディングや鍋で蒸す団子、紙包みのように、独自の形が育った。",
+        "dishes": [
+          {
+            "heading": "クスクス",
+            "dishId": "couscous",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "モロッコ、アルジェリア、チュニジアなど"
+              },
+              {
+                "label": "主な材料",
+                "value": "デュラム小麦のセモリナ、肉、野菜"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "ベルベル人の料理に始まるとされるが、時期ははっきりしない。13世紀ごろのマグリブやアンダルスの料理書には作り方が載る。2020年にユネスコの無形文化遺産に登録された"
+              },
+              {
+                "label": "蒸し方",
+                "value": "煮込みの鍋に穴のあいた器を重ね、立ちのぼる湯気で粒を蒸す"
+              }
+            ]
+          },
+          {
+            "heading": "ダンプフヌードル",
+            "dishId": "dampfnudel",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "ドイツ南部、オーストリア"
+              },
+              {
+                "label": "主な材料",
+                "value": "小麦粉、酵母、牛乳"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "「ダンプフ」は蒸気のこと。甘いソースを添えれば菓子に、塩味の料理と合わせれば食事になる"
+              },
+              {
+                "label": "蒸し方",
+                "value": "蓋をした鍋で、発酵生地を蒸し焼きにする"
+              }
+            ]
+          },
+          {
+            "heading": "クリスマスプディング",
+            "dishId": "christmas-pudding",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "イギリス"
+              },
+              {
+                "label": "主な材料",
+                "value": "干しぶどう、牛脂、パン粉、香辛料"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "肉の入った煮込みが甘い菓子に変わったもの。長く布に包んでゆでていたが、ヴィクトリア時代以降、陶器の鉢に入れて蒸す作り方が広まった"
+              },
+              {
+                "label": "蒸し方",
+                "value": "鉢に詰めて長時間蒸し、食べる前に温め直す"
+              }
+            ]
+          },
+          {
+            "heading": "紙包み焼き",
+            "dishId": "en_papillote",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "フランス"
+              },
+              {
+                "label": "主な材料",
+                "value": "魚、野菜、香草、ワイン"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "イタリアの「カルトッチョ」も同じ仕組み。卓上で包みを開け、立ちのぼる香りごと楽しむ"
+              },
+              {
+                "label": "蒸し方",
+                "value": "紙で密閉してオーブンに入れ、素材の水分で蒸し焼きにする"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "太平洋・南北アメリカ——大地を蒸し器にする",
+        "intro": "土を掘り、石を焼き、葉や土で覆う。太平洋の島々と南北アメリカでは、地面そのものを使う蒸し焼きが受け継がれてきた。一度に大量の料理ができるため、祭りや集まりのごちそうになることが多い。一方、メソアメリカでは、とうもろこしの生地を葉で包んで蒸すタマルが育った。",
+        "dishes": [
+          {
+            "heading": "ハンギ",
+            "dishId": "hangi",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "ニュージーランド"
+              },
+              {
+                "label": "主な材料",
+                "value": "肉、さつまいも、じゃがいも、かぼちゃ"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "マオリの地中蒸し焼き。ポリネシアからの移住が始まった13世紀ごろの遺跡でも、大きな調理穴が見つかっている"
+              },
+              {
+                "label": "蒸し方",
+                "value": "焼いた石の上にかごを置き、土をかぶせて数時間蒸す"
+              }
+            ]
+          },
+          {
+            "heading": "カルア",
+            "dishId": "kalua",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "アメリカ（ハワイ）"
+              },
+              {
+                "label": "主な材料",
+                "value": "豚肉、ティーやバナナの葉"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "「イム」と呼ばれる地中の炉を使う伝統の調理法。ハワイの宴「ルアウ」の料理としても知られる"
+              },
+              {
+                "label": "蒸し方",
+                "value": "焼いた石と葉で豚を包み込み、長時間蒸し焼きにする"
+              }
+            ]
+          },
+          {
+            "heading": "パチャマンカ",
+            "dishId": "pachamanca",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "ペルー"
+              },
+              {
+                "label": "主な材料",
+                "value": "肉、じゃがいも、とうもろこし、豆、香草"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "名はケチュア語で「大地の鍋」。インカ以前にさかのぼるとされる。2003年にペルーの国家文化遺産に指定され、2015年には2月の第1日曜日が記念日になった"
+              },
+              {
+                "label": "蒸し方",
+                "value": "焼けた石と食材を穴に重ね、土をかぶせて蒸し焼きにする"
+              }
+            ]
+          },
+          {
+            "heading": "クラント",
+            "dishId": "curanto",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "チリ（チロエ島）"
+              },
+              {
+                "label": "主な材料",
+                "value": "貝、肉、じゃがいも"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "名は先住民マプチェの言葉で「石の多い」という意味。島のプエンテ・キロ遺跡では、約6000年前の調理穴が見つかっている"
+              },
+              {
+                "label": "蒸し方",
+                "value": "焼いた石に食材を重ね、大きなナルカの葉と芝土で覆う"
+              }
+            ]
+          },
+          {
+            "heading": "タマル",
+            "dishId": "tamales",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "メキシコ、中米"
+              },
+              {
+                "label": "主な材料",
+                "value": "とうもろこしの生地、肉、唐辛子"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "起源の時期は定まっていない。グアテマラのサン・バルトロ遺跡の壁画（紀元前100年ごろ）に描かれ、古典期マヤでは、とうもろこし料理の中心だったと考えられている"
+              },
+              {
+                "label": "蒸し方",
+                "value": "とうもろこしの皮やバナナの葉で包み、蒸し上げる"
+              }
+            ]
+          },
+          {
+            "heading": "クラムベイク",
+            "dishId": "clambake",
+            "properties": [
+              {
+                "label": "国・地域",
+                "value": "アメリカ（ニューイングランド）"
+              },
+              {
+                "label": "主な材料",
+                "value": "貝、ロブスター、とうもろこし、じゃがいも"
+              }
+            ],
+            "differences": [
+              {
+                "label": "歴史",
+                "value": "先住民の貝の調理法を受け継ぐとされる。今の形の催しとして大きく広まったのは、南北戦争のあとのこと"
+              },
+              {
+                "label": "蒸し方",
+                "value": "焼いた石に海藻を敷き、海藻の湯気で蒸す"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "comparison": [
+      {
+        "name": "饅頭",
+        "dishId": "mantou",
+        "region": "中国・朝鮮半島",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "中国"
+          },
+          {
+            "label": "主な材料",
+            "value": "小麦粉、発酵種"
+          }
+        ]
+      },
+      {
+        "name": "小籠包",
+        "dishId": "xiaolongbao",
+        "region": "中国・朝鮮半島",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "中国（上海・江南）"
+          },
+          {
+            "label": "主な材料",
+            "value": "小麦粉の皮、豚肉、煮こごり"
+          }
+        ]
+      },
+      {
+        "name": "腸粉",
+        "dishId": "cheung-fun",
+        "region": "中国・朝鮮半島",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "中国（広東）"
+          },
+          {
+            "label": "主な材料",
+            "value": "米粉、海老、牛肉、叉焼"
+          }
+        ]
+      },
+      {
+        "name": "清蒸魚",
+        "dishId": "qing-zheng-yu",
+        "region": "中国・朝鮮半島",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "中国（広東など）"
+          },
+          {
+            "label": "主な材料",
+            "value": "白身魚、ねぎ、生姜、醤油だれ"
+          }
+        ]
+      },
+      {
+        "name": "チム",
+        "dishId": "jjim",
+        "region": "中国・朝鮮半島",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "韓国"
+          },
+          {
+            "label": "主な材料",
+            "value": "肉、魚介、卵など"
+          }
+        ]
+      },
+      {
+        "name": "おこわ",
+        "dishId": "okowa",
+        "region": "日本",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "日本"
+          },
+          {
+            "label": "主な材料",
+            "value": "もち米、小豆、山菜、栗など"
+          }
+        ]
+      },
+      {
+        "name": "茶碗蒸し",
+        "dishId": "chawanmushi",
+        "region": "日本",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "日本"
+          },
+          {
+            "label": "主な材料",
+            "value": "卵、だし、鶏肉、海老、銀杏など"
+          }
+        ]
+      },
+      {
+        "name": "うなぎのせいろ蒸し",
+        "dishId": "unagi-no-seiro",
+        "region": "日本",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "日本（福岡県柳川市）"
+          },
+          {
+            "label": "主な材料",
+            "value": "鰻、たれをまぶした飯、錦糸卵"
+          }
+        ]
+      },
+      {
+        "name": "中華まん",
+        "dishId": "chukaman",
+        "region": "日本",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "日本"
+          },
+          {
+            "label": "主な材料",
+            "value": "小麦粉の生地、豚肉や小豆あん"
+          }
+        ]
+      },
+      {
+        "name": "カオ・ニヤオ",
+        "dishId": "khao-niao",
+        "region": "東南・南・中央アジア",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "ラオス、タイ北部・東北部"
+          },
+          {
+            "label": "主な材料",
+            "value": "もち米"
+          }
+        ]
+      },
+      {
+        "name": "アモック",
+        "dishId": "amok",
+        "region": "東南・南・中央アジア",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "カンボジア"
+          },
+          {
+            "label": "主な材料",
+            "value": "淡水魚、ココナッツミルク、香草のペースト、卵"
+          }
+        ]
+      },
+      {
+        "name": "イドゥリ",
+        "dishId": "idli",
+        "region": "東南・南・中央アジア",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "インド南部"
+          },
+          {
+            "label": "主な材料",
+            "value": "米、ウラド豆"
+          }
+        ]
+      },
+      {
+        "name": "モモ",
+        "dishId": "momo",
+        "region": "東南・南・中央アジア",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "ネパール、チベット"
+          },
+          {
+            "label": "主な材料",
+            "value": "小麦粉の皮、水牛肉や鶏肉、野菜"
+          }
+        ]
+      },
+      {
+        "name": "マントゥ",
+        "dishId": "manti",
+        "region": "東南・南・中央アジア",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "中央アジア、トルコ"
+          },
+          {
+            "label": "主な材料",
+            "value": "小麦粉の皮、羊肉や牛肉、玉ねぎ"
+          }
+        ]
+      },
+      {
+        "name": "ダム・プクト",
+        "dishId": "dum-pukht",
+        "region": "東南・南・中央アジア",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "インド、パキスタン"
+          },
+          {
+            "label": "主な材料",
+            "value": "肉、米、香辛料"
+          }
+        ]
+      },
+      {
+        "name": "クスクス",
+        "dishId": "couscous",
+        "region": "北アフリカ・ヨーロッパ",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "モロッコ、アルジェリア、チュニジアなど"
+          },
+          {
+            "label": "主な材料",
+            "value": "デュラム小麦のセモリナ、肉、野菜"
+          }
+        ]
+      },
+      {
+        "name": "ダンプフヌードル",
+        "dishId": "dampfnudel",
+        "region": "北アフリカ・ヨーロッパ",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "ドイツ南部、オーストリア"
+          },
+          {
+            "label": "主な材料",
+            "value": "小麦粉、酵母、牛乳"
+          }
+        ]
+      },
+      {
+        "name": "クリスマスプディング",
+        "dishId": "christmas-pudding",
+        "region": "北アフリカ・ヨーロッパ",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "イギリス"
+          },
+          {
+            "label": "主な材料",
+            "value": "干しぶどう、牛脂、パン粉、香辛料"
+          }
+        ]
+      },
+      {
+        "name": "紙包み焼き",
+        "dishId": "en_papillote",
+        "region": "北アフリカ・ヨーロッパ",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "フランス"
+          },
+          {
+            "label": "主な材料",
+            "value": "魚、野菜、香草、ワイン"
+          }
+        ]
+      },
+      {
+        "name": "ハンギ",
+        "dishId": "hangi",
+        "region": "太平洋・南北アメリカ",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "ニュージーランド"
+          },
+          {
+            "label": "主な材料",
+            "value": "肉、さつまいも、じゃがいも、かぼちゃ"
+          }
+        ]
+      },
+      {
+        "name": "カルア",
+        "dishId": "kalua",
+        "region": "太平洋・南北アメリカ",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "アメリカ（ハワイ）"
+          },
+          {
+            "label": "主な材料",
+            "value": "豚肉、ティーやバナナの葉"
+          }
+        ]
+      },
+      {
+        "name": "パチャマンカ",
+        "dishId": "pachamanca",
+        "region": "太平洋・南北アメリカ",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "ペルー"
+          },
+          {
+            "label": "主な材料",
+            "value": "肉、じゃがいも、とうもろこし、豆、香草"
+          }
+        ]
+      },
+      {
+        "name": "クラント",
+        "dishId": "curanto",
+        "region": "太平洋・南北アメリカ",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "チリ（チロエ島）"
+          },
+          {
+            "label": "主な材料",
+            "value": "貝、肉、じゃがいも"
+          }
+        ]
+      },
+      {
+        "name": "タマル",
+        "dishId": "tamales",
+        "region": "太平洋・南北アメリカ",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "メキシコ、中米"
+          },
+          {
+            "label": "主な材料",
+            "value": "とうもろこしの生地、肉、唐辛子"
+          }
+        ]
+      },
+      {
+        "name": "クラムベイク",
+        "dishId": "clambake",
+        "region": "太平洋・南北アメリカ",
+        "details": [
+          {
+            "label": "国・地域",
+            "value": "アメリカ（ニューイングランド）"
+          },
+          {
+            "label": "主な材料",
+            "value": "貝、ロブスター、とうもろこし、じゃがいも"
+          }
+        ]
+      }
+    ],
+    "callouts": [
+      {
+        "heading": "蒸気の使い方で見る、蒸し料理の4つの型",
+        "body": "同じ「蒸す」でも、蒸気をどこから得て、どう閉じ込めるかで仕上がりは変わる。",
+        "items": [
+          {
+            "name": "湯の上に重ねる",
+            "description": "甑や蒸籠、クスクス鍋の型。食材は湯に触れず、蒸気は上へ抜ける。竹や木の蒸籠は余分な水分を吸うため、皮や生地がべたつきにくい。"
+          },
+          {
+            "name": "地面に埋める",
+            "description": "ハンギやパチャマンカの型。焼いた石の熱と、食材や葉から出る水分を使う。香ばしさや土と葉の香りも加わる。"
+          },
+          {
+            "name": "葉や紙で包む",
+            "description": "タマルやアモック、紙包み焼きの型。包みが乾燥を防ぎ、葉の香りを移し、皿の役目も果たす。"
+          },
+          {
+            "name": "鍋を密閉する",
+            "description": "ダム・プクトやダンプフヌードルの型。蓋で蒸気を逃がさず、少ない水分や素材の水分で火を通す。"
+          }
+        ]
+      },
+      {
+        "heading": "蒸し料理の由来をめぐる「よくある話」を確かめる",
+        "body": "名高い人物が登場する由来の話は多いが、裏づけの弱いものも少なくない。",
+        "items": [
+          {
+            "name": "饅頭は諸葛亮が発明した？",
+            "description": "南征の際、人の頭の代わりに肉を包んだ生地を供えたという話は、北宋の『事物紀原』などに見える。三国時代から800年ほどあとの記録で、史実とは確かめられない。"
+          },
+          {
+            "name": "腸粉は乾隆帝が名付けた？",
+            "description": "南へ旅した皇帝が、豚の腸に似ているとして名付けたという話には、根拠がないとされる。"
+          },
+          {
+            "name": "昔の日本人は蒸した米ばかり食べていた？",
+            "description": "古代の主食は蒸した強飯だったと説明されることが多い。しかし弥生土器には米を炊いた跡が残り、甑の出土も多くはない。蒸す米と炊く米は並んで存在したとみるほうが実態に近い。"
+          },
+          {
+            "name": "イドゥリはインドネシアから来た？",
+            "description": "食物史家のK・T・アチャヤは、インドネシアの蒸し料理が伝わった可能性を唱えた。一方、南インドでは新石器時代から蒸す調理があったとみる考古学者もおり、決着はついていない。"
+          },
+          {
+            "name": "クラムベイクは入植者が最初に見た料理？",
+            "description": "貝を蒸す先住民の知恵は土台にあるが、ロブスターやとうもろこしを一緒に蒸す今の姿が植民地時代から続くという証拠は見つかっていない。"
+          }
+        ]
+      },
+      {
+        "heading": "「饅頭」の名前の旅",
+        "body": "中国の饅頭に似た名前は、アジアの各地に見られる。ただし中身は土地ごとに違い、蒸さないものもある。名前のつながりには諸説ある。",
+        "items": [
+          {
+            "name": "マントウ（中国）",
+            "description": "今の北方では、具のない蒸しパンを指す。具を包むものは包子と呼ぶ。"
+          },
+          {
+            "name": "マンドゥ（韓国）",
+            "description": "肉や豆腐、キムチなどを包む餃子の仲間。蒸すほか、ゆでたり焼いたりもする。"
+          },
+          {
+            "name": "マントゥ（中央アジア、トルコ）",
+            "description": "肉を包む小麦の料理。中央アジアでは大きく蒸し、トルコでは小さくゆでてヨーグルトをかける。"
+          },
+          {
+            "name": "まんじゅう（日本）",
+            "description": "小豆あんを包んだ蒸し菓子として広まった。肉を包むものは、中華まんとして別に親しまれている。"
+          }
+        ]
+      }
+    ],
+    "relatedDishIds": [
+      "xiaolongbao",
+      "mantou",
+      "cheung-fun",
+      "qing-zheng-yu",
+      "jjim",
+      "okowa",
+      "chawanmushi",
+      "unagi-no-seiro",
+      "chukaman",
+      "khao-niao",
+      "amok",
+      "idli",
+      "momo",
+      "manti",
+      "dum-pukht",
+      "couscous",
+      "dampfnudel",
+      "christmas-pudding",
+      "en_papillote",
+      "hangi",
+      "kalua",
+      "pachamanca",
+      "curanto",
+      "tamales",
+      "clambake",
+      "steam",
+      "seiro-mushi",
+      "earth-oven",
+      "baozi",
+      "mandu",
+      "ho-mok-thale",
+      "cartoccio"
+    ],
+    "sources": [
+      {
+        "title": "Earth oven（Wikipedia）",
+        "url": "https://en.wikipedia.org/wiki/Earth_oven"
+      },
+      {
+        "title": "Mammoths roasted in prehistoric barbecue pit（NBC News）",
+        "url": "https://www.nbcnews.com/id/31085915/ns/technology_and_science-science/t/mammoths-roasted-prehistoric-barbecue-pit/",
+        "note": "パヴロフ遺跡の調理穴"
+      },
+      {
+        "title": "Food steamer（Wikipedia）",
+        "url": "https://en.wikipedia.org/wiki/Food_steamer"
+      },
+      {
+        "title": "Bamboo steamer（Wikipedia）",
+        "url": "https://en.wikipedia.org/wiki/Bamboo_steamer"
+      },
+      {
+        "title": "Ancient triple bronze steamer（China Daily）",
+        "url": "https://govt.chinadaily.com.cn/s/202412/03/WS674ea129498eec7e1f7290be/ancient-triple-bronze-steamer.html",
+        "note": "婦好墓の青銅の蒸し器"
+      },
+      {
+        "title": "Do you prefer bread or rice?（UCL）",
+        "url": "https://www.ucl.ac.uk/research/domains/food-metabolism-society/fms-news/bread-rice-blog",
+        "note": "東アジアと西アジアの調理の違い"
+      },
+      {
+        "title": "古代の炊飯具（富田林市）",
+        "url": "https://www.city.tondabayashi.lg.jp/site/bunkazai/2641.html"
+      },
+      {
+        "title": "甑・甕の解説シート（九州歴史資料館）",
+        "url": "https://kyureki.jp/wp-content/uploads/2021/03/ondemand_2-1.pdf",
+        "note": "蒸す調理の広まり方"
+      },
+      {
+        "title": "甑に関する研究ノート（大阪歴史博物館研究紀要）",
+        "url": "https://www.jstage.jst.go.jp/article/omhbull/13/0/13_25/_pdf",
+        "note": "甑とかまどの伝来"
+      },
+      {
+        "title": "強飯（コトバンク）",
+        "url": "https://kotobank.jp/word/%E5%BC%B7%E9%A3%AF"
+      },
+      {
+        "title": "武大郎卖的炊饼究竟是什么?（澎湃新聞）",
+        "url": "https://m.thepaper.cn/newsDetail_forward_7117975",
+        "note": "蒸餅と炊餅"
+      },
+      {
+        "title": "饅頭の由来に関する記事（関鍵評論網）",
+        "url": "https://www.thenewslens.com/article/259789"
+      },
+      {
+        "title": "Popularity grew as bun skin thinned（South China Morning Post）",
+        "url": "https://www.scmp.com/article/973387/popularity-grew-bun-skin-thinned",
+        "note": "南翔の小籠包"
+      },
+      {
+        "title": "Xiaolongbao（Wikipedia）",
+        "url": "https://en.wikipedia.org/wiki/Xiaolongbao"
+      },
+      {
+        "title": "腸粉に関する記事（澎湃新聞）",
+        "url": "https://m.thepaper.cn/newsDetail_forward_21224838"
+      },
+      {
+        "title": "長崎で創業し約150年の歴史を持つ茶碗蒸しが自慢の店（さんたつ）",
+        "url": "https://san-tatsu.jp/articles/206924/",
+        "note": "吉宗"
+      },
+      {
+        "title": "吉宗の紹介（フォートラベル）",
+        "url": "https://4travel.jp/dm_shisetsu/10217011",
+        "note": "茶碗蒸しが京・大坂で始まったとする説"
+      },
+      {
+        "title": "元祖本吉屋（クロスロードふくおか）",
+        "url": "https://www.crossroadfukuoka.jp/spot/10646"
+      },
+      {
+        "title": "中村屋の中華まんに関する記事（現代ビジネス）",
+        "url": "https://gendai.media/articles/-/81768"
+      },
+      {
+        "title": "Lao cuisine（Wikipedia）",
+        "url": "https://en.wikipedia.org/wiki/Lao_cuisine"
+      },
+      {
+        "title": "Idli（Wikipedia）",
+        "url": "https://en.wikipedia.org/wiki/Idli"
+      },
+      {
+        "title": "Momo (food)（Wikipedia）",
+        "url": "https://en.wikipedia.org/wiki/Momo_(food)"
+      },
+      {
+        "title": "Manti (food)（Wikipedia）",
+        "url": "https://en.wikipedia.org/wiki/Manti_(food)"
+      },
+      {
+        "title": "Dum pukht（Wikipedia）",
+        "url": "https://en.wikipedia.org/wiki/Dum_pukht"
+      },
+      {
+        "title": "Couscous（Wikipedia）",
+        "url": "https://en.wikipedia.org/wiki/Couscous"
+      },
+      {
+        "title": "Couscous（Encyclopedia.com）",
+        "url": "https://www.encyclopedia.com/sports-and-everyday-life/food-and-drink/food-and-cooking/couscous",
+        "note": "13世紀の料理書の記述"
+      },
+      {
+        "title": "Knowledge, know-how and practices pertaining to the production and consumption of couscous（UNESCO）",
+        "url": "https://ich.unesco.org/en/RL/01602"
+      },
+      {
+        "title": "Pudding cloth（Wikipedia）",
+        "url": "https://en.wikipedia.org/wiki/Pudding_cloth"
+      },
+      {
+        "title": "History of the Christmas pudding（English Heritage）",
+        "url": "https://english-heritage.org.uk/visit/inspire-me/history-of-the-christmas-pudding"
+      },
+      {
+        "title": "Denis Papin（MacTutor、セント・アンドルーズ大学）",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Papin/"
+      },
+      {
+        "title": "Hāngī（Wikipedia）",
+        "url": "https://en.wikipedia.org/wiki/H%C4%81ng%C4%AB"
+      },
+      {
+        "title": "Pachamanca（Wikipedia）",
+        "url": "https://en.wikipedia.org/wiki/Pachamanca"
+      },
+      {
+        "title": "Hoy es el Día de la Pachamanca（El Peruano）",
+        "url": "https://elperuano.pe/noticia/114867-hoy-es-el-dia-de-la-pachamanca-sabroso-motor-de-la-agricultura-familiar-altoandina"
+      },
+      {
+        "title": "How bountiful seas could help an Indigenous community keep a thousand-year-old dish alive（WWF）",
+        "url": "https://www.worldwildlife.org/news/stories/how-bountiful-seas-could-help-an-indigenous-community-keep-a-thousand-year-old-dish-alive/",
+        "note": "クラント"
+      },
+      {
+        "title": "Curanto（Wikipedia）",
+        "url": "https://en.wikipedia.org/wiki/Curanto"
+      },
+      {
+        "title": "Tamale（Wikipedia）",
+        "url": "https://en.wikipedia.org/wiki/Tamale"
+      },
+      {
+        "title": "Piecing Together Maya Creation Stories（Archaeology Magazine）",
+        "url": "https://archaeology.org/issues/november-december-2021/features/piecing-together-maya-creation-stories/",
+        "note": "サン・バルトロの壁画に描かれたタマル"
+      },
+      {
+        "title": "San Bartolo (Maya site)（Wikipedia）",
+        "url": "https://en.wikipedia.org/wiki/San_Bartolo_(Maya_site)"
+      },
+      {
+        "title": "The Maize Tamale in Classic Maya Diet, Epigraphy, and Art（American Antiquity）",
+        "url": "https://cambridge.org/core/journals/american-antiquity/article/maize-tamale-in-classic-maya-diet-epigraphy-and-art/B7CC9A842039C60BBE0B62DEDAA86F73"
+      },
+      {
+        "title": "Seven Fun Facts about the Clambake（New England Historical Society）",
+        "url": "https://newenglandhistoricalsociety.com/seven-fun-facts-about-the-clambake/"
+      },
+      {
+        "title": "Combi steamer（Wikipedia）",
+        "url": "https://en.wikipedia.org/wiki/Combi_steamer"
+      },
+      {
+        "title": "Company history（RATIONAL）",
+        "url": "https://rational-online.com/en_ca/company/about-us/history"
+      },
+      {
+        "title": "Chinese cuisine（UNESCO）",
+        "url": "https://ich.unesco.org/en/RL/chinese-cuisine-knowledge-and-practices-of-the-chinese-people-regarding-the-preparation-and-enjoyment-of-food-02444"
+      }
+    ]
   }
 ]
