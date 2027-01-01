@@ -403943,6 +403943,9 @@
       "migas",
       "pimenton-de-la-vera",
       "gazpacho-manchego"
+    ],
+    "images": [
+      "/images/dishes/gachas/1.webp"
     ]
   },
   {
@@ -405113,6 +405116,10 @@
       "choucroute-garnie",
       "caldo-gallego",
       "cima-di-rapa"
+    ],
+    "images": [
+      "/images/dishes/lacon-con-grelos/1.webp",
+      "/images/dishes/lacon-con-grelos/2.webp"
     ]
   },
   {
@@ -408951,6 +408958,9 @@
       "spanakopita",
       "potaje-de-vigilia",
       "spinach"
+    ],
+    "images": [
+      "/images/dishes/espinacas-a-la-catalana/1.webp"
     ]
   },
   {
@@ -409341,6 +409351,10 @@
       "prosecco",
       "agua-de-valencia",
       "coca-de-sant-joan"
+    ],
+    "images": [
+      "/images/dishes/cava/1.webp",
+      "/images/dishes/cava/2.webp"
     ]
   },
   {
@@ -412907,6 +412921,10 @@
       "navarin",
       "manchego",
       "migas"
+    ],
+    "images": [
+      "/images/dishes/caldereta-de-cordero/1.webp",
+      "/images/dishes/caldereta-de-cordero/2.webp"
     ]
   },
   {
@@ -413364,6 +413382,10 @@
       "plancha",
       "patatas-bravas",
       "gallinejas"
+    ],
+    "images": [
+      "/images/dishes/oreja-a-la-plancha/1.webp",
+      "/images/dishes/oreja-a-la-plancha/2.webp"
     ]
   },
   {
@@ -414385,6 +414407,11 @@
       "abbacchio",
       "ribera-del-duero",
       "ternasco-de-aragon"
+    ],
+    "images": [
+      "/images/dishes/lechazo-asado/1.webp",
+      "/images/dishes/lechazo-asado/2.webp",
+      "/images/dishes/lechazo-asado/3.webp"
     ]
   },
   {
@@ -417487,6 +417514,9 @@
       "suiton",
       "gurullos",
       "pappardelle-alla-lepre"
+    ],
+    "images": [
+      "/images/dishes/andrajos/1.webp"
     ]
   },
   {
@@ -420116,6 +420146,9 @@
       "cachopo",
       "croqueta",
       "croque_monsieur"
+    ],
+    "images": [
+      "/images/dishes/sanjacobo/1.webp"
     ]
   },
   {
@@ -420427,6 +420460,9 @@
       "salade_nicoise",
       "papas-alinas",
       "pipirrana"
+    ],
+    "images": [
+      "/images/dishes/ensalada-campera/1.webp"
     ]
   },
   {
@@ -420578,6 +420614,10 @@
       "botifarra",
       "sidra-de-asturias",
       "cachopo"
+    ],
+    "images": [
+      "/images/dishes/chorizo-a-la-sidra/1.webp",
+      "/images/dishes/chorizo-a-la-sidra/2.webp"
     ]
   },
   {
@@ -423113,6 +423153,9 @@
       "atascaburras",
       "jagaimo",
       "olive-oil"
+    ],
+    "images": [
+      "/images/dishes/ajoatao/1.webp"
     ]
   },
   {
@@ -423270,6 +423313,9 @@
       "arroz-caldoso",
       "swiss-chard",
       "arroz-al-horno"
+    ],
+    "images": [
+      "/images/dishes/arroz-con-acelgas/1.webp"
     ]
   },
   {
