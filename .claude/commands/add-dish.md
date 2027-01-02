@@ -30,6 +30,7 @@ argument-hint: <料理名>
   tasteAndTexture: string[] // 味・食感の特徴（3〜4項目）
   orderAdvice: string  // 注文するかどうかの判断基準
   caution?: string     // アレルギー・注意事項（必要なら）
+  doNotEat?: string    // 食用にすべきでないもの（毒きのこ等）は必須。書き方は CLAUDE.md の「データ構造」参照
   similarItems: SimilarItem[] // 似ている料理と違い（2〜4項目）
   relatedIds: string[] // 既存dishesのidから関連するもの
   source: string[]     // ソース調査で取得したURLの配列

@@ -92,6 +92,10 @@
 
 - `data/dishes.json` — 全料理エントリ
 - `types/dish.ts` — 型定義
+- 食用にすべきでないもの（毒きのこ等）も掲載してよいが、必ず `doNotEat` に警告文（何が起こるか・毒抜きをまねないこと・食べたときの対応）を書く。加工すれば食べられる流通品は `doNotEat` ではなく `caution` に書く
+  - 料理ページの先頭と一覧カードに「食べないでください」の警告が出て、味・スコア・注文のコツは表示されなくなる。おすすめ系の一覧からも外れる
+  - `summary` の冒頭で「食べてはいけない」と書く（検索結果やOG画像にも出るため）
+  - category は `食材`、タグは主食材（`きのこ` 等）だけ、`whatComesOut`・`tasteAndTexture`・`reverseKeywords` は空配列、`beginnerFriendlyScore` は 1。味のよさや具体的な毒抜きの手順は書かない
 - `data/prefectures.json` — 都道府県別の郷土料理ページ（`/local-food/<slug>/`）の紹介文と代表料理。掲載料理は dishes.json の `regions[].prefecture` から自動で集まる
   - 郷土料理を追加するときは `regions` に必ず `prefecture`（例: `山形県`）を入れる
   - `signatureDishIds` に存在しない料理id・その県の `regions` を持たない料理idがあるとビルド時にエラー

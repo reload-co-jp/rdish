@@ -19,8 +19,14 @@ export const DishCard: FC<Props> = ({ dish }) => (
         </span>
         <h3 className="story__title dish-card__title">{dish.name}</h3>
         <p className="story__desc">{dish.summary}</p>
-        {dish.orderAdvice && (
-          <p className="dish-card__advice">{dish.orderAdvice}</p>
+        {dish.doNotEat ? (
+          <p className="dish-card__danger">
+            <span aria-hidden="true">⚠︎ </span>食べないでください
+          </p>
+        ) : (
+          dish.orderAdvice && (
+            <p className="dish-card__advice">{dish.orderAdvice}</p>
+          )
         )}
       </div>
       <Photo

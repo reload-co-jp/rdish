@@ -103,7 +103,7 @@ export default async function ArticlePage({
             <figure>
               <Photo
                 src={cover.src}
-                alt={`${cover.dish.name}の料理写真`}
+                alt={`${cover.dish.name}の${cover.dish.doNotEat ? "写真" : "料理写真"}`}
                 sizes="100vw"
                 priority
               />
@@ -156,7 +156,7 @@ export default async function ArticlePage({
                 >
                   <Photo
                     src={dish.images?.[0]}
-                    alt={`${dish.name}の料理写真`}
+                    alt={`${dish.name}の${dish.doNotEat ? "写真" : "料理写真"}`}
                     sizes="(max-width: 768px) 50vw, 25vw"
                   />
                   <div className="story__body">

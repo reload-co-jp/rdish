@@ -30,7 +30,12 @@ export async function generateMetadata({
   const firstImage = dish.images?.[0]
   // 写真があれば写真を、なければ料理名入りの画像を使う
   const metadataImages = firstImage
-    ? [{ url: firstImage, alt: `${dish.name}の料理写真` }]
+    ? [
+        {
+          url: firstImage,
+          alt: `${dish.name}の${dish.doNotEat ? "写真" : "料理写真"}`,
+        },
+      ]
     : [
         {
           url: `/dishes/${dish.id}/og.png`,
@@ -132,7 +137,7 @@ export default async function DishPage({
             url: `${SITE_URL}${meta.path}`,
             width: meta.width,
             height: meta.height,
-            caption: `${dish.name}の料理写真`,
+            caption: `${dish.name}の${dish.doNotEat ? "写真" : "料理写真"}`,
           })),
         }
       : {}),
@@ -156,7 +161,7 @@ export default async function DishPage({
             url: `${SITE_URL}${imagesMeta[0].path}`,
             width: imagesMeta[0].width,
             height: imagesMeta[0].height,
-            caption: `${dish.name}の料理写真`,
+            caption: `${dish.name}の${dish.doNotEat ? "写真" : "料理写真"}`,
           },
         }
       : {}),
@@ -186,11 +191,20 @@ export default async function DishPage({
         text: dish.tasteAndTexture.join("、"),
       },
     },
-    dish.orderAdvice && {
+    dish.doNotEat && {
       "@type": "Question",
-      name: `${dish.name}を注文するときのコツは？`,
-      acceptedAnswer: { "@type": "Answer", text: dish.orderAdvice },
+      name: `${dish.name}は食べられますか？`,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: `食べないでください。${dish.doNotEat}`,
+      },
     },
+    !dish.doNotEat &&
+      dish.orderAdvice && {
+        "@type": "Question",
+        name: `${dish.name}を注文するときのコツは？`,
+        acceptedAnswer: { "@type": "Answer", text: dish.orderAdvice },
+      },
     dish.caution && {
       "@type": "Question",
       name: `${dish.name}を食べるときの注意点は？`,

@@ -8,6 +8,8 @@
   --c-accent-strong: #4f5739;
   --c-border: #e5e1d8;
   --c-tint: #eeebe3;
+  --c-danger: #a32a1c;
+  --c-danger-tint: #f9e9e5;
 
   --font-sans:
     "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic",
@@ -820,6 +822,14 @@ section[id] {
   margin-top: var(--sp-2);
   font-size: var(--fs-sm);
   color: var(--c-accent);
+  line-height: 1.7;
+}
+
+.dish-card__danger {
+  margin-top: var(--sp-2);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  color: var(--c-danger);
   line-height: 1.7;
 }
 

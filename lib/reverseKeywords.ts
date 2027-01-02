@@ -57,6 +57,7 @@ export function dishesMatchingKeyword(keyword: string, limit = 6) {
   return allDishes
     .filter(
       (dish) =>
+        !dish.doNotEat &&
         !dish.reverseKeywords.includes(keyword) &&
         (dish.tags.includes(keyword) || dish.tasteAndTexture.some((t) => t.includes(keyword)))
     )

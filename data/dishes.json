@@ -96074,7 +96074,8 @@
       }
     ],
     "relatedIds": [
-      "edam-cheese"
+      "edam-cheese",
+      "cassava"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/P%C3%A3o_de_queijo",
@@ -97071,7 +97072,8 @@
       "mafe-de-veau",
       "ugali",
       "chickpea",
-      "okra"
+      "okra",
+      "cassava"
     ],
     "source": [
       "https://en.wikipedia.org/wiki/Fufu"
@@ -159888,7 +159890,9 @@
     ],
     "orderAdvice": "新潟県に伝わる郷土料理。地元の食文化に触れてみたい人向け。",
     "similarItems": [],
-    "relatedIds": [],
+    "relatedIds": [
+      "fugunoko-nukazuke-ishikawa"
+    ],
     "source": [
       "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/fuguno_ko_no_kasuzuke_niigata.html"
     ],
@@ -232921,7 +232925,8 @@
     "relatedIds": [
       "shadow-queen",
       "french-fries",
-      "jagaimo-no-nikkorogashi"
+      "jagaimo-no-nikkorogashi",
+      "chuno"
     ],
     "source": [
       "https://ja.wikipedia.org/wiki/ジャガイモ"
@@ -326622,7 +326627,8 @@
       "tetchiri",
       "fugunokaraage-yamaguchi",
       "hirezake",
-      "fuguno-ko-no-kasuzuke-niigata"
+      "fuguno-ko-no-kasuzuke-niigata",
+      "fugunoko-nukazuke-ishikawa"
     ],
     "images": [
       "/images/dishes/fugu/1.webp"
@@ -454280,5 +454286,571 @@
       "/images/dishes/bao-zai-fan/1.webp",
       "/images/dishes/bao-zai-fan/2.webp"
     ]
+  },
+  {
+    "id": "nari-miso",
+    "name": "ナリ味噌",
+    "kana": "なりみそ",
+    "aliases": [
+      "なり味噌",
+      "ソテツ味噌",
+      "蘇鉄味噌"
+    ],
+    "englishName": "Cycad seed miso",
+    "category": "ソース",
+    "regions": [
+      {
+        "country": "日本",
+        "prefecture": "鹿児島県",
+        "area": "九州",
+        "locality": "奄美大島・徳之島"
+      }
+    ],
+    "summary": "ソテツの実「ナリ」を使って麹を作り、大豆と合わせて発酵させた、奄美大島や徳之島の味噌。有毒な実を水にさらして使う、島の暮らしから生まれた味。",
+    "history": "1747年に薩摩藩が年貢を黒糖で納めさせるようになると、奄美の島々では米作りからサトウキビ作りへの転換が進み、食料が不足した。やせた土地でも育つソテツは、米に代わる食材として使われるようになった。実が収穫される秋から初冬に、人々が助け合って一年分の味噌を仕込んだという。文化庁の「100年フード」にも認定されている。\n\n（出典: https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/narimiso.html）",
+    "menuDescription": "ソテツの実、玄米、大豆、麹で仕込む島の味噌。そのまま茶請けにするほか、豚肉や魚、いか、たこなどを漬け込む。",
+    "whatComesOut": [
+      "小皿に盛った味噌",
+      "豚肉や魚を漬け込んだ茶請け味噌",
+      "味噌を使った料理"
+    ],
+    "tasteAndTexture": [
+      "大豆と麹のうま味",
+      "砕いた実の粒が残る舌ざわり",
+      "発酵した味噌の香り"
+    ],
+    "orderAdvice": "奄美の郷土料理店や土産物店で出会える。まずは豚肉や魚を合わせた茶請け味噌から試すとわかりやすい。",
+    "caution": "大豆を使う。ソテツの実は有毒成分サイカシンを含むため、自分で採って加工せず、市販品を選ぶ。",
+    "similarItems": [
+      {
+        "id": "mugi-miso",
+        "name": "麦味噌",
+        "difference": "ナリ味噌はソテツの実を麹に使う奄美の味噌。麦味噌は麦麹で仕込む"
+      },
+      {
+        "id": "butamiso-kagoshima",
+        "name": "豚味噌",
+        "difference": "ナリ味噌は味噌そのものを指す。豚味噌は味噌に豚肉を合わせて炒めたおかず"
+      }
+    ],
+    "relatedIds": [
+      "miso",
+      "mugi-miso",
+      "butamiso-kagoshima",
+      "miki-kagoshima",
+      "abura-zomen-kagoshima"
+    ],
+    "source": [
+      "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/narimiso.html"
+    ],
+    "images": [
+      "/images/dishes/nari-miso/1.webp"
+    ],
+    "tags": [
+      "九州",
+      "日本料理",
+      "調味料",
+      "豆類",
+      "米",
+      "発酵",
+      "郷土料理",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "ソース味",
+      "バター風味",
+      "生クリーム"
+    ],
+    "avoidedBy": [
+      "大豆アレルギー",
+      "発酵食品が苦手"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 5,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "cassava",
+    "name": "キャッサバ",
+    "kana": "きゃっさば",
+    "aliases": [
+      "マニオク",
+      "ユカ",
+      "ユカ芋"
+    ],
+    "englishName": "Cassava",
+    "originalName": "Manihot esculenta",
+    "category": "食材",
+    "regions": [
+      {
+        "area": "南米"
+      },
+      {
+        "country": "ブラジル"
+      }
+    ],
+    "summary": "南米原産の芋で、熱帯の各地で主食になっている。根のでんぷんはタピオカの原料。青酸のもとになる成分を含むため、正しい下処理がいる。",
+    "history": "現在のブラジル中西部で、1万年前以降に栽培が始まったと考えられている。毒の少ない甘味種と、多い苦味種があり、苦味種はすりおろして汁を絞り、乾かすなどの加工をして食べてきた。今はアフリカや東南アジアでも広く作られ、最大の生産国はナイジェリア。\n\n（出典: https://en.wikipedia.org/wiki/Cassava / https://www.fao.org/4/T0554E/T0554E06.htm）",
+    "menuDescription": "ゆでる、揚げる、搗くほか、粉にしてパンや煎り粉にする。でんぷんはタピオカとして、もちもちした菓子や飲み物に使う。",
+    "whatComesOut": [
+      "ゆでたり揚げたりした白い芋",
+      "肉料理に添えるブラジルの煎り粉「ファロファ」",
+      "餅状に搗いた主食",
+      "タピオカの粒"
+    ],
+    "tasteAndTexture": [
+      "くせのない、じゃがいもに似た味",
+      "ほくほくして少しねばりがある",
+      "でんぷんにするともちもち"
+    ],
+    "orderAdvice": "初めてならフライかポン・デ・ケージョが食べやすい。ブラジル料理では、ファロファを肉や豆の煮込みにかける。",
+    "caution": "青酸のもとになる成分を含む。生では食べず、皮をむいて十分に加熱する。家庭では冷凍品や粉などの加工品が扱いやすい。",
+    "similarItems": [
+      {
+        "id": "jagaimo",
+        "name": "じゃがいも",
+        "difference": "キャッサバは低木の根で、ねばりとでんぷんが多く、生では有毒。じゃがいもは地下の茎が太ったもの"
+      },
+      {
+        "id": "fufu",
+        "name": "フーフー",
+        "difference": "キャッサバは芋そのもの。フーフーはそれをヤム芋などと同じように搗いた主食"
+      }
+    ],
+    "relatedIds": [
+      "fufu",
+      "pao-de-queijo",
+      "zhen-zhu-nai-cha",
+      "feijoada",
+      "bobo-de-camarao",
+      "jagaimo"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Cassava",
+      "https://www.fao.org/4/T0554E/T0554E06.htm"
+    ],
+    "images": [
+      "/images/dishes/cassava/1.webp",
+      "/images/dishes/cassava/2.webp",
+      "/images/dishes/cassava/3.webp"
+    ],
+    "tags": [
+      "南米料理",
+      "アフリカ料理",
+      "野菜",
+      "もちもち",
+      "あっさり",
+      "家庭料理"
+    ],
+    "reverseKeywords": [
+      "葉物野菜",
+      "酸味のある果物",
+      "歯切れのよい食感"
+    ],
+    "beginnerFriendlyScore": 4,
+    "uniquenessScore": 3,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "chuno",
+    "name": "チューニョ",
+    "kana": "ちゅーにょ",
+    "aliases": [
+      "チュニョ",
+      "トゥンタ",
+      "凍結乾燥じゃがいも"
+    ],
+    "englishName": "Chuño",
+    "originalName": "Chuño",
+    "category": "食材",
+    "regions": [
+      {
+        "country": "ボリビア"
+      },
+      {
+        "country": "ペルー"
+      }
+    ],
+    "summary": "アンデス高地の寒さと日差しで、じゃがいもを凍らせて乾かした保存食。水で戻し、スープや煮込みに入れて食べる。",
+    "history": "ケチュアやアイマラの人々が受け継いできた。インカ帝国より前のティワナクの遺跡からも見つかっており、インカの兵士の行軍食にもなった。6〜7月に小さな芋を地面に広げ、夜に凍らせ、昼に乾かし、足で踏んで水分と皮を除く。水にさらす白いものと、さらさない黒いものがある。\n\n（出典: https://en.wikipedia.org/wiki/Chu%C3%B1o）",
+    "menuDescription": "水で戻した乾燥じゃがいも。ボリビアの伝統的なスープ「チャイロ」に欠かせず、ソースを添えても食べる。白いものはトゥンタとも呼ばれる。",
+    "whatComesOut": [
+      "黒または白の小さな芋",
+      "チューニョ入りのスープや煮込み",
+      "チーズや辛いソースを添えた一皿"
+    ],
+    "tasteAndTexture": [
+      "普通の芋より締まった歯ごたえ",
+      "土を思わせる独特の風味",
+      "スープの味をよく吸う"
+    ],
+    "orderAdvice": "初めてならスープに入ったものがよい。普通のじゃがいもとは食感も香りも違うため、別の食材として味わう。",
+    "similarItems": [
+      {
+        "id": "jagaimo",
+        "name": "じゃがいも",
+        "difference": "チューニョはじゃがいもを凍らせて乾かした保存食で、歯ごたえと風味が強い"
+      },
+      {
+        "id": "koya-dofu",
+        "name": "高野豆腐",
+        "difference": "どちらも凍らせて乾かす保存食。チューニョの原料は芋、高野豆腐は豆腐"
+      },
+      {
+        "id": "shimi-konnyaku-ibaraki",
+        "name": "凍みこんにゃく",
+        "difference": "どちらも冬の寒さを使う。チューニョは芋を踏んで水を抜き、凍みこんにゃくは薄切りにして凍結と乾燥を繰り返す"
+      }
+    ],
+    "relatedIds": [
+      "jagaimo",
+      "pachamanca",
+      "huatia",
+      "koya-dofu",
+      "shimi-konnyaku-ibaraki"
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Chu%C3%B1o",
+      "https://www.npr.org/sections/thesalt/2017/11/28/564866619/the-ancient-andean-tradition-of-eating-clay-may-have-helped-to-protect-health"
+    ],
+    "images": [
+      "/images/dishes/chuno/1.webp",
+      "/images/dishes/chuno/2.webp"
+    ],
+    "tags": [
+      "ペルー料理",
+      "南米料理",
+      "野菜",
+      "あっさり",
+      "伝統料理",
+      "郷土料理"
+    ],
+    "reverseKeywords": [
+      "ふわふわの食感",
+      "フライドポテト",
+      "新鮮なサラダ"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 3,
+    "spicinessScore": 0
+  },
+  {
+    "id": "chaco-clay",
+    "name": "チャコ",
+    "kana": "ちゃこ",
+    "aliases": [
+      "パサ",
+      "食べる粘土"
+    ],
+    "englishName": "Chaco (edible clay)",
+    "originalName": "Ch'aqu",
+    "category": "ソース",
+    "regions": [
+      {
+        "country": "ペルー"
+      },
+      {
+        "country": "ボリビア"
+      }
+    ],
+    "summary": "食用の粘土を水と塩で溶いた、アンデス高地のソース。収穫したてのじゃがいもにつけて食べる。",
+    "history": "ボリビアのチリパの神殿跡から食用粘土とみられるものが見つかり、2500年以上前にさかのぼる可能性がある。粘土が芋の毒を吸着し、野生の苦い芋を食べる助けになったという説がある。今は毒を避けるためというより、習慣として食べられている。\n\n（出典: https://www.npr.org/sections/thesalt/2017/11/28/564866619/the-ancient-andean-tradition-of-eating-clay-may-have-helped-to-protect-health）",
+    "menuDescription": "チチカカ湖周辺の高地で、じゃがいもの収穫期によく食べる。ケチュア語でチャコ、アイマラ語でパサと呼ぶ。",
+    "whatComesOut": [
+      "灰色や薄茶色のとろりとしたソース",
+      "ゆでたり土のかまどで焼いたりした芋"
+    ],
+    "tasteAndTexture": [
+      "塩気のある味",
+      "濃い牛乳のようななめらかさ",
+      "とろりとした口当たり"
+    ],
+    "orderAdvice": "ペルーのプーノ周辺などで出会える郷土の味。試すなら、食用として出されるものを芋に少しだけつける。",
+    "caution": "食用として採取、販売されたものに限る。土や園芸用、工作用の粘土は食べない。妊娠中の人や子ども、薬を飲んでいる人は避ける。",
+    "similarItems": [
+      {
+        "id": "huancaina-sauce",
+        "name": "ワンカイーナソース",
+        "difference": "チャコは粘土と塩水のソース。ワンカイーナソースはチーズと唐辛子で作る"
+      }
+    ],
+    "relatedIds": [
+      "chuno",
+      "jagaimo",
+      "huatia",
+      "huancaina-sauce"
+    ],
+    "source": [
+      "https://www.npr.org/sections/thesalt/2017/11/28/564866619/the-ancient-andean-tradition-of-eating-clay-may-have-helped-to-protect-health"
+    ],
+    "tags": [
+      "ペルー料理",
+      "南米料理",
+      "ソース",
+      "クリーミー",
+      "郷土料理",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "トマトソース",
+      "酸味のあるドレッシング",
+      "甘いソース"
+    ],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 1,
+    "spicinessScore": 0
+  },
+  {
+    "id": "fugunoko-nukazuke-ishikawa",
+    "name": "ふぐの子のぬか漬け",
+    "kana": "ふぐのこのぬかづけ",
+    "aliases": [
+      "ふぐの子糠漬け",
+      "ふぐの卵巣の糠漬け",
+      "河豚の子糠漬け"
+    ],
+    "englishName": "Pufferfish roe pickled in rice bran",
+    "category": "料理",
+    "regions": [
+      {
+        "country": "日本",
+        "area": "中部",
+        "prefecture": "石川県",
+        "locality": "白山市（美川）・金沢市・輪島市"
+      }
+    ],
+    "summary": "猛毒をもつふぐの卵巣を、塩とぬかに約3年漬けて食べられるようにした石川県の珍味。限られた生産者だけが作り、毒の検査を通ったものが出荷される。",
+    "history": "発祥は定かではないが、北海道方面から運ばれたふぐを、船中食や冬の保存食としてぬかに漬けたのが始まりといわれる。1983年にふぐの内臓をすべて廃棄する決まりになったが、江戸時代から続く産業で事故がなかったことから、石川県では製造が認められている。毒が減る仕組みは、今も解明されていない。\n\n（出典: https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/hugunoko_no_nukazuke.html）",
+    "menuDescription": "卵巣を塩に半年から1年漬け、米麹、ぬか、唐辛子、いしるとともに重石をして漬ける。ぬかを落として薄切りにし、酒の肴やお茶漬けにする。",
+    "whatComesOut": [
+      "薄く切った卵巣のぬか漬け",
+      "ほぐした卵をのせたお茶漬け",
+      "大根おろしやレモン"
+    ],
+    "tasteAndTexture": [
+      "強い塩気",
+      "熟成した濃いうま味",
+      "ほろりとほぐれる卵の粒"
+    ],
+    "orderAdvice": "塩気が強いので、少しずつ酒やご飯と合わせる。苦手ならレモン汁や酢をかけると和らぐ。初めてならお茶漬けが食べやすい。",
+    "caution": "ふぐの卵巣は猛毒。家庭で作らず、検査を通った市販品だけを食べる。魚卵を使い、塩分が高い。",
+    "similarItems": [
+      {
+        "id": "fuguno-ko-no-kasuzuke-niigata",
+        "name": "ふぐの子の粕漬け",
+        "difference": "ふぐの子のぬか漬けは石川県で、ぬかといしるで漬ける。新潟の粕漬けは酒粕で熟成させる"
+      },
+      {
+        "id": "heshiko-fukui",
+        "name": "へしこ",
+        "difference": "ふぐの子のぬか漬けは有毒な卵巣を長く漬ける。へしこは主に鯖などの魚の身を使う"
+      }
+    ],
+    "relatedIds": [
+      "fugu",
+      "tessa",
+      "fuguno-ko-no-kasuzuke-niigata",
+      "heshiko-fukui",
+      "ishiru",
+      "nukazuke"
+    ],
+    "source": [
+      "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/hugunoko_no_nukazuke.html"
+    ],
+    "images": [
+      "/images/dishes/fugunoko-nukazuke-ishikawa/1.webp"
+    ],
+    "tags": [
+      "日本料理",
+      "中部",
+      "魚介",
+      "発酵",
+      "こってり",
+      "郷土料理",
+      "伝統料理"
+    ],
+    "reverseKeywords": [
+      "薄味の料理",
+      "刺身",
+      "甘い卵焼き"
+    ],
+    "avoidedBy": [
+      "魚介アレルギー",
+      "魚卵が苦手",
+      "発酵食品が苦手"
+    ],
+    "beginnerFriendlyScore": 2,
+    "uniquenessScore": 5,
+    "heavinessScore": 2,
+    "spicinessScore": 0
+  },
+  {
+    "id": "sugihiratake",
+    "name": "スギヒラタケ",
+    "kana": "すぎひらたけ",
+    "aliases": [
+      "スギカノカ",
+      "スギワカイ",
+      "スギモタセ"
+    ],
+    "englishName": "Angel wing mushroom",
+    "originalName": "Pleurocybella porrigens",
+    "category": "食材",
+    "regions": [
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "食べてはいけない野生のきのこ。かつては食用とされたが、急性脳症との関連が疑われ、死亡例がある。",
+    "doNotEat": "急性脳症を起こして死亡するおそれがある。健康な人、少しだけ食べた人、何度も食べてきた人も発症している。産地や調理法にかかわらず、安全な食べ方は分かっていない。古い図鑑やウェブサイトの「食用」という記述を信じない。食べてしまい、脱力感やふらつきなどの異常を感じたら、すぐに医療機関を受診し、食べたきのこを伝える。",
+    "history": "東北、北陸、中部地方を中心に、野生のものが広く食べられていた。2004年に、食べたことが関わるとみられる急性脳症が約60人に起こり、19人が亡くなった。その後の研究では、もともと含まれる複数の成分が関係するという見方が示されている。国は今も、食べないよう呼びかけている。\n\n（出典: https://www.maff.go.jp/j/syouan/nouan/rinsanbutsu/sugihira_take.html）",
+    "menuDescription": "スギやマツなどの針葉樹の切り株や倒木に、主に8月から10月ごろに生える。傘は2〜6cmほどの白い耳形や扇形で、いくつも重なり合って群生する。地方によって多くの呼び名があり、気づかずに食べてしまうおそれがある。",
+    "whatComesOut": [],
+    "tasteAndTexture": [],
+    "orderAdvice": "食べない。採らない、人に譲らない、もらっても口にしない。",
+    "similarItems": [
+      {
+        "name": "ヒラタケ",
+        "difference": "名前は似ているが別の科のきのこ。ヒラタケは栽培されて広く市販される食用きのこで、スギヒラタケは食べてはいけない"
+      },
+      {
+        "name": "ブナハリタケ",
+        "difference": "スギヒラタケは針葉樹に生え、傘の裏に白いひだがある。ブナハリタケは広葉樹に生え、裏は針状の突起になる。見分けに自信がなければ食べない"
+      }
+    ],
+    "relatedIds": [
+      "shiitake",
+      "eringi",
+      "mushroom"
+    ],
+    "source": [
+      "https://www.maff.go.jp/j/syouan/nouan/rinsanbutsu/sugihira_take.html",
+      "https://www.mhlw.go.jp/topics/syokuchu/poison/kinoko_04.html"
+    ],
+    "images": [
+      "/images/dishes/sugihiratake/1.webp",
+      "/images/dishes/sugihiratake/2.webp",
+      "/images/dishes/sugihiratake/3.webp"
+    ],
+    "tags": [
+      "きのこ"
+    ],
+    "reverseKeywords": [],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 1,
+    "spicinessScore": 0
+  },
+  {
+    "id": "beni-tengutake",
+    "name": "ベニテングタケ",
+    "kana": "べにてんぐたけ",
+    "aliases": [
+      "ハエトリタケ",
+      "アカハエトリ"
+    ],
+    "englishName": "Fly agaric",
+    "originalName": "Amanita muscaria",
+    "category": "食材",
+    "regions": [
+      {
+        "country": "日本"
+      },
+      {
+        "country": "ロシア"
+      }
+    ],
+    "summary": "食べてはいけない毒きのこ。赤い傘に白いいぼがつく姿で知られ、腹痛や嘔吐、幻覚、けいれんなどを起こす。",
+    "doNotEat": "イボテン酸やムッシモールなどの毒を含み、腹痛、嘔吐、下痢のほか、精神錯乱、幻覚、けいれんを起こす。塩漬けやゆでこぼしをする風習が伝わるが、毒がどれだけ残るかは分からない。まねて食べない。食べてしまったら、症状がなくてもすぐに医療機関へ相談する。",
+    "history": "英語名のフライ・アガリックは、ハエを捕るために使われたことにちなむ。長野県の小諸地方などには、煮こぼして塩漬けにし、冬の備えにした風習が伝わる。シベリアなどでは儀式にも使われた。安全な食べ方として認められたものではない。\n\n（出典: https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%8B%E3%83%86%E3%83%B3%E3%82%B0%E3%82%BF%E3%82%B1）",
+    "menuDescription": "北半球の温帯から寒い地域に広く生え、日本では中部地方より北で見られる。柄は白く、赤い傘についた白いいぼが目立つ。童話やアニメ、ゲームのきのこのモデルとしてもなじみ深い。",
+    "whatComesOut": [],
+    "tasteAndTexture": [],
+    "orderAdvice": "食べない。採らない、人に譲らない、もらっても口にしない。",
+    "similarItems": [
+      {
+        "name": "タマゴタケ",
+        "difference": "どちらも赤い傘をもつテングタケ属のきのこ。タマゴタケは食用とされるが、ベニテングタケのいぼが取れると見間違えやすい。野生のものを自己判断で食べない"
+      }
+    ],
+    "relatedIds": [
+      "shaguma-amigasatake",
+      "sugihiratake",
+      "mushroom"
+    ],
+    "source": [
+      "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%8B%E3%83%86%E3%83%B3%E3%82%B0%E3%82%BF%E3%82%B1"
+    ],
+    "images": [
+      "/images/dishes/beni-tengutake/1.webp",
+      "/images/dishes/beni-tengutake/2.webp",
+      "/images/dishes/beni-tengutake/3.webp"
+    ],
+    "tags": [
+      "きのこ"
+    ],
+    "reverseKeywords": [],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 1,
+    "spicinessScore": 0
+  },
+  {
+    "id": "shaguma-amigasatake",
+    "name": "シャグマアミガサタケ",
+    "kana": "しゃぐまあみがさたけ",
+    "aliases": [
+      "ニセアミガサタケ"
+    ],
+    "englishName": "False morel",
+    "originalName": "Gyromitra esculenta",
+    "category": "食材",
+    "regions": [
+      {
+        "country": "フィンランド"
+      },
+      {
+        "country": "日本"
+      }
+    ],
+    "summary": "食べてはいけない猛毒のきのこ。フィンランドにはゆでて食べる習慣があるが、ゆでても毒は残る。",
+    "doNotEat": "ギロミトリンという毒を含み、吐き気、嘔吐、下痢を起こす。重い場合は神経の症状や肝臓の障害が出て、死亡することもある。2回ゆでても平均で約18%、乾燥では最大で半分ほどの毒が残るとされ、安全な摂取量は決まっていない。毒抜きをまねて食べない。食べてしまったら、症状がなくてもすぐに医療機関へ相談する。",
+    "history": "学名の「エスクレンタ」は「食用になる」という意味。フィンランドでは春の味として親しまれ、豊作の年には最大300万食が食べられると推計されている。近年の死亡例はないが、軽い中毒の相談は毎年寄せられる。2025年、同国の食品庁は、勧めてきたゆで方でも毒が残るとする報告書を公表した。\n\n（出典: https://www.ruokavirasto.fi/en/themes/risk-assessment/risk-assessment-news/news-about-risk-assessment/report-nearly-one-fifth-of-toxin-remains-in-false-morels-despite-boiling-recommendation/ / https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A3%E3%82%B0%E3%83%9E%E3%82%A2%E3%83%9F%E3%82%AC%E3%82%B5%E3%82%BF%E3%82%B1）",
+    "menuDescription": "主に春、マツなどの針葉樹の下に生える。頭の部分は赤褐色から黒っぽい色で、しわの多い脳のような形をしている。日本では北海道や本州で見られる。",
+    "whatComesOut": [],
+    "tasteAndTexture": [],
+    "orderAdvice": "食べない。採らない、人に譲らない、もらっても口にしない。",
+    "similarItems": [
+      {
+        "name": "アミガサタケ（モリーユ）",
+        "difference": "シャグマアミガサタケの頭は脳のようなしわ状。アミガサタケは網目状のくぼみがあり、フランス料理で加熱して使う"
+      }
+    ],
+    "relatedIds": [
+      "beni-tengutake",
+      "sugihiratake",
+      "croute-aux-morilles"
+    ],
+    "source": [
+      "https://www.ruokavirasto.fi/en/themes/risk-assessment/risk-assessment-news/news-about-risk-assessment/report-nearly-one-fifth-of-toxin-remains-in-false-morels-despite-boiling-recommendation/",
+      "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A3%E3%82%B0%E3%83%9E%E3%82%A2%E3%83%9F%E3%82%AC%E3%82%B5%E3%82%BF%E3%82%B1"
+    ],
+    "images": [
+      "/images/dishes/shaguma-amigasatake/1.webp",
+      "/images/dishes/shaguma-amigasatake/2.webp",
+      "/images/dishes/shaguma-amigasatake/3.webp"
+    ],
+    "tags": [
+      "きのこ"
+    ],
+    "reverseKeywords": [],
+    "beginnerFriendlyScore": 1,
+    "uniquenessScore": 5,
+    "heavinessScore": 1,
+    "spicinessScore": 0
   }
 ]

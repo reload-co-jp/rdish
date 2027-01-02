@@ -41,7 +41,7 @@ export function GET() {
       return `## ${dish.name}
 
 - URL: ${SITE_URL}/dishes/${dish.id}/
-${field("Aliases", aliases)}${field("Category", dish.category)}${field("Regions", regions)}${field("Summary", dish.summary)}${field("Menu meaning", dish.menuDescription)}${field("What comes out", dish.whatComesOut)}${field("Taste and texture", dish.tasteAndTexture)}${field("Ordering advice", dish.orderAdvice)}${field("Caution", dish.caution)}${field("Tags", dish.tags)}${field("Related entries", related)}${field("Sources", dish.source)}
+${field("WARNING: DO NOT EAT", dish.doNotEat)}${field("Aliases", aliases)}${field("Category", dish.category)}${field("Regions", regions)}${field("Summary", dish.summary)}${field("Menu meaning", dish.menuDescription)}${field("What comes out", dish.whatComesOut)}${field("Taste and texture", dish.tasteAndTexture)}${field("Ordering advice", dish.orderAdvice)}${field("Caution", dish.caution)}${field("Tags", dish.tags)}${field("Related entries", related)}${field("Sources", dish.source)}
 `
     })
     .join("\n")
