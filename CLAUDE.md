@@ -117,6 +117,11 @@
   - 実在店舗のみ掲載。住所・メニューは公式情報で確認し `checkedAt` に確認日を記録
   - 公式サイトがない店は、予約サイト（ホットペッパー・TableCheck等）・自治体・媒体記事など複数の情報源で現在の営業と提供料理を確認し、`sources` に URL を残す（店舗ページに「情報元」として表示）
   - 料理圏が次元1にない国（モンゴル・カンボジア・エチオピア・エジプト等）は上位の圏（`アジア料理` / `東南アジア料理` / `アフリカ料理` / `北アフリカ料理`）を使う
+- `data/restaurant-guides.json` — テーマ別のお店まとめページ（`/restaurants/guide/<slug>/`）の文章（型: `types/restaurantGuide.ts`、ロジックは `lib/restaurantGuides.ts`）。お店一覧・掲載店の店舗ページ・sitemapには自動でリンクが載る
+  - 店は先に `restaurants.json` へ登録し、`id` で参照する。件数（「N選」）と番号は自動。`closed: true` の店は自動で外れる
+  - `menus` は公式サイト・予約サイト等で確認した店の表記で書き、`checkedAt` に確認日を記録。食べていない感想は書かない
+  - `photo`・`heroPhoto` は dishes.json の `images` にあるパスを使う（「料理のイメージ」と表示される）。合う写真がなければ省略
+  - 存在しない店舗id・料理id・写真、重複した店舗idがあるとビルド時にエラー
 - `public/images/dishes/<id>/` — 料理画像
 - `data/image-credits.json` — Wikimedia Commons から取得した料理画像の作者・ライセンス・出典（キーは画像パス）。画像を追加・削除したら合わせて更新する（一覧に無い画像は出典未確認）。料理ページ下部の「写真クレジット」に表示される（`lib/imageCredits.ts`）
 - OG画像: 動的ルート（`[id]` 等）では `og.png/route.tsx` という名前にする。`opengraph-image.png` だと静的書き出しで `/<親>/-/` に1枚だけ出力され、個別ページのOG画像が404になる

@@ -6,6 +6,10 @@ import {
   restaurantPath,
   restaurantsByPrefecture,
 } from "../../lib/restaurants"
+import {
+  restaurantGuidePath,
+  restaurantGuides,
+} from "../../lib/restaurantGuides"
 
 const SITE_URL = "https://rdish.reload.co.jp"
 
@@ -71,6 +75,42 @@ export default function RestaurantsPage() {
       >
         図鑑で紹介している料理を実際に食べられるお店をまとめています。各店舗ページから提供されている料理の解説へ移動できます。
       </p>
+      {restaurantGuides.length > 0 && (
+        <section style={{ marginBottom: "2rem" }}>
+          <h2
+            style={{
+              fontSize: "1.125rem",
+              fontWeight: 700,
+              color: "var(--c-text-2)",
+              borderBottom: "2px solid var(--c-border)",
+              paddingBottom: "0.375rem",
+              marginBottom: "0.75rem",
+            }}
+          >
+            テーマ別のまとめ
+          </h2>
+          <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
+            {restaurantGuides.map((guide) => (
+              <li key={guide.slug} style={{ marginBottom: "0.75rem" }}>
+                <Link href={restaurantGuidePath(guide.slug)} className="story">
+                  <span className="story__title" style={{ display: "block" }}>
+                    {guide.heading}
+                  </span>
+                  <span
+                    style={{
+                      display: "block",
+                      fontSize: "0.875rem",
+                      color: "var(--c-text-sub)",
+                    }}
+                  >
+                    {guide.description}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       {groups.length === 0 ? (
         <p style={{ color: "var(--c-text-sub)" }}>掲載店舗は準備中です。</p>
       ) : (

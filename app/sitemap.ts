@@ -35,6 +35,7 @@ import {
 } from "../lib/reverseKeywords"
 import { dishMatchesRegion } from "../lib/region"
 import { allRestaurants, restaurantPath } from "../lib/restaurants"
+import { restaurantGuidePath, restaurantGuides } from "../lib/restaurantGuides"
 import { categoryItems, countryItems, tagItems } from "../lib/taxonomy"
 import {
   LOCAL_FOOD_PATH,
@@ -206,6 +207,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.5,
     }))
 
+  const restaurantGuideUrls = restaurantGuides.map(({ slug, checkedAt }) => ({
+    url: `${SITE_URL}${restaurantGuidePath(slug)}`,
+    lastModified: new Date(checkedAt),
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  }))
+
   const articleUrls = allArticles.map((article) => ({
     url: `${SITE_URL}/articles/${article.slug}/`,
     lastModified: new Date(article.updatedAt ?? article.publishedAt),
@@ -249,6 +257,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...dishUrls,
     ...tagUrls,
     ...articleUrls,
+    ...restaurantGuideUrls,
     ...restaurantUrls,
   ]
 }
