@@ -16,6 +16,10 @@ import {
   restaurantPath,
   similarRestaurants,
 } from "../../lib/restaurants"
+import {
+  guidesForRestaurant,
+  restaurantGuidePath,
+} from "../../lib/restaurantGuides"
 import { tagPath } from "../../lib/taxonomy"
 import type { RestaurantItem } from "../../types/restaurant"
 
@@ -114,6 +118,7 @@ export const RestaurantRelated: FC<{ restaurant: RestaurantItem }> = ({
     dishes.flatMap((d) => articlesForDish(d.id))
   ).slice(0, MAX_ARTICLES)
 
+  const guides = guidesForRestaurant(restaurant.id)
   const prefecture = prefectureByName(restaurant.prefecture)
 
   const collections = allCollections.filter((c) =>
@@ -122,6 +127,18 @@ export const RestaurantRelated: FC<{ restaurant: RestaurantItem }> = ({
 
   return (
     <>
+      {guides.length > 0 && (
+        <Section title="このお店を紹介しているまとめ">
+          <LinkGrid
+            items={guides.map((g) => ({
+              href: restaurantGuidePath(g.slug),
+              title: g.heading,
+              note: g.description,
+            }))}
+          />
+        </Section>
+      )}
+
       {nearby.length > 0 && (
         <Section title={`${restaurant.prefecture}のほかのお店`}>
           <LinkGrid
